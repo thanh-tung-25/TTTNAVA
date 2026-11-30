@@ -90,1764 +90,852 @@ Chữ Hán 	Pinyin 	Nghĩa tiếng Việt 	Nhóm
 狗 	gǒu 	Chó 	Từ mở rộng
 猪 	zhū 	Lợn, heo 	Từ mở rộng
 [CAU HOI]
-Câu 1. Trong bài học, “今天” có nghĩa là gì?
-A. Ngày mai
-B. Hôm nay
-C. Xem phim
-D. Tháng
-Đáp án: B
-Lời giải: 今天 đọc là jīntiān, nghĩa là Hôm nay. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 444.
-Độ khó: Dễ
-Câu 2. Chọn Hán tự có phiên âm “jīntiān” và nghĩa “Hôm nay”.
+Câu 1. Chọn Hán tự có phiên âm “jīntiān” và nghĩa “Hôm nay”.
 A. 今天
-B. 小时
-C. 大后天
-D. 月
+B. 明天
+C. 每天
+D. 昨天
 Đáp án: A
 Lời giải: 今天 đọc là jīntiān, nghĩa là Hôm nay. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 444.
-Độ khó: Dễ
-Câu 3. Trong bài học, “号” có nghĩa là gì?
-A. Năm sau nữa
-B. Năm ngoái
-C. Ngày, số
-D. Việc, chuyện
-Đáp án: C
+Độ khó: Vừa
+Câu 2. Chọn Hán tự có phiên âm “hào” và nghĩa “Ngày, số”.
+A. 条
+B. 幅
+C. 国
+D. 号
+Đáp án: D
 Lời giải: 号 đọc là hào, nghĩa là Ngày, số. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 445.
-Độ khó: Dễ
-Câu 4. Chọn Hán tự có phiên âm “hào” và nghĩa “Ngày, số”.
-A. 星期天
-B. 老虎
-C. 号
-D. 上个月
-Đáp án: C
-Lời giải: 号 đọc là hào, nghĩa là Ngày, số. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 445.
-Độ khó: Dễ
-Câu 5. Trong bài học, “几” có nghĩa là gì?
-A. Hôm nay
-B. Mấy
-C. Sinh nhật
-D. Phim ngắn, kịch ngắn
-Đáp án: B
+Độ khó: Vừa
+Câu 3. Chọn Hán tự có phiên âm “jǐ” và nghĩa “Mấy”.
+A. 几
+B. 树
+C. 谁
+D. 她
+Đáp án: A
 Lời giải: 几 đọc là jǐ, nghĩa là Mấy. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 446.
-Độ khó: Dễ
-Câu 6. Chọn Hán tự có phiên âm “jǐ” và nghĩa “Mấy”.
-A. 去年
-B. 几
-C. 生日快乐
-D. 天
-Đáp án: B
-Lời giải: 几 đọc là jǐ, nghĩa là Mấy. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 446.
-Độ khó: Dễ
-Câu 7. Trong bài học, “月” có nghĩa là gì?
-A. Năm ngoái
-B. Tháng
-C. Nhất
-D. Vé số
-Đáp án: B
-Lời giải: 月 đọc là yuè, nghĩa là Tháng. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 447.
-Độ khó: Dễ
-Câu 8. Chọn Hán tự có phiên âm “yuè” và nghĩa “Tháng”.
+Độ khó: Vừa
+Câu 4. Chọn Hán tự có phiên âm “yuè” và nghĩa “Tháng”.
 A. 月
-B. 有空儿
-C. 星期
-D. 今年
+B. 字
+C. 当
+D. 下
 Đáp án: A
 Lời giải: 月 đọc là yuè, nghĩa là Tháng. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 447.
-Độ khó: Dễ
-Câu 9. Trong bài học, “年” có nghĩa là gì?
-A. Tại sao
-B. Năm
-C. Tháng này
-D. Vé vào cửa
-Đáp án: B
-Lời giải: 年 đọc là nián, nghĩa là Năm. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 448.
-Độ khó: Dễ
-Câu 10. Chọn Hán tự có phiên âm “nián” và nghĩa “Năm”.
+Độ khó: Vừa
+Câu 5. Chọn Hán tự có phiên âm “nián” và nghĩa “Năm”.
 A. 年
-B. 小时
-C. 龙
-D. 马
+B. 帅
+C. 猪
+D. 斤
 Đáp án: A
 Lời giải: 年 đọc là nián, nghĩa là Năm. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 448.
-Độ khó: Dễ
-Câu 11. Trong bài học, “每” có nghĩa là gì?
-A. Mỗi
-B. Giờ, điểm
-C. Hổ
-D. Nói
-Đáp án: A
-Lời giải: 每 đọc là měi, nghĩa là Mỗi. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 449.
-Độ khó: Dễ
-Câu 12. Chọn Hán tự có phiên âm “měi” và nghĩa “Mỗi”.
-A. 今天
+Độ khó: Vừa
+Câu 6. Chọn Hán tự có phiên âm “měi” và nghĩa “Mỗi”.
+A. 跟
 B. 每
-C. 星期四
-D. 马
+C. 饱
+D. 听
 Đáp án: B
 Lời giải: 每 đọc là měi, nghĩa là Mỗi. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 449.
-Độ khó: Dễ
-Câu 13. Trong bài học, “点” có nghĩa là gì?
-A. Tháng sau
-B. Lợn, heo
-C. Giờ, điểm
-D. Ba ngày sau
-Đáp án: C
-Lời giải: 点 đọc là diǎn, nghĩa là Giờ, điểm. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 450.
-Độ khó: Dễ
-Câu 14. Chọn Hán tự có phiên âm “diǎn” và nghĩa “Giờ, điểm”.
-A. 今天
-B. 真
-C. 猴子
+Độ khó: Vừa
+Câu 7. Chọn Hán tự có phiên âm “diǎn” và nghĩa “Giờ, điểm”.
+A. 过
+B. 边
+C. 这
 D. 点
 Đáp án: D
 Lời giải: 点 đọc là diǎn, nghĩa là Giờ, điểm. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 450.
-Độ khó: Dễ
-Câu 15. Trong bài học, “分” có nghĩa là gì?
-A. Phút
-B. Trời, ngày
-C. Không quá, không được… lắm
-D. Gà
-Đáp án: A
+Độ khó: Vừa
+Câu 8. Chọn Hán tự có phiên âm “fēn” và nghĩa “Phút”.
+A. 手
+B. 分
+C. 跟
+D. 喝
+Đáp án: B
 Lời giải: 分 đọc là fēn, nghĩa là Phút. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 451.
-Độ khó: Dễ
-Câu 16. Chọn Hán tự có phiên âm “fēn” và nghĩa “Phút”.
-A. 分
-B. 星期
-C. 因为
-D. 事
-Đáp án: A
-Lời giải: 分 đọc là fēn, nghĩa là Phút. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 451.
-Độ khó: Dễ
-Câu 17. Trong bài học, “小时” có nghĩa là gì?
-A. Tiếng, giờ (khoảng thời gian)
-B. Năm sau nữa
-C. Nhất
-D. Thứ Sáu
-Đáp án: A
+Độ khó: Vừa
+Câu 9. Chọn Hán tự có phiên âm “xiǎoshí” và nghĩa “Tiếng, giờ (khoảng thời gian)”.
+A. 我们
+B. 小时
+C. 小姐
+D. 小学
+Đáp án: B
 Lời giải: 小时 đọc là xiǎoshí, nghĩa là Tiếng, giờ (khoảng thời gian). Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 452.
-Độ khó: Dễ
-Câu 18. Chọn Hán tự có phiên âm “xiǎoshí” và nghĩa “Tiếng, giờ (khoảng thời gian)”.
-A. 介绍
-B. 出生
-C. 天
-D. 小时
-Đáp án: D
-Lời giải: 小时 đọc là xiǎoshí, nghĩa là Tiếng, giờ (khoảng thời gian). Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 452.
-Độ khó: Dễ
-Câu 19. Trong bài học, “差” có nghĩa là gì?
-A. Tại sao
-B. Vé số
-C. Nhất
-D. Kém, thiếu
-Đáp án: D
-Lời giải: 差 đọc là chà, nghĩa là Kém, thiếu. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 453.
-Độ khó: Dễ
-Câu 20. Chọn Hán tự có phiên âm “chà” và nghĩa “Kém, thiếu”.
-A. 说话
-B. 鸡
-C. 牛
+Độ khó: Vừa
+Câu 10. Chọn Hán tự có phiên âm “chà” và nghĩa “Kém, thiếu”.
+A. 了
+B. 新
+C. 办
 D. 差
 Đáp án: D
 Lời giải: 差 đọc là chà, nghĩa là Kém, thiếu. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 453.
-Độ khó: Dễ
-Câu 21. Trong bài học, “出生” có nghĩa là gì?
-A. Rảnh, có thời gian
-B. Sinh ra
-C. Giới thiệu
-D. Thứ Sáu
-Đáp án: B
-Lời giải: 出生 đọc là chūshēng, nghĩa là Sinh ra. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 454.
-Độ khó: Dễ
-Câu 22. Chọn Hán tự có phiên âm “chūshēng” và nghĩa “Sinh ra”.
-A. 猪
-B. 明天
-C. 出生
-D. 短剧
-Đáp án: C
-Lời giải: 出生 đọc là chūshēng, nghĩa là Sinh ra. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 454.
-Độ khó: Dễ
-Câu 23. Trong bài học, “蛋糕” có nghĩa là gì?
-A. Trò chuyện
-B. Bánh ngọt, bánh sinh nhật
-C. Mỗi năm
-D. Hôm qua
-Đáp án: B
-Lời giải: 蛋糕 đọc là dàngāo, nghĩa là Bánh ngọt, bánh sinh nhật. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 455.
-Độ khó: Dễ
-Câu 24. Chọn Hán tự có phiên âm “dàngāo” và nghĩa “Bánh ngọt, bánh sinh nhật”.
-A. 蛋糕
-B. 过
-C. 因为
-D. 后天
-Đáp án: A
-Lời giải: 蛋糕 đọc là dàngāo, nghĩa là Bánh ngọt, bánh sinh nhật. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 455.
-Độ khó: Dễ
-Câu 25. Trong bài học, “属” có nghĩa là gì?
-A. Thuộc về, cầm tinh
-B. Thứ Ba
-C. Hôm qua
-D. Gà
-Đáp án: A
-Lời giải: 属 đọc là shǔ, nghĩa là Thuộc về, cầm tinh. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 456.
-Độ khó: Dễ
-Câu 26. Chọn Hán tự có phiên âm “shǔ” và nghĩa “Thuộc về, cầm tinh”.
-A. 属
-B. 太……了
-C. 大前年
-D. 大后年
-Đáp án: A
-Lời giải: 属 đọc là shǔ, nghĩa là Thuộc về, cầm tinh. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 456.
-Độ khó: Dễ
-Câu 27. Trong bài học, “生日” có nghĩa là gì?
-A. Rắn
-B. Gà
-C. Sinh nhật
-D. Gặp, nhìn thấy
-Đáp án: C
-Lời giải: 生日 đọc là shēngrì, nghĩa là Sinh nhật. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 457.
-Độ khó: Dễ
-Câu 28. Chọn Hán tự có phiên âm “shēngrì” và nghĩa “Sinh nhật”.
-A. 猴子
-B. 生日
-C. 休息
-D. 门票
-Đáp án: B
-Lời giải: 生日 đọc là shēngrì, nghĩa là Sinh nhật. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 457.
-Độ khó: Dễ
-Câu 29. Trong bài học, “快乐” có nghĩa là gì?
-A. Cửa ra vào
-B. Vui vẻ
-C. Phim ngắn, kịch ngắn
-D. Phim truyền hình
-Đáp án: B
-Lời giải: 快乐 đọc là kuàilè, nghĩa là Vui vẻ. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 458.
-Độ khó: Dễ
-Câu 30. Chọn Hán tự có phiên âm “kuàilè” và nghĩa “Vui vẻ”.
-A. 猪
-B. 这个月
-C. 星期日
-D. 快乐
+Độ khó: Vừa
+Câu 11. Chọn Hán tự có phiên âm “chūshēng” và nghĩa “Sinh ra”.
+A. 工作
+B. 学生
+C. 先生
+D. 出生
 Đáp án: D
+Lời giải: 出生 đọc là chūshēng, nghĩa là Sinh ra. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 454.
+Độ khó: Vừa
+Câu 12. Chọn Hán tự có phiên âm “dàngāo” và nghĩa “Bánh ngọt, bánh sinh nhật”.
+A. 前年
+B. 蛋糕
+C. 邮局
+D. 客气
+Đáp án: B
+Lời giải: 蛋糕 đọc là dàngāo, nghĩa là Bánh ngọt, bánh sinh nhật. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 455.
+Độ khó: Vừa
+Câu 13. Chọn Hán tự có phiên âm “shǔ” và nghĩa “Thuộc về, cầm tinh”.
+A. 姓
+B. 属
+C. 八
+D. 马
+Đáp án: B
+Lời giải: 属 đọc là shǔ, nghĩa là Thuộc về, cầm tinh. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 456.
+Độ khó: Vừa
+Câu 14. Chọn Hán tự có phiên âm “shēngrì” và nghĩa “Sinh nhật”.
+A. 生目
+B. 生白
+C. 生日
+D. 生曰
+Đáp án: C
+Lời giải: 生日 đọc là shēngrì, nghĩa là Sinh nhật. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 457.
+Độ khó: Vừa
+Câu 15. Chọn Hán tự có phiên âm “kuàilè” và nghĩa “Vui vẻ”.
+A. 高兴
+B. 快递
+C. 快乐
+D. 中学
+Đáp án: C
 Lời giải: 快乐 đọc là kuàilè, nghĩa là Vui vẻ. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 458.
-Độ khó: Dễ
-Câu 31. Trong bài học, “星期” có nghĩa là gì?
-A. Tuần, thứ
-B. Nói cho, báo cho
-C. Năm kia
-D. Một khắc, 15 phút
-Đáp án: A
-Lời giải: 星期 đọc là xīngqī, nghĩa là Tuần, thứ. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 459.
-Độ khó: Dễ
-Câu 32. Chọn Hán tự có phiên âm “xīngqī” và nghĩa “Tuần, thứ”.
-A. 介绍
-B. 猪
-C. 这个月
+Độ khó: Vừa
+Câu 16. Chọn Hán tự có phiên âm “xīngqī” và nghĩa “Tuần, thứ”.
+A. 休息
+B. 再见
+C. 工作
 D. 星期
 Đáp án: D
 Lời giải: 星期 đọc là xīngqī, nghĩa là Tuần, thứ. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 459.
-Độ khó: Dễ
-Câu 33. Trong bài học, “真” có nghĩa là gì?
-A. Mỗi ngày
-B. Trò chuyện
-C. Tại sao
-D. Thật, thật là
-Đáp án: D
-Lời giải: 真 đọc là zhēn, nghĩa là Thật, thật là. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 460.
-Độ khó: Dễ
-Câu 34. Chọn Hán tự có phiên âm “zhēn” và nghĩa “Thật, thật là”.
-A. 真
-B. 星期
-C. 星期五
-D. 电视剧
-Đáp án: A
-Lời giải: 真 đọc là zhēn, nghĩa là Thật, thật là. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 460.
-Độ khó: Dễ
-Câu 35. Trong bài học, “太……了” có nghĩa là gì?
-A. Thuộc về, cầm tinh
-B. Quá…
-C. Giới thiệu
-D. Đã từng (trợ từ kinh nghiệm)
-Đáp án: B
-Lời giải: 太……了 đọc là tài…le, nghĩa là Quá…. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 461.
-Độ khó: Dễ
-Câu 36. Chọn Hán tự có phiên âm “tài…le” và nghĩa “Quá…”.
-A. 几
-B. 看电影
-C. 太……了
-D. 属
+Độ khó: Vừa
+Câu 17. Chọn Hán tự có phiên âm “zhēn” và nghĩa “Thật, thật là”.
+A. 钱
+B. 手
+C. 真
+D. 店
 Đáp án: C
-Lời giải: 太……了 đọc là tài…le, nghĩa là Quá…. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 461.
-Độ khó: Dễ
-Câu 37. Trong bài học, “说” có nghĩa là gì?
-A. Xem phim
-B. Nói
-C. Năm sau nữa
-D. Mỗi ngày
+Lời giải: 真 đọc là zhēn, nghĩa là Thật, thật là. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 460.
+Độ khó: Vừa
+Câu 18. Chọn Hán tự có phiên âm “tài…le” và nghĩa “Quá…”.
+A. 生日快乐
+B. 太……了
+C. 四川饭店
+D. 人民广场
 Đáp án: B
-Lời giải: 说 đọc là shuō, nghĩa là Nói. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 462.
-Độ khó: Dễ
-Câu 38. Chọn Hán tự có phiên âm “shuō” và nghĩa “Nói”.
-A. 电视剧
-B. 每年
+Lời giải: 太……了 đọc là tài…le, nghĩa là Quá…. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 461.
+Độ khó: Vừa
+Câu 19. Chọn Hán tự có phiên âm “shuō” và nghĩa “Nói”.
+A. 下
+B. 一
 C. 说
-D. 短剧
+D. 左
 Đáp án: C
 Lời giải: 说 đọc là shuō, nghĩa là Nói. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 462.
-Độ khó: Dễ
-Câu 39. Trong bài học, “告诉” có nghĩa là gì?
-A. Nói cho, báo cho
-B. Thứ Sáu
-C. Tuần này
-D. Vé vào cửa
-Đáp án: A
-Lời giải: 告诉 đọc là gàosu, nghĩa là Nói cho, báo cho. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 463.
-Độ khó: Dễ
-Câu 40. Chọn Hán tự có phiên âm “gàosu” và nghĩa “Nói cho, báo cho”.
-A. 门票
-B. 星期六
-C. 见
+Độ khó: Vừa
+Câu 20. Chọn Hán tự có phiên âm “gàosu” và nghĩa “Nói cho, báo cho”.
+A. 别的
+B. 后天
+C. 今天
 D. 告诉
 Đáp án: D
 Lời giải: 告诉 đọc là gàosu, nghĩa là Nói cho, báo cho. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 463.
-Độ khó: Dễ
-Câu 41. Trong bài học, “聊天” có nghĩa là gì?
-A. Thứ Năm
-B. Trò chuyện
-C. Quá…
-D. Sinh ra
-Đáp án: B
-Lời giải: 聊天 đọc là liáotiān, nghĩa là Trò chuyện. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 464.
-Độ khó: Dễ
-Câu 42. Chọn Hán tự có phiên âm “liáotiān” và nghĩa “Trò chuyện”.
+Độ khó: Vừa
+Câu 21. Chọn Hán tự có phiên âm “liáotiān” và nghĩa “Trò chuyện”.
 A. 聊天
-B. 看电影
-C. 半
-D. 礼拜
+B. 每天
+C. 前天
+D. 昨天
 Đáp án: A
 Lời giải: 聊天 đọc là liáotiān, nghĩa là Trò chuyện. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 464.
-Độ khó: Dễ
-Câu 43. Trong bài học, “为什么” có nghĩa là gì?
-A. Tại sao
-B. Trâu, bò
-C. Sinh ra
-D. Mỗi tháng
-Đáp án: A
-Lời giải: 为什么 đọc là wèishénme, nghĩa là Tại sao. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 465.
-Độ khó: Dễ
-Câu 44. Chọn Hán tự có phiên âm “wèishénme” và nghĩa “Tại sao”.
+Độ khó: Vừa
+Câu 22. Chọn Hán tự có phiên âm “wèishénme” và nghĩa “Tại sao”.
 A. 为什么
-B. 点
-C. 分
-D. 蛇
+B. 星期六
+C. 英语书
+D. 哪国人
 Đáp án: A
 Lời giải: 为什么 đọc là wèishénme, nghĩa là Tại sao. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 465.
-Độ khó: Dễ
-Câu 45. Trong bài học, “最” có nghĩa là gì?
-A. Khỉ
-B. Nói cho, báo cho
-C. Nhất
-D. Năm sau nữa
-Đáp án: C
-Lời giải: 最 đọc là zuì, nghĩa là Nhất. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 466.
-Độ khó: Dễ
-Câu 46. Chọn Hán tự có phiên âm “zuì” và nghĩa “Nhất”.
-A. 星期日
-B. 最
-C. 介绍
-D. 因为
-Đáp án: B
-Lời giải: 最 đọc là zuì, nghĩa là Nhất. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 466.
-Độ khó: Dễ
-Câu 47. Trong bài học, “事” có nghĩa là gì?
-A. Việc, chuyện
-B. Chúc mừng sinh nhật
-C. Thứ Ba
-D. Chuột
-Đáp án: A
-Lời giải: 事 đọc là shì, nghĩa là Việc, chuyện. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 467.
-Độ khó: Dễ
-Câu 48. Chọn Hán tự có phiên âm “shì” và nghĩa “Việc, chuyện”.
-A. 星期一
-B. 一刻
-C. 事
-D. 鸡
-Đáp án: C
-Lời giải: 事 đọc là shì, nghĩa là Việc, chuyện. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 467.
-Độ khó: Dễ
-Câu 49. Trong bài học, “介绍” có nghĩa là gì?
-A. Năm kia
-B. Giới thiệu
-C. Dê
-D. Phim truyền hình
-Đáp án: B
-Lời giải: 介绍 đọc là jièshào, nghĩa là Giới thiệu. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 468.
-Độ khó: Dễ
-Câu 50. Chọn Hán tự có phiên âm “jièshào” và nghĩa “Giới thiệu”.
-A. 介绍
-B. 后天
-C. 去年
-D. 星期五
-Đáp án: A
-Lời giải: 介绍 đọc là jièshào, nghĩa là Giới thiệu. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 468.
-Độ khó: Dễ
-Câu 51. Trong bài học, “有空儿” có nghĩa là gì?
-A. Tháng sau
-B. Tiếng, giờ (khoảng thời gian)
-C. Rảnh, có thời gian
-D. Thỏ
-Đáp án: C
-Lời giải: 有空儿 đọc là yǒu kòngr, nghĩa là Rảnh, có thời gian. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 469.
-Độ khó: Dễ
-Câu 52. Chọn Hán tự có phiên âm “yǒu kòngr” và nghĩa “Rảnh, có thời gian”.
-A. 昨天
-B. 上个月
-C. 大后年
-D. 有空儿
-Đáp án: D
-Lời giải: 有空儿 đọc là yǒu kòngr, nghĩa là Rảnh, có thời gian. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 469.
-Độ khó: Dễ
-Câu 53. Trong bài học, “见” có nghĩa là gì?
-A. Đã từng (trợ từ kinh nghiệm)
-B. Phim truyền hình
-C. Gặp, nhìn thấy
-D. Một khắc, 15 phút
-Đáp án: C
-Lời giải: 见 đọc là jiàn, nghĩa là Gặp, nhìn thấy. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 470.
-Độ khó: Dễ
-Câu 54. Chọn Hán tự có phiên âm “jiàn” và nghĩa “Gặp, nhìn thấy”.
-A. 一刻
+Độ khó: Vừa
+Câu 23. Chọn Hán tự có phiên âm “zuì” và nghĩa “Nhất”.
+A. 离
 B. 见
-C. 狗
-D. 下个月
-Đáp án: B
-Lời giải: 见 đọc là jiàn, nghĩa là Gặp, nhìn thấy. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 470.
-Độ khó: Dễ
-Câu 55. Trong bài học, “尝” có nghĩa là gì?
-A. Tuần trước
-B. Giờ, điểm
-C. Việc, chuyện
-D. Nếm, thử
-Đáp án: D
-Lời giải: 尝 đọc là cháng, nghĩa là Nếm, thử. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 471.
-Độ khó: Dễ
-Câu 56. Chọn Hán tự có phiên âm “cháng” và nghĩa “Nếm, thử”.
-A. 太……了
-B. 说
-C. 尝
-D. 后年
+C. 最
+D. 再
 Đáp án: C
-Lời giải: 尝 đọc là cháng, nghĩa là Nếm, thử. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 471.
-Độ khó: Dễ
-Câu 57. Trong bài học, “过” có nghĩa là gì?
-A. Năm nay
-B. Bởi vì
-C. Giới thiệu
-D. Đã từng (trợ từ kinh nghiệm)
-Đáp án: D
-Lời giải: 过 đọc là guo, nghĩa là Đã từng (trợ từ kinh nghiệm). Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 472.
-Độ khó: Dễ
-Câu 58. Chọn Hán tự có phiên âm “guo” và nghĩa “Đã từng (trợ từ kinh nghiệm)”.
-A. 过
-B. 有空儿
-C. 不太
-D. 这个月
-Đáp án: A
-Lời giải: 过 đọc là guo, nghĩa là Đã từng (trợ từ kinh nghiệm). Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 472.
-Độ khó: Dễ
-Câu 59. Trong bài học, “电视剧” có nghĩa là gì?
-A. Nghỉ, nghỉ ngơi
-B. Tuần trước
-C. Năm kia
-D. Phim truyền hình
-Đáp án: D
-Lời giải: 电视剧 đọc là diànshìjù, nghĩa là Phim truyền hình. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 473.
-Độ khó: Dễ
-Câu 60. Chọn Hán tự có phiên âm “diànshìjù” và nghĩa “Phim truyền hình”.
-A. 上个月
-B. 电视剧
-C. 蛋糕
-D. 最
-Đáp án: B
-Lời giải: 电视剧 đọc là diànshìjù, nghĩa là Phim truyền hình. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 473.
-Độ khó: Dễ
-Câu 61. Trong bài học, “门口” có nghĩa là gì?
-A. Cửa ra vào
-B. Quá…
-C. Chúc mừng sinh nhật
-D. Nói cho, báo cho
-Đáp án: A
-Lời giải: 门口 đọc là ménkǒu, nghĩa là Cửa ra vào. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 474.
-Độ khó: Dễ
-Câu 62. Chọn Hán tự có phiên âm “ménkǒu” và nghĩa “Cửa ra vào”.
-A. 见
-B. 马
-C. 门口
-D. 蛇
-Đáp án: C
-Lời giải: 门口 đọc là ménkǒu, nghĩa là Cửa ra vào. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 474.
-Độ khó: Dễ
-Câu 63. Trong bài học, “休息” có nghĩa là gì?
-A. Nghỉ, nghỉ ngơi
-B. Trò chuyện
-C. Tiếng, giờ (khoảng thời gian)
-D. Rắn
-Đáp án: A
-Lời giải: 休息 đọc là xiūxi, nghĩa là Nghỉ, nghỉ ngơi. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 475.
-Độ khó: Dễ
-Câu 64. Chọn Hán tự có phiên âm “xiūxi” và nghĩa “Nghỉ, nghỉ ngơi”.
-A. 星期一
-B. 休息
-C. 半
-D. 下个月
-Đáp án: B
-Lời giải: 休息 đọc là xiūxi, nghĩa là Nghỉ, nghỉ ngơi. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 475.
-Độ khó: Dễ
-Câu 65. Trong bài học, “昨天” có nghĩa là gì?
-A. Nửa
-B. Hôm qua
-C. Rồng
-D. Chủ nhật
-Đáp án: B
-Lời giải: 昨天 đọc là zuótiān, nghĩa là Hôm qua. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 479.
-Độ khó: Dễ
-Câu 66. Chọn Hán tự có phiên âm “zuótiān” và nghĩa “Hôm qua”.
-A. 介绍
-B. 去年
-C. 昨天
-D. 生日
-Đáp án: C
-Lời giải: 昨天 đọc là zuótiān, nghĩa là Hôm qua. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 479.
-Độ khó: Dễ
-Câu 67. Trong bài học, “明天” có nghĩa là gì?
-A. Tuần, thứ
-B. Tháng sau
-C. Thật, thật là
-D. Ngày mai
-Đáp án: D
-Lời giải: 明天 đọc là míngtiān, nghĩa là Ngày mai. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 480.
-Độ khó: Dễ
-Câu 68. Chọn Hán tự có phiên âm “míngtiān” và nghĩa “Ngày mai”.
-A. 为什么
-B. 前天
-C. 明天
-D. 大后天
-Đáp án: C
-Lời giải: 明天 đọc là míngtiān, nghĩa là Ngày mai. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 480.
-Độ khó: Dễ
-Câu 69. Trong bài học, “前天” có nghĩa là gì?
-A. Tuần trước
-B. Năm sau
-C. Dê
-D. Hôm kia
-Đáp án: D
-Lời giải: 前天 đọc là qiántiān, nghĩa là Hôm kia. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 481.
-Độ khó: Dễ
-Câu 70. Chọn Hán tự có phiên âm “qiántiān” và nghĩa “Hôm kia”.
-A. 星期三
-B. 星期五
-C. 前天
-D. 聊天
-Đáp án: C
-Lời giải: 前天 đọc là qiántiān, nghĩa là Hôm kia. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 481.
-Độ khó: Dễ
-Câu 71. Trong bài học, “后天” có nghĩa là gì?
-A. Trâu, bò
-B. Mỗi
-C. Phim ngắn, kịch ngắn
-D. Ngày kia
-Đáp án: D
-Lời giải: 后天 đọc là hòutiān, nghĩa là Ngày kia. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 482.
-Độ khó: Dễ
-Câu 72. Chọn Hán tự có phiên âm “hòutiān” và nghĩa “Ngày kia”.
-A. 星期日
-B. 后天
-C. 不太
-D. 星期四
-Đáp án: B
-Lời giải: 后天 đọc là hòutiān, nghĩa là Ngày kia. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 482.
-Độ khó: Dễ
-Câu 73. Trong bài học, “大前天” có nghĩa là gì?
-A. Ngựa
-B. Ba ngày trước
-C. Thứ Sáu
-D. Chó
-Đáp án: B
-Lời giải: 大前天 đọc là dàqiántiān, nghĩa là Ba ngày trước. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 483.
-Độ khó: Dễ
-Câu 74. Chọn Hán tự có phiên âm “dàqiántiān” và nghĩa “Ba ngày trước”.
-A. 为什么
-B. 龙
-C. 大前天
-D. 看电影
-Đáp án: C
-Lời giải: 大前天 đọc là dàqiántiān, nghĩa là Ba ngày trước. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 483.
-Độ khó: Dễ
-Câu 75. Trong bài học, “大后天” có nghĩa là gì?
-A. Rồng
-B. Mỗi
-C. Ba ngày sau
-D. Ngựa
-Đáp án: C
-Lời giải: 大后天 đọc là dàhòutiān, nghĩa là Ba ngày sau. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 484.
-Độ khó: Dễ
-Câu 76. Chọn Hán tự có phiên âm “dàhòutiān” và nghĩa “Ba ngày sau”.
-A. 下个星期
-B. 大后天
-C. 鸡
-D. 介绍
-Đáp án: B
-Lời giải: 大后天 đọc là dàhòutiān, nghĩa là Ba ngày sau. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 484.
-Độ khó: Dễ
-Câu 77. Trong bài học, “天” có nghĩa là gì?
-A. Kém, thiếu
-B. Quá…
-C. Trời, ngày
-D. Phim ngắn, kịch ngắn
-Đáp án: C
-Lời giải: 天 đọc là tiān, nghĩa là Trời, ngày. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 485.
-Độ khó: Dễ
-Câu 78. Chọn Hán tự có phiên âm “tiān” và nghĩa “Trời, ngày”.
-A. 休息
+Lời giải: 最 đọc là zuì, nghĩa là Nhất. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 466.
+Độ khó: Vừa
+Câu 24. Chọn Hán tự có phiên âm “shì” và nghĩa “Việc, chuyện”.
+A. 了
 B. 事
-C. 天
-D. 出生
+C. 门
+D. 见
+Đáp án: B
+Lời giải: 事 đọc là shì, nghĩa là Việc, chuyện. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 467.
+Độ khó: Vừa
+Câu 25. Chọn Hán tự có phiên âm “jièshào” và nghĩa “Giới thiệu”.
+A. 人民
+B. 介绍
+C. 兔子
+D. 你好
+Đáp án: B
+Lời giải: 介绍 đọc là jièshào, nghĩa là Giới thiệu. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 468.
+Độ khó: Vừa
+Câu 26. Chọn Hán tự có phiên âm “yǒu kòngr” và nghĩa “Rảnh, có thời gian”.
+A. 小姐姐
+B. 一点儿
+C. 有空儿
+D. 有点儿
 Đáp án: C
+Lời giải: 有空儿 đọc là yǒu kòngr, nghĩa là Rảnh, có thời gian. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 469.
+Độ khó: Vừa
+Câu 27. Chọn Hán tự có phiên âm “jiàn” và nghĩa “Gặp, nhìn thấy”.
+A. 见
+B. 近
+C. 就
+D. 女
+Đáp án: A
+Lời giải: 见 đọc là jiàn, nghĩa là Gặp, nhìn thấy. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 470.
+Độ khó: Vừa
+Câu 28. Chọn Hán tự có phiên âm “cháng” và nghĩa “Nếm, thử”.
+A. 树
+B. 棵
+C. 二
+D. 尝
+Đáp án: D
+Lời giải: 尝 đọc là cháng, nghĩa là Nếm, thử. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 471.
+Độ khó: Vừa
+Câu 29. Chọn Hán tự có phiên âm “guo” và nghĩa “Đã từng (trợ từ kinh nghiệm)”.
+A. 过
+B. 少
+C. 种
+D. 点
+Đáp án: A
+Lời giải: 过 đọc là guo, nghĩa là Đã từng (trợ từ kinh nghiệm). Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 472.
+Độ khó: Vừa
+Câu 30. Chọn Hán tự có phiên âm “diànshìjù” và nghĩa “Phim truyền hình”.
+A. 菠萝蜜
+B. 电视剧
+C. 电影院
+D. 电视机
+Đáp án: B
+Lời giải: 电视剧 đọc là diànshìjù, nghĩa là Phim truyền hình. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 473.
+Độ khó: Vừa
+Câu 31. Chọn Hán tự có phiên âm “ménkǒu” và nghĩa “Cửa ra vào”.
+A. 们口
+B. 门口
+C. 门回
+D. 问口
+Đáp án: B
+Lời giải: 门口 đọc là ménkǒu, nghĩa là Cửa ra vào. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 474.
+Độ khó: Vừa
+Câu 32. Chọn Hán tự có phiên âm “xiūxi” và nghĩa “Nghỉ, nghỉ ngơi”.
+A. 杯子
+B. 牛肉
+C. 休息
+D. 初中
+Đáp án: C
+Lời giải: 休息 đọc là xiūxi, nghĩa là Nghỉ, nghỉ ngơi. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 475.
+Độ khó: Vừa
+Câu 33. Chọn Hán tự có phiên âm “zuótiān” và nghĩa “Hôm qua”.
+A. 每天
+B. 明天
+C. 昨天
+D. 前天
+Đáp án: C
+Lời giải: 昨天 đọc là zuótiān, nghĩa là Hôm qua. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 479.
+Độ khó: Vừa
+Câu 34. Chọn Hán tự có phiên âm “míngtiān” và nghĩa “Ngày mai”.
+A. 每天
+B. 昨天
+C. 明白
+D. 明天
+Đáp án: D
+Lời giải: 明天 đọc là míngtiān, nghĩa là Ngày mai. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 480.
+Độ khó: Vừa
+Câu 35. Chọn Hán tự có phiên âm “qiántiān” và nghĩa “Hôm kia”.
+A. 昨天
+B. 明天
+C. 前天
+D. 今天
+Đáp án: C
+Lời giải: 前天 đọc là qiántiān, nghĩa là Hôm kia. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 481.
+Độ khó: Vừa
+Câu 36. Chọn Hán tự có phiên âm “hòutiān” và nghĩa “Ngày kia”.
+A. 后年
+B. 后天
+C. 每天
+D. 前天
+Đáp án: B
+Lời giải: 后天 đọc là hòutiān, nghĩa là Ngày kia. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 482.
+Độ khó: Vừa
+Câu 37. Chọn Hán tự có phiên âm “dàqiántiān” và nghĩa “Ba ngày trước”.
+A. 天前天
+B. 大前天
+C. 犬前天
+D. 太前天
+Đáp án: B
+Lời giải: 大前天 đọc là dàqiántiān, nghĩa là Ba ngày trước. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 483.
+Độ khó: Vừa
+Câu 38. Chọn Hán tự có phiên âm “dàhòutiān” và nghĩa “Ba ngày sau”.
+A. 大后天
+B. 犬后天
+C. 太后天
+D. 天后天
+Đáp án: A
+Lời giải: 大后天 đọc là dàhòutiān, nghĩa là Ba ngày sau. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 484.
+Độ khó: Vừa
+Câu 39. Chọn Hán tự có phiên âm “tiān” và nghĩa “Trời, ngày”.
+A. 天
+B. 能
+C. 旧
+D. 做
+Đáp án: A
 Lời giải: 天 đọc là tiān, nghĩa là Trời, ngày. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 485.
-Độ khó: Dễ
-Câu 79. Trong bài học, “每天” có nghĩa là gì?
-A. Phút
-B. Thứ Tư
-C. Mỗi ngày
-D. Đã từng (trợ từ kinh nghiệm)
-Đáp án: C
-Lời giải: 每天 đọc là měitiān, nghĩa là Mỗi ngày. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 486.
-Độ khó: Dễ
-Câu 80. Chọn Hán tự có phiên âm “měitiān” và nghĩa “Mỗi ngày”.
-A. 前年
-B. 太……了
-C. 因为
+Độ khó: Vừa
+Câu 40. Chọn Hán tự có phiên âm “měitiān” và nghĩa “Mỗi ngày”.
+A. 每年
+B. 每月
+C. 后天
 D. 每天
 Đáp án: D
 Lời giải: 每天 đọc là měitiān, nghĩa là Mỗi ngày. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 486.
-Độ khó: Dễ
-Câu 81. Trong bài học, “每月” có nghĩa là gì?
-A. Thứ Ba
-B. Trò chuyện
-C. Nói chuyện
-D. Mỗi tháng
-Đáp án: D
-Lời giải: 每月 đọc là měi yuè, nghĩa là Mỗi tháng. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 487.
-Độ khó: Dễ
-Câu 82. Chọn Hán tự có phiên âm “měi yuè” và nghĩa “Mỗi tháng”.
-A. 这个月
-B. 彩票
+Độ khó: Vừa
+Câu 41. Chọn Hán tự có phiên âm “měi yuè” và nghĩa “Mỗi tháng”.
+A. 每年
+B. 每天
 C. 每月
-D. 下个月
+D. 包子
 Đáp án: C
 Lời giải: 每月 đọc là měi yuè, nghĩa là Mỗi tháng. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 487.
-Độ khó: Dễ
-Câu 83. Trong bài học, “每年” có nghĩa là gì?
-A. Thật, thật là
-B. Hôm qua
-C. Gặp, nhìn thấy
-D. Mỗi năm
-Đáp án: D
+Độ khó: Vừa
+Câu 42. Chọn Hán tự có phiên âm “měi nián” và nghĩa “Mỗi năm”.
+A. 每天
+B. 每月
+C. 每年
+D. 明年
+Đáp án: C
 Lời giải: 每年 đọc là měi nián, nghĩa là Mỗi năm. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 488.
-Độ khó: Dễ
-Câu 84. Chọn Hán tự có phiên âm “měi nián” và nghĩa “Mỗi năm”.
-A. 星期
-B. 出生
-C. 半
-D. 每年
-Đáp án: D
-Lời giải: 每年 đọc là měi nián, nghĩa là Mỗi năm. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 488.
-Độ khó: Dễ
-Câu 85. Trong bài học, “上个星期” có nghĩa là gì?
-A. Nói cho, báo cho
-B. Năm ngoái
-C. Trời, ngày
-D. Tuần trước
-Đáp án: D
-Lời giải: 上个星期 đọc là shàng ge xīngqī, nghĩa là Tuần trước. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 489.
-Độ khó: Dễ
-Câu 86. Chọn Hán tự có phiên âm “shàng ge xīngqī” và nghĩa “Tuần trước”.
-A. 猪
+Độ khó: Vừa
+Câu 43. Chọn Hán tự có phiên âm “shàng ge xīngqī” và nghĩa “Tuần trước”.
+A. 这个星期
 B. 上个星期
-C. 半
-D. 牛
+C. 下个星期
+D. 全家超市
 Đáp án: B
 Lời giải: 上个星期 đọc là shàng ge xīngqī, nghĩa là Tuần trước. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 489.
-Độ khó: Dễ
-Câu 87. Trong bài học, “这个星期” có nghĩa là gì?
-A. Khỉ
-B. Ba ngày sau
-C. Tuần này
-D. Sinh ra
-Đáp án: C
+Độ khó: Vừa
+Câu 44. Chọn Hán tự có phiên âm “zhè ge xīngqī” và nghĩa “Tuần này”.
+A. 上个星期
+B. 这个星期
+C. 下个星期
+D. 中国银行
+Đáp án: B
 Lời giải: 这个星期 đọc là zhè ge xīngqī, nghĩa là Tuần này. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 490.
-Độ khó: Dễ
-Câu 88. Chọn Hán tự có phiên âm “zhè ge xīngqī” và nghĩa “Tuần này”.
-A. 羊
-B. 蛇
-C. 这个星期
-D. 上个月
-Đáp án: C
-Lời giải: 这个星期 đọc là zhè ge xīngqī, nghĩa là Tuần này. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 490.
-Độ khó: Dễ
-Câu 89. Trong bài học, “下个星期” có nghĩa là gì?
-A. Nghỉ, nghỉ ngơi
-B. Thật, thật là
-C. Tuần sau
-D. Tháng sau
-Đáp án: C
-Lời giải: 下个星期 đọc là xià ge xīngqī, nghĩa là Tuần sau. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 491.
-Độ khó: Dễ
-Câu 90. Chọn Hán tự có phiên âm “xià ge xīngqī” và nghĩa “Tuần sau”.
-A. 猴子
+Độ khó: Vừa
+Câu 45. Chọn Hán tự có phiên âm “xià ge xīngqī” và nghĩa “Tuần sau”.
+A. 这个星期
 B. 下个星期
-C. 后年
-D. 半
+C. 上个星期
+D. 四川饭店
 Đáp án: B
 Lời giải: 下个星期 đọc là xià ge xīngqī, nghĩa là Tuần sau. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 491.
-Độ khó: Dễ
-Câu 91. Trong bài học, “上个月” có nghĩa là gì?
-A. Tháng trước
-B. Trò chuyện
-C. Vé số
-D. Ngựa
-Đáp án: A
+Độ khó: Vừa
+Câu 46. Chọn Hán tự có phiên âm “shàng ge yuè” và nghĩa “Tháng trước”.
+A. 下个月
+B. 不用谢
+C. 这个月
+D. 上个月
+Đáp án: D
 Lời giải: 上个月 đọc là shàng ge yuè, nghĩa là Tháng trước. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 492.
-Độ khó: Dễ
-Câu 92. Chọn Hán tự có phiên âm “shàng ge yuè” và nghĩa “Tháng trước”.
-A. 老虎
-B. 门口
-C. 上个月
-D. 大后年
-Đáp án: C
-Lời giải: 上个月 đọc là shàng ge yuè, nghĩa là Tháng trước. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 492.
-Độ khó: Dễ
-Câu 93. Trong bài học, “这个月” có nghĩa là gì?
-A. Tại sao
-B. Mỗi tháng
-C. Tháng này
-D. Năm sau nữa
-Đáp án: C
-Lời giải: 这个月 đọc là zhè ge yuè, nghĩa là Tháng này. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 493.
-Độ khó: Dễ
-Câu 94. Chọn Hán tự có phiên âm “zhè ge yuè” và nghĩa “Tháng này”.
+Độ khó: Vừa
+Câu 47. Chọn Hán tự có phiên âm “zhè ge yuè” và nghĩa “Tháng này”.
 A. 这个月
-B. 聊天
-C. 告诉
-D. 说话
+B. 下个月
+C. 好朋友
+D. 上个月
 Đáp án: A
 Lời giải: 这个月 đọc là zhè ge yuè, nghĩa là Tháng này. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 493.
-Độ khó: Dễ
-Câu 95. Trong bài học, “下个月” có nghĩa là gì?
-A. Năm sau
-B. Tháng sau
-C. Ngày mai
-D. Tại sao
-Đáp án: B
-Lời giải: 下个月 đọc là xià ge yuè, nghĩa là Tháng sau. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 494.
-Độ khó: Dễ
-Câu 96. Chọn Hán tự có phiên âm “xià ge yuè” và nghĩa “Tháng sau”.
-A. 星期日
-B. 事
-C. 快乐
+Độ khó: Vừa
+Câu 48. Chọn Hán tự có phiên âm “xià ge yuè” và nghĩa “Tháng sau”.
+A. 上个月
+B. 这个月
+C. 有点儿
 D. 下个月
 Đáp án: D
 Lời giải: 下个月 đọc là xià ge yuè, nghĩa là Tháng sau. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 494.
-Độ khó: Dễ
-Câu 97. Trong bài học, “前年” có nghĩa là gì?
-A. Thứ Hai
-B. Nửa
-C. Năm kia
-D. Thuộc về, cầm tinh
-Đáp án: C
+Độ khó: Vừa
+Câu 49. Chọn Hán tự có phiên âm “qiánnián” và nghĩa “Năm kia”.
+A. 今年
+B. 每年
+C. 明年
+D. 前年
+Đáp án: D
 Lời giải: 前年 đọc là qiánnián, nghĩa là Năm kia. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 495.
-Độ khó: Dễ
-Câu 98. Chọn Hán tự có phiên âm “qiánnián” và nghĩa “Năm kia”.
-A. 上个月
-B. 前年
-C. 月
-D. 牛
-Đáp án: B
-Lời giải: 前年 đọc là qiánnián, nghĩa là Năm kia. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 495.
-Độ khó: Dễ
-Câu 99. Trong bài học, “去年” có nghĩa là gì?
-A. Năm ngoái
-B. Nghỉ, nghỉ ngơi
-C. Bởi vì
-D. Ngày mai
-Đáp án: A
-Lời giải: 去年 đọc là qùnián, nghĩa là Năm ngoái. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 496.
-Độ khó: Dễ
-Câu 100. Chọn Hán tự có phiên âm “qùnián” và nghĩa “Năm ngoái”.
-A. 为什么
-B. 礼拜
-C. 前天
+Độ khó: Vừa
+Câu 50. Chọn Hán tự có phiên âm “qùnián” và nghĩa “Năm ngoái”.
+A. 每年
+B. 今年
+C. 后年
 D. 去年
 Đáp án: D
 Lời giải: 去年 đọc là qùnián, nghĩa là Năm ngoái. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 496.
-Độ khó: Dễ
-Câu 101. Trong bài học, “今年” có nghĩa là gì?
-A. Năm nay
-B. Vé vào cửa
-C. Ngày mai
-D. Thứ Sáu
-Đáp án: A
-Lời giải: 今年 đọc là jīnnián, nghĩa là Năm nay. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 497.
-Độ khó: Dễ
-Câu 102. Chọn Hán tự có phiên âm “jīnnián” và nghĩa “Năm nay”.
+Độ khó: Vừa
+Câu 51. Chọn Hán tự có phiên âm “jīnnián” và nghĩa “Năm nay”.
 A. 今年
-B. 星期五
-C. 每
-D. 星期天
+B. 今天
+C. 后年
+D. 去年
 Đáp án: A
 Lời giải: 今年 đọc là jīnnián, nghĩa là Năm nay. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 497.
-Độ khó: Dễ
-Câu 103. Trong bài học, “明年” có nghĩa là gì?
-A. Năm sau
-B. Nói chuyện
-C. Nhất
-D. Nói
-Đáp án: A
-Lời giải: 明年 đọc là míngnián, nghĩa là Năm sau. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 498.
-Độ khó: Dễ
-Câu 104. Chọn Hán tự có phiên âm “míngnián” và nghĩa “Năm sau”.
-A. 蛋糕
-B. 前年
-C. 真
-D. 明年
-Đáp án: D
-Lời giải: 明年 đọc là míngnián, nghĩa là Năm sau. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 498.
-Độ khó: Dễ
-Câu 105. Trong bài học, “后年” có nghĩa là gì?
-A. Gà
-B. Một khắc, 15 phút
-C. Năm sau nữa
-D. Ngày kia
-Đáp án: C
-Lời giải: 后年 đọc là hòunián, nghĩa là Năm sau nữa. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 499.
-Độ khó: Dễ
-Câu 106. Chọn Hán tự có phiên âm “hòunián” và nghĩa “Năm sau nữa”.
-A. 上个月
-B. 后年
-C. 星期
+Độ khó: Vừa
+Câu 52. Chọn Hán tự có phiên âm “míngnián” và nghĩa “Năm sau”.
+A. 后年
+B. 明年
+C. 明白
 D. 每年
 Đáp án: B
-Lời giải: 后年 đọc là hòunián, nghĩa là Năm sau nữa. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 499.
-Độ khó: Dễ
-Câu 107. Trong bài học, “大前年” có nghĩa là gì?
-A. Tháng trước
-B. Năm ngoái
-C. Ba năm trước
-D. Năm sau nữa
-Đáp án: C
-Lời giải: 大前年 đọc là dàqiánnián, nghĩa là Ba năm trước. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 500.
-Độ khó: Dễ
-Câu 108. Chọn Hán tự có phiên âm “dàqiánnián” và nghĩa “Ba năm trước”.
-A. 一刻
-B. 大前年
-C. 星期四
-D. 每天
-Đáp án: B
-Lời giải: 大前年 đọc là dàqiánnián, nghĩa là Ba năm trước. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 500.
-Độ khó: Dễ
-Câu 109. Trong bài học, “大后年” có nghĩa là gì?
-A. Thứ Tư
-B. Việc, chuyện
-C. Nói
-D. Ba năm sau
-Đáp án: D
-Lời giải: 大后年 đọc là dàhòunián, nghĩa là Ba năm sau. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 501.
-Độ khó: Dễ
-Câu 110. Chọn Hán tự có phiên âm “dàhòunián” và nghĩa “Ba năm sau”.
-A. 大前年
-B. 大后年
+Lời giải: 明年 đọc là míngnián, nghĩa là Năm sau. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 498.
+Độ khó: Vừa
+Câu 53. Chọn Hán tự có phiên âm “hòunián” và nghĩa “Năm sau nữa”.
+A. 后天
+B. 明年
 C. 今年
-D. 上个月
-Đáp án: B
-Lời giải: 大后年 đọc là dàhòunián, nghĩa là Ba năm sau. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 501.
-Độ khó: Dễ
-Câu 111. Trong bài học, “星期一” có nghĩa là gì?
-A. Tháng trước
-B. Thứ Hai
-C. Lợn, heo
-D. Vé số
-Đáp án: B
-Lời giải: 星期一 đọc là xīngqīyī, nghĩa là Thứ Hai. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 505.
-Độ khó: Dễ
-Câu 112. Chọn Hán tự có phiên âm “xīngqīyī” và nghĩa “Thứ Hai”.
-A. 几
-B. 星期一
-C. 龙
-D. 明天
-Đáp án: B
-Lời giải: 星期一 đọc là xīngqīyī, nghĩa là Thứ Hai. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 505.
-Độ khó: Dễ
-Câu 113. Trong bài học, “星期二” có nghĩa là gì?
-A. Giờ, điểm
-B. Thứ Ba
-C. Ngày kia
-D. Tuần trước
-Đáp án: B
-Lời giải: 星期二 đọc là xīngqī'èr, nghĩa là Thứ Ba. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 506.
-Độ khó: Dễ
-Câu 114. Chọn Hán tự có phiên âm “xīngqī'èr” và nghĩa “Thứ Ba”.
-A. 星期日
-B. 星期二
-C. 差
-D. 天
-Đáp án: B
-Lời giải: 星期二 đọc là xīngqī'èr, nghĩa là Thứ Ba. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 506.
-Độ khó: Dễ
-Câu 115. Trong bài học, “星期三” có nghĩa là gì?
-A. Thứ Tư
-B. Ngựa
-C. Ba năm sau
-D. Bởi vì
-Đáp án: A
-Lời giải: 星期三 đọc là xīngqīsān, nghĩa là Thứ Tư. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 507.
-Độ khó: Dễ
-Câu 116. Chọn Hán tự có phiên âm “xīngqīsān” và nghĩa “Thứ Tư”.
-A. 每
-B. 昨天
-C. 蛇
-D. 星期三
+D. 后年
 Đáp án: D
-Lời giải: 星期三 đọc là xīngqīsān, nghĩa là Thứ Tư. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 507.
-Độ khó: Dễ
-Câu 117. Trong bài học, “星期四” có nghĩa là gì?
-A. Tháng này
-B. Cửa ra vào
-C. Thứ Năm
-D. Năm
+Lời giải: 后年 đọc là hòunián, nghĩa là Năm sau nữa. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 499.
+Độ khó: Vừa
+Câu 54. Chọn Hán tự có phiên âm “dàqiánnián” và nghĩa “Ba năm trước”.
+A. 犬前年
+B. 天前年
+C. 太前年
+D. 大前年
+Đáp án: D
+Lời giải: 大前年 đọc là dàqiánnián, nghĩa là Ba năm trước. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 500.
+Độ khó: Vừa
+Câu 55. Chọn Hán tự có phiên âm “dàhòunián” và nghĩa “Ba năm sau”.
+A. 太后年
+B. 天后年
+C. 大后年
+D. 犬后年
 Đáp án: C
-Lời giải: 星期四 đọc là xīngqīsì, nghĩa là Thứ Năm. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 508.
-Độ khó: Dễ
-Câu 118. Chọn Hán tự có phiên âm “xīngqīsì” và nghĩa “Thứ Năm”.
-A. 星期四
-B. 聊天
-C. 鸡
-D. 尝
-Đáp án: A
-Lời giải: 星期四 đọc là xīngqīsì, nghĩa là Thứ Năm. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 508.
-Độ khó: Dễ
-Câu 119. Trong bài học, “星期五” có nghĩa là gì?
-A. Chó
-B. Thứ Sáu
-C. Nói cho, báo cho
-D. Không quá, không được… lắm
-Đáp án: B
-Lời giải: 星期五 đọc là xīngqīwǔ, nghĩa là Thứ Sáu. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 509.
-Độ khó: Dễ
-Câu 120. Chọn Hán tự có phiên âm “xīngqīwǔ” và nghĩa “Thứ Sáu”.
-A. 说
-B. 星期五
-C. 门票
-D. 见
-Đáp án: B
-Lời giải: 星期五 đọc là xīngqīwǔ, nghĩa là Thứ Sáu. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 509.
-Độ khó: Dễ
-Câu 121. Trong bài học, “星期六” có nghĩa là gì?
-A. Tuần trước
-B. Thứ Bảy
-C. Nói
-D. Quá…
-Đáp án: B
-Lời giải: 星期六 đọc là xīngqīliù, nghĩa là Thứ Bảy. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 510.
-Độ khó: Dễ
-Câu 122. Chọn Hán tự có phiên âm “xīngqīliù” và nghĩa “Thứ Bảy”.
+Lời giải: 大后年 đọc là dàhòunián, nghĩa là Ba năm sau. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 501.
+Độ khó: Vừa
+Câu 56. Chọn Hán tự có phiên âm “xīngqīyī” và nghĩa “Thứ Hai”.
 A. 星期六
-B. 每天
+B. 星期二
+C. 星期一
+D. 星期五
+Đáp án: C
+Lời giải: 星期一 đọc là xīngqīyī, nghĩa là Thứ Hai. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 505.
+Độ khó: Vừa
+Câu 57. Chọn Hán tự có phiên âm “xīngqī'èr” và nghĩa “Thứ Ba”.
+A. 星期二
+B. 星期三
+C. 星期六
+D. 星期五
+Đáp án: A
+Lời giải: 星期二 đọc là xīngqī'èr, nghĩa là Thứ Ba. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 506.
+Độ khó: Vừa
+Câu 58. Chọn Hán tự có phiên âm “xīngqīsān” và nghĩa “Thứ Tư”.
+A. 星期四
+B. 星期天
 C. 星期三
-D. 牛
+D. 星期六
+Đáp án: C
+Lời giải: 星期三 đọc là xīngqīsān, nghĩa là Thứ Tư. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 507.
+Độ khó: Vừa
+Câu 59. Chọn Hán tự có phiên âm “xīngqīsì” và nghĩa “Thứ Năm”.
+A. 星期四
+B. 星期日
+C. 星期三
+D. 星期一
+Đáp án: A
+Lời giải: 星期四 đọc là xīngqīsì, nghĩa là Thứ Năm. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 508.
+Độ khó: Vừa
+Câu 60. Chọn Hán tự có phiên âm “xīngqīwǔ” và nghĩa “Thứ Sáu”.
+A. 星期四
+B. 星期一
+C. 星期五
+D. 星期六
+Đáp án: C
+Lời giải: 星期五 đọc là xīngqīwǔ, nghĩa là Thứ Sáu. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 509.
+Độ khó: Vừa
+Câu 61. Chọn Hán tự có phiên âm “xīngqīliù” và nghĩa “Thứ Bảy”.
+A. 星期六
+B. 星期四
+C. 星期三
+D. 星期五
 Đáp án: A
 Lời giải: 星期六 đọc là xīngqīliù, nghĩa là Thứ Bảy. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 510.
-Độ khó: Dễ
-Câu 123. Trong bài học, “星期日” có nghĩa là gì?
-A. Đã từng (trợ từ kinh nghiệm)
-B. Chủ nhật
-C. Quá…
-D. Phim ngắn, kịch ngắn
+Độ khó: Vừa
+Câu 62. Chọn Hán tự có phiên âm “xīngqīrì” và nghĩa “Chủ nhật”.
+A. 星期白
+B. 星期日
+C. 星期目
+D. 星期曰
 Đáp án: B
 Lời giải: 星期日 đọc là xīngqīrì, nghĩa là Chủ nhật. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 511.
-Độ khó: Dễ
-Câu 124. Chọn Hán tự có phiên âm “xīngqīrì” và nghĩa “Chủ nhật”.
-A. 星期日
-B. 这个星期
-C. 电视剧
-D. 每天
-Đáp án: A
-Lời giải: 星期日 đọc là xīngqīrì, nghĩa là Chủ nhật. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 511.
-Độ khó: Dễ
-Câu 125. Trong bài học, “星期天” có nghĩa là gì?
-A. Thứ Tư
-B. Chúc mừng sinh nhật
-C. Tuần sau
-D. Chủ nhật
-Đáp án: D
-Lời giải: 星期天 đọc là xīngqītiān, nghĩa là Chủ nhật. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 512.
-Độ khó: Dễ
-Câu 126. Chọn Hán tự có phiên âm “xīngqītiān” và nghĩa “Chủ nhật”.
-A. 星期二
-B. 聊天
-C. 事
+Độ khó: Vừa
+Câu 63. Chọn Hán tự có phiên âm “xīngqītiān” và nghĩa “Chủ nhật”.
+A. 星期四
+B. 星期五
+C. 星期三
 D. 星期天
 Đáp án: D
 Lời giải: 星期天 đọc là xīngqītiān, nghĩa là Chủ nhật. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 512.
-Độ khó: Dễ
-Câu 127. Trong bài học, “礼拜” có nghĩa là gì?
-A. Giờ, điểm
-B. Tuần, thứ
-C. Xem phim
-D. Hổ
-Đáp án: B
-Lời giải: 礼拜 đọc là lǐbài, nghĩa là Tuần, thứ. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 513.
-Độ khó: Dễ
-Câu 128. Chọn Hán tự có phiên âm “lǐbài” và nghĩa “Tuần, thứ”.
-A. 生日快乐
-B. 礼拜
-C. 前年
-D. 这个月
-Đáp án: B
-Lời giải: 礼拜 đọc là lǐbài, nghĩa là Tuần, thứ. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 513.
-Độ khó: Dễ
-Câu 129. Trong bài học, “半” có nghĩa là gì?
-A. Hôm qua
-B. Phút
-C. Nếm, thử
-D. Nửa
+Độ khó: Vừa
+Câu 64. Chọn Hán tự có phiên âm “lǐbài” và nghĩa “Tuần, thứ”.
+A. 高中
+B. 别的
+C. 客气
+D. 礼拜
 Đáp án: D
+Lời giải: 礼拜 đọc là lǐbài, nghĩa là Tuần, thứ. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 513.
+Độ khó: Vừa
+Câu 65. Chọn Hán tự có phiên âm “bàn” và nghĩa “Nửa”.
+A. 近
+B. 半
+C. 家
+D. 收
+Đáp án: B
 Lời giải: 半 đọc là bàn, nghĩa là Nửa. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 517.
-Độ khó: Dễ
-Câu 130. Chọn Hán tự có phiên âm “bàn” và nghĩa “Nửa”.
-A. 半
-B. 马
-C. 为什么
-D. 说
-Đáp án: A
-Lời giải: 半 đọc là bàn, nghĩa là Nửa. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 517.
-Độ khó: Dễ
-Câu 131. Trong bài học, “一刻” có nghĩa là gì?
-A. Một khắc, 15 phút
-B. Tại sao
-C. Sinh ra
-D. Tháng trước
-Đáp án: A
-Lời giải: 一刻 đọc là yí kè, nghĩa là Một khắc, 15 phút. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 518.
-Độ khó: Dễ
-Câu 132. Chọn Hán tự có phiên âm “yí kè” và nghĩa “Một khắc, 15 phút”.
-A. 蛇
-B. 年
-C. 几
+Độ khó: Vừa
+Câu 66. Chọn Hán tự có phiên âm “yí kè” và nghĩa “Một khắc, 15 phút”.
+A. 最近
+B. 一起
+C. 一共
 D. 一刻
 Đáp án: D
 Lời giải: 一刻 đọc là yí kè, nghĩa là Một khắc, 15 phút. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 518.
-Độ khó: Dễ
-Câu 133. Trong bài học, “说话” có nghĩa là gì?
-A. Đã từng (trợ từ kinh nghiệm)
-B. Nói chuyện
-C. Một khắc, 15 phút
-D. Nghỉ, nghỉ ngơi
+Độ khó: Vừa
+Câu 67. Chọn Hán tự có phiên âm “shuōhuà” và nghĩa “Nói chuyện”.
+A. 看书
+B. 说话
+C. 电话
+D. 今年
 Đáp án: B
 Lời giải: 说话 đọc là shuōhuà, nghĩa là Nói chuyện. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 519.
-Độ khó: Dễ
-Câu 134. Chọn Hán tự có phiên âm “shuōhuà” và nghĩa “Nói chuyện”.
-A. 说话
-B. 星期日
-C. 明年
-D. 大前天
-Đáp án: A
-Lời giải: 说话 đọc là shuōhuà, nghĩa là Nói chuyện. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 519.
-Độ khó: Dễ
-Câu 135. Trong bài học, “因为” có nghĩa là gì?
-A. Hôm qua
-B. Ba ngày sau
-C. Năm nay
-D. Bởi vì
-Đáp án: D
-Lời giải: 因为 đọc là yīnwèi, nghĩa là Bởi vì. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 520.
-Độ khó: Dễ
-Câu 136. Chọn Hán tự có phiên âm “yīnwèi” và nghĩa “Bởi vì”.
-A. 上个星期
-B. 为什么
-C. 事
-D. 因为
-Đáp án: D
-Lời giải: 因为 đọc là yīnwèi, nghĩa là Bởi vì. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 520.
-Độ khó: Dễ
-Câu 137. Trong bài học, “不太” có nghĩa là gì?
-A. Việc, chuyện
-B. Không quá, không được… lắm
-C. Hổ
-D. Tuần trước
-Đáp án: B
-Lời giải: 不太 đọc là bú tài, nghĩa là Không quá, không được… lắm. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 521.
-Độ khó: Dễ
-Câu 138. Chọn Hán tự có phiên âm “bú tài” và nghĩa “Không quá, không được… lắm”.
-A. 大后天
-B. 不太
-C. 门票
-D. 牛
-Đáp án: B
-Lời giải: 不太 đọc là bú tài, nghĩa là Không quá, không được… lắm. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 521.
-Độ khó: Dễ
-Câu 139. Trong bài học, “生日快乐” có nghĩa là gì?
-A. Rảnh, có thời gian
-B. Thứ Hai
-C. Một khắc, 15 phút
-D. Chúc mừng sinh nhật
-Đáp án: D
-Lời giải: 生日快乐 đọc là shēngrì kuàilè, nghĩa là Chúc mừng sinh nhật. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 522.
-Độ khó: Dễ
-Câu 140. Chọn Hán tự có phiên âm “shēngrì kuàilè” và nghĩa “Chúc mừng sinh nhật”.
-A. 羊
-B. 猪
-C. 每天
-D. 生日快乐
-Đáp án: D
-Lời giải: 生日快乐 đọc là shēngrì kuàilè, nghĩa là Chúc mừng sinh nhật. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 522.
-Độ khó: Dễ
-Câu 141. Trong bài học, “短剧” có nghĩa là gì?
-A. Rảnh, có thời gian
-B. Bởi vì
-C. Phim ngắn, kịch ngắn
-D. Lợn, heo
+Độ khó: Vừa
+Câu 68. Chọn Hán tự có phiên âm “yīnwèi” và nghĩa “Bởi vì”.
+A. 客气
+B. 酒店
+C. 因为
+D. 电脑
 Đáp án: C
-Lời giải: 短剧 đọc là duǎnjù, nghĩa là Phim ngắn, kịch ngắn. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 523.
-Độ khó: Dễ
-Câu 142. Chọn Hán tự có phiên âm “duǎnjù” và nghĩa “Phim ngắn, kịch ngắn”.
-A. 礼拜
-B. 一刻
+Lời giải: 因为 đọc là yīnwèi, nghĩa là Bởi vì. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 520.
+Độ khó: Vừa
+Câu 69. Chọn Hán tự có phiên âm “bú tài” và nghĩa “Không quá, không được… lắm”.
+A. 不太
+B. 快乐
+C. 看书
+D. 医院
+Đáp án: A
+Lời giải: 不太 đọc là bú tài, nghĩa là Không quá, không được… lắm. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 521.
+Độ khó: Vừa
+Câu 70. Chọn Hán tự có phiên âm “shēngrì kuàilè” và nghĩa “Chúc mừng sinh nhật”.
+A. 生日快乐
+B. 生白快乐
+C. 生曰快乐
+D. 生目快乐
+Đáp án: A
+Lời giải: 生日快乐 đọc là shēngrì kuàilè, nghĩa là Chúc mừng sinh nhật. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 522.
+Độ khó: Vừa
+Câu 71. Chọn Hán tự có phiên âm “duǎnjù” và nghĩa “Phim ngắn, kịch ngắn”.
+A. 越南
+B. 感谢
 C. 短剧
-D. 介绍
+D. 半夜
 Đáp án: C
 Lời giải: 短剧 đọc là duǎnjù, nghĩa là Phim ngắn, kịch ngắn. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 523.
-Độ khó: Dễ
-Câu 143. Trong bài học, “门票” có nghĩa là gì?
-A. Tuần này
-B. Năm sau
-C. Vé vào cửa
-D. Năm
-Đáp án: C
-Lời giải: 门票 đọc là ménpiào, nghĩa là Vé vào cửa. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 524.
-Độ khó: Dễ
-Câu 144. Chọn Hán tự có phiên âm “ménpiào” và nghĩa “Vé vào cửa”.
-A. 大前年
-B. 门票
-C. 龙
-D. 为什么
-Đáp án: B
-Lời giải: 门票 đọc là ménpiào, nghĩa là Vé vào cửa. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 524.
-Độ khó: Dễ
-Câu 145. Trong bài học, “彩票” có nghĩa là gì?
-A. Giờ, điểm
-B. Vé số
-C. Ngày kia
-D. Gà
-Đáp án: B
-Lời giải: 彩票 đọc là cǎipiào, nghĩa là Vé số. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 525.
-Độ khó: Dễ
-Câu 146. Chọn Hán tự có phiên âm “cǎipiào” và nghĩa “Vé số”.
-A. 彩票
-B. 下个星期
+Độ khó: Vừa
+Câu 72. Chọn Hán tự có phiên âm “ménpiào” và nghĩa “Vé vào cửa”.
+A. 们票
+B. 问票
 C. 门票
-D. 每年
+D. 闪票
+Đáp án: C
+Lời giải: 门票 đọc là ménpiào, nghĩa là Vé vào cửa. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 524.
+Độ khó: Vừa
+Câu 73. Chọn Hán tự có phiên âm “cǎipiào” và nghĩa “Vé số”.
+A. 彩票
+B. 名片
+C. 房子
+D. 门票
 Đáp án: A
 Lời giải: 彩票 đọc là cǎipiào, nghĩa là Vé số. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 525.
-Độ khó: Dễ
-Câu 147. Trong bài học, “看电影” có nghĩa là gì?
-A. Khỉ
-B. Xem phim
-C. Năm sau nữa
-D. Tháng sau
+Độ khó: Vừa
+Câu 74. Chọn Hán tự có phiên âm “kàn diànyǐng” và nghĩa “Xem phim”.
+A. 好朋友
+B. 看电影
+C. 王女士
+D. 打电话
 Đáp án: B
 Lời giải: 看电影 đọc là kàn diànyǐng, nghĩa là Xem phim. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 526.
-Độ khó: Dễ
-Câu 148. Chọn Hán tự có phiên âm “kàn diànyǐng” và nghĩa “Xem phim”.
-A. 看电影
-B. 生日快乐
-C. 前年
-D. 猪
-Đáp án: A
-Lời giải: 看电影 đọc là kàn diànyǐng, nghĩa là Xem phim. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 526.
-Độ khó: Dễ
-Câu 149. Trong bài học, “老鼠” có nghĩa là gì?
-A. Chuột
-B. Dê
-C. Rồng
-D. Quá…
-Đáp án: A
-Lời giải: 老鼠 đọc là lǎoshǔ, nghĩa là Chuột. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 530.
-Độ khó: Dễ
-Câu 150. Chọn Hán tự có phiên âm “lǎoshǔ” và nghĩa “Chuột”.
-A. 兔子
-B. 生日
+Độ khó: Vừa
+Câu 75. Chọn Hán tự có phiên âm “lǎoshǔ” và nghĩa “Chuột”.
+A. 老师
+B. 老板
 C. 老鼠
-D. 门票
+D. 老虎
 Đáp án: C
 Lời giải: 老鼠 đọc là lǎoshǔ, nghĩa là Chuột. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 530.
-Độ khó: Dễ
-Câu 151. Trong bài học, “牛” có nghĩa là gì?
-A. Ba năm trước
-B. Trâu, bò
-C. Rắn
-D. Kém, thiếu
-Đáp án: B
-Lời giải: 牛 đọc là niú, nghĩa là Trâu, bò. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 531.
-Độ khó: Dễ
-Câu 152. Chọn Hán tự có phiên âm “niú” và nghĩa “Trâu, bò”.
-A. 尝
+Độ khó: Vừa
+Câu 76. Chọn Hán tự có phiên âm “niú” và nghĩa “Trâu, bò”.
+A. 午
 B. 牛
-C. 星期四
-D. 事
+C. 年
+D. 生
 Đáp án: B
 Lời giải: 牛 đọc là niú, nghĩa là Trâu, bò. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 531.
-Độ khó: Dễ
-Câu 153. Trong bài học, “老虎” có nghĩa là gì?
-A. Thứ Năm
-B. Tuần trước
-C. Thứ Tư
-D. Hổ
-Đáp án: D
-Lời giải: 老虎 đọc là lǎohǔ, nghĩa là Hổ. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 532.
-Độ khó: Dễ
-Câu 154. Chọn Hán tự có phiên âm “lǎohǔ” và nghĩa “Hổ”.
-A. 半
-B. 明天
-C. 下个星期
+Độ khó: Vừa
+Câu 77. Chọn Hán tự có phiên âm “lǎohǔ” và nghĩa “Hổ”.
+A. 老鼠
+B. 老板
+C. 老师
 D. 老虎
 Đáp án: D
 Lời giải: 老虎 đọc là lǎohǔ, nghĩa là Hổ. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 532.
-Độ khó: Dễ
-Câu 155. Trong bài học, “兔子” có nghĩa là gì?
-A. Thật, thật là
-B. Nghỉ, nghỉ ngơi
-C. Nói chuyện
-D. Thỏ
-Đáp án: D
-Lời giải: 兔子 đọc là tùzi, nghĩa là Thỏ. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 533.
-Độ khó: Dễ
-Câu 156. Chọn Hán tự có phiên âm “tùzi” và nghĩa “Thỏ”.
-A. 去年
-B. 今年
+Độ khó: Vừa
+Câu 78. Chọn Hán tự có phiên âm “tùzi” và nghĩa “Thỏ”.
+A. 橘子
+B. 杯子
 C. 兔子
-D. 点
+D. 房子
 Đáp án: C
 Lời giải: 兔子 đọc là tùzi, nghĩa là Thỏ. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 533.
-Độ khó: Dễ
-Câu 157. Trong bài học, “龙” có nghĩa là gì?
-A. Rồng
-B. Tuần, thứ
-C. Hôm nay
-D. Ngựa
-Đáp án: A
-Lời giải: 龙 đọc là lóng, nghĩa là Rồng. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 534.
-Độ khó: Dễ
-Câu 158. Chọn Hán tự có phiên âm “lóng” và nghĩa “Rồng”.
+Độ khó: Vừa
+Câu 79. Chọn Hán tự có phiên âm “lóng” và nghĩa “Rồng”.
 A. 龙
-B. 事
-C. 点
-D. 聊天
+B. 西
+C. 从
+D. 寄
 Đáp án: A
 Lời giải: 龙 đọc là lóng, nghĩa là Rồng. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 534.
-Độ khó: Dễ
-Câu 159. Trong bài học, “蛇” có nghĩa là gì?
-A. Trò chuyện
-B. Rắn
-C. Vui vẻ
-D. Hôm nay
-Đáp án: B
-Lời giải: 蛇 đọc là shé, nghĩa là Rắn. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 535.
-Độ khó: Dễ
-Câu 160. Chọn Hán tự có phiên âm “shé” và nghĩa “Rắn”.
+Độ khó: Vừa
+Câu 80. Chọn Hán tự có phiên âm “shé” và nghĩa “Rắn”.
 A. 蛇
-B. 有空儿
-C. 下个月
-D. 大后年
+B. 真
+C. 面
+D. 办
 Đáp án: A
 Lời giải: 蛇 đọc là shé, nghĩa là Rắn. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 535.
-Độ khó: Dễ
-Câu 161. Trong bài học, “马” có nghĩa là gì?
-A. Bởi vì
-B. Ngựa
-C. Chủ nhật
-D. Năm nay
+Độ khó: Vừa
+Câu 81. Chọn Hán tự có phiên âm “mǎ” và nghĩa “Ngựa”.
+A. 都
+B. 马
+C. 请
+D. 四
 Đáp án: B
 Lời giải: 马 đọc là mǎ, nghĩa là Ngựa. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 536.
-Độ khó: Dễ
-Câu 162. Chọn Hán tự có phiên âm “mǎ” và nghĩa “Ngựa”.
-A. 马
-B. 每年
-C. 太……了
-D. 礼拜
-Đáp án: A
-Lời giải: 马 đọc là mǎ, nghĩa là Ngựa. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 536.
-Độ khó: Dễ
-Câu 163. Trong bài học, “羊” có nghĩa là gì?
-A. Rảnh, có thời gian
-B. Ngựa
-C. Dê
-D. Cửa ra vào
-Đáp án: C
+Độ khó: Vừa
+Câu 82. Chọn Hán tự có phiên âm “yáng” và nghĩa “Dê”.
+A. 忙
+B. 羊
+C. 也
+D. 马
+Đáp án: B
 Lời giải: 羊 đọc là yáng, nghĩa là Dê. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 537.
-Độ khó: Dễ
-Câu 164. Chọn Hán tự có phiên âm “yáng” và nghĩa “Dê”.
-A. 星期三
-B. 上个星期
-C. 羊
-D. 说
-Đáp án: C
-Lời giải: 羊 đọc là yáng, nghĩa là Dê. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 537.
-Độ khó: Dễ
-Câu 165. Trong bài học, “猴子” có nghĩa là gì?
-A. Quá…
-B. Mỗi
-C. Vé số
-D. Khỉ
-Đáp án: D
-Lời giải: 猴子 đọc là hóuzi, nghĩa là Khỉ. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 538.
-Độ khó: Dễ
-Câu 166. Chọn Hán tự có phiên âm “hóuzi” và nghĩa “Khỉ”.
+Độ khó: Vừa
+Câu 83. Chọn Hán tự có phiên âm “hóuzi” và nghĩa “Khỉ”.
 A. 猴子
-B. 每月
-C. 差
-D. 月
+B. 包子
+C. 饺子
+D. 孩子
 Đáp án: A
 Lời giải: 猴子 đọc là hóuzi, nghĩa là Khỉ. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 538.
-Độ khó: Dễ
-Câu 167. Trong bài học, “鸡” có nghĩa là gì?
-A. Nói cho, báo cho
-B. Gà
-C. Hôm nay
-D. Tháng trước
-Đáp án: B
-Lời giải: 鸡 đọc là jī, nghĩa là Gà. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 539.
-Độ khó: Dễ
-Câu 168. Chọn Hán tự có phiên âm “jī” và nghĩa “Gà”.
-A. 去年
+Độ khó: Vừa
+Câu 84. Chọn Hán tự có phiên âm “jī” và nghĩa “Gà”.
+A. 哪
 B. 鸡
-C. 老虎
-D. 兔子
+C. 男
+D. 送
 Đáp án: B
 Lời giải: 鸡 đọc là jī, nghĩa là Gà. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 539.
-Độ khó: Dễ
-Câu 169. Trong bài học, “狗” có nghĩa là gì?
-A. Năm sau
-B. Thứ Sáu
-C. Thỏ
-D. Chó
-Đáp án: D
+Độ khó: Vừa
+Câu 85. Chọn Hán tự có phiên âm “gǒu” và nghĩa “Chó”.
+A. 最
+B. 狗
+C. 不
+D. 住
+Đáp án: B
 Lời giải: 狗 đọc là gǒu, nghĩa là Chó. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 540.
-Độ khó: Dễ
-Câu 170. Chọn Hán tự có phiên âm “gǒu” và nghĩa “Chó”.
-A. 狗
-B. 小时
-C. 有空儿
-D. 兔子
-Đáp án: A
-Lời giải: 狗 đọc là gǒu, nghĩa là Chó. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 540.
-Độ khó: Dễ
-Câu 171. Trong bài học, “猪” có nghĩa là gì?
-A. Trâu, bò
-B. Ngựa
-C. Lợn, heo
-D. Tháng trước
-Đáp án: C
-Lời giải: 猪 đọc là zhū, nghĩa là Lợn, heo. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 541.
-Độ khó: Dễ
-Câu 172. Chọn Hán tự có phiên âm “zhū” và nghĩa “Lợn, heo”.
-A. 星期
+Độ khó: Vừa
+Câu 86. Chọn Hán tự có phiên âm “zhū” và nghĩa “Lợn, heo”.
+A. 真
 B. 猪
-C. 门口
-D. 月
+C. 不
+D. 寄
 Đáp án: B
 Lời giải: 猪 đọc là zhū, nghĩa là Lợn, heo. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 541.
-Độ khó: Dễ
-Câu 173. Chọn phiên âm đúng của “龙” với nghĩa “Rồng”.
-A. yí kè
-B. gàosu
-C. lóng
-D. zhè ge yuè
-Đáp án: C
-Lời giải: 龙 đọc là lóng, nghĩa là Rồng. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 534.
-Độ khó: Dễ
-Câu 174. Chọn phiên âm đúng của “蛇” với nghĩa “Rắn”.
-A. shé
-B. dàhòunián
-C. xīngqīliù
-D. shì
-Đáp án: A
-Lời giải: 蛇 đọc là shé, nghĩa là Rắn. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 535.
-Độ khó: Dễ
-Câu 175. Chọn phiên âm đúng của “马” với nghĩa “Ngựa”.
-A. chà
-B. zhēn
-C. yuè
-D. mǎ
-Đáp án: D
-Lời giải: 马 đọc là mǎ, nghĩa là Ngựa. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 536.
-Độ khó: Dễ
-Câu 176. Chọn phiên âm đúng của “羊” với nghĩa “Dê”.
-A. duǎnjù
-B. yáng
-C. qiántiān
-D. diǎn
-Đáp án: B
-Lời giải: 羊 đọc là yáng, nghĩa là Dê. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 537.
-Độ khó: Dễ
-Câu 177. Chọn phiên âm đúng của “猴子” với nghĩa “Khỉ”.
-A. hóuzi
-B. tùzi
-C. měi
-D. xīngqīyī
-Đáp án: A
-Lời giải: 猴子 đọc là hóuzi, nghĩa là Khỉ. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 538.
-Độ khó: Dễ
-Câu 178. Chọn phiên âm đúng của “鸡” với nghĩa “Gà”.
-A. xià ge yuè
-B. tùzi
-C. jī
-D. mǎ
-Đáp án: C
-Lời giải: 鸡 đọc là jī, nghĩa là Gà. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 539.
-Độ khó: Dễ
-Câu 179. Chọn phiên âm đúng của “狗” với nghĩa “Chó”.
-A. kuàilè
-B. shàng ge yuè
-C. gǒu
-D. lǎoshǔ
-Đáp án: C
-Lời giải: 狗 đọc là gǒu, nghĩa là Chó. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 540.
-Độ khó: Dễ
-Câu 180. Chọn phiên âm đúng của “猪” với nghĩa “Lợn, heo”.
-A. zhū
-B. yuè
-C. xīngqīsān
-D. hòutiān
-Đáp án: A
-Lời giải: 猪 đọc là zhū, nghĩa là Lợn, heo. Nguồn: danh sách đầy đủ người dùng gửi, bài 8, dòng 541.
-Độ khó: Dễ
-Câu 181. Vận dụng: Câu “你的生日是几月几号？” có nghĩa là gì?
-A. Cô ấy đang xem phim truyền hình.
-B. Năm nay cô ấy làm việc ở Bắc Kinh.
-C. Sinh nhật của bạn là ngày mấy tháng mấy?
-D. Hôm nay là thứ Sáu.
-Đáp án: C
-Lời giải: 你的生日是几月几号？ — Sinh nhật của bạn là ngày mấy tháng mấy? Câu dùng từ trong danh sách bài 1–8.
 Độ khó: Vừa
-Câu 182. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Sinh nhật của bạn là ngày mấy tháng mấy?”.
-A. 现在是三点半。
-B. 她今年在北京工作。
-C. 我想休息一小时。
-D. 你的生日是几月几号？
-Đáp án: D
-Lời giải: 你的生日是几月几号？ — Sinh nhật của bạn là ngày mấy tháng mấy? Câu dùng từ trong danh sách bài 1–8.
-Độ khó: Vừa
-Câu 183. Vận dụng: Câu “生日快乐！” có nghĩa là gì?
-A. Tôi đã từng đến Trung Quốc.
-B. Bởi vì tôi rất bận.
-C. Chúc mừng sinh nhật!
-D. Chiếc bánh ngọt này rất ngon.
-Đáp án: C
-Lời giải: 生日快乐！ — Chúc mừng sinh nhật! Câu dùng từ trong danh sách bài 1–8.
-Độ khó: Vừa
-Câu 184. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Chúc mừng sinh nhật!”.
-A. 生日快乐！
-B. 今天是星期五。
-C. 你的生日是几月几号？
-D. 她今年在北京工作。
-Đáp án: A
-Lời giải: 生日快乐！ — Chúc mừng sinh nhật! Câu dùng từ trong danh sách bài 1–8.
-Độ khó: Vừa
-Câu 185. Vận dụng: Câu “今天是星期五。” có nghĩa là gì?
-A. Tôi muốn nghỉ ngơi một tiếng.
-B. Hôm nay là thứ Sáu.
-C. Tôi đã từng đến Trung Quốc.
-D. Xin hãy giới thiệu bạn của bạn.
-Đáp án: B
-Lời giải: 今天是星期五。 — Hôm nay là thứ Sáu. Câu dùng từ trong danh sách bài 1–8.
-Độ khó: Vừa
-Câu 186. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Hôm nay là thứ Sáu.”.
-A. 现在是三点半。
-B. 门票多少钱？
-C. 今天是星期五。
-D. 请介绍你的朋友。
-Đáp án: C
-Lời giải: 今天是星期五。 — Hôm nay là thứ Sáu. Câu dùng từ trong danh sách bài 1–8.
-Độ khó: Vừa
-Câu 187. Vận dụng: Câu “你明天有空儿吗？” có nghĩa là gì?
-A. Tôi cầm tinh con ngựa.
-B. Tôi muốn nghỉ ngơi một tiếng.
-C. Ngày mai bạn có rảnh không?
-D. Hôm nay là thứ Sáu.
-Đáp án: C
-Lời giải: 你明天有空儿吗？ — Ngày mai bạn có rảnh không? Câu dùng từ trong danh sách bài 1–8.
-Độ khó: Vừa
-Câu 188. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Ngày mai bạn có rảnh không?”.
-A. 我想休息一小时。
-B. 你为什么不去学校？
-C. 你明天有空儿吗？
-D. 你的生日是几月几号？
-Đáp án: C
-Lời giải: 你明天有空儿吗？ — Ngày mai bạn có rảnh không? Câu dùng từ trong danh sách bài 1–8.
-Độ khó: Vừa
-Câu 189. Vận dụng: Câu “我昨天去看电影了。” có nghĩa là gì?
-A. Cô ấy đang xem phim truyền hình.
-B. Năm nay cô ấy làm việc ở Bắc Kinh.
-C. Ngày mai bạn có rảnh không?
-D. Hôm qua tôi đã đi xem phim.
-Đáp án: D
-Lời giải: 我昨天去看电影了。 — Hôm qua tôi đã đi xem phim. Câu dùng từ trong danh sách bài 1–8.
-Độ khó: Vừa
-Câu 190. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Hôm qua tôi đã đi xem phim.”.
-A. 我们下个星期见。
-B. 她正在看电视剧。
-C. 我去过中国。
-D. 我昨天去看电影了。
-Đáp án: D
-Lời giải: 我昨天去看电影了。 — Hôm qua tôi đã đi xem phim. Câu dùng từ trong danh sách bài 1–8.
-Độ khó: Vừa
-Câu 191. Vận dụng: Câu “这个蛋糕很好吃。” có nghĩa là gì?
-A. Bởi vì tôi rất bận.
+Câu 87. Vận dụng: Câu “你的生日是几月几号？” có nghĩa là gì?
+A. Chúc mừng sinh nhật!
 B. Sinh nhật của bạn là ngày mấy tháng mấy?
-C. Hôm qua tôi đã đi xem phim.
-D. Chiếc bánh ngọt này rất ngon.
-Đáp án: D
-Lời giải: 这个蛋糕很好吃。 — Chiếc bánh ngọt này rất ngon. Câu dùng từ trong danh sách bài 1–8.
-Độ khó: Vừa
-Câu 192. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Chiếc bánh ngọt này rất ngon.”.
-A. 我每天学习汉语。
-B. 这个蛋糕很好吃。
-C. 她今年在北京工作。
-D. 因为我很忙。
-Đáp án: B
-Lời giải: 这个蛋糕很好吃。 — Chiếc bánh ngọt này rất ngon. Câu dùng từ trong danh sách bài 1–8.
-Độ khó: Vừa
-Câu 193. Vận dụng: Câu “我每天学习汉语。” có nghĩa là gì?
-A. Chiếc bánh ngọt này rất ngon.
-B. Tôi học tiếng Hán mỗi ngày.
-C. Chúc mừng sinh nhật!
-D. Xin hãy giới thiệu bạn của bạn.
-Đáp án: B
-Lời giải: 我每天学习汉语。 — Tôi học tiếng Hán mỗi ngày. Câu dùng từ trong danh sách bài 1–8.
-Độ khó: Vừa
-Câu 194. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Tôi học tiếng Hán mỗi ngày.”.
-A. 你的生日是几月几号？
-B. 我每天学习汉语。
-C. 我想休息一小时。
-D. 你明天有空儿吗？
-Đáp án: B
-Lời giải: 我每天学习汉语。 — Tôi học tiếng Hán mỗi ngày. Câu dùng từ trong danh sách bài 1–8.
-Độ khó: Vừa
-Câu 195. Vận dụng: Câu “我们下个星期见。” có nghĩa là gì?
-A. Chúng ta gặp nhau vào tuần sau.
-B. Hôm qua tôi đã đi xem phim.
-C. Tôi muốn nghỉ ngơi một tiếng.
-D. Cô ấy đang xem phim truyền hình.
-Đáp án: A
-Lời giải: 我们下个星期见。 — Chúng ta gặp nhau vào tuần sau. Câu dùng từ trong danh sách bài 1–8.
-Độ khó: Vừa
-Câu 196. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Chúng ta gặp nhau vào tuần sau.”.
-A. 我们下个星期见。
-B. 门票多少钱？
-C. 我昨天去看电影了。
-D. 你的生日是几月几号？
-Đáp án: A
-Lời giải: 我们下个星期见。 — Chúng ta gặp nhau vào tuần sau. Câu dùng từ trong danh sách bài 1–8.
-Độ khó: Vừa
-Câu 197. Vận dụng: Câu “她今年在北京工作。” có nghĩa là gì?
-A. Năm nay cô ấy làm việc ở Bắc Kinh.
-B. Tôi muốn trò chuyện với bạn.
-C. Bởi vì tôi rất bận.
-D. Tại sao bạn không đến trường?
-Đáp án: A
-Lời giải: 她今年在北京工作。 — Năm nay cô ấy làm việc ở Bắc Kinh. Câu dùng từ trong danh sách bài 1–8.
-Độ khó: Vừa
-Câu 198. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Năm nay cô ấy làm việc ở Bắc Kinh.”.
-A. 这个蛋糕很好吃。
-B. 我想休息一小时。
-C. 她今年在北京工作。
-D. 我昨天去看电影了。
-Đáp án: C
-Lời giải: 她今年在北京工作。 — Năm nay cô ấy làm việc ở Bắc Kinh. Câu dùng từ trong danh sách bài 1–8.
-Độ khó: Vừa
-Câu 199. Vận dụng: Câu “我想休息一小时。” có nghĩa là gì?
-A. Tôi đã từng đến Trung Quốc.
-B. Tôi muốn nghỉ ngơi một tiếng.
-C. Ngày mai bạn có rảnh không?
-D. Tại sao bạn không đến trường?
-Đáp án: B
-Lời giải: 我想休息一小时。 — Tôi muốn nghỉ ngơi một tiếng. Câu dùng từ trong danh sách bài 1–8.
-Độ khó: Vừa
-Câu 200. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Tôi muốn nghỉ ngơi một tiếng.”.
-A. 我去过中国。
-B. 我想休息一小时。
-C. 生日快乐！
-D. 今天是星期五。
-Đáp án: B
-Lời giải: 我想休息一小时。 — Tôi muốn nghỉ ngơi một tiếng. Câu dùng từ trong danh sách bài 1–8.
-Độ khó: Vừa
-Câu 201. Vận dụng: Câu “你为什么不去学校？” có nghĩa là gì?
-A. Năm nay cô ấy làm việc ở Bắc Kinh.
-B. Chiếc bánh ngọt này rất ngon.
-C. Cô ấy đang xem phim truyền hình.
-D. Tại sao bạn không đến trường?
-Đáp án: D
-Lời giải: 你为什么不去学校？ — Tại sao bạn không đến trường? Câu dùng từ trong danh sách bài 1–8.
-Độ khó: Vừa
-Câu 202. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Tại sao bạn không đến trường?”.
-A. 我每天学习汉语。
-B. 我属马。
-C. 你为什么不去学校？
-D. 因为我很忙。
-Đáp án: C
-Lời giải: 你为什么不去学校？ — Tại sao bạn không đến trường? Câu dùng từ trong danh sách bài 1–8.
-Độ khó: Vừa
-Câu 203. Vận dụng: Câu “因为我很忙。” có nghĩa là gì?
-A. Bởi vì tôi rất bận.
-B. Vé vào cửa bao nhiêu tiền?
-C. Hôm nay là thứ Sáu.
-D. Tôi học tiếng Hán mỗi ngày.
-Đáp án: A
-Lời giải: 因为我很忙。 — Bởi vì tôi rất bận. Câu dùng từ trong danh sách bài 1–8.
-Độ khó: Vừa
-Câu 204. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Bởi vì tôi rất bận.”.
-A. 你的生日是几月几号？
-B. 今天是星期五。
-C. 因为我很忙。
-D. 她今年在北京工作。
-Đáp án: C
-Lời giải: 因为我很忙。 — Bởi vì tôi rất bận. Câu dùng từ trong danh sách bài 1–8.
-Độ khó: Vừa
-Câu 205. Vận dụng: Câu “她太漂亮了！” có nghĩa là gì?
-A. Năm nay cô ấy làm việc ở Bắc Kinh.
-B. Cô ấy quá xinh đẹp!
 C. Xin hãy giới thiệu bạn của bạn.
-D. Tôi học tiếng Hán mỗi ngày.
+D. Ngày mai bạn có rảnh không?
 Đáp án: B
-Lời giải: 她太漂亮了！ — Cô ấy quá xinh đẹp! Câu dùng từ trong danh sách bài 1–8.
+Lời giải: 你的生日是几月几号？ — Sinh nhật của bạn là ngày mấy tháng mấy? Câu dùng từ trong danh sách bài 1–8.
 Độ khó: Vừa
-Câu 206. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Cô ấy quá xinh đẹp!”.
-A. 我们下个星期见。
-B. 我属马。
-C. 这个蛋糕很好吃。
-D. 她太漂亮了！
-Đáp án: D
-Lời giải: 她太漂亮了！ — Cô ấy quá xinh đẹp! Câu dùng từ trong danh sách bài 1–8.
-Độ khó: Vừa
-Câu 207. Vận dụng: Câu “请介绍你的朋友。” có nghĩa là gì?
-A. Xin hãy giới thiệu bạn của bạn.
-B. Bây giờ là ba giờ rưỡi.
-C. Tôi học tiếng Hán mỗi ngày.
-D. Chúng ta gặp nhau vào tuần sau.
-Đáp án: A
-Lời giải: 请介绍你的朋友。 — Xin hãy giới thiệu bạn của bạn. Câu dùng từ trong danh sách bài 1–8.
-Độ khó: Vừa
-Câu 208. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Xin hãy giới thiệu bạn của bạn.”.
-A. 生日快乐！
-B. 这个蛋糕很好吃。
-C. 请介绍你的朋友。
-D. 我属马。
+Câu 88. Vận dụng: Câu “生日快乐！” có nghĩa là gì?
+A. Sinh nhật của bạn là ngày mấy tháng mấy?
+B. Chúng ta gặp nhau vào tuần sau.
+C. Chúc mừng sinh nhật!
+D. Chiếc bánh ngọt này rất ngon.
 Đáp án: C
-Lời giải: 请介绍你的朋友。 — Xin hãy giới thiệu bạn của bạn. Câu dùng từ trong danh sách bài 1–8.
+Lời giải: 生日快乐！ — Chúc mừng sinh nhật! Câu dùng từ trong danh sách bài 1–8.
 Độ khó: Vừa
-Câu 209. Vận dụng: Câu “我想跟你聊天。” có nghĩa là gì?
-A. Chúc mừng sinh nhật!
-B. Tôi muốn trò chuyện với bạn.
-C. Tôi đã từng đến Trung Quốc.
-D. Tôi học tiếng Hán mỗi ngày.
+Câu 89. Vận dụng: Câu “今天是星期五。” có nghĩa là gì?
+A. Năm nay cô ấy làm việc ở Bắc Kinh.
+B. Hôm nay là thứ Sáu.
+C. Hôm qua tôi đã đi xem phim.
+D. Bây giờ là ba giờ rưỡi.
 Đáp án: B
-Lời giải: 我想跟你聊天。 — Tôi muốn trò chuyện với bạn. Câu dùng từ trong danh sách bài 1–8.
+Lời giải: 今天是星期五。 — Hôm nay là thứ Sáu. Câu dùng từ trong danh sách bài 1–8.
 Độ khó: Vừa
-Câu 210. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Tôi muốn trò chuyện với bạn.”.
-A. 我想跟你聊天。
-B. 我去过中国。
-C. 请介绍你的朋友。
-D. 这个蛋糕很好吃。
-Đáp án: A
-Lời giải: 我想跟你聊天。 — Tôi muốn trò chuyện với bạn. Câu dùng từ trong danh sách bài 1–8.
+Câu 90. Vận dụng: Câu “你明天有空儿吗？” có nghĩa là gì?
+A. Sinh nhật của bạn là ngày mấy tháng mấy?
+B. Tôi học tiếng Hán mỗi ngày.
+C. Tại sao bạn không đến trường?
+D. Ngày mai bạn có rảnh không?
+Đáp án: D
+Lời giải: 你明天有空儿吗？ — Ngày mai bạn có rảnh không? Câu dùng từ trong danh sách bài 1–8.
 Độ khó: Vừa
-Câu 211. Vận dụng: Câu “她正在看电视剧。” có nghĩa là gì?
-A. Chúc mừng sinh nhật!
-B. Bởi vì tôi rất bận.
-C. Chúng ta gặp nhau vào tuần sau.
+Câu 91. Vận dụng: Câu “我昨天去看电影了。” có nghĩa là gì?
+A. Hôm nay là thứ Sáu.
+B. Tôi đã từng đến Trung Quốc.
+C. Hôm qua tôi đã đi xem phim.
 D. Cô ấy đang xem phim truyền hình.
-Đáp án: D
-Lời giải: 她正在看电视剧。 — Cô ấy đang xem phim truyền hình. Câu dùng từ trong danh sách bài 1–8.
-Độ khó: Vừa
-Câu 212. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Cô ấy đang xem phim truyền hình.”.
-A. 她正在看电视剧。
-B. 我属马。
-C. 现在是三点半。
-D. 今天是星期五。
-Đáp án: A
-Lời giải: 她正在看电视剧。 — Cô ấy đang xem phim truyền hình. Câu dùng từ trong danh sách bài 1–8.
-Độ khó: Vừa
-Câu 213. Vận dụng: Câu “门票多少钱？” có nghĩa là gì?
-A. Tôi học tiếng Hán mỗi ngày.
-B. Bây giờ là ba giờ rưỡi.
-C. Vé vào cửa bao nhiêu tiền?
-D. Tôi đã từng đến Trung Quốc.
 Đáp án: C
-Lời giải: 门票多少钱？ — Vé vào cửa bao nhiêu tiền? Câu dùng từ trong danh sách bài 1–8.
+Lời giải: 我昨天去看电影了。 — Hôm qua tôi đã đi xem phim. Câu dùng từ trong danh sách bài 1–8.
 Độ khó: Vừa
-Câu 214. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Vé vào cửa bao nhiêu tiền?”.
-A. 生日快乐！
-B. 门票多少钱？
-C. 我去过中国。
-D. 现在是三点半。
-Đáp án: B
-Lời giải: 门票多少钱？ — Vé vào cửa bao nhiêu tiền? Câu dùng từ trong danh sách bài 1–8.
+Câu 92. Vận dụng: Câu “这个蛋糕很好吃。” có nghĩa là gì?
+A. Năm nay cô ấy làm việc ở Bắc Kinh.
+B. Hôm nay là thứ Sáu.
+C. Bởi vì tôi rất bận.
+D. Chiếc bánh ngọt này rất ngon.
+Đáp án: D
+Lời giải: 这个蛋糕很好吃。 — Chiếc bánh ngọt này rất ngon. Câu dùng từ trong danh sách bài 1–8.
 Độ khó: Vừa
-Câu 215. Vận dụng: Câu “我去过中国。” có nghĩa là gì?
-A. Vé vào cửa bao nhiêu tiền?
-B. Năm nay cô ấy làm việc ở Bắc Kinh.
-C. Cô ấy quá xinh đẹp!
+Câu 93. Vận dụng: Câu “我每天学习汉语。” có nghĩa là gì?
+A. Tôi học tiếng Hán mỗi ngày.
+B. Tôi cầm tinh con ngựa.
+C. Tôi muốn nghỉ ngơi một tiếng.
 D. Tôi đã từng đến Trung Quốc.
-Đáp án: D
-Lời giải: 我去过中国。 — Tôi đã từng đến Trung Quốc. Câu dùng từ trong danh sách bài 1–8.
-Độ khó: Vừa
-Câu 216. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Tôi đã từng đến Trung Quốc.”.
-A. 我去过中国。
-B. 现在是三点半。
-C. 生日快乐！
-D. 她今年在北京工作。
 Đáp án: A
-Lời giải: 我去过中国。 — Tôi đã từng đến Trung Quốc. Câu dùng từ trong danh sách bài 1–8.
+Lời giải: 我每天学习汉语。 — Tôi học tiếng Hán mỗi ngày. Câu dùng từ trong danh sách bài 1–8.
 Độ khó: Vừa
-Câu 217. Vận dụng: Câu “我属马。” có nghĩa là gì?
-A. Tôi cầm tinh con ngựa.
-B. Tôi muốn trò chuyện với bạn.
-C. Tôi đã từng đến Trung Quốc.
+Câu 94. Vận dụng: Câu “我们下个星期见。” có nghĩa là gì?
+A. Chúc mừng sinh nhật!
+B. Chúng ta gặp nhau vào tuần sau.
+C. Hôm nay là thứ Sáu.
 D. Vé vào cửa bao nhiêu tiền?
-Đáp án: A
-Lời giải: 我属马。 — Tôi cầm tinh con ngựa. Câu dùng từ trong danh sách bài 1–8.
+Đáp án: B
+Lời giải: 我们下个星期见。 — Chúng ta gặp nhau vào tuần sau. Câu dùng từ trong danh sách bài 1–8.
 Độ khó: Vừa
-Câu 218. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Tôi cầm tinh con ngựa.”.
-A. 她今年在北京工作。
-B. 我昨天去看电影了。
-C. 现在是三点半。
-D. 我属马。
+Câu 95. Vận dụng: Câu “她今年在北京工作。” có nghĩa là gì?
+A. Cô ấy đang xem phim truyền hình.
+B. Cô ấy quá xinh đẹp!
+C. Hôm nay là thứ Sáu.
+D. Năm nay cô ấy làm việc ở Bắc Kinh.
 Đáp án: D
-Lời giải: 我属马。 — Tôi cầm tinh con ngựa. Câu dùng từ trong danh sách bài 1–8.
+Lời giải: 她今年在北京工作。 — Năm nay cô ấy làm việc ở Bắc Kinh. Câu dùng từ trong danh sách bài 1–8.
 Độ khó: Vừa
-Câu 219. Vận dụng: Câu “现在是三点半。” có nghĩa là gì?
-A. Bây giờ là ba giờ rưỡi.
-B. Sinh nhật của bạn là ngày mấy tháng mấy?
+Câu 96. Vận dụng: Câu “我想休息一小时。” có nghĩa là gì?
+A. Tôi học tiếng Hán mỗi ngày.
+B. Tôi muốn nghỉ ngơi một tiếng.
 C. Tôi muốn trò chuyện với bạn.
+D. Tôi cầm tinh con ngựa.
+Đáp án: B
+Lời giải: 我想休息一小时。 — Tôi muốn nghỉ ngơi một tiếng. Câu dùng từ trong danh sách bài 1–8.
+Độ khó: Vừa
+Câu 97. Vận dụng: Câu “你为什么不去学校？” có nghĩa là gì?
+A. Tôi đã từng đến Trung Quốc.
+B. Tại sao bạn không đến trường?
+C. Tôi muốn trò chuyện với bạn.
+D. Ngày mai bạn có rảnh không?
+Đáp án: B
+Lời giải: 你为什么不去学校？ — Tại sao bạn không đến trường? Câu dùng từ trong danh sách bài 1–8.
+Độ khó: Vừa
+Câu 98. Vận dụng: Câu “因为我很忙。” có nghĩa là gì?
+A. Bởi vì tôi rất bận.
+B. Tôi muốn trò chuyện với bạn.
+C. Chiếc bánh ngọt này rất ngon.
+D. Xin hãy giới thiệu bạn của bạn.
+Đáp án: A
+Lời giải: 因为我很忙。 — Bởi vì tôi rất bận. Câu dùng từ trong danh sách bài 1–8.
+Độ khó: Vừa
+Câu 99. Vận dụng: Câu “她太漂亮了！” có nghĩa là gì?
+A. Ngày mai bạn có rảnh không?
+B. Cô ấy đang xem phim truyền hình.
+C. Cô ấy quá xinh đẹp!
+D. Năm nay cô ấy làm việc ở Bắc Kinh.
+Đáp án: C
+Lời giải: 她太漂亮了！ — Cô ấy quá xinh đẹp! Câu dùng từ trong danh sách bài 1–8.
+Độ khó: Vừa
+Câu 100. Vận dụng: Câu “请介绍你的朋友。” có nghĩa là gì?
+A. Xin hãy giới thiệu bạn của bạn.
+B. Vé vào cửa bao nhiêu tiền?
+C. Sinh nhật của bạn là ngày mấy tháng mấy?
+D. Bởi vì tôi rất bận.
+Đáp án: A
+Lời giải: 请介绍你的朋友。 — Xin hãy giới thiệu bạn của bạn. Câu dùng từ trong danh sách bài 1–8.
+Độ khó: Vừa
+Câu 101. Vận dụng: Câu “我想跟你聊天。” có nghĩa là gì?
+A. Tôi muốn nghỉ ngơi một tiếng.
+B. Tại sao bạn không đến trường?
+C. Bởi vì tôi rất bận.
+D. Tôi muốn trò chuyện với bạn.
+Đáp án: D
+Lời giải: 我想跟你聊天。 — Tôi muốn trò chuyện với bạn. Câu dùng từ trong danh sách bài 1–8.
+Độ khó: Vừa
+Câu 102. Vận dụng: Câu “她正在看电视剧。” có nghĩa là gì?
+A. Cô ấy đang xem phim truyền hình.
+B. Cô ấy quá xinh đẹp!
+C. Năm nay cô ấy làm việc ở Bắc Kinh.
 D. Hôm qua tôi đã đi xem phim.
 Đáp án: A
-Lời giải: 现在是三点半。 — Bây giờ là ba giờ rưỡi. Câu dùng từ trong danh sách bài 1–8.
+Lời giải: 她正在看电视剧。 — Cô ấy đang xem phim truyền hình. Câu dùng từ trong danh sách bài 1–8.
 Độ khó: Vừa
-Câu 220. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Bây giờ là ba giờ rưỡi.”.
-A. 请介绍你的朋友。
-B. 现在是三点半。
-C. 今天是星期五。
-D. 你为什么不去学校？
-Đáp án: B
+Câu 103. Vận dụng: Câu “门票多少钱？” có nghĩa là gì?
+A. Sinh nhật của bạn là ngày mấy tháng mấy?
+B. Chúng ta gặp nhau vào tuần sau.
+C. Xin hãy giới thiệu bạn của bạn.
+D. Vé vào cửa bao nhiêu tiền?
+Đáp án: D
+Lời giải: 门票多少钱？ — Vé vào cửa bao nhiêu tiền? Câu dùng từ trong danh sách bài 1–8.
+Độ khó: Vừa
+Câu 104. Vận dụng: Câu “我去过中国。” có nghĩa là gì?
+A. Hôm qua tôi đã đi xem phim.
+B. Tôi muốn trò chuyện với bạn.
+C. Tại sao bạn không đến trường?
+D. Tôi đã từng đến Trung Quốc.
+Đáp án: D
+Lời giải: 我去过中国。 — Tôi đã từng đến Trung Quốc. Câu dùng từ trong danh sách bài 1–8.
+Độ khó: Vừa
+Câu 105. Vận dụng: Câu “我属马。” có nghĩa là gì?
+A. Tôi muốn nghỉ ngơi một tiếng.
+B. Tôi học tiếng Hán mỗi ngày.
+C. Tôi cầm tinh con ngựa.
+D. Tôi muốn trò chuyện với bạn.
+Đáp án: C
+Lời giải: 我属马。 — Tôi cầm tinh con ngựa. Câu dùng từ trong danh sách bài 1–8.
+Độ khó: Vừa
+Câu 106. Vận dụng: Câu “现在是三点半。” có nghĩa là gì?
+A. Hôm nay là thứ Sáu.
+B. Xin hãy giới thiệu bạn của bạn.
+C. Bây giờ là ba giờ rưỡi.
+D. Sinh nhật của bạn là ngày mấy tháng mấy?
+Đáp án: C
 Lời giải: 现在是三点半。 — Bây giờ là ba giờ rưỡi. Câu dùng từ trong danh sách bài 1–8.
 Độ khó: Vừa
 [NGU PHAP]

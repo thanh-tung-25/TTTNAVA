@@ -46,1124 +46,500 @@ Chữ Hán 	Pinyin 	Nghĩa tiếng Việt 	Nhóm
 马先生 	Mǎ xiānsheng 	Ông Mã 	Từ mở rộng
 王女士 	Wáng nǚshì 	Bà/cô Vương 	Từ mở rộng
 [CAU HOI]
-Câu 1. Trong bài học, “请问” có nghĩa là gì?
-A. Sách tiếng Hán
-B. Xin hỏi
-C. Của
-D. Hoàng Văn Lệ (tên riêng)
-Đáp án: B
-Lời giải: 请问 đọc là qǐngwèn, nghĩa là Xin hỏi. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 97.
-Độ khó: Dễ
-Câu 2. Chọn Hán tự có phiên âm “qǐngwèn” và nghĩa “Xin hỏi”.
-A. 认识
-B. 没有
-C. 汉语书
+Câu 1. Chọn Hán tự có phiên âm “qǐngwèn” và nghĩa “Xin hỏi”.
+A. 请闪
+B. 情问
+C. 晴问
 D. 请问
 Đáp án: D
 Lời giải: 请问 đọc là qǐngwèn, nghĩa là Xin hỏi. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 97.
-Độ khó: Dễ
-Câu 3. Trong bài học, “觉得” có nghĩa là gì?
-A. Danh thiếp
-B. Vui vẻ
-C. Cảm thấy, cho rằng
-D. Nhỏ
-Đáp án: C
-Lời giải: 觉得 đọc là juéde, nghĩa là Cảm thấy, cho rằng. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 98.
-Độ khó: Dễ
-Câu 4. Chọn Hán tự có phiên âm “juéde” và nghĩa “Cảm thấy, cho rằng”.
-A. 坐
-B. 小
+Độ khó: Vừa
+Câu 2. Chọn Hán tự có phiên âm “juéde” và nghĩa “Cảm thấy, cho rằng”.
+A. 中国
+B. 贵姓
 C. 觉得
-D. 汉语书
+D. 请坐
 Đáp án: C
 Lời giải: 觉得 đọc là juéde, nghĩa là Cảm thấy, cho rằng. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 98.
-Độ khó: Dễ
-Câu 5. Trong bài học, “这” có nghĩa là gì?
-A. Vẫn, còn
-B. Bạn bè
-C. Vui vẻ
-D. Đây, này
-Đáp án: D
-Lời giải: 这 đọc là zhè, nghĩa là Đây, này. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 99.
-Độ khó: Dễ
-Câu 6. Chọn Hán tự có phiên âm “zhè” và nghĩa “Đây, này”.
-A. 请假
-B. 坐
-C. 朋友
+Độ khó: Vừa
+Câu 3. Chọn Hán tự có phiên âm “zhè” và nghĩa “Đây, này”.
+A. 女
+B. 叫
+C. 九
 D. 这
 Đáp án: D
 Lời giải: 这 đọc là zhè, nghĩa là Đây, này. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 99.
-Độ khó: Dễ
-Câu 7. Trong bài học, “那” có nghĩa là gì?
-A. Hỏi
-B. Nhỏ
-C. Đều
-D. Kia, đó
-Đáp án: D
-Lời giải: 那 đọc là nà, nghĩa là Kia, đó. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 100.
-Độ khó: Dễ
-Câu 8. Chọn Hán tự có phiên âm “nà” và nghĩa “Kia, đó”.
-A. 身体
-B. 男朋友
+Độ khó: Vừa
+Câu 4. Chọn Hán tự có phiên âm “nà” và nghĩa “Kia, đó”.
+A. 也
+B. 她
 C. 那
-D. 觉得
+D. 门
 Đáp án: C
 Lời giải: 那 đọc là nà, nghĩa là Kia, đó. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 100.
-Độ khó: Dễ
-Câu 9. Trong bài học, “的” có nghĩa là gì?
-A. Ngon
-B. Của
-C. Ngựa; họ Mã
-D. Xin lỗi
+Độ khó: Vừa
+Câu 5. Chọn Hán tự có phiên âm “de” và nghĩa “Của”.
+A. 大
+B. 的
+C. 国
+D. 好
 Đáp án: B
 Lời giải: 的 đọc là de, nghĩa là Của. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 101.
-Độ khó: Dễ
-Câu 10. Chọn Hán tự có phiên âm “de” và nghĩa “Của”.
-A. 没事
-B. 这
-C. 的
-D. 男朋友
-Đáp án: C
-Lời giải: 的 đọc là de, nghĩa là Của. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 101.
-Độ khó: Dễ
-Câu 11. Trong bài học, “名片” có nghĩa là gì?
-A. Danh thiếp
-B. Quý cô, quý bà
-C. Đây, này
-D. Bạn tốt, bạn thân
-Đáp án: A
-Lời giải: 名片 đọc là míngpiàn, nghĩa là Danh thiếp. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 102.
-Độ khó: Dễ
-Câu 12. Chọn Hán tự có phiên âm “míngpiàn” và nghĩa “Danh thiếp”.
-A. 那些
+Độ khó: Vừa
+Câu 6. Chọn Hán tự có phiên âm “míngpiàn” và nghĩa “Danh thiếp”.
+A. 你好
 B. 名片
-C. 问
-D. 请假
+C. 名字
+D. 非常
 Đáp án: B
 Lời giải: 名片 đọc là míngpiàn, nghĩa là Danh thiếp. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 102.
-Độ khó: Dễ
-Câu 13. Trong bài học, “身体” có nghĩa là gì?
-A. Cơ thể, sức khỏe
-B. Quý cô, quý bà
-C. Ông Mã
-D. Bạn trai
-Đáp án: A
-Lời giải: 身体 đọc là shēntǐ, nghĩa là Cơ thể, sức khỏe. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 103.
-Độ khó: Dễ
-Câu 14. Chọn Hán tự có phiên âm “shēntǐ” và nghĩa “Cơ thể, sức khỏe”.
-A. 高兴
-B. 女士
+Độ khó: Vừa
+Câu 7. Chọn Hán tự có phiên âm “shēntǐ” và nghĩa “Cơ thể, sức khỏe”.
+A. 日本
+B. 咖啡
 C. 身体
-D. 男朋友
+D. 我们
 Đáp án: C
 Lời giải: 身体 đọc là shēntǐ, nghĩa là Cơ thể, sức khỏe. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 103.
-Độ khó: Dễ
-Câu 15. Trong bài học, “对不起” có nghĩa là gì?
-A. Xin lỗi
-B. Bạn tốt, bạn thân
-C. Đều
-D. Bận
-Đáp án: A
+Độ khó: Vừa
+Câu 8. Chọn Hán tự có phiên âm “duìbuqǐ” và nghĩa “Xin lỗi”.
+A. 美国人
+B. 对不起
+C. 大家好
+D. 马先生
+Đáp án: B
 Lời giải: 对不起 đọc là duìbuqǐ, nghĩa là Xin lỗi. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 104.
-Độ khó: Dễ
-Câu 16. Chọn Hán tự có phiên âm “duìbuqǐ” và nghĩa “Xin lỗi”.
-A. 坐
-B. 有
-C. 对不起
-D. 英语书
-Đáp án: C
-Lời giải: 对不起 đọc là duìbuqǐ, nghĩa là Xin lỗi. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 104.
-Độ khó: Dễ
-Câu 17. Trong bài học, “没关系” có nghĩa là gì?
-A. Quý cô, quý bà
-B. Đều
-C. Bạn gái
-D. Không sao
-Đáp án: D
-Lời giải: 没关系 đọc là méi guānxi, nghĩa là Không sao. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 105.
-Độ khó: Dễ
-Câu 18. Chọn Hán tự có phiên âm “méi guānxi” và nghĩa “Không sao”.
-A. 请假
-B. 黄文丽
-C. 男朋友
+Độ khó: Vừa
+Câu 9. Chọn Hán tự có phiên âm “méi guānxi” và nghĩa “Không sao”.
+A. 中国人
+B. 哪国人
+C. 马先生
 D. 没关系
 Đáp án: D
 Lời giải: 没关系 đọc là méi guānxi, nghĩa là Không sao. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 105.
-Độ khó: Dễ
-Câu 19. Trong bài học, “有” có nghĩa là gì?
-A. Có
-B. Ông Mã
-C. Quý cô, quý bà
-D. Đều
-Đáp án: A
+Độ khó: Vừa
+Câu 10. Chọn Hán tự có phiên âm “yǒu” và nghĩa “Có”.
+A. 马
+B. 有
+C. 它
+D. 您
+Đáp án: B
 Lời giải: 有 đọc là yǒu, nghĩa là Có. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 106.
-Độ khó: Dễ
-Câu 20. Chọn Hán tự có phiên âm “yǒu” và nghĩa “Có”.
-A. 没有
-B. 汉语书
-C. 有
-D. 好朋友
-Đáp án: C
-Lời giải: 有 đọc là yǒu, nghĩa là Có. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 106.
-Độ khó: Dễ
-Câu 21. Trong bài học, “没有” có nghĩa là gì?
-A. Kia, đó
-B. Danh thiếp
-C. Không có
-D. Xin lỗi
-Đáp án: C
-Lời giải: 没有 đọc là méiyǒu, nghĩa là Không có. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 107.
-Độ khó: Dễ
-Câu 22. Chọn Hán tự có phiên âm “méiyǒu” và nghĩa “Không có”.
-A. 有
-B. 问
-C. 那些
+Độ khó: Vừa
+Câu 11. Chọn Hán tự có phiên âm “méiyǒu” và nghĩa “Không có”.
+A. 我们
+B. 非常
+C. 没事
 D. 没有
 Đáp án: D
 Lời giải: 没有 đọc là méiyǒu, nghĩa là Không có. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 107.
-Độ khó: Dễ
-Câu 23. Trong bài học, “朋友” có nghĩa là gì?
-A. Bạn bè
-B. Quen, biết
-C. Quý cô, quý bà
-D. Bận
-Đáp án: A
-Lời giải: 朋友 đọc là péngyou, nghĩa là Bạn bè. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 108.
-Độ khó: Dễ
-Câu 24. Chọn Hán tự có phiên âm “péngyou” và nghĩa “Bạn bè”.
-A. 那
-B. 王女士
-C. 男朋友
-D. 朋友
-Đáp án: D
-Lời giải: 朋友 đọc là péngyou, nghĩa là Bạn bè. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 108.
-Độ khó: Dễ
-Câu 25. Trong bài học, “高兴” có nghĩa là gì?
-A. Cũng
-B. Vui vẻ
-C. Vẫn, còn
-D. Đều
-Đáp án: B
-Lời giải: 高兴 đọc là gāoxìng, nghĩa là Vui vẻ. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 109.
-Độ khó: Dễ
-Câu 26. Chọn Hán tự có phiên âm “gāoxìng” và nghĩa “Vui vẻ”.
-A. 高兴
-B. 英语书
-C. 还
-D. 没有
-Đáp án: A
-Lời giải: 高兴 đọc là gāoxìng, nghĩa là Vui vẻ. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 109.
-Độ khó: Dễ
-Câu 27. Trong bài học, “认识” có nghĩa là gì?
-A. Của
-B. Quen, biết
-C. Bạn gái
-D. Xin hỏi
-Đáp án: B
-Lời giải: 认识 đọc là rènshi, nghĩa là Quen, biết. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 110.
-Độ khó: Dễ
-Câu 28. Chọn Hán tự có phiên âm “rènshi” và nghĩa “Quen, biết”.
-A. 男朋友
-B. 汉语书
-C. 认识
-D. 觉得
-Đáp án: C
-Lời giải: 认识 đọc là rènshi, nghĩa là Quen, biết. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 110.
-Độ khó: Dễ
-Câu 29. Trong bài học, “先生” có nghĩa là gì?
-A. Xin nghỉ phép
-B. Kia, đó
-C. Bạn gái
-D. Ông, ngài
-Đáp án: D
-Lời giải: 先生 đọc là xiānsheng, nghĩa là Ông, ngài. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 111.
-Độ khó: Dễ
-Câu 30. Chọn Hán tự có phiên âm “xiānsheng” và nghĩa “Ông, ngài”.
-A. 请
-B. 小
-C. 名片
-D. 先生
-Đáp án: D
-Lời giải: 先生 đọc là xiānsheng, nghĩa là Ông, ngài. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 111.
-Độ khó: Dễ
-Câu 31. Trong bài học, “女士” có nghĩa là gì?
-A. Bà/cô Vương
-B. Những cái này
-C. Ông, ngài
-D. Quý cô, quý bà
-Đáp án: D
-Lời giải: 女士 đọc là nǚshì, nghĩa là Quý cô, quý bà. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 112.
-Độ khó: Dễ
-Câu 32. Chọn Hán tự có phiên âm “nǚshì” và nghĩa “Quý cô, quý bà”.
-A. 没关系
-B. 女士
-C. 大
-D. 身体
-Đáp án: B
-Lời giải: 女士 đọc là nǚshì, nghĩa là Quý cô, quý bà. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 112.
-Độ khó: Dễ
-Câu 33. Trong bài học, “马” có nghĩa là gì?
-A. Quen, biết
-B. Ông Mã
-C. Ngựa; họ Mã
-D. Cảm thấy, cho rằng
-Đáp án: C
-Lời giải: 马 đọc là mǎ, nghĩa là Ngựa; họ Mã. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 113.
-Độ khó: Dễ
-Câu 34. Chọn Hán tự có phiên âm “mǎ” và nghĩa “Ngựa; họ Mã”.
-A. 这些
-B. 大
-C. 马
-D. 那
-Đáp án: C
-Lời giải: 马 đọc là mǎ, nghĩa là Ngựa; họ Mã. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 113.
-Độ khó: Dễ
-Câu 35. Trong bài học, “黄文丽” có nghĩa là gì?
-A. Có
-B. Bạn trai
-C. Sách tiếng Anh
-D. Hoàng Văn Lệ (tên riêng)
-Đáp án: D
-Lời giải: 黄文丽 đọc là Huáng Wénlì, nghĩa là Hoàng Văn Lệ (tên riêng). Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 114.
-Độ khó: Dễ
-Câu 36. Chọn Hán tự có phiên âm “Huáng Wénlì” và nghĩa “Hoàng Văn Lệ (tên riêng)”.
-A. 也
-B. 身体
-C. 忙
-D. 黄文丽
-Đáp án: D
-Lời giải: 黄文丽 đọc là Huáng Wénlì, nghĩa là Hoàng Văn Lệ (tên riêng). Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 114.
-Độ khó: Dễ
-Câu 37. Trong bài học, “也” có nghĩa là gì?
-A. Quý cô, quý bà
-B. Cũng
-C. Sách tiếng Hán
-D. Mời vào
-Đáp án: B
-Lời giải: 也 đọc là yě, nghĩa là Cũng. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 115.
-Độ khó: Dễ
-Câu 38. Chọn Hán tự có phiên âm “yě” và nghĩa “Cũng”.
-A. 也
-B. 进
-C. 身体
-D. 没有
-Đáp án: A
-Lời giải: 也 đọc là yě, nghĩa là Cũng. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 115.
-Độ khó: Dễ
-Câu 39. Trong bài học, “小” có nghĩa là gì?
-A. Hoàng Văn Lệ (tên riêng)
-B. Bạn bè
-C. Nhỏ
-D. Ngồi
-Đáp án: C
-Lời giải: 小 đọc là xiǎo, nghĩa là Nhỏ. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 116.
-Độ khó: Dễ
-Câu 40. Chọn Hán tự có phiên âm “xiǎo” và nghĩa “Nhỏ”.
-A. 忙
-B. 男朋友
-C. 小
-D. 朋友
-Đáp án: C
-Lời giải: 小 đọc là xiǎo, nghĩa là Nhỏ. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 116.
-Độ khó: Dễ
-Câu 41. Trong bài học, “都” có nghĩa là gì?
-A. Những cái này
-B. Ông, ngài
-C. Đều
-D. Quen, biết
-Đáp án: C
-Lời giải: 都 đọc là dōu, nghĩa là Đều. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 117.
-Độ khó: Dễ
-Câu 42. Chọn Hán tự có phiên âm “dōu” và nghĩa “Đều”.
+Độ khó: Vừa
+Câu 12. Chọn Hán tự có phiên âm “péngyou” và nghĩa “Bạn bè”.
 A. 认识
-B. 这
-C. 请假
-D. 都
+B. 特别
+C. 名字
+D. 朋友
 Đáp án: D
+Lời giải: 朋友 đọc là péngyou, nghĩa là Bạn bè. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 108.
+Độ khó: Vừa
+Câu 13. Chọn Hán tự có phiên âm “gāoxìng” và nghĩa “Vui vẻ”.
+A. 名字
+B. 高兴
+C. 请进
+D. 经理
+Đáp án: B
+Lời giải: 高兴 đọc là gāoxìng, nghĩa là Vui vẻ. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 109.
+Độ khó: Vừa
+Câu 14. Chọn Hán tự có phiên âm “rènshi” và nghĩa “Quen, biết”.
+A. 贵姓
+B. 名片
+C. 好吃
+D. 认识
+Đáp án: D
+Lời giải: 认识 đọc là rènshi, nghĩa là Quen, biết. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 110.
+Độ khó: Vừa
+Câu 15. Chọn Hán tự có phiên âm “xiānsheng” và nghĩa “Ông, ngài”.
+A. 学生
+B. 请问
+C. 先生
+D. 名字
+Đáp án: C
+Lời giải: 先生 đọc là xiānsheng, nghĩa là Ông, ngài. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 111.
+Độ khó: Vừa
+Câu 16. Chọn Hán tự có phiên âm “nǚshì” và nghĩa “Quý cô, quý bà”.
+A. 女士
+B. 日本
+C. 你们
+D. 身体
+Đáp án: A
+Lời giải: 女士 đọc là nǚshì, nghĩa là Quý cô, quý bà. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 112.
+Độ khó: Vừa
+Câu 17. Chọn Hán tự có phiên âm “mǎ” và nghĩa “Ngựa; họ Mã”.
+A. 好
+B. 五
+C. 马
+D. 四
+Đáp án: C
+Lời giải: 马 đọc là mǎ, nghĩa là Ngựa; họ Mã. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 113.
+Độ khó: Vừa
+Câu 18. Chọn Hán tự có phiên âm “Huáng Wénlì” và nghĩa “Hoàng Văn Lệ (tên riêng)”.
+A. 中国人
+B. 好朋友
+C. 黄文丽
+D. 马先生
+Đáp án: C
+Lời giải: 黄文丽 đọc là Huáng Wénlì, nghĩa là Hoàng Văn Lệ (tên riêng). Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 114.
+Độ khó: Vừa
+Câu 19. Chọn Hán tự có phiên âm “yě” và nghĩa “Cũng”.
+A. 坐
+B. 旧
+C. 也
+D. 进
+Đáp án: C
+Lời giải: 也 đọc là yě, nghĩa là Cũng. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 115.
+Độ khó: Vừa
+Câu 20. Chọn Hán tự có phiên âm “xiǎo” và nghĩa “Nhỏ”.
+A. 进
+B. 新
+C. 小
+D. 女
+Đáp án: C
+Lời giải: 小 đọc là xiǎo, nghĩa là Nhỏ. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 116.
+Độ khó: Vừa
+Câu 21. Chọn Hán tự có phiên âm “dōu” và nghĩa “Đều”.
+A. 的
+B. 呢
+C. 都
+D. 们
+Đáp án: C
 Lời giải: 都 đọc là dōu, nghĩa là Đều. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 117.
-Độ khó: Dễ
-Câu 43. Trong bài học, “忙” có nghĩa là gì?
-A. Mời vào
-B. Bạn trai
-C. Bạn tốt, bạn thân
-D. Bận
-Đáp án: D
-Lời giải: 忙 đọc là máng, nghĩa là Bận. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 118.
-Độ khó: Dễ
-Câu 44. Chọn Hán tự có phiên âm “máng” và nghĩa “Bận”.
-A. 小
-B. 请进
-C. 没关系
+Độ khó: Vừa
+Câu 22. Chọn Hán tự có phiên âm “máng” và nghĩa “Bận”.
+A. 八
+B. 这
+C. 帅
 D. 忙
 Đáp án: D
 Lời giải: 忙 đọc là máng, nghĩa là Bận. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 118.
-Độ khó: Dễ
-Câu 45. Trong bài học, “请” có nghĩa là gì?
-A. Xin, mời
-B. Cơ thể, sức khỏe
-C. Có
-D. Danh thiếp
-Đáp án: A
+Độ khó: Vừa
+Câu 23. Chọn Hán tự có phiên âm “qǐng” và nghĩa “Xin, mời”.
+A. 情
+B. 晴
+C. 请
+D. 清
+Đáp án: C
 Lời giải: 请 đọc là qǐng, nghĩa là Xin, mời. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 122.
-Độ khó: Dễ
-Câu 46. Chọn Hán tự có phiên âm “qǐng” và nghĩa “Xin, mời”.
-A. 黄文丽
-B. 请
-C. 高兴
-D. 没关系
-Đáp án: B
-Lời giải: 请 đọc là qǐng, nghĩa là Xin, mời. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 122.
-Độ khó: Dễ
-Câu 47. Trong bài học, “问” có nghĩa là gì?
-A. Bạn tốt, bạn thân
-B. Bạn bè
-C. Đều
-D. Hỏi
-Đáp án: D
-Lời giải: 问 đọc là wèn, nghĩa là Hỏi. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 123.
-Độ khó: Dễ
-Câu 48. Chọn Hán tự có phiên âm “wèn” và nghĩa “Hỏi”.
+Độ khó: Vừa
+Câu 24. Chọn Hán tự có phiên âm “wèn” và nghĩa “Hỏi”.
 A. 问
-B. 王女士
-C. 身体
-D. 请进
+B. 闻
+C. 间
+D. 闪
 Đáp án: A
 Lời giải: 问 đọc là wèn, nghĩa là Hỏi. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 123.
-Độ khó: Dễ
-Câu 49. Trong bài học, “进” có nghĩa là gì?
-A. Sách tiếng Hán
-B. Đây, này
-C. Vào
-D. Ông Mã
-Đáp án: C
+Độ khó: Vừa
+Câu 25. Chọn Hán tự có phiên âm “jìn” và nghĩa “Vào”.
+A. 您
+B. 进
+C. 问
+D. 十
+Đáp án: B
 Lời giải: 进 đọc là jìn, nghĩa là Vào. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 124.
-Độ khó: Dễ
-Câu 50. Chọn Hán tự có phiên âm “jìn” và nghĩa “Vào”.
-A. 这些
-B. 请问
-C. 进
-D. 请坐
-Đáp án: C
-Lời giải: 进 đọc là jìn, nghĩa là Vào. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 124.
-Độ khó: Dễ
-Câu 51. Trong bài học, “请进” có nghĩa là gì?
-A. Xin, mời
-B. Mời vào
-C. Không sao
-D. Bạn bè
-Đáp án: B
+Độ khó: Vừa
+Câu 26. Chọn Hán tự có phiên âm “qǐng jìn” và nghĩa “Mời vào”.
+A. 请进
+B. 情进
+C. 清进
+D. 晴进
+Đáp án: A
 Lời giải: 请进 đọc là qǐng jìn, nghĩa là Mời vào. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 125.
-Độ khó: Dễ
-Câu 52. Chọn Hán tự có phiên âm “qǐng jìn” và nghĩa “Mời vào”.
-A. 马
-B. 认识
-C. 请进
-D. 好朋友
-Đáp án: C
-Lời giải: 请进 đọc là qǐng jìn, nghĩa là Mời vào. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 125.
-Độ khó: Dễ
-Câu 53. Trong bài học, “坐” có nghĩa là gì?
-A. Ngồi
-B. Sách tiếng Hán
-C. Vẫn, còn
-D. Danh thiếp
-Đáp án: A
-Lời giải: 坐 đọc là zuò, nghĩa là Ngồi. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 126.
-Độ khó: Dễ
-Câu 54. Chọn Hán tự có phiên âm “zuò” và nghĩa “Ngồi”.
-A. 马
-B. 还
-C. 坐
-D. 觉得
-Đáp án: C
-Lời giải: 坐 đọc là zuò, nghĩa là Ngồi. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 126.
-Độ khó: Dễ
-Câu 55. Trong bài học, “请坐” có nghĩa là gì?
-A. Xin lỗi
-B. Ông, ngài
-C. Của
-D. Mời ngồi
-Đáp án: D
-Lời giải: 请坐 đọc là qǐng zuò, nghĩa là Mời ngồi. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 127.
-Độ khó: Dễ
-Câu 56. Chọn Hán tự có phiên âm “qǐng zuò” và nghĩa “Mời ngồi”.
-A. 请坐
-B. 觉得
-C. 请问
-D. 那些
-Đáp án: A
-Lời giải: 请坐 đọc là qǐng zuò, nghĩa là Mời ngồi. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 127.
-Độ khó: Dễ
-Câu 57. Trong bài học, “请假” có nghĩa là gì?
-A. Không có
-B. Xin nghỉ phép
-C. Cảm thấy, cho rằng
-D. Bạn bè
-Đáp án: B
-Lời giải: 请假 đọc là qǐngjià, nghĩa là Xin nghỉ phép. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 128.
-Độ khó: Dễ
-Câu 58. Chọn Hán tự có phiên âm “qǐngjià” và nghĩa “Xin nghỉ phép”.
-A. 的
-B. 请假
-C. 坐
-D. 女朋友
-Đáp án: B
-Lời giải: 请假 đọc là qǐngjià, nghĩa là Xin nghỉ phép. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 128.
-Độ khó: Dễ
-Câu 59. Trong bài học, “还” có nghĩa là gì?
-A. Ngon
-B. Ông, ngài
-C. Ngựa; họ Mã
-D. Vẫn, còn
-Đáp án: D
-Lời giải: 还 đọc là hái, nghĩa là Vẫn, còn. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 129.
-Độ khó: Dễ
-Câu 60. Chọn Hán tự có phiên âm “hái” và nghĩa “Vẫn, còn”.
-A. 还
-B. 王女士
-C. 没事
-D. 小
-Đáp án: A
-Lời giải: 还 đọc là hái, nghĩa là Vẫn, còn. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 129.
-Độ khó: Dễ
-Câu 61. Trong bài học, “好吃” có nghĩa là gì?
-A. Ngon
-B. Bận
-C. Bạn trai
-D. Ngựa; họ Mã
-Đáp án: A
-Lời giải: 好吃 đọc là hǎochī, nghĩa là Ngon. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 130.
-Độ khó: Dễ
-Câu 62. Chọn Hán tự có phiên âm “hǎochī” và nghĩa “Ngon”.
-A. 小
-B. 马
-C. 名片
-D. 好吃
-Đáp án: D
-Lời giải: 好吃 đọc là hǎochī, nghĩa là Ngon. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 130.
-Độ khó: Dễ
-Câu 63. Trong bài học, “这些” có nghĩa là gì?
-A. Vẫn, còn
-B. Bà/cô Vương
-C. Những cái này
-D. Cảm thấy, cho rằng
-Đáp án: C
-Lời giải: 这些 đọc là zhèxiē, nghĩa là Những cái này. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 131.
-Độ khó: Dễ
-Câu 64. Chọn Hán tự có phiên âm “zhèxiē” và nghĩa “Những cái này”.
-A. 的
-B. 先生
-C. 都
-D. 这些
-Đáp án: D
-Lời giải: 这些 đọc là zhèxiē, nghĩa là Những cái này. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 131.
-Độ khó: Dễ
-Câu 65. Trong bài học, “那些” có nghĩa là gì?
-A. Xin lỗi
-B. Sách tiếng Hán
-C. Đều
-D. Những cái kia
-Đáp án: D
-Lời giải: 那些 đọc là nàxiē, nghĩa là Những cái kia. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 132.
-Độ khó: Dễ
-Câu 66. Chọn Hán tự có phiên âm “nàxiē” và nghĩa “Những cái kia”.
-A. 请问
-B. 高兴
-C. 那些
-D. 坐
-Đáp án: C
-Lời giải: 那些 đọc là nàxiē, nghĩa là Những cái kia. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 132.
-Độ khó: Dễ
-Câu 67. Trong bài học, “没事” có nghĩa là gì?
-A. Quý cô, quý bà
-B. Vào
-C. Không sao
-D. Kia, đó
-Đáp án: C
-Lời giải: 没事 đọc là méishì, nghĩa là Không sao. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 133.
-Độ khó: Dễ
-Câu 68. Chọn Hán tự có phiên âm “méishì” và nghĩa “Không sao”.
-A. 这些
-B. 请
-C. 没事
-D. 名片
-Đáp án: C
-Lời giải: 没事 đọc là méishì, nghĩa là Không sao. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 133.
-Độ khó: Dễ
-Câu 69. Trong bài học, “汉语书” có nghĩa là gì?
-A. To, lớn
-B. Xin nghỉ phép
-C. Nhỏ
-D. Sách tiếng Hán
-Đáp án: D
-Lời giải: 汉语书 đọc là Hànyǔ shū, nghĩa là Sách tiếng Hán. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 134.
-Độ khó: Dễ
-Câu 70. Chọn Hán tự có phiên âm “Hànyǔ shū” và nghĩa “Sách tiếng Hán”.
+Độ khó: Vừa
+Câu 27. Chọn Hán tự có phiên âm “zuò” và nghĩa “Ngồi”.
 A. 也
-B. 汉语书
-C. 这些
-D. 进
-Đáp án: B
-Lời giải: 汉语书 đọc là Hànyǔ shū, nghĩa là Sách tiếng Hán. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 134.
-Độ khó: Dễ
-Câu 71. Trong bài học, “英语书” có nghĩa là gì?
-A. Mời vào
-B. Sách tiếng Anh
-C. Đây, này
-D. Không có
-Đáp án: B
-Lời giải: 英语书 đọc là Yīngyǔ shū, nghĩa là Sách tiếng Anh. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 135.
-Độ khó: Dễ
-Câu 72. Chọn Hán tự có phiên âm “Yīngyǔ shū” và nghĩa “Sách tiếng Anh”.
-A. 英语书
-B. 也
-C. 马先生
-D. 这
-Đáp án: A
-Lời giải: 英语书 đọc là Yīngyǔ shū, nghĩa là Sách tiếng Anh. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 135.
-Độ khó: Dễ
-Câu 73. Trong bài học, “男朋友” có nghĩa là gì?
-A. Có
-B. Quen, biết
-C. Nhỏ
-D. Bạn trai
-Đáp án: D
-Lời giải: 男朋友 đọc là nán péngyou, nghĩa là Bạn trai. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 136.
-Độ khó: Dễ
-Câu 74. Chọn Hán tự có phiên âm “nán péngyou” và nghĩa “Bạn trai”.
-A. 男朋友
-B. 汉语书
-C. 朋友
-D. 没关系
-Đáp án: A
-Lời giải: 男朋友 đọc là nán péngyou, nghĩa là Bạn trai. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 136.
-Độ khó: Dễ
-Câu 75. Trong bài học, “女朋友” có nghĩa là gì?
-A. Quen, biết
-B. Đây, này
-C. Xin lỗi
-D. Bạn gái
-Đáp án: D
-Lời giải: 女朋友 đọc là nǚ péngyou, nghĩa là Bạn gái. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 137.
-Độ khó: Dễ
-Câu 76. Chọn Hán tự có phiên âm “nǚ péngyou” và nghĩa “Bạn gái”.
-A. 没关系
-B. 那
-C. 进
-D. 女朋友
-Đáp án: D
-Lời giải: 女朋友 đọc là nǚ péngyou, nghĩa là Bạn gái. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 137.
-Độ khó: Dễ
-Câu 77. Trong bài học, “好朋友” có nghĩa là gì?
-A. Bạn tốt, bạn thân
-B. Hỏi
-C. Danh thiếp
-D. Bạn gái
-Đáp án: A
-Lời giải: 好朋友 đọc là hǎo péngyou, nghĩa là Bạn tốt, bạn thân. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 138.
-Độ khó: Dễ
-Câu 78. Chọn Hán tự có phiên âm “hǎo péngyou” và nghĩa “Bạn tốt, bạn thân”.
-A. 小
-B. 好朋友
-C. 名片
-D. 没关系
-Đáp án: B
-Lời giải: 好朋友 đọc là hǎo péngyou, nghĩa là Bạn tốt, bạn thân. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 138.
-Độ khó: Dễ
-Câu 79. Trong bài học, “大” có nghĩa là gì?
-A. To, lớn
-B. Xin lỗi
-C. Hoàng Văn Lệ (tên riêng)
-D. Mời ngồi
-Đáp án: A
-Lời giải: 大 đọc là dà, nghĩa là To, lớn. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 139.
-Độ khó: Dễ
-Câu 80. Chọn Hán tự có phiên âm “dà” và nghĩa “To, lớn”.
-A. 大
-B. 小
-C. 认识
-D. 请进
-Đáp án: A
-Lời giải: 大 đọc là dà, nghĩa là To, lớn. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 139.
-Độ khó: Dễ
-Câu 81. Trong bài học, “马先生” có nghĩa là gì?
-A. Ông Mã
-B. Cũng
-C. Những cái kia
-D. Cảm thấy, cho rằng
-Đáp án: A
-Lời giải: 马先生 đọc là Mǎ xiānsheng, nghĩa là Ông Mã. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 140.
-Độ khó: Dễ
-Câu 82. Chọn Hán tự có phiên âm “Mǎ xiānsheng” và nghĩa “Ông Mã”.
-A. 那
-B. 马先生
-C. 王女士
-D. 的
-Đáp án: B
-Lời giải: 马先生 đọc là Mǎ xiānsheng, nghĩa là Ông Mã. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 140.
-Độ khó: Dễ
-Câu 83. Trong bài học, “王女士” có nghĩa là gì?
-A. Xin hỏi
-B. Ông Mã
-C. Có
-D. Bà/cô Vương
-Đáp án: D
-Lời giải: 王女士 đọc là Wáng nǚshì, nghĩa là Bà/cô Vương. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 141.
-Độ khó: Dễ
-Câu 84. Chọn Hán tự có phiên âm “Wáng nǚshì” và nghĩa “Bà/cô Vương”.
-A. 王女士
-B. 小
-C. 黄文丽
-D. 对不起
-Đáp án: A
-Lời giải: 王女士 đọc là Wáng nǚshì, nghĩa là Bà/cô Vương. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 141.
-Độ khó: Dễ
-Câu 85. Chọn phiên âm đúng của “坐” với nghĩa “Ngồi”.
-A. méi guānxi
-B. zuò
-C. nàxiē
-D. hǎochī
-Đáp án: B
+B. 大
+C. 坐
+D. 你
+Đáp án: C
 Lời giải: 坐 đọc là zuò, nghĩa là Ngồi. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 126.
-Độ khó: Dễ
-Câu 86. Chọn phiên âm đúng của “请坐” với nghĩa “Mời ngồi”.
-A. qǐngwèn
-B. dōu
-C. shēntǐ
-D. qǐng zuò
-Đáp án: D
-Lời giải: 请坐 đọc là qǐng zuò, nghĩa là Mời ngồi. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 127.
-Độ khó: Dễ
-Câu 87. Chọn phiên âm đúng của “请假” với nghĩa “Xin nghỉ phép”.
-A. qǐngjià
-B. Mǎ xiānsheng
-C. méi guānxi
-D. nàxiē
+Độ khó: Vừa
+Câu 28. Chọn Hán tự có phiên âm “qǐng zuò” và nghĩa “Mời ngồi”.
+A. 请坐
+B. 清坐
+C. 情坐
+D. 晴坐
 Đáp án: A
+Lời giải: 请坐 đọc là qǐng zuò, nghĩa là Mời ngồi. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 127.
+Độ khó: Vừa
+Câu 29. Chọn Hán tự có phiên âm “qǐngjià” và nghĩa “Xin nghỉ phép”.
+A. 清假
+B. 请假
+C. 晴假
+D. 情假
+Đáp án: B
 Lời giải: 请假 đọc là qǐngjià, nghĩa là Xin nghỉ phép. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 128.
-Độ khó: Dễ
-Câu 88. Chọn phiên âm đúng của “还” với nghĩa “Vẫn, còn”.
-A. de
-B. Wáng nǚshì
-C. rènshi
-D. hái
-Đáp án: D
+Độ khó: Vừa
+Câu 30. Chọn Hán tự có phiên âm “hái” và nghĩa “Vẫn, còn”.
+A. 问
+B. 它
+C. 还
+D. 他
+Đáp án: C
 Lời giải: 还 đọc là hái, nghĩa là Vẫn, còn. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 129.
-Độ khó: Dễ
-Câu 89. Chọn phiên âm đúng của “好吃” với nghĩa “Ngon”.
-A. hǎochī
-B. méiyǒu
-C. nǚ péngyou
-D. jìn
+Độ khó: Vừa
+Câu 31. Chọn Hán tự có phiên âm “hǎochī” và nghĩa “Ngon”.
+A. 好吃
+B. 门口
+C. 非常
+D. 贵姓
 Đáp án: A
 Lời giải: 好吃 đọc là hǎochī, nghĩa là Ngon. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 130.
-Độ khó: Dễ
-Câu 90. Chọn phiên âm đúng của “这些” với nghĩa “Những cái này”.
-A. juéde
-B. gāoxìng
-C. zhèxiē
-D. méi guānxi
+Độ khó: Vừa
+Câu 32. Chọn Hán tự có phiên âm “zhèxiē” và nghĩa “Những cái này”.
+A. 便宜
+B. 毛笔
+C. 这些
+D. 那些
 Đáp án: C
 Lời giải: 这些 đọc là zhèxiē, nghĩa là Những cái này. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 131.
-Độ khó: Dễ
-Câu 91. Chọn phiên âm đúng của “那些” với nghĩa “Những cái kia”.
-A. hǎochī
-B. nàxiē
-C. de
-D. qǐngwèn
-Đáp án: B
+Độ khó: Vừa
+Câu 33. Chọn Hán tự có phiên âm “nàxiē” và nghĩa “Những cái kia”.
+A. 这些
+B. 英国
+C. 那些
+D. 特别
+Đáp án: C
 Lời giải: 那些 đọc là nàxiē, nghĩa là Những cái kia. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 132.
-Độ khó: Dễ
-Câu 92. Chọn phiên âm đúng của “没事” với nghĩa “Không sao”.
-A. Wáng nǚshì
-B. de
-C. qǐng
-D. méishì
-Đáp án: D
+Độ khó: Vừa
+Câu 34. Chọn Hán tự có phiên âm “méishì” và nghĩa “Không sao”.
+A. 请坐
+B. 没事
+C. 没有
+D. 非常
+Đáp án: B
 Lời giải: 没事 đọc là méishì, nghĩa là Không sao. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 133.
-Độ khó: Dễ
-Câu 93. Chọn phiên âm đúng của “汉语书” với nghĩa “Sách tiếng Hán”.
-A. Yīngyǔ shū
-B. duìbuqǐ
-C. Hànyǔ shū
-D. míngpiàn
+Độ khó: Vừa
+Câu 35. Chọn Hán tự có phiên âm “Hànyǔ shū” và nghĩa “Sách tiếng Hán”.
+A. 王女士
+B. 英语书
+C. 汉语书
+D. 越南人
 Đáp án: C
 Lời giải: 汉语书 đọc là Hànyǔ shū, nghĩa là Sách tiếng Hán. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 134.
-Độ khó: Dễ
-Câu 94. Chọn phiên âm đúng của “英语书” với nghĩa “Sách tiếng Anh”.
-A. Yīngyǔ shū
-B. qǐngwèn
-C. dōu
-D. máng
+Độ khó: Vừa
+Câu 36. Chọn Hán tự có phiên âm “Yīngyǔ shū” và nghĩa “Sách tiếng Anh”.
+A. 英语书
+B. 英国人
+C. 汉语书
+D. 大家好
 Đáp án: A
 Lời giải: 英语书 đọc là Yīngyǔ shū, nghĩa là Sách tiếng Anh. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 135.
-Độ khó: Dễ
-Câu 95. Chọn phiên âm đúng của “男朋友” với nghĩa “Bạn trai”.
-A. zuò
-B. nán péngyou
-C. zhèxiē
-D. shēntǐ
+Độ khó: Vừa
+Câu 37. Chọn Hán tự có phiên âm “nán péngyou” và nghĩa “Bạn trai”.
+A. 黄文丽
+B. 男朋友
+C. 好朋友
+D. 女朋友
 Đáp án: B
 Lời giải: 男朋友 đọc là nán péngyou, nghĩa là Bạn trai. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 136.
-Độ khó: Dễ
-Câu 96. Chọn phiên âm đúng của “女朋友” với nghĩa “Bạn gái”.
-A. nán péngyou
-B. nǚ péngyou
-C. rènshi
-D. dà
-Đáp án: B
-Lời giải: 女朋友 đọc là nǚ péngyou, nghĩa là Bạn gái. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 137.
-Độ khó: Dễ
-Câu 97. Chọn phiên âm đúng của “好朋友” với nghĩa “Bạn tốt, bạn thân”.
-A. máng
-B. gāoxìng
-C. hǎo péngyou
-D. zuò
+Độ khó: Vừa
+Câu 38. Chọn Hán tự có phiên âm “nǚ péngyou” và nghĩa “Bạn gái”.
+A. 王女士
+B. 好朋友
+C. 女朋友
+D. 男朋友
 Đáp án: C
+Lời giải: 女朋友 đọc là nǚ péngyou, nghĩa là Bạn gái. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 137.
+Độ khó: Vừa
+Câu 39. Chọn Hán tự có phiên âm “hǎo péngyou” và nghĩa “Bạn tốt, bạn thân”.
+A. 好朋友
+B. 女朋友
+C. 越南人
+D. 男朋友
+Đáp án: A
 Lời giải: 好朋友 đọc là hǎo péngyou, nghĩa là Bạn tốt, bạn thân. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 138.
-Độ khó: Dễ
-Câu 98. Chọn phiên âm đúng của “大” với nghĩa “To, lớn”.
-A. nán péngyou
-B. dà
-C. qǐngjià
-D. qǐng
-Đáp án: B
+Độ khó: Vừa
+Câu 40. Chọn Hán tự có phiên âm “dà” và nghĩa “To, lớn”.
+A. 大
+B. 犬
+C. 天
+D. 太
+Đáp án: A
 Lời giải: 大 đọc là dà, nghĩa là To, lớn. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 139.
-Độ khó: Dễ
-Câu 99. Chọn phiên âm đúng của “马先生” với nghĩa “Ông Mã”.
-A. méiyǒu
-B. Mǎ xiānsheng
-C. qǐng zuò
-D. méishì
+Độ khó: Vừa
+Câu 41. Chọn Hán tự có phiên âm “Mǎ xiānsheng” và nghĩa “Ông Mã”.
+A. 中国人
+B. 马先生
+C. 日本人
+D. 哪国人
 Đáp án: B
 Lời giải: 马先生 đọc là Mǎ xiānsheng, nghĩa là Ông Mã. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 140.
-Độ khó: Dễ
-Câu 100. Chọn phiên âm đúng của “王女士” với nghĩa “Bà/cô Vương”.
-A. zhè
-B. qǐngwèn
-C. dà
-D. Wáng nǚshì
-Đáp án: D
+Độ khó: Vừa
+Câu 42. Chọn Hán tự có phiên âm “Wáng nǚshì” và nghĩa “Bà/cô Vương”.
+A. 王女士
+B. 主女士
+C. 丰女士
+D. 玉女士
+Đáp án: A
 Lời giải: 王女士 đọc là Wáng nǚshì, nghĩa là Bà/cô Vương. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 141.
-Độ khó: Dễ
-Câu 101. Vận dụng: Câu “请进！” có nghĩa là gì?
-A. Tôi thấy vịt quay rất ngon.
-B. Xin hỏi, ngài có bận không?
-C. Những cuốn này là sách tiếng Hán.
-D. Mời vào!
-Đáp án: D
-Lời giải: 请进！ — Mời vào! Câu dùng từ trong danh sách bài 1–3.
 Độ khó: Vừa
-Câu 102. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Mời vào!”.
-A. 他们也很忙。
-B. 请进！
-C. 这些是汉语书。
-D. 我觉得烤鸭很好吃。
-Đáp án: B
-Lời giải: 请进！ — Mời vào! Câu dùng từ trong danh sách bài 1–3.
-Độ khó: Vừa
-Câu 103. Vận dụng: Câu “请坐！” có nghĩa là gì?
-A. Chúng tôi đều là học sinh.
+Câu 43. Vận dụng: Câu “请进！” có nghĩa là gì?
+A. Không sao đâu!
 B. Mời ngồi!
-C. Tôi có bạn bè.
-D. Tôi không có danh thiếp.
-Đáp án: B
-Lời giải: 请坐！ — Mời ngồi! Câu dùng từ trong danh sách bài 1–3.
+C. Mời vào!
+D. Xin lỗi!
+Đáp án: C
+Lời giải: 请进！ — Mời vào! Câu dùng từ trong danh sách bài 1–3.
 Độ khó: Vừa
-Câu 104. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Mời ngồi!”.
-A. 对不起！
-B. 没关系！
-C. 请坐！
-D. 他是我的好朋友。
+Câu 44. Vận dụng: Câu “请坐！” có nghĩa là gì?
+A. Mời vào!
+B. Xin lỗi!
+C. Mời ngồi!
+D. Xin hỏi, ngài có bận không?
 Đáp án: C
 Lời giải: 请坐！ — Mời ngồi! Câu dùng từ trong danh sách bài 1–3.
 Độ khó: Vừa
-Câu 105. Vận dụng: Câu “这是我的名片。” có nghĩa là gì?
-A. Tôi có bạn bè.
-B. Đây là danh thiếp của tôi.
-C. Xin hỏi, ngài có bận không?
-D. Họ cũng rất bận.
-Đáp án: B
-Lời giải: 这是我的名片。 — Đây là danh thiếp của tôi. Câu dùng từ trong danh sách bài 1–3.
-Độ khó: Vừa
-Câu 106. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Đây là danh thiếp của tôi.”.
-A. 这是我的名片。
-B. 对不起！
-C. 请进！
-D. 我没有名片。
-Đáp án: A
-Lời giải: 这是我的名片。 — Đây là danh thiếp của tôi. Câu dùng từ trong danh sách bài 1–3.
-Độ khó: Vừa
-Câu 107. Vận dụng: Câu “那是他的朋友。” có nghĩa là gì?
+Câu 45. Vận dụng: Câu “这是我的名片。” có nghĩa là gì?
 A. Đây là danh thiếp của tôi.
-B. Xin hỏi, ngài có bận không?
-C. Tôi có bạn bè.
-D. Kia là bạn của anh ấy.
-Đáp án: D
-Lời giải: 那是他的朋友。 — Kia là bạn của anh ấy. Câu dùng từ trong danh sách bài 1–3.
-Độ khó: Vừa
-Câu 108. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Kia là bạn của anh ấy.”.
-A. 那是他的朋友。
-B. 这是我的名片。
-C. 他们也很忙。
-D. 我没有名片。
+B. Tôi không có danh thiếp.
+C. Cô ấy là bạn gái của tôi.
+D. Anh ấy là bạn thân của tôi.
 Đáp án: A
+Lời giải: 这是我的名片。 — Đây là danh thiếp của tôi. Câu dùng từ trong danh sách bài 1–3.
+Độ khó: Vừa
+Câu 46. Vận dụng: Câu “那是他的朋友。” có nghĩa là gì?
+A. Anh ấy là bạn thân của tôi.
+B. Kia là bạn của anh ấy.
+C. Những cuốn kia là sách tiếng Anh.
+D. Cô ấy là bạn gái của tôi.
+Đáp án: B
 Lời giải: 那是他的朋友。 — Kia là bạn của anh ấy. Câu dùng từ trong danh sách bài 1–3.
 Độ khó: Vừa
-Câu 109. Vận dụng: Câu “我有朋友。” có nghĩa là gì?
-A. Tôi quen ông Mã.
-B. Đây là bà Vương.
-C. Họ cũng rất bận.
+Câu 47. Vận dụng: Câu “我有朋友。” có nghĩa là gì?
+A. Tôi không có danh thiếp.
+B. Cô ấy là bạn gái của tôi.
+C. Xin hỏi, ngài có bận không?
 D. Tôi có bạn bè.
 Đáp án: D
 Lời giải: 我有朋友。 — Tôi có bạn bè. Câu dùng từ trong danh sách bài 1–3.
 Độ khó: Vừa
-Câu 110. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Tôi có bạn bè.”.
-A. 我没有名片。
-B. 没关系！
-C. 我有朋友。
-D. 那些是英语书。
-Đáp án: C
-Lời giải: 我有朋友。 — Tôi có bạn bè. Câu dùng từ trong danh sách bài 1–3.
-Độ khó: Vừa
-Câu 111. Vận dụng: Câu “我没有名片。” có nghĩa là gì?
-A. Mời vào!
-B. Tôi không có danh thiếp.
-C. Sức khỏe của tôi rất tốt.
-D. Anh ấy là bạn thân của tôi.
-Đáp án: B
-Lời giải: 我没有名片。 — Tôi không có danh thiếp. Câu dùng từ trong danh sách bài 1–3.
-Độ khó: Vừa
-Câu 112. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Tôi không có danh thiếp.”.
-A. 我没有名片。
-B. 他们也很忙。
-C. 我认识马先生。
-D. 请问，您忙吗？
-Đáp án: A
-Lời giải: 我没有名片。 — Tôi không có danh thiếp. Câu dùng từ trong danh sách bài 1–3.
-Độ khó: Vừa
-Câu 113. Vận dụng: Câu “很高兴认识你。” có nghĩa là gì?
-A. Rất vui được làm quen với bạn.
-B. Tôi không có danh thiếp.
-C. Chúng tôi đều là học sinh.
-D. Tôi thấy vịt quay rất ngon.
-Đáp án: A
-Lời giải: 很高兴认识你。 — Rất vui được làm quen với bạn. Câu dùng từ trong danh sách bài 1–3.
-Độ khó: Vừa
-Câu 114. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Rất vui được làm quen với bạn.”.
-A. 很高兴认识你。
-B. 那是他的朋友。
-C. 请进！
-D. 没关系！
-Đáp án: A
-Lời giải: 很高兴认识你。 — Rất vui được làm quen với bạn. Câu dùng từ trong danh sách bài 1–3.
-Độ khó: Vừa
-Câu 115. Vận dụng: Câu “我们都是学生。” có nghĩa là gì?
-A. Chúng tôi đều là học sinh.
-B. Tôi quen ông Mã.
-C. Sức khỏe của tôi rất tốt.
+Câu 48. Vận dụng: Câu “我没有名片。” có nghĩa là gì?
+A. Tôi có bạn bè.
+B. Xin hỏi, ngài có bận không?
+C. Tôi không có danh thiếp.
 D. Đây là danh thiếp của tôi.
-Đáp án: A
-Lời giải: 我们都是学生。 — Chúng tôi đều là học sinh. Câu dùng từ trong danh sách bài 1–3.
+Đáp án: C
+Lời giải: 我没有名片。 — Tôi không có danh thiếp. Câu dùng từ trong danh sách bài 1–3.
 Độ khó: Vừa
-Câu 116. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Chúng tôi đều là học sinh.”.
-A. 没关系！
-B. 我们都是学生。
-C. 请进！
-D. 她是我的女朋友。
-Đáp án: B
-Lời giải: 我们都是学生。 — Chúng tôi đều là học sinh. Câu dùng từ trong danh sách bài 1–3.
-Độ khó: Vừa
-Câu 117. Vận dụng: Câu “他们也很忙。” có nghĩa là gì?
+Câu 49. Vận dụng: Câu “很高兴认识你。” có nghĩa là gì?
 A. Tôi quen ông Mã.
-B. Không sao đâu!
-C. Tôi không có danh thiếp.
-D. Họ cũng rất bận.
-Đáp án: D
+B. Họ cũng rất bận.
+C. Rất vui được làm quen với bạn.
+D. Tôi có bạn bè.
+Đáp án: C
+Lời giải: 很高兴认识你。 — Rất vui được làm quen với bạn. Câu dùng từ trong danh sách bài 1–3.
+Độ khó: Vừa
+Câu 50. Vận dụng: Câu “我们都是学生。” có nghĩa là gì?
+A. Anh ấy là bạn thân của tôi.
+B. Cô ấy là bạn gái của tôi.
+C. Chúng tôi đều là học sinh.
+D. Đây là danh thiếp của tôi.
+Đáp án: C
+Lời giải: 我们都是学生。 — Chúng tôi đều là học sinh. Câu dùng từ trong danh sách bài 1–3.
+Độ khó: Vừa
+Câu 51. Vận dụng: Câu “他们也很忙。” có nghĩa là gì?
+A. Tôi có bạn bè.
+B. Xin hỏi, ngài có bận không?
+C. Họ cũng rất bận.
+D. Rất vui được làm quen với bạn.
+Đáp án: C
 Lời giải: 他们也很忙。 — Họ cũng rất bận. Câu dùng từ trong danh sách bài 1–3.
 Độ khó: Vừa
-Câu 118. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Họ cũng rất bận.”.
-A. 很高兴认识你。
-B. 我觉得烤鸭很好吃。
-C. 这些是汉语书。
-D. 他们也很忙。
-Đáp án: D
-Lời giải: 他们也很忙。 — Họ cũng rất bận. Câu dùng từ trong danh sách bài 1–3.
-Độ khó: Vừa
-Câu 119. Vận dụng: Câu “我觉得烤鸭很好吃。” có nghĩa là gì?
-A. Những cuốn này là sách tiếng Hán.
-B. Đây là danh thiếp của tôi.
-C. Xin hỏi, ngài có bận không?
+Câu 52. Vận dụng: Câu “我觉得烤鸭很好吃。” có nghĩa là gì?
+A. Tôi có bạn bè.
+B. Tôi quen ông Mã.
+C. Sức khỏe của tôi rất tốt.
 D. Tôi thấy vịt quay rất ngon.
 Đáp án: D
 Lời giải: 我觉得烤鸭很好吃。 — Tôi thấy vịt quay rất ngon. Câu dùng từ trong danh sách bài 1–3.
 Độ khó: Vừa
-Câu 120. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Tôi thấy vịt quay rất ngon.”.
-A. 这些是汉语书。
-B. 我有朋友。
-C. 我觉得烤鸭很好吃。
-D. 请进！
-Đáp án: C
-Lời giải: 我觉得烤鸭很好吃。 — Tôi thấy vịt quay rất ngon. Câu dùng từ trong danh sách bài 1–3.
-Độ khó: Vừa
-Câu 121. Vận dụng: Câu “这些是汉语书。” có nghĩa là gì?
-A. Kia là bạn của anh ấy.
-B. Họ cũng rất bận.
-C. Xin hỏi, ngài có bận không?
-D. Những cuốn này là sách tiếng Hán.
-Đáp án: D
-Lời giải: 这些是汉语书。 — Những cuốn này là sách tiếng Hán. Câu dùng từ trong danh sách bài 1–3.
-Độ khó: Vừa
-Câu 122. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Những cuốn này là sách tiếng Hán.”.
-A. 那些是英语书。
-B. 他是我的好朋友。
-C. 这些是汉语书。
-D. 没关系！
-Đáp án: C
-Lời giải: 这些是汉语书。 — Những cuốn này là sách tiếng Hán. Câu dùng từ trong danh sách bài 1–3.
-Độ khó: Vừa
-Câu 123. Vận dụng: Câu “那些是英语书。” có nghĩa là gì?
-A. Xin lỗi!
-B. Anh ấy là bạn thân của tôi.
-C. Sức khỏe của tôi rất tốt.
-D. Những cuốn kia là sách tiếng Anh.
-Đáp án: D
-Lời giải: 那些是英语书。 — Những cuốn kia là sách tiếng Anh. Câu dùng từ trong danh sách bài 1–3.
-Độ khó: Vừa
-Câu 124. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Những cuốn kia là sách tiếng Anh.”.
-A. 我们都是学生。
-B. 她是我的女朋友。
-C. 请问，您忙吗？
-D. 那些是英语书。
-Đáp án: D
-Lời giải: 那些是英语书。 — Những cuốn kia là sách tiếng Anh. Câu dùng từ trong danh sách bài 1–3.
-Độ khó: Vừa
-Câu 125. Vận dụng: Câu “他是我的好朋友。” có nghĩa là gì?
-A. Đây là bà Vương.
-B. Xin hỏi, ngài có bận không?
+Câu 53. Vận dụng: Câu “这些是汉语书。” có nghĩa là gì?
+A. Những cuốn kia là sách tiếng Anh.
+B. Đây là bà Vương.
 C. Những cuốn này là sách tiếng Hán.
 D. Anh ấy là bạn thân của tôi.
-Đáp án: D
-Lời giải: 他是我的好朋友。 — Anh ấy là bạn thân của tôi. Câu dùng từ trong danh sách bài 1–3.
+Đáp án: C
+Lời giải: 这些是汉语书。 — Những cuốn này là sách tiếng Hán. Câu dùng từ trong danh sách bài 1–3.
 Độ khó: Vừa
-Câu 126. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Anh ấy là bạn thân của tôi.”.
-A. 他是我的好朋友。
-B. 请进！
-C. 他们也很忙。
-D. 我的身体很好。
-Đáp án: A
-Lời giải: 他是我的好朋友。 — Anh ấy là bạn thân của tôi. Câu dùng từ trong danh sách bài 1–3.
-Độ khó: Vừa
-Câu 127. Vận dụng: Câu “她是我的女朋友。” có nghĩa là gì?
-A. Xin hỏi, ngài có bận không?
-B. Cô ấy là bạn gái của tôi.
-C. Tôi không có danh thiếp.
-D. Sức khỏe của tôi rất tốt.
-Đáp án: B
-Lời giải: 她是我的女朋友。 — Cô ấy là bạn gái của tôi. Câu dùng từ trong danh sách bài 1–3.
-Độ khó: Vừa
-Câu 128. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Cô ấy là bạn gái của tôi.”.
-A. 她是我的女朋友。
-B. 对不起！
-C. 请问，您忙吗？
-D. 我的身体很好。
-Đáp án: A
-Lời giải: 她是我的女朋友。 — Cô ấy là bạn gái của tôi. Câu dùng từ trong danh sách bài 1–3.
-Độ khó: Vừa
-Câu 129. Vận dụng: Câu “对不起！” có nghĩa là gì?
-A. Xin lỗi!
-B. Chúng tôi đều là học sinh.
-C. Tôi có bạn bè.
-D. Sức khỏe của tôi rất tốt.
-Đáp án: A
-Lời giải: 对不起！ — Xin lỗi! Câu dùng từ trong danh sách bài 1–3.
-Độ khó: Vừa
-Câu 130. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Xin lỗi!”.
-A. 对不起！
-B. 那是他的朋友。
-C. 我有朋友。
-D. 请问，您忙吗？
-Đáp án: A
-Lời giải: 对不起！ — Xin lỗi! Câu dùng từ trong danh sách bài 1–3.
-Độ khó: Vừa
-Câu 131. Vận dụng: Câu “没关系！” có nghĩa là gì?
-A. Không sao đâu!
-B. Sức khỏe của tôi rất tốt.
-C. Anh ấy là bạn thân của tôi.
-D. Những cuốn này là sách tiếng Hán.
-Đáp án: A
-Lời giải: 没关系！ — Không sao đâu! Câu dùng từ trong danh sách bài 1–3.
-Độ khó: Vừa
-Câu 132. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Không sao đâu!”.
-A. 这些是汉语书。
-B. 没关系！
-C. 很高兴认识你。
-D. 我没有名片。
-Đáp án: B
-Lời giải: 没关系！ — Không sao đâu! Câu dùng từ trong danh sách bài 1–3.
-Độ khó: Vừa
-Câu 133. Vận dụng: Câu “我的身体很好。” có nghĩa là gì?
-A. Không sao đâu!
-B. Sức khỏe của tôi rất tốt.
-C. Tôi không có danh thiếp.
-D. Xin lỗi!
-Đáp án: B
-Lời giải: 我的身体很好。 — Sức khỏe của tôi rất tốt. Câu dùng từ trong danh sách bài 1–3.
-Độ khó: Vừa
-Câu 134. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Sức khỏe của tôi rất tốt.”.
-A. 我们都是学生。
-B. 我的身体很好。
-C. 他是我的好朋友。
-D. 请进！
-Đáp án: B
-Lời giải: 我的身体很好。 — Sức khỏe của tôi rất tốt. Câu dùng từ trong danh sách bài 1–3.
-Độ khó: Vừa
-Câu 135. Vận dụng: Câu “我认识马先生。” có nghĩa là gì?
-A. Tôi không có danh thiếp.
-B. Tôi quen ông Mã.
+Câu 54. Vận dụng: Câu “那些是英语书。” có nghĩa là gì?
+A. Kia là bạn của anh ấy.
+B. Anh ấy là bạn thân của tôi.
 C. Những cuốn kia là sách tiếng Anh.
 D. Những cuốn này là sách tiếng Hán.
-Đáp án: B
-Lời giải: 我认识马先生。 — Tôi quen ông Mã. Câu dùng từ trong danh sách bài 1–3.
+Đáp án: C
+Lời giải: 那些是英语书。 — Những cuốn kia là sách tiếng Anh. Câu dùng từ trong danh sách bài 1–3.
 Độ khó: Vừa
-Câu 136. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Tôi quen ông Mã.”.
-A. 没关系！
-B. 我认识马先生。
-C. 很高兴认识你。
-D. 请进！
-Đáp án: B
-Lời giải: 我认识马先生。 — Tôi quen ông Mã. Câu dùng từ trong danh sách bài 1–3.
+Câu 55. Vận dụng: Câu “他是我的好朋友。” có nghĩa là gì?
+A. Anh ấy là bạn thân của tôi.
+B. Đây là danh thiếp của tôi.
+C. Kia là bạn của anh ấy.
+D. Cô ấy là bạn gái của tôi.
+Đáp án: A
+Lời giải: 他是我的好朋友。 — Anh ấy là bạn thân của tôi. Câu dùng từ trong danh sách bài 1–3.
 Độ khó: Vừa
-Câu 137. Vận dụng: Câu “这是王女士。” có nghĩa là gì?
+Câu 56. Vận dụng: Câu “她是我的女朋友。” có nghĩa là gì?
+A. Tôi có bạn bè.
+B. Anh ấy là bạn thân của tôi.
+C. Cô ấy là bạn gái của tôi.
+D. Kia là bạn của anh ấy.
+Đáp án: C
+Lời giải: 她是我的女朋友。 — Cô ấy là bạn gái của tôi. Câu dùng từ trong danh sách bài 1–3.
+Độ khó: Vừa
+Câu 57. Vận dụng: Câu “对不起！” có nghĩa là gì?
+A. Xin hỏi, ngài có bận không?
+B. Xin lỗi!
+C. Cô ấy là bạn gái của tôi.
+D. Mời ngồi!
+Đáp án: B
+Lời giải: 对不起！ — Xin lỗi! Câu dùng từ trong danh sách bài 1–3.
+Độ khó: Vừa
+Câu 58. Vận dụng: Câu “没关系！” có nghĩa là gì?
 A. Đây là bà Vương.
 B. Xin hỏi, ngài có bận không?
-C. Những cuốn kia là sách tiếng Anh.
-D. Họ cũng rất bận.
-Đáp án: A
-Lời giải: 这是王女士。 — Đây là bà Vương. Câu dùng từ trong danh sách bài 1–3.
+C. Tôi không có danh thiếp.
+D. Không sao đâu!
+Đáp án: D
+Lời giải: 没关系！ — Không sao đâu! Câu dùng từ trong danh sách bài 1–3.
 Độ khó: Vừa
-Câu 138. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Đây là bà Vương.”.
-A. 他们也很忙。
-B. 请坐！
-C. 这是王女士。
-D. 我们都是学生。
+Câu 59. Vận dụng: Câu “我的身体很好。” có nghĩa là gì?
+A. Đây là danh thiếp của tôi.
+B. Sức khỏe của tôi rất tốt.
+C. Cô ấy là bạn gái của tôi.
+D. Tôi thấy vịt quay rất ngon.
+Đáp án: B
+Lời giải: 我的身体很好。 — Sức khỏe của tôi rất tốt. Câu dùng từ trong danh sách bài 1–3.
+Độ khó: Vừa
+Câu 60. Vận dụng: Câu “我认识马先生。” có nghĩa là gì?
+A. Tôi không có danh thiếp.
+B. Tôi có bạn bè.
+C. Tôi quen ông Mã.
+D. Tôi thấy vịt quay rất ngon.
 Đáp án: C
+Lời giải: 我认识马先生。 — Tôi quen ông Mã. Câu dùng từ trong danh sách bài 1–3.
+Độ khó: Vừa
+Câu 61. Vận dụng: Câu “这是王女士。” có nghĩa là gì?
+A. Cô ấy là bạn gái của tôi.
+B. Đây là bà Vương.
+C. Kia là bạn của anh ấy.
+D. Đây là danh thiếp của tôi.
+Đáp án: B
 Lời giải: 这是王女士。 — Đây là bà Vương. Câu dùng từ trong danh sách bài 1–3.
 Độ khó: Vừa
-Câu 139. Vận dụng: Câu “请问，您忙吗？” có nghĩa là gì?
-A. Tôi quen ông Mã.
-B. Đây là danh thiếp của tôi.
-C. Những cuốn này là sách tiếng Hán.
+Câu 62. Vận dụng: Câu “请问，您忙吗？” có nghĩa là gì?
+A. Tôi có bạn bè.
+B. Tôi không có danh thiếp.
+C. Cô ấy là bạn gái của tôi.
 D. Xin hỏi, ngài có bận không?
 Đáp án: D
-Lời giải: 请问，您忙吗？ — Xin hỏi, ngài có bận không? Câu dùng từ trong danh sách bài 1–3.
-Độ khó: Vừa
-Câu 140. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Xin hỏi, ngài có bận không?”.
-A. 我的身体很好。
-B. 那是他的朋友。
-C. 请问，您忙吗？
-D. 我有朋友。
-Đáp án: C
 Lời giải: 请问，您忙吗？ — Xin hỏi, ngài có bận không? Câu dùng từ trong danh sách bài 1–3.
 Độ khó: Vừa
 [NGU PHAP]

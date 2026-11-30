@@ -60,1284 +60,612 @@ Chữ Hán 	Pinyin 	Nghĩa tiếng Việt 	Nhóm
 有时候 	yǒu shíhou 	Có lúc, thỉnh thoảng 	Từ mở rộng
 一张照片 	yì zhāng zhàopiàn 	Một bức ảnh 	Từ mở rộng
 [CAU HOI]
-Câu 1. Trong bài học, “爸爸” có nghĩa là gì?
-A. Nhưng, nhưng mà
-B. Bố (thân mật)
-C. Mẹ (trang trọng)
-D. Bố
-Đáp án: D
+Câu 1. Chọn Hán tự có phiên âm “bàba” và nghĩa “Bố”.
+A. 老爸
+B. 出来
+C. 爸爸
+D. 电影
+Đáp án: C
 Lời giải: 爸爸 đọc là bàba, nghĩa là Bố. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 611.
-Độ khó: Dễ
-Câu 2. Chọn Hán tự có phiên âm “bàba” và nghĩa “Bố”.
-A. 一张照片
-B. 爸爸
-C. 时间
-D. 常
-Đáp án: B
-Lời giải: 爸爸 đọc là bàba, nghĩa là Bố. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 611.
-Độ khó: Dễ
-Câu 3. Trong bài học, “妈妈” có nghĩa là gì?
-A. Mẹ
-B. Con trai
-C. Khám bệnh
-D. Nói đùa, đùa giỡn
-Đáp án: A
-Lời giải: 妈妈 đọc là māma, nghĩa là Mẹ. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 612.
-Độ khó: Dễ
-Câu 4. Chọn Hán tự có phiên âm “māma” và nghĩa “Mẹ”.
-A. 生气
-B. 洗手间
+Độ khó: Vừa
+Câu 2. Chọn Hán tự có phiên âm “māma” và nghĩa “Mẹ”.
+A. 妈骂
+B. 妈吗
 C. 妈妈
-D. 谁
+D. 码妈
 Đáp án: C
 Lời giải: 妈妈 đọc là māma, nghĩa là Mẹ. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 612.
-Độ khó: Dễ
-Câu 5. Trong bài học, “弟弟” có nghĩa là gì?
-A. Ảnh, bức ảnh
-B. Lúc, khi
-C. Em trai
-D. Và, với
-Đáp án: C
+Độ khó: Vừa
+Câu 3. Chọn Hán tự có phiên âm “dìdi” và nghĩa “Em trai”.
+A. 下课
+B. 阴天
+C. 公斤
+D. 弟弟
+Đáp án: D
 Lời giải: 弟弟 đọc là dìdi, nghĩa là Em trai. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 613.
-Độ khó: Dễ
-Câu 6. Chọn Hán tự có phiên âm “dìdi” và nghĩa “Em trai”.
-A. 可爱
-B. 生气
-C. 弟弟
-D. 工人
-Đáp án: C
-Lời giải: 弟弟 đọc là dìdi, nghĩa là Em trai. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 613.
-Độ khó: Dễ
-Câu 7. Trong bài học, “妹妹” có nghĩa là gì?
-A. Bao nhiêu tuổi
-B. Bị bệnh, ốm
-C. Con trai
-D. Em gái
-Đáp án: D
-Lời giải: 妹妹 đọc là mèimei, nghĩa là Em gái. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 614.
-Độ khó: Dễ
-Câu 8. Chọn Hán tự có phiên âm “mèimei” và nghĩa “Em gái”.
-A. 哥哥
-B. 谁
-C. 妹妹
-D. 看病
-Đáp án: C
-Lời giải: 妹妹 đọc là mèimei, nghĩa là Em gái. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 614.
-Độ khó: Dễ
-Câu 9. Trong bài học, “哥哥” có nghĩa là gì?
-A. Khám bệnh
-B. Thời gian
-C. Miệng; lượng từ đếm người trong gia đình
-D. Anh trai
-Đáp án: D
-Lời giải: 哥哥 đọc là gēge, nghĩa là Anh trai. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 615.
-Độ khó: Dễ
-Câu 10. Chọn Hán tự có phiên âm “gēge” và nghĩa “Anh trai”.
-A. 唱歌
-B. 一家人
-C. 工人
-D. 哥哥
-Đáp án: D
-Lời giải: 哥哥 đọc là gēge, nghĩa là Anh trai. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 615.
-Độ khó: Dễ
-Câu 11. Trong bài học, “姐姐” có nghĩa là gì?
-A. Hát
-B. Chị gái
-C. Một gia đình
-D. Mẹ
+Độ khó: Vừa
+Câu 4. Chọn Hán tự có phiên âm “mèimei” và nghĩa “Em gái”.
+A. 她们
+B. 妹妹
+C. 容易
+D. 等等
 Đáp án: B
-Lời giải: 姐姐 đọc là jiějie, nghĩa là Chị gái. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 616.
-Độ khó: Dễ
-Câu 12. Chọn Hán tự có phiên âm “jiějie” và nghĩa “Chị gái”.
-A. 父亲
-B. 打算
-C. 姐姐
-D. 开玩笑
+Lời giải: 妹妹 đọc là mèimei, nghĩa là Em gái. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 614.
+Độ khó: Vừa
+Câu 5. Chọn Hán tự có phiên âm “gēge” và nghĩa “Anh trai”.
+A. 橘子
+B. 走路
+C. 哥哥
+D. 帅哥
 Đáp án: C
+Lời giải: 哥哥 đọc là gēge, nghĩa là Anh trai. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 615.
+Độ khó: Vừa
+Câu 6. Chọn Hán tự có phiên âm “jiějie” và nghĩa “Chị gái”.
+A. 邮局
+B. 小姐
+C. 蔬菜
+D. 姐姐
+Đáp án: D
 Lời giải: 姐姐 đọc là jiějie, nghĩa là Chị gái. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 616.
-Độ khó: Dễ
-Câu 13. Trong bài học, “儿子” có nghĩa là gì?
-A. Con trai
-B. Lượng từ cho vật dài
-C. Mới, mãi mới
-D. Chụp ảnh
-Đáp án: A
-Lời giải: 儿子 đọc là érzi, nghĩa là Con trai. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 617.
-Độ khó: Dễ
-Câu 14. Chọn Hán tự có phiên âm “érzi” và nghĩa “Con trai”.
-A. 女儿
-B. 父亲
-C. 一家人
+Độ khó: Vừa
+Câu 7. Chọn Hán tự có phiên âm “érzi” và nghĩa “Con trai”.
+A. 包子
+B. 猴子
+C. 房子
 D. 儿子
 Đáp án: D
 Lời giải: 儿子 đọc là érzi, nghĩa là Con trai. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 617.
-Độ khó: Dễ
-Câu 15. Trong bài học, “女儿” có nghĩa là gì?
-A. Con, đứa trẻ
-B. Con gái
-C. Rửa bát
-D. Sạch sẽ
-Đáp án: B
-Lời giải: 女儿 đọc là nǚ'ér, nghĩa là Con gái. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 618.
-Độ khó: Dễ
-Câu 16. Chọn Hán tự có phiên âm “nǚ'ér” và nghĩa “Con gái”.
-A. 律师
-B. 岁
-C. 和
+Độ khó: Vừa
+Câu 8. Chọn Hán tự có phiên âm “nǚ'ér” và nghĩa “Con gái”.
+A. 哪儿
+B. 蛋糕
+C. 女士
 D. 女儿
 Đáp án: D
 Lời giải: 女儿 đọc là nǚ'ér, nghĩa là Con gái. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 618.
-Độ khó: Dễ
-Câu 17. Trong bài học, “照片” có nghĩa là gì?
-A. Ảnh, bức ảnh
-B. Bao nhiêu tuổi
-C. Giặt quần áo
-D. Ngủ
-Đáp án: A
-Lời giải: 照片 đọc là zhàopiàn, nghĩa là Ảnh, bức ảnh. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 619.
-Độ khó: Dễ
-Câu 18. Chọn Hán tự có phiên âm “zhàopiàn” và nghĩa “Ảnh, bức ảnh”.
-A. 谁
-B. 母亲
-C. 拍照
+Độ khó: Vừa
+Câu 9. Chọn Hán tự có phiên âm “zhàopiàn” và nghĩa “Ảnh, bức ảnh”.
+A. 老板
+B. 名片
+C. 地方
 D. 照片
 Đáp án: D
 Lời giải: 照片 đọc là zhàopiàn, nghĩa là Ảnh, bức ảnh. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 619.
-Độ khó: Dễ
-Câu 19. Trong bài học, “洗” có nghĩa là gì?
-A. Chó
-B. Ngủ
-C. Rửa, giặt, gội
-D. Rửa bát
-Đáp án: C
-Lời giải: 洗 đọc là xǐ, nghĩa là Rửa, giặt, gội. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 620.
-Độ khó: Dễ
-Câu 20. Chọn Hán tự có phiên âm “xǐ” và nghĩa “Rửa, giặt, gội”.
-A. 起床
-B. 洗衣服
-C. 洗
-D. 干净
-Đáp án: C
-Lời giải: 洗 đọc là xǐ, nghĩa là Rửa, giặt, gội. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 620.
-Độ khó: Dễ
-Câu 21. Trong bài học, “洗手间” có nghĩa là gì?
-A. Ai
-B. Nhà vệ sinh
-C. Rửa bát
-D. Bố (thân mật)
-Đáp án: B
-Lời giải: 洗手间 đọc là xǐshǒujiān, nghĩa là Nhà vệ sinh. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 621.
-Độ khó: Dễ
-Câu 22. Chọn Hán tự có phiên âm “xǐshǒujiān” và nghĩa “Nhà vệ sinh”.
-A. 姐姐
-B. 洗手间
-C. 口
-D. 父亲
-Đáp án: B
-Lời giải: 洗手间 đọc là xǐshǒujiān, nghĩa là Nhà vệ sinh. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 621.
-Độ khó: Dễ
-Câu 23. Trong bài học, “和” có nghĩa là gì?
-A. Và, với
-B. Lúc, khi
-C. Con gái
-D. Người nhà
+Độ khó: Vừa
+Câu 10. Chọn Hán tự có phiên âm “xǐ” và nghĩa “Rửa, giặt, gội”.
+A. 洗
+B. 从
+C. 教
+D. 拐
 Đáp án: A
-Lời giải: 和 đọc là hé, nghĩa là Và, với. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 622.
-Độ khó: Dễ
-Câu 24. Chọn Hán tự có phiên âm “hé” và nghĩa “Và, với”.
-A. 爸爸
-B. 和
-C. 打算
-D. 弟弟
-Đáp án: B
-Lời giải: 和 đọc là hé, nghĩa là Và, với. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 622.
-Độ khó: Dễ
-Câu 25. Trong bài học, “律师” có nghĩa là gì?
-A. Mẹ (trang trọng)
-B. Lượng từ cho vật dài
-C. Luật sư
-D. Anh trai
+Lời giải: 洗 đọc là xǐ, nghĩa là Rửa, giặt, gội. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 620.
+Độ khó: Vừa
+Câu 11. Chọn Hán tự có phiên âm “xǐshǒujiān” và nghĩa “Nhà vệ sinh”.
+A. 下个月
+B. 洗衣服
+C. 洗手间
+D. 没关系
 Đáp án: C
-Lời giải: 律师 đọc là lǜshī, nghĩa là Luật sư. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 623.
-Độ khó: Dễ
-Câu 26. Chọn Hán tự có phiên âm “lǜshī” và nghĩa “Luật sư”.
-A. 猫
-B. 时间
-C. 哥哥
+Lời giải: 洗手间 đọc là xǐshǒujiān, nghĩa là Nhà vệ sinh. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 621.
+Độ khó: Vừa
+Câu 12. Chọn Hán tự có phiên âm “hé” và nghĩa “Và, với”.
+A. 对
+B. 这
+C. 和
+D. 点
+Đáp án: C
+Lời giải: 和 đọc là hé, nghĩa là Và, với. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 622.
+Độ khó: Vừa
+Câu 13. Chọn Hán tự có phiên âm “lǜshī” và nghĩa “Luật sư”.
+A. 老师
+B. 海伦
+C. 英语
 D. 律师
 Đáp án: D
 Lời giải: 律师 đọc là lǜshī, nghĩa là Luật sư. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 623.
-Độ khó: Dễ
-Câu 27. Trong bài học, “医生” có nghĩa là gì?
-A. Bác sĩ
-B. Rửa bát
-C. Cứu
-D. Người khác
-Đáp án: A
-Lời giải: 医生 đọc là yīshēng, nghĩa là Bác sĩ. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 624.
-Độ khó: Dễ
-Câu 28. Chọn Hán tự có phiên âm “yīshēng” và nghĩa “Bác sĩ”.
-A. 照片
-B. 医生
-C. 洗
-D. 只
-Đáp án: B
-Lời giải: 医生 đọc là yīshēng, nghĩa là Bác sĩ. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 624.
-Độ khó: Dễ
-Câu 29. Trong bài học, “工人” có nghĩa là gì?
-A. Công nhân
-B. Ngủ
-C. Cha (trang trọng)
-D. Chị gái
-Đáp án: A
-Lời giải: 工人 đọc là gōngrén, nghĩa là Công nhân. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 625.
-Độ khó: Dễ
-Câu 30. Chọn Hán tự có phiên âm “gōngrén” và nghĩa “Công nhân”.
-A. 老爸
-B. 歌
-C. 工人
-D. 看病
+Độ khó: Vừa
+Câu 14. Chọn Hán tự có phiên âm “yīshēng” và nghĩa “Bác sĩ”.
+A. 先生
+B. 出生
+C. 医生
+D. 学生
 Đáp án: C
-Lời giải: 工人 đọc là gōngrén, nghĩa là Công nhân. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 625.
-Độ khó: Dễ
-Câu 31. Trong bài học, “家人” có nghĩa là gì?
-A. Con trai
-B. Người nhà
-C. Ai
-D. Bài hát
-Đáp án: B
-Lời giải: 家人 đọc là jiārén, nghĩa là Người nhà. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 626.
-Độ khó: Dễ
-Câu 32. Chọn Hán tự có phiên âm “jiārén” và nghĩa “Người nhà”.
+Lời giải: 医生 đọc là yīshēng, nghĩa là Bác sĩ. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 624.
+Độ khó: Vừa
+Câu 15. Chọn Hán tự có phiên âm “gōngrén” và nghĩa “Công nhân”.
 A. 工人
-B. 什么时候
-C. 洗碗
+B. 工入
+C. 工八
+D. 工大
+Đáp án: A
+Lời giải: 工人 đọc là gōngrén, nghĩa là Công nhân. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 625.
+Độ khó: Vừa
+Câu 16. Chọn Hán tự có phiên âm “jiārén” và nghĩa “Người nhà”.
+A. 家八
+B. 家入
+C. 家大
 D. 家人
 Đáp án: D
 Lời giải: 家人 đọc là jiārén, nghĩa là Người nhà. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 626.
-Độ khó: Dễ
-Câu 33. Trong bài học, “孩子” có nghĩa là gì?
-A. Chị gái
-B. Con, đứa trẻ
-C. Bố (thân mật)
-D. Bác sĩ
-Đáp án: B
-Lời giải: 孩子 đọc là háizi, nghĩa là Con, đứa trẻ. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 627.
-Độ khó: Dễ
-Câu 34. Chọn Hán tự có phiên âm “háizi” và nghĩa “Con, đứa trẻ”.
-A. 只
-B. 妈妈
-C. 岁
+Độ khó: Vừa
+Câu 17. Chọn Hán tự có phiên âm “háizi” và nghĩa “Con, đứa trẻ”.
+A. 兔子
+B. 儿子
+C. 橘子
 D. 孩子
 Đáp án: D
 Lời giải: 孩子 đọc là háizi, nghĩa là Con, đứa trẻ. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 627.
-Độ khó: Dễ
-Câu 35. Trong bài học, “别人” có nghĩa là gì?
-A. Rửa bát
-B. Dự định
-C. Bao nhiêu tuổi
-D. Người khác
-Đáp án: D
+Độ khó: Vừa
+Câu 18. Chọn Hán tự có phiên âm “biérén” và nghĩa “Người khác”.
+A. 别八
+B. 别入
+C. 别人
+D. 列人
+Đáp án: C
 Lời giải: 别人 đọc là biérén, nghĩa là Người khác. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 628.
-Độ khó: Dễ
-Câu 36. Chọn Hán tự có phiên âm “biérén” và nghĩa “Người khác”.
-A. 猫
-B. 唱歌
-C. 妈妈
-D. 别人
-Đáp án: D
-Lời giải: 别人 đọc là biérén, nghĩa là Người khác. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 628.
-Độ khó: Dễ
-Câu 37. Trong bài học, “狗” có nghĩa là gì?
-A. Bố (thân mật)
-B. Hát
-C. Người nhà
-D. Chó
-Đáp án: D
-Lời giải: 狗 đọc là gǒu, nghĩa là Chó. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 629.
-Độ khó: Dễ
-Câu 38. Chọn Hán tự có phiên âm “gǒu” và nghĩa “Chó”.
-A. 时间
-B. 医生
-C. 照片
+Độ khó: Vừa
+Câu 19. Chọn Hán tự có phiên âm “gǒu” và nghĩa “Chó”.
+A. 买
+B. 热
+C. 在
 D. 狗
 Đáp án: D
 Lời giải: 狗 đọc là gǒu, nghĩa là Chó. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 629.
-Độ khó: Dễ
-Câu 39. Trong bài học, “猫” có nghĩa là gì?
-A. Chó
-B. Con trai
-C. Mèo
-D. Có lúc, thỉnh thoảng
-Đáp án: C
+Độ khó: Vừa
+Câu 20. Chọn Hán tự có phiên âm “māo” và nghĩa “Mèo”.
+A. 面
+B. 打
+C. 进
+D. 猫
+Đáp án: D
 Lời giải: 猫 đọc là māo, nghĩa là Mèo. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 630.
-Độ khó: Dễ
-Câu 40. Chọn Hán tự có phiên âm “māo” và nghĩa “Mèo”.
-A. 猫
-B. 才
-C. 生病
-D. 一家人
-Đáp án: A
-Lời giải: 猫 đọc là māo, nghĩa là Mèo. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 630.
-Độ khó: Dễ
-Câu 41. Trong bài học, “可爱” có nghĩa là gì?
-A. Chụp ảnh
-B. Đáng yêu
-C. Nhà vệ sinh
-D. Lúc, khi
-Đáp án: B
-Lời giải: 可爱 đọc là kě'ài, nghĩa là Đáng yêu. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 631.
-Độ khó: Dễ
-Câu 42. Chọn Hán tự có phiên âm “kě'ài” và nghĩa “Đáng yêu”.
-A. 起床
-B. 干净
+Độ khó: Vừa
+Câu 21. Chọn Hán tự có phiên âm “kě'ài” và nghĩa “Đáng yêu”.
+A. 可以
+B. 好听
 C. 可爱
-D. 女儿
+D. 姑娘
 Đáp án: C
 Lời giải: 可爱 đọc là kě'ài, nghĩa là Đáng yêu. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 631.
-Độ khó: Dễ
-Câu 43. Trong bài học, “唱” có nghĩa là gì?
-A. Nói đùa, đùa giỡn
-B. Một bức ảnh
-C. Một gia đình
-D. Hát
-Đáp án: D
-Lời giải: 唱 đọc là chàng, nghĩa là Hát. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 632.
-Độ khó: Dễ
-Câu 44. Chọn Hán tự có phiên âm “chàng” và nghĩa “Hát”.
-A. 口
+Độ khó: Vừa
+Câu 22. Chọn Hán tự có phiên âm “chàng” và nghĩa “Hát”.
+A. 少
 B. 唱
-C. 老爸
-D. 谁
+C. 找
+D. 上
 Đáp án: B
 Lời giải: 唱 đọc là chàng, nghĩa là Hát. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 632.
-Độ khó: Dễ
-Câu 45. Trong bài học, “歌” có nghĩa là gì?
-A. Anh trai
-B. Hát
-C. Mẹ (trang trọng)
-D. Bài hát
-Đáp án: D
-Lời giải: 歌 đọc là gē, nghĩa là Bài hát. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 633.
-Độ khó: Dễ
-Câu 46. Chọn Hán tự có phiên âm “gē” và nghĩa “Bài hát”.
+Độ khó: Vừa
+Câu 23. Chọn Hán tự có phiên âm “gē” và nghĩa “Bài hát”.
 A. 歌
-B. 全家
-C. 工人
-D. 看病
+B. 东
+C. 店
+D. 一
 Đáp án: A
 Lời giải: 歌 đọc là gē, nghĩa là Bài hát. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 633.
-Độ khó: Dễ
-Câu 47. Trong bài học, “常” có nghĩa là gì?
-A. Khám bệnh
-B. Anh trai
-C. Mẹ (thân mật)
-D. Thường, thường xuyên
-Đáp án: D
-Lời giải: 常 đọc là cháng, nghĩa là Thường, thường xuyên. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 634.
-Độ khó: Dễ
-Câu 48. Chọn Hán tự có phiên âm “cháng” và nghĩa “Thường, thường xuyên”.
-A. 父亲
-B. 老妈
+Độ khó: Vừa
+Câu 24. Chọn Hán tự có phiên âm “cháng” và nghĩa “Thường, thường xuyên”.
+A. 救
+B. 种
 C. 常
-D. 时间
+D. 国
 Đáp án: C
 Lời giải: 常 đọc là cháng, nghĩa là Thường, thường xuyên. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 634.
-Độ khó: Dễ
-Câu 49. Trong bài học, “开玩笑” có nghĩa là gì?
-A. Luật sư
-B. Nói đùa, đùa giỡn
-C. Bố (thân mật)
-D. Chó
-Đáp án: B
-Lời giải: 开玩笑 đọc là kāi wánxiào, nghĩa là Nói đùa, đùa giỡn. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 635.
-Độ khó: Dễ
-Câu 50. Chọn Hán tự có phiên âm “kāi wánxiào” và nghĩa “Nói đùa, đùa giỡn”.
-A. 别人
-B. 才
-C. 开玩笑
-D. 洗
-Đáp án: C
-Lời giải: 开玩笑 đọc là kāi wánxiào, nghĩa là Nói đùa, đùa giỡn. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 635.
-Độ khó: Dễ
-Câu 51. Trong bài học, “看病” có nghĩa là gì?
-A. Khám bệnh
-B. Con gái
-C. Lúc, khi
-D. Con trai
+Độ khó: Vừa
+Câu 25. Chọn Hán tự có phiên âm “kāi wánxiào” và nghĩa “Nói đùa, đùa giỡn”.
+A. 开玩笑
+B. 一杯茶
+C. 好朋友
+D. 王女士
 Đáp án: A
-Lời giải: 看病 đọc là kàn bìng, nghĩa là Khám bệnh. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 636.
-Độ khó: Dễ
-Câu 52. Chọn Hán tự có phiên âm “kàn bìng” và nghĩa “Khám bệnh”.
-A. 起床
-B. 孩子
-C. 洗衣服
+Lời giải: 开玩笑 đọc là kāi wánxiào, nghĩa là Nói đùa, đùa giỡn. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 635.
+Độ khó: Vừa
+Câu 26. Chọn Hán tự có phiên âm “kàn bìng” và nghĩa “Khám bệnh”.
+A. 石榴
+B. 看书
+C. 生病
 D. 看病
 Đáp án: D
 Lời giải: 看病 đọc là kàn bìng, nghĩa là Khám bệnh. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 636.
-Độ khó: Dễ
-Câu 53. Trong bài học, “生气” có nghĩa là gì?
-A. Một gia đình
-B. Ngủ
-C. Tức giận
-D. Bác sĩ
+Độ khó: Vừa
+Câu 27. Chọn Hán tự có phiên âm “shēngqì” và nghĩa “Tức giận”.
+A. 生日
+B. 生病
+C. 生气
+D. 天气
 Đáp án: C
 Lời giải: 生气 đọc là shēngqì, nghĩa là Tức giận. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 637.
-Độ khó: Dễ
-Câu 54. Chọn Hán tự có phiên âm “shēngqì” và nghĩa “Tức giận”.
-A. 歌
-B. 全家
-C. 拍照
-D. 生气
-Đáp án: D
-Lời giải: 生气 đọc là shēngqì, nghĩa là Tức giận. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 637.
-Độ khó: Dễ
-Câu 55. Trong bài học, “时候” có nghĩa là gì?
-A. Lúc, khi
-B. Nhà vệ sinh
-C. Con trai
-D. Bài hát
-Đáp án: A
-Lời giải: 时候 đọc là shíhou, nghĩa là Lúc, khi. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 638.
-Độ khó: Dễ
-Câu 56. Chọn Hán tự có phiên âm “shíhou” và nghĩa “Lúc, khi”.
-A. 开玩笑
-B. 洗碗
-C. 母亲
-D. 时候
-Đáp án: D
-Lời giải: 时候 đọc là shíhou, nghĩa là Lúc, khi. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 638.
-Độ khó: Dễ
-Câu 57. Trong bài học, “时间” có nghĩa là gì?
-A. Cha (trang trọng)
-B. Dự định
-C. Thời gian
-D. Ngủ
-Đáp án: C
-Lời giải: 时间 đọc là shíjiān, nghĩa là Thời gian. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 639.
-Độ khó: Dễ
-Câu 58. Chọn Hán tự có phiên âm “shíjiān” và nghĩa “Thời gian”.
-A. 时间
+Độ khó: Vừa
+Câu 28. Chọn Hán tự có phiên âm “shíhou” và nghĩa “Lúc, khi”.
+A. 时喉
 B. 时候
-C. 律师
-D. 常
-Đáp án: A
+C. 时侯
+D. 时厚
+Đáp án: B
+Lời giải: 时候 đọc là shíhou, nghĩa là Lúc, khi. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 638.
+Độ khó: Vừa
+Câu 29. Chọn Hán tự có phiên âm “shíjiān” và nghĩa “Thời gian”.
+A. 房间
+B. 时间
+C. 电视
+D. 时候
+Đáp án: B
 Lời giải: 时间 đọc là shíjiān, nghĩa là Thời gian. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 639.
-Độ khó: Dễ
-Câu 59. Trong bài học, “但是” có nghĩa là gì?
-A. Lượng từ cho vật dài
-B. Nhưng, nhưng mà
-C. Đáng yêu
-D. Lượng từ cho động vật
-Đáp án: B
+Độ khó: Vừa
+Câu 30. Chọn Hán tự có phiên âm “dànshì” và nghĩa “Nhưng, nhưng mà”.
+A. 但是
+B. 经理
+C. 还是
+D. 我们
+Đáp án: A
 Lời giải: 但是 đọc là dànshì, nghĩa là Nhưng, nhưng mà. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 640.
-Độ khó: Dễ
-Câu 60. Chọn Hán tự có phiên âm “dànshì” và nghĩa “Nhưng, nhưng mà”.
-A. 起床
-B. 睡觉
-C. 但是
-D. 洗衣服
-Đáp án: C
-Lời giải: 但是 đọc là dànshì, nghĩa là Nhưng, nhưng mà. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 640.
-Độ khó: Dễ
-Câu 61. Trong bài học, “岁” có nghĩa là gì?
-A. Chị gái
-B. Tuổi
-C. Lượng từ cho vật dài
-D. Mẹ
-Đáp án: B
-Lời giải: 岁 đọc là suì, nghĩa là Tuổi. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 641.
-Độ khó: Dễ
-Câu 62. Chọn Hán tự có phiên âm “suì” và nghĩa “Tuổi”.
-A. 洗
-B. 常
-C. 女儿
+Độ khó: Vừa
+Câu 31. Chọn Hán tự có phiên âm “suì” và nghĩa “Tuổi”.
+A. 往
+B. 米
+C. 大
 D. 岁
 Đáp án: D
 Lời giải: 岁 đọc là suì, nghĩa là Tuổi. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 641.
-Độ khó: Dễ
-Câu 63. Trong bài học, “只” có nghĩa là gì?
-A. Em gái
-B. Lượng từ cho động vật
-C. Cứu
-D. Bác sĩ
-Đáp án: B
-Lời giải: 只 đọc là zhī, nghĩa là Lượng từ cho động vật. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 642.
-Độ khó: Dễ
-Câu 64. Chọn Hán tự có phiên âm “zhī” và nghĩa “Lượng từ cho động vật”.
-A. 儿子
-B. 家人
+Độ khó: Vừa
+Câu 32. Chọn Hán tự có phiên âm “zhī” và nghĩa “Lượng từ cho động vật”.
+A. 碗
+B. 就
 C. 只
-D. 别人
+D. 拐
 Đáp án: C
 Lời giải: 只 đọc là zhī, nghĩa là Lượng từ cho động vật. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 642.
-Độ khó: Dễ
-Câu 65. Trong bài học, “条” có nghĩa là gì?
-A. Ai
-B. Thức dậy, ra khỏi giường
-C. Lượng từ cho vật dài
-D. Và, với
-Đáp án: C
-Lời giải: 条 đọc là tiáo, nghĩa là Lượng từ cho vật dài. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 643.
-Độ khó: Dễ
-Câu 66. Chọn Hán tự có phiên âm “tiáo” và nghĩa “Lượng từ cho vật dài”.
+Độ khó: Vừa
+Câu 33. Chọn Hán tự có phiên âm “tiáo” và nghĩa “Lượng từ cho vật dài”.
 A. 条
-B. 但是
-C. 看病
-D. 干净
+B. 点
+C. 棵
+D. 钱
 Đáp án: A
 Lời giải: 条 đọc là tiáo, nghĩa là Lượng từ cho vật dài. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 643.
-Độ khó: Dễ
-Câu 67. Trong bài học, “睡觉” có nghĩa là gì?
-A. Rửa, giặt, gội
-B. Cứu
-C. Hát
-D. Ngủ
-Đáp án: D
-Lời giải: 睡觉 đọc là shuìjiào, nghĩa là Ngủ. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 644.
-Độ khó: Dễ
-Câu 68. Chọn Hán tự có phiên âm “shuìjiào” và nghĩa “Ngủ”.
-A. 看病
-B. 只
-C. 干净
-D. 睡觉
-Đáp án: D
-Lời giải: 睡觉 đọc là shuìjiào, nghĩa là Ngủ. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 644.
-Độ khó: Dễ
-Câu 69. Trong bài học, “起床” có nghĩa là gì?
-A. Thức dậy, ra khỏi giường
-B. Nhưng, nhưng mà
-C. Tuổi
-D. Có lúc, thỉnh thoảng
+Độ khó: Vừa
+Câu 34. Chọn Hán tự có phiên âm “shuìjiào” và nghĩa “Ngủ”.
+A. 睡觉
+B. 右边
+C. 哥哥
+D. 然后
 Đáp án: A
-Lời giải: 起床 đọc là qǐchuáng, nghĩa là Thức dậy, ra khỏi giường. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 645.
-Độ khó: Dễ
-Câu 70. Chọn Hán tự có phiên âm “qǐchuáng” và nghĩa “Thức dậy, ra khỏi giường”.
-A. 岁
-B. 才
-C. 生气
+Lời giải: 睡觉 đọc là shuìjiào, nghĩa là Ngủ. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 644.
+Độ khó: Vừa
+Câu 35. Chọn Hán tự có phiên âm “qǐchuáng” và nghĩa “Thức dậy, ra khỏi giường”.
+A. 猴子
+B. 有名
+C. 明白
 D. 起床
 Đáp án: D
 Lời giải: 起床 đọc là qǐchuáng, nghĩa là Thức dậy, ra khỏi giường. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 645.
-Độ khó: Dễ
-Câu 71. Trong bài học, “口” có nghĩa là gì?
-A. Khám bệnh
-B. Con trai
-C. Miệng; lượng từ đếm người trong gia đình
-D. Thời gian
-Đáp án: C
-Lời giải: 口 đọc là kǒu, nghĩa là Miệng; lượng từ đếm người trong gia đình. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 649.
-Độ khó: Dễ
-Câu 72. Chọn Hán tự có phiên âm “kǒu” và nghĩa “Miệng; lượng từ đếm người trong gia đình”.
-A. 生病
+Độ khó: Vừa
+Câu 36. Chọn Hán tự có phiên âm “kǒu” và nghĩa “Miệng; lượng từ đếm người trong gia đình”.
+A. 曰
 B. 口
-C. 可爱
-D. 和
+C. 日
+D. 回
 Đáp án: B
 Lời giải: 口 đọc là kǒu, nghĩa là Miệng; lượng từ đếm người trong gia đình. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 649.
-Độ khó: Dễ
-Câu 73. Trong bài học, “老爸” có nghĩa là gì?
-A. Sạch sẽ
-B. Bố (thân mật)
-C. Chụp ảnh
-D. Ai
-Đáp án: B
+Độ khó: Vừa
+Câu 37. Chọn Hán tự có phiên âm “lǎobà” và nghĩa “Bố (thân mật)”.
+A. 爸爸
+B. 老鼠
+C. 老爸
+D. 老师
+Đáp án: C
 Lời giải: 老爸 đọc là lǎobà, nghĩa là Bố (thân mật). Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 650.
-Độ khó: Dễ
-Câu 74. Chọn Hán tự có phiên âm “lǎobà” và nghĩa “Bố (thân mật)”.
-A. 生病
-B. 老爸
-C. 律师
-D. 可爱
-Đáp án: B
-Lời giải: 老爸 đọc là lǎobà, nghĩa là Bố (thân mật). Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 650.
-Độ khó: Dễ
-Câu 75. Trong bài học, “父亲” có nghĩa là gì?
-A. Cha (trang trọng)
-B. Giặt quần áo
-C. Mới, mãi mới
-D. Nói đùa, đùa giỡn
-Đáp án: A
-Lời giải: 父亲 đọc là fùqīn, nghĩa là Cha (trang trọng). Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 651.
-Độ khó: Dễ
-Câu 76. Chọn Hán tự có phiên âm “fùqīn” và nghĩa “Cha (trang trọng)”.
-A. 猫
-B. 可爱
+Độ khó: Vừa
+Câu 38. Chọn Hán tự có phiên âm “fùqīn” và nghĩa “Cha (trang trọng)”.
+A. 电话
+B. 母亲
 C. 父亲
+D. 天气
+Đáp án: C
+Lời giải: 父亲 đọc là fùqīn, nghĩa là Cha (trang trọng). Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 651.
+Độ khó: Vừa
+Câu 39. Chọn Hán tự có phiên âm “lǎomā” và nghĩa “Mẹ (thân mật)”.
+A. 老妈
+B. 老吗
+C. 老骂
+D. 老码
+Đáp án: A
+Lời giải: 老妈 đọc là lǎomā, nghĩa là Mẹ (thân mật). Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 652.
+Độ khó: Vừa
+Câu 40. Chọn Hán tự có phiên âm “mǔqīn” và nghĩa “Mẹ (trang trọng)”.
+A. 母亲
+B. 爱好
+C. 父亲
+D. 同事
+Đáp án: A
+Lời giải: 母亲 đọc là mǔqīn, nghĩa là Mẹ (trang trọng). Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 653.
+Độ khó: Vừa
+Câu 41. Chọn Hán tự có phiên âm “quánjiā” và nghĩa “Cả gia đình”.
+A. 猴子
+B. 全家
+C. 大家
+D. 一刻
+Đáp án: B
+Lời giải: 全家 đọc là quánjiā, nghĩa là Cả gia đình. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 654.
+Độ khó: Vừa
+Câu 42. Chọn Hán tự có phiên âm “yì jiā rén” và nghĩa “Một gia đình”.
+A. 一家入
+B. 一家八
+C. 一家大
+D. 一家人
+Đáp án: D
+Lời giải: 一家人 đọc là yì jiā rén, nghĩa là Một gia đình. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 655.
+Độ khó: Vừa
+Câu 43. Chọn Hán tự có phiên âm “duō dà” và nghĩa “Bao nhiêu tuổi”.
+A. 多天
+B. 多太
+C. 多大
+D. 多犬
+Đáp án: C
+Lời giải: 多大 đọc là duō dà, nghĩa là Bao nhiêu tuổi. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 656.
+Độ khó: Vừa
+Câu 44. Chọn Hán tự có phiên âm “shéi / shuí” và nghĩa “Ai”.
+A. 搞
+B. 属
+C. 离
+D. 谁
+Đáp án: D
+Lời giải: 谁 đọc là shéi / shuí, nghĩa là Ai. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 657.
+Độ khó: Vừa
+Câu 45. Chọn Hán tự có phiên âm “pāizhào” và nghĩa “Chụp ảnh”.
+A. 猴子
+B. 名片
+C. 后天
+D. 拍照
+Đáp án: D
+Lời giải: 拍照 đọc là pāizhào, nghĩa là Chụp ảnh. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 661.
+Độ khó: Vừa
+Câu 46. Chọn Hán tự có phiên âm “xǐ yīfu” và nghĩa “Giặt quần áo”.
+A. 对不起
+B. 开玩笑
+C. 洗衣服
 D. 洗手间
 Đáp án: C
-Lời giải: 父亲 đọc là fùqīn, nghĩa là Cha (trang trọng). Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 651.
-Độ khó: Dễ
-Câu 77. Trong bài học, “老妈” có nghĩa là gì?
-A. Cả gia đình
-B. Khám bệnh
-C. Mẹ (thân mật)
-D. Con, đứa trẻ
+Lời giải: 洗衣服 đọc là xǐ yīfu, nghĩa là Giặt quần áo. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 662.
+Độ khó: Vừa
+Câu 47. Chọn Hán tự có phiên âm “xǐ wǎn” và nghĩa “Rửa bát”.
+A. 烤鸭
+B. 洗碗
+C. 高中
+D. 银行
+Đáp án: B
+Lời giải: 洗碗 đọc là xǐ wǎn, nghĩa là Rửa bát. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 663.
+Độ khó: Vừa
+Câu 48. Chọn Hán tự có phiên âm “gānjìng” và nghĩa “Sạch sẽ”.
+A. 每天
+B. 老虎
+C. 干净
+D. 照片
 Đáp án: C
-Lời giải: 老妈 đọc là lǎomā, nghĩa là Mẹ (thân mật). Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 652.
-Độ khó: Dễ
-Câu 78. Chọn Hán tự có phiên âm “lǎomā” và nghĩa “Mẹ (thân mật)”.
-A. 老妈
-B. 开玩笑
-C. 儿子
-D. 拍照
-Đáp án: A
-Lời giải: 老妈 đọc là lǎomā, nghĩa là Mẹ (thân mật). Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 652.
-Độ khó: Dễ
-Câu 79. Trong bài học, “母亲” có nghĩa là gì?
-A. Thường, thường xuyên
-B. Mẹ
-C. Mẹ (trang trọng)
-D. Một gia đình
-Đáp án: C
-Lời giải: 母亲 đọc là mǔqīn, nghĩa là Mẹ (trang trọng). Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 653.
-Độ khó: Dễ
-Câu 80. Chọn Hán tự có phiên âm “mǔqīn” và nghĩa “Mẹ (trang trọng)”.
-A. 母亲
-B. 孩子
-C. 哥哥
-D. 时候
-Đáp án: A
-Lời giải: 母亲 đọc là mǔqīn, nghĩa là Mẹ (trang trọng). Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 653.
-Độ khó: Dễ
-Câu 81. Trong bài học, “全家” có nghĩa là gì?
-A. Cả gia đình
-B. Rửa bát
-C. Bác sĩ
-D. Con trai
-Đáp án: A
-Lời giải: 全家 đọc là quánjiā, nghĩa là Cả gia đình. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 654.
-Độ khó: Dễ
-Câu 82. Chọn Hán tự có phiên âm “quánjiā” và nghĩa “Cả gia đình”.
-A. 时间
-B. 常
-C. 全家
-D. 可爱
-Đáp án: C
-Lời giải: 全家 đọc là quánjiā, nghĩa là Cả gia đình. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 654.
-Độ khó: Dễ
-Câu 83. Trong bài học, “一家人” có nghĩa là gì?
-A. Em gái
-B. Con gái
-C. Công nhân
-D. Một gia đình
-Đáp án: D
-Lời giải: 一家人 đọc là yì jiā rén, nghĩa là Một gia đình. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 655.
-Độ khó: Dễ
-Câu 84. Chọn Hán tự có phiên âm “yì jiā rén” và nghĩa “Một gia đình”.
+Lời giải: 干净 đọc là gānjìng, nghĩa là Sạch sẽ. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 664.
+Độ khó: Vừa
+Câu 49. Chọn Hán tự có phiên âm “chàng gē” và nghĩa “Hát”.
 A. 全家
-B. 洗手间
-C. 一家人
-D. 起床
-Đáp án: C
-Lời giải: 一家人 đọc là yì jiā rén, nghĩa là Một gia đình. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 655.
-Độ khó: Dễ
-Câu 85. Trong bài học, “多大” có nghĩa là gì?
-A. Bao nhiêu tuổi
-B. Người nhà
-C. Con gái
-D. Cả gia đình
-Đáp án: A
-Lời giải: 多大 đọc là duō dà, nghĩa là Bao nhiêu tuổi. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 656.
-Độ khó: Dễ
-Câu 86. Chọn Hán tự có phiên âm “duō dà” và nghĩa “Bao nhiêu tuổi”.
-A. 唱
-B. 多大
-C. 父亲
-D. 姐姐
+B. 时候
+C. 老虎
+D. 唱歌
+Đáp án: D
+Lời giải: 唱歌 đọc là chàng gē, nghĩa là Hát. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 665.
+Độ khó: Vừa
+Câu 50. Chọn Hán tự có phiên âm “jiù” và nghĩa “Cứu”.
+A. 六
+B. 救
+C. 贵
+D. 月
 Đáp án: B
-Lời giải: 多大 đọc là duō dà, nghĩa là Bao nhiêu tuổi. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 656.
-Độ khó: Dễ
-Câu 87. Trong bài học, “谁” có nghĩa là gì?
-A. Mới, mãi mới
-B. Ai
-C. Chụp ảnh
-D. Con gái
-Đáp án: B
-Lời giải: 谁 đọc là shéi / shuí, nghĩa là Ai. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 657.
-Độ khó: Dễ
-Câu 88. Chọn Hán tự có phiên âm “shéi / shuí” và nghĩa “Ai”.
-A. 洗碗
+Lời giải: 救 đọc là jiù, nghĩa là Cứu. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 666.
+Độ khó: Vừa
+Câu 51. Chọn Hán tự có phiên âm “dǎsuàn” và nghĩa “Dự định”.
+A. 打开
 B. 打算
-C. 常
-D. 谁
-Đáp án: D
-Lời giải: 谁 đọc là shéi / shuí, nghĩa là Ai. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 657.
-Độ khó: Dễ
-Câu 89. Trong bài học, “拍照” có nghĩa là gì?
-A. Ngủ
-B. Đáng yêu
-C. Bài hát
-D. Chụp ảnh
-Đáp án: D
-Lời giải: 拍照 đọc là pāizhào, nghĩa là Chụp ảnh. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 661.
-Độ khó: Dễ
-Câu 90. Chọn Hán tự có phiên âm “pāizhào” và nghĩa “Chụp ảnh”.
-A. 一张照片
-B. 多大
-C. 唱歌
-D. 拍照
-Đáp án: D
-Lời giải: 拍照 đọc là pāizhào, nghĩa là Chụp ảnh. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 661.
-Độ khó: Dễ
-Câu 91. Trong bài học, “洗衣服” có nghĩa là gì?
-A. Chị gái
-B. Luật sư
-C. Giặt quần áo
-D. Thức dậy, ra khỏi giường
-Đáp án: C
-Lời giải: 洗衣服 đọc là xǐ yīfu, nghĩa là Giặt quần áo. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 662.
-Độ khó: Dễ
-Câu 92. Chọn Hán tự có phiên âm “xǐ yīfu” và nghĩa “Giặt quần áo”.
-A. 时间
-B. 岁
-C. 洗衣服
-D. 老妈
-Đáp án: C
-Lời giải: 洗衣服 đọc là xǐ yīfu, nghĩa là Giặt quần áo. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 662.
-Độ khó: Dễ
-Câu 93. Trong bài học, “洗碗” có nghĩa là gì?
-A. Thời gian
-B. Người nhà
-C. Rửa bát
-D. Bài hát
-Đáp án: C
-Lời giải: 洗碗 đọc là xǐ wǎn, nghĩa là Rửa bát. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 663.
-Độ khó: Dễ
-Câu 94. Chọn Hán tự có phiên âm “xǐ wǎn” và nghĩa “Rửa bát”.
+C. 打球
+D. 孩子
+Đáp án: B
+Lời giải: 打算 đọc là dǎsuàn, nghĩa là Dự định. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 667.
+Độ khó: Vừa
+Câu 52. Chọn Hán tự có phiên âm “shēngbìng” và nghĩa “Bị bệnh, ốm”.
 A. 生气
-B. 才
-C. 洗碗
-D. 谁
-Đáp án: C
-Lời giải: 洗碗 đọc là xǐ wǎn, nghĩa là Rửa bát. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 663.
-Độ khó: Dễ
-Câu 95. Trong bài học, “干净” có nghĩa là gì?
-A. Hát
-B. Một gia đình
-C. Cứu
-D. Sạch sẽ
-Đáp án: D
-Lời giải: 干净 đọc là gānjìng, nghĩa là Sạch sẽ. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 664.
-Độ khó: Dễ
-Câu 96. Chọn Hán tự có phiên âm “gānjìng” và nghĩa “Sạch sẽ”.
-A. 才
-B. 干净
-C. 但是
-D. 别人
+B. 生病
+C. 生日
+D. 看病
 Đáp án: B
-Lời giải: 干净 đọc là gānjìng, nghĩa là Sạch sẽ. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 664.
-Độ khó: Dễ
-Câu 97. Trong bài học, “唱歌” có nghĩa là gì?
-A. Chị gái
-B. Hát
-C. Miệng; lượng từ đếm người trong gia đình
-D. Thường, thường xuyên
-Đáp án: B
-Lời giải: 唱歌 đọc là chàng gē, nghĩa là Hát. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 665.
-Độ khó: Dễ
-Câu 98. Chọn Hán tự có phiên âm “chàng gē” và nghĩa “Hát”.
-A. 救
-B. 哥哥
-C. 唱歌
-D. 女儿
-Đáp án: C
-Lời giải: 唱歌 đọc là chàng gē, nghĩa là Hát. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 665.
-Độ khó: Dễ
-Câu 99. Trong bài học, “救” có nghĩa là gì?
-A. Cứu
-B. Khám bệnh
-C. Nhà vệ sinh
-D. Bị bệnh, ốm
-Đáp án: A
-Lời giải: 救 đọc là jiù, nghĩa là Cứu. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 666.
-Độ khó: Dễ
-Câu 100. Chọn Hán tự có phiên âm “jiù” và nghĩa “Cứu”.
-A. 常
-B. 条
-C. 多大
-D. 救
-Đáp án: D
-Lời giải: 救 đọc là jiù, nghĩa là Cứu. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 666.
-Độ khó: Dễ
-Câu 101. Trong bài học, “打算” có nghĩa là gì?
-A. Dự định
-B. Lúc, khi
-C. Hát
-D. Cứu
-Đáp án: A
-Lời giải: 打算 đọc là dǎsuàn, nghĩa là Dự định. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 667.
-Độ khó: Dễ
-Câu 102. Chọn Hán tự có phiên âm “dǎsuàn” và nghĩa “Dự định”.
-A. 生病
-B. 只
-C. 工人
-D. 打算
-Đáp án: D
-Lời giải: 打算 đọc là dǎsuàn, nghĩa là Dự định. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 667.
-Độ khó: Dễ
-Câu 103. Trong bài học, “生病” có nghĩa là gì?
-A. Bị bệnh, ốm
-B. Nhưng, nhưng mà
-C. Nhà vệ sinh
-D. Bác sĩ
-Đáp án: A
 Lời giải: 生病 đọc là shēngbìng, nghĩa là Bị bệnh, ốm. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 668.
-Độ khó: Dễ
-Câu 104. Chọn Hán tự có phiên âm “shēngbìng” và nghĩa “Bị bệnh, ốm”.
-A. 儿子
-B. 哥哥
-C. 生病
-D. 父亲
-Đáp án: C
-Lời giải: 生病 đọc là shēngbìng, nghĩa là Bị bệnh, ốm. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 668.
-Độ khó: Dễ
-Câu 105. Trong bài học, “才” có nghĩa là gì?
-A. Tuổi
-B. Con trai
-C. Mới, mãi mới
-D. Giặt quần áo
-Đáp án: C
-Lời giải: 才 đọc là cái, nghĩa là Mới, mãi mới. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 669.
-Độ khó: Dễ
-Câu 106. Chọn Hán tự có phiên âm “cái” và nghĩa “Mới, mãi mới”.
+Độ khó: Vừa
+Câu 53. Chọn Hán tự có phiên âm “cái” và nghĩa “Mới, mãi mới”.
 A. 才
-B. 孩子
-C. 救
-D. 哥哥
+B. 男
+C. 的
+D. 叫
 Đáp án: A
 Lời giải: 才 đọc là cái, nghĩa là Mới, mãi mới. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 669.
-Độ khó: Dễ
-Câu 107. Trong bài học, “什么时候” có nghĩa là gì?
-A. Rửa bát
-B. Con gái
-C. Khi nào, lúc nào
-D. Em trai
-Đáp án: C
+Độ khó: Vừa
+Câu 54. Chọn Hán tự có phiên âm “shénme shíhou” và nghĩa “Khi nào, lúc nào”.
+A. 什么时候
+B. 什么时喉
+C. 什么时侯
+D. 什么时厚
+Đáp án: A
 Lời giải: 什么时候 đọc là shénme shíhou, nghĩa là Khi nào, lúc nào. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 670.
-Độ khó: Dễ
-Câu 108. Chọn Hán tự có phiên âm “shénme shíhou” và nghĩa “Khi nào, lúc nào”.
-A. 母亲
-B. 什么时候
-C. 全家
-D. 别人
-Đáp án: B
-Lời giải: 什么时候 đọc là shénme shíhou, nghĩa là Khi nào, lúc nào. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 670.
-Độ khó: Dễ
-Câu 109. Trong bài học, “有时候” có nghĩa là gì?
-A. Lượng từ cho vật dài
-B. Con trai
-C. Khám bệnh
-D. Có lúc, thỉnh thoảng
-Đáp án: D
-Lời giải: 有时候 đọc là yǒu shíhou, nghĩa là Có lúc, thỉnh thoảng. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 671.
-Độ khó: Dễ
-Câu 110. Chọn Hán tự có phiên âm “yǒu shíhou” và nghĩa “Có lúc, thỉnh thoảng”.
-A. 只
-B. 有时候
-C. 救
-D. 拍照
-Đáp án: B
-Lời giải: 有时候 đọc là yǒu shíhou, nghĩa là Có lúc, thỉnh thoảng. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 671.
-Độ khó: Dễ
-Câu 111. Trong bài học, “一张照片” có nghĩa là gì?
-A. Hát
-B. Chó
-C. Một bức ảnh
-D. Bài hát
+Độ khó: Vừa
+Câu 55. Chọn Hán tự có phiên âm “yǒu shíhou” và nghĩa “Có lúc, thỉnh thoảng”.
+A. 有时侯
+B. 有时喉
+C. 有时候
+D. 有时厚
 Đáp án: C
-Lời giải: 一张照片 đọc là yì zhāng zhàopiàn, nghĩa là Một bức ảnh. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 672.
-Độ khó: Dễ
-Câu 112. Chọn Hán tự có phiên âm “yì zhāng zhàopiàn” và nghĩa “Một bức ảnh”.
-A. 起床
-B. 狗
+Lời giải: 有时候 đọc là yǒu shíhou, nghĩa là Có lúc, thỉnh thoảng. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 671.
+Độ khó: Vừa
+Câu 56. Chọn Hán tự có phiên âm “yì zhāng zhàopiàn” và nghĩa “Một bức ảnh”.
+A. 一碗米饭
+B. 一杯奶茶
 C. 一张照片
-D. 哥哥
+D. 一家公司
 Đáp án: C
 Lời giải: 一张照片 đọc là yì zhāng zhàopiàn, nghĩa là Một bức ảnh. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 672.
-Độ khó: Dễ
-Câu 113. Chọn phiên âm đúng của “唱歌” với nghĩa “Hát”.
-A. lǜshī
-B. chàng gē
-C. cháng
-D. dìdi
-Đáp án: B
-Lời giải: 唱歌 đọc là chàng gē, nghĩa là Hát. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 665.
-Độ khó: Dễ
-Câu 114. Chọn phiên âm đúng của “救” với nghĩa “Cứu”.
-A. háizi
-B. érzi
-C. suì
-D. jiù
-Đáp án: D
-Lời giải: 救 đọc là jiù, nghĩa là Cứu. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 666.
-Độ khó: Dễ
-Câu 115. Chọn phiên âm đúng của “打算” với nghĩa “Dự định”.
-A. bàba
-B. jiějie
-C. dǎsuàn
-D. jiārén
-Đáp án: C
-Lời giải: 打算 đọc là dǎsuàn, nghĩa là Dự định. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 667.
-Độ khó: Dễ
-Câu 116. Chọn phiên âm đúng của “生病” với nghĩa “Bị bệnh, ốm”.
-A. shēngbìng
-B. chàng
-C. mèimei
-D. fùqīn
-Đáp án: A
-Lời giải: 生病 đọc là shēngbìng, nghĩa là Bị bệnh, ốm. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 668.
-Độ khó: Dễ
-Câu 117. Chọn phiên âm đúng của “才” với nghĩa “Mới, mãi mới”.
-A. cái
-B. dànshì
-C. shuìjiào
-D. shénme shíhou
-Đáp án: A
-Lời giải: 才 đọc là cái, nghĩa là Mới, mãi mới. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 669.
-Độ khó: Dễ
-Câu 118. Chọn phiên âm đúng của “什么时候” với nghĩa “Khi nào, lúc nào”.
-A. shénme shíhou
-B. biérén
-C. xǐ
-D. gōngrén
-Đáp án: A
-Lời giải: 什么时候 đọc là shénme shíhou, nghĩa là Khi nào, lúc nào. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 670.
-Độ khó: Dễ
-Câu 119. Chọn phiên âm đúng của “有时候” với nghĩa “Có lúc, thỉnh thoảng”.
-A. biérén
-B. yǒu shíhou
-C. shéi / shuí
-D. shēngbìng
-Đáp án: B
-Lời giải: 有时候 đọc là yǒu shíhou, nghĩa là Có lúc, thỉnh thoảng. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 671.
-Độ khó: Dễ
-Câu 120. Chọn phiên âm đúng của “一张照片” với nghĩa “Một bức ảnh”.
-A. jiù
-B. dǎsuàn
-C. yì zhāng zhàopiàn
-D. kě'ài
-Đáp án: C
-Lời giải: 一张照片 đọc là yì zhāng zhàopiàn, nghĩa là Một bức ảnh. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 672.
-Độ khó: Dễ
-Câu 121. Vận dụng: Câu “你家有几口人？” có nghĩa là gì?
-A. Mẹ giận rồi.
-B. Em gái đang hát.
-C. Gia đình bạn có mấy người?
-D. Người nhà của tôi đều rất khỏe.
-Đáp án: C
-Lời giải: 你家有几口人？ — Gia đình bạn có mấy người? Câu dùng từ trong danh sách bài 1–10.
 Độ khó: Vừa
-Câu 122. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Gia đình bạn có mấy người?”.
-A. 我爸爸是医生。
-B. 你家有几口人？
-C. 我弟弟今年十岁。
-D. 她妈妈是律师。
-Đáp án: B
-Lời giải: 你家有几口人？ — Gia đình bạn có mấy người? Câu dùng từ trong danh sách bài 1–10.
-Độ khó: Vừa
-Câu 123. Vận dụng: Câu “我爸爸是医生。” có nghĩa là gì?
-A. Người nhà của tôi đều rất khỏe.
-B. Anh trai đang giặt quần áo.
-C. Tôi muốn đến bệnh viện khám bệnh.
-D. Bố tôi là bác sĩ.
-Đáp án: D
-Lời giải: 我爸爸是医生。 — Bố tôi là bác sĩ. Câu dùng từ trong danh sách bài 1–10.
-Độ khó: Vừa
-Câu 124. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Bố tôi là bác sĩ.”.
-A. 我的家人都很好。
-B. 她妈妈是律师。
-C. 我爸爸是医生。
-D. 弟弟很小，但是他会写字。
-Đáp án: C
-Lời giải: 我爸爸是医生。 — Bố tôi là bác sĩ. Câu dùng từ trong danh sách bài 1–10.
-Độ khó: Vừa
-Câu 125. Vận dụng: Câu “她妈妈是律师。” có nghĩa là gì?
-A. Mẹ cô ấy là luật sư.
-B. Em trai còn nhỏ nhưng đã biết viết chữ.
-C. Chị gái đang rửa bát.
-D. Tôi thức dậy lúc bảy giờ mỗi ngày.
-Đáp án: A
-Lời giải: 她妈妈是律师。 — Mẹ cô ấy là luật sư. Câu dùng từ trong danh sách bài 1–10.
-Độ khó: Vừa
-Câu 126. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Mẹ cô ấy là luật sư.”.
-A. 她妈妈是律师。
-B. 我想去医院看病。
-C. 我的家人都很好。
-D. 他在开玩笑。
-Đáp án: A
-Lời giải: 她妈妈是律师。 — Mẹ cô ấy là luật sư. Câu dùng từ trong danh sách bài 1–10.
-Độ khó: Vừa
-Câu 127. Vận dụng: Câu “我弟弟今年十岁。” có nghĩa là gì?
-A. Anh trai đang giặt quần áo.
-B. Tôi thức dậy lúc bảy giờ mỗi ngày.
-C. Mẹ cô ấy là luật sư.
-D. Năm nay em trai tôi mười tuổi.
-Đáp án: D
-Lời giải: 我弟弟今年十岁。 — Năm nay em trai tôi mười tuổi. Câu dùng từ trong danh sách bài 1–10.
-Độ khó: Vừa
-Câu 128. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Năm nay em trai tôi mười tuổi.”.
-A. 妈妈生气了。
-B. 我弟弟今年十岁。
-C. 我每天七点起床。
-D. 我家有一只狗。
-Đáp án: B
-Lời giải: 我弟弟今年十岁。 — Năm nay em trai tôi mười tuổi. Câu dùng từ trong danh sách bài 1–10.
-Độ khó: Vừa
-Câu 129. Vận dụng: Câu “这是我们全家的照片。” có nghĩa là gì?
-A. Tôi muốn đến bệnh viện khám bệnh.
-B. Tôi thức dậy lúc bảy giờ mỗi ngày.
-C. Đây là ảnh của cả gia đình tôi.
-D. Năm nay em trai tôi mười tuổi.
-Đáp án: C
-Lời giải: 这是我们全家的照片。 — Đây là ảnh của cả gia đình tôi. Câu dùng từ trong danh sách bài 1–10.
-Độ khó: Vừa
-Câu 130. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Đây là ảnh của cả gia đình tôi.”.
-A. 我有时候跟家人一起看电视。
-B. 她妈妈是律师。
-C. 我的家人都很好。
-D. 这是我们全家的照片。
-Đáp án: D
-Lời giải: 这是我们全家的照片。 — Đây là ảnh của cả gia đình tôi. Câu dùng từ trong danh sách bài 1–10.
-Độ khó: Vừa
-Câu 131. Vận dụng: Câu “我家有一只狗。” có nghĩa là gì?
-A. Tôi muốn đến bệnh viện khám bệnh.
-B. Mẹ cô ấy là luật sư.
+Câu 57. Vận dụng: Câu “你家有几口人？” có nghĩa là gì?
+A. Đây là ảnh của cả gia đình tôi.
+B. Gia đình bạn có mấy người?
 C. Nhà tôi có một con chó.
-D. Bố tôi là bác sĩ.
-Đáp án: C
-Lời giải: 我家有一只狗。 — Nhà tôi có một con chó. Câu dùng từ trong danh sách bài 1–10.
+D. Thỉnh thoảng tôi xem ti vi cùng gia đình.
+Đáp án: B
+Lời giải: 你家有几口人？ — Gia đình bạn có mấy người? Câu dùng từ trong danh sách bài 1–10.
 Độ khó: Vừa
-Câu 132. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Nhà tôi có một con chó.”.
-A. 你家有几口人？
-B. 弟弟很小，但是他会写字。
-C. 这张照片是谁的？
-D. 我家有一只狗。
-Đáp án: D
-Lời giải: 我家有一只狗。 — Nhà tôi có một con chó. Câu dùng từ trong danh sách bài 1–10.
-Độ khó: Vừa
-Câu 133. Vận dụng: Câu “这只猫很可爱。” có nghĩa là gì?
-A. Chị gái đang rửa bát.
-B. Bức ảnh này là của ai?
-C. Mẹ cô ấy là luật sư.
-D. Con mèo này rất đáng yêu.
-Đáp án: D
-Lời giải: 这只猫很可爱。 — Con mèo này rất đáng yêu. Câu dùng từ trong danh sách bài 1–10.
-Độ khó: Vừa
-Câu 134. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Con mèo này rất đáng yêu.”.
-A. 这只猫很可爱。
-B. 这是我们全家的照片。
-C. 我家有一只狗。
-D. 弟弟很小，但是他会写字。
-Đáp án: A
-Lời giải: 这只猫很可爱。 — Con mèo này rất đáng yêu. Câu dùng từ trong danh sách bài 1–10.
-Độ khó: Vừa
-Câu 135. Vận dụng: Câu “哥哥正在洗衣服。” có nghĩa là gì?
+Câu 58. Vận dụng: Câu “我爸爸是医生。” có nghĩa là gì?
 A. Bức ảnh này là của ai?
-B. Đây là bức ảnh chụp khi nào?
-C. Anh trai đang giặt quần áo.
-D. Gia đình bạn có mấy người?
-Đáp án: C
-Lời giải: 哥哥正在洗衣服。 — Anh trai đang giặt quần áo. Câu dùng từ trong danh sách bài 1–10.
-Độ khó: Vừa
-Câu 136. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Anh trai đang giặt quần áo.”.
-A. 她妈妈是律师。
-B. 姐姐在洗碗。
-C. 哥哥正在洗衣服。
-D. 这只猫很可爱。
-Đáp án: C
-Lời giải: 哥哥正在洗衣服。 — Anh trai đang giặt quần áo. Câu dùng từ trong danh sách bài 1–10.
-Độ khó: Vừa
-Câu 137. Vận dụng: Câu “妹妹正在唱歌。” có nghĩa là gì?
-A. Bây giờ bố đã ngủ rồi.
-B. Em gái đang hát.
-C. Tôi muốn đến bệnh viện khám bệnh.
-D. Anh ấy đang nói đùa.
-Đáp án: B
-Lời giải: 妹妹正在唱歌。 — Em gái đang hát. Câu dùng từ trong danh sách bài 1–10.
-Độ khó: Vừa
-Câu 138. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Em gái đang hát.”.
-A. 妹妹正在唱歌。
-B. 我的家人都很好。
-C. 你家有几口人？
-D. 这是我们全家的照片。
-Đáp án: A
-Lời giải: 妹妹正在唱歌。 — Em gái đang hát. Câu dùng từ trong danh sách bài 1–10.
-Độ khó: Vừa
-Câu 139. Vận dụng: Câu “这是什么时候的照片？” có nghĩa là gì?
-A. Đây là bức ảnh chụp khi nào?
-B. Đây là ảnh của cả gia đình tôi.
-C. Anh trai đang giặt quần áo.
-D. Năm nay em trai tôi mười tuổi.
-Đáp án: A
-Lời giải: 这是什么时候的照片？ — Đây là bức ảnh chụp khi nào? Câu dùng từ trong danh sách bài 1–10.
-Độ khó: Vừa
-Câu 140. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Đây là bức ảnh chụp khi nào?”.
-A. 爸爸现在睡觉了。
-B. 她妈妈是律师。
-C. 妹妹正在唱歌。
-D. 这是什么时候的照片？
+B. Bây giờ bố đã ngủ rồi.
+C. Đây là ảnh của cả gia đình tôi.
+D. Bố tôi là bác sĩ.
 Đáp án: D
-Lời giải: 这是什么时候的照片？ — Đây là bức ảnh chụp khi nào? Câu dùng từ trong danh sách bài 1–10.
+Lời giải: 我爸爸是医生。 — Bố tôi là bác sĩ. Câu dùng từ trong danh sách bài 1–10.
 Độ khó: Vừa
-Câu 141. Vận dụng: Câu “他在开玩笑。” có nghĩa là gì?
-A. Đây là bức ảnh chụp khi nào?
-B. Anh ấy đang nói đùa.
-C. Mẹ giận rồi.
-D. Con mèo này rất đáng yêu.
-Đáp án: B
-Lời giải: 他在开玩笑。 — Anh ấy đang nói đùa. Câu dùng từ trong danh sách bài 1–10.
-Độ khó: Vừa
-Câu 142. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Anh ấy đang nói đùa.”.
-A. 我有时候跟家人一起看电视。
-B. 我弟弟今年十岁。
-C. 他在开玩笑。
-D. 我家有一只狗。
-Đáp án: C
-Lời giải: 他在开玩笑。 — Anh ấy đang nói đùa. Câu dùng từ trong danh sách bài 1–10.
-Độ khó: Vừa
-Câu 143. Vận dụng: Câu “妈妈生气了。” có nghĩa là gì?
-A. Chị gái đang rửa bát.
+Câu 59. Vận dụng: Câu “她妈妈是律师。” có nghĩa là gì?
+A. Mẹ cô ấy là luật sư.
 B. Mẹ giận rồi.
 C. Bức ảnh này là của ai?
-D. Gia đình bạn có mấy người?
-Đáp án: B
-Lời giải: 妈妈生气了。 — Mẹ giận rồi. Câu dùng từ trong danh sách bài 1–10.
-Độ khó: Vừa
-Câu 144. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Mẹ giận rồi.”.
-A. 哥哥正在洗衣服。
-B. 姐姐在洗碗。
-C. 这只猫很可爱。
-D. 妈妈生气了。
-Đáp án: D
-Lời giải: 妈妈生气了。 — Mẹ giận rồi. Câu dùng từ trong danh sách bài 1–10.
-Độ khó: Vừa
-Câu 145. Vận dụng: Câu “我想去医院看病。” có nghĩa là gì?
-A. Tôi muốn đến bệnh viện khám bệnh.
-B. Năm nay em trai tôi mười tuổi.
-C. Anh ấy đang nói đùa.
-D. Tôi thức dậy lúc bảy giờ mỗi ngày.
+D. Đây là bức ảnh chụp khi nào?
 Đáp án: A
-Lời giải: 我想去医院看病。 — Tôi muốn đến bệnh viện khám bệnh. Câu dùng từ trong danh sách bài 1–10.
+Lời giải: 她妈妈是律师。 — Mẹ cô ấy là luật sư. Câu dùng từ trong danh sách bài 1–10.
 Độ khó: Vừa
-Câu 146. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Tôi muốn đến bệnh viện khám bệnh.”.
-A. 这是我们全家的照片。
-B. 弟弟很小，但是他会写字。
-C. 我想去医院看病。
-D. 这只猫很可爱。
-Đáp án: C
-Lời giải: 我想去医院看病。 — Tôi muốn đến bệnh viện khám bệnh. Câu dùng từ trong danh sách bài 1–10.
-Độ khó: Vừa
-Câu 147. Vận dụng: Câu “我每天七点起床。” có nghĩa là gì?
-A. Tôi thức dậy lúc bảy giờ mỗi ngày.
-B. Thỉnh thoảng tôi xem ti vi cùng gia đình.
-C. Người nhà của tôi đều rất khỏe.
-D. Năm nay em trai tôi mười tuổi.
-Đáp án: A
-Lời giải: 我每天七点起床。 — Tôi thức dậy lúc bảy giờ mỗi ngày. Câu dùng từ trong danh sách bài 1–10.
-Độ khó: Vừa
-Câu 148. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Tôi thức dậy lúc bảy giờ mỗi ngày.”.
-A. 她妈妈是律师。
-B. 这张照片是谁的？
-C. 这只猫很可爱。
-D. 我每天七点起床。
-Đáp án: D
-Lời giải: 我每天七点起床。 — Tôi thức dậy lúc bảy giờ mỗi ngày. Câu dùng từ trong danh sách bài 1–10.
-Độ khó: Vừa
-Câu 149. Vận dụng: Câu “爸爸现在睡觉了。” có nghĩa là gì?
-A. Anh trai đang giặt quần áo.
+Câu 60. Vận dụng: Câu “我弟弟今年十岁。” có nghĩa là gì?
+A. Bố tôi là bác sĩ.
 B. Em trai còn nhỏ nhưng đã biết viết chữ.
-C. Bây giờ bố đã ngủ rồi.
-D. Mẹ giận rồi.
+C. Năm nay em trai tôi mười tuổi.
+D. Tôi muốn đến bệnh viện khám bệnh.
 Đáp án: C
-Lời giải: 爸爸现在睡觉了。 — Bây giờ bố đã ngủ rồi. Câu dùng từ trong danh sách bài 1–10.
+Lời giải: 我弟弟今年十岁。 — Năm nay em trai tôi mười tuổi. Câu dùng từ trong danh sách bài 1–10.
 Độ khó: Vừa
-Câu 150. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Bây giờ bố đã ngủ rồi.”.
-A. 这张照片是谁的？
-B. 我的家人都很好。
-C. 我有时候跟家人一起看电视。
-D. 爸爸现在睡觉了。
-Đáp án: D
-Lời giải: 爸爸现在睡觉了。 — Bây giờ bố đã ngủ rồi. Câu dùng từ trong danh sách bài 1–10.
-Độ khó: Vừa
-Câu 151. Vận dụng: Câu “姐姐在洗碗。” có nghĩa là gì?
-A. Thỉnh thoảng tôi xem ti vi cùng gia đình.
-B. Chị gái đang rửa bát.
-C. Mẹ giận rồi.
-D. Năm nay em trai tôi mười tuổi.
-Đáp án: B
-Lời giải: 姐姐在洗碗。 — Chị gái đang rửa bát. Câu dùng từ trong danh sách bài 1–10.
-Độ khó: Vừa
-Câu 152. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Chị gái đang rửa bát.”.
-A. 你家有几口人？
-B. 妈妈生气了。
-C. 姐姐在洗碗。
-D. 我有时候跟家人一起看电视。
-Đáp án: C
-Lời giải: 姐姐在洗碗。 — Chị gái đang rửa bát. Câu dùng từ trong danh sách bài 1–10.
-Độ khó: Vừa
-Câu 153. Vận dụng: Câu “我的家人都很好。” có nghĩa là gì?
-A. Em gái đang hát.
-B. Đây là bức ảnh chụp khi nào?
-C. Mẹ giận rồi.
-D. Người nhà của tôi đều rất khỏe.
-Đáp án: D
-Lời giải: 我的家人都很好。 — Người nhà của tôi đều rất khỏe. Câu dùng từ trong danh sách bài 1–10.
-Độ khó: Vừa
-Câu 154. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Người nhà của tôi đều rất khỏe.”.
-A. 弟弟很小，但是他会写字。
-B. 妹妹正在唱歌。
-C. 我弟弟今年十岁。
-D. 我的家人都很好。
-Đáp án: D
-Lời giải: 我的家人都很好。 — Người nhà của tôi đều rất khỏe. Câu dùng từ trong danh sách bài 1–10.
-Độ khó: Vừa
-Câu 155. Vận dụng: Câu “这张照片是谁的？” có nghĩa là gì?
-A. Chị gái đang rửa bát.
-B. Bức ảnh này là của ai?
-C. Anh trai đang giặt quần áo.
-D. Mẹ giận rồi.
-Đáp án: B
-Lời giải: 这张照片是谁的？ — Bức ảnh này là của ai? Câu dùng từ trong danh sách bài 1–10.
-Độ khó: Vừa
-Câu 156. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Bức ảnh này là của ai?”.
-A. 我每天七点起床。
-B. 妈妈生气了。
-C. 妹妹正在唱歌。
-D. 这张照片是谁的？
-Đáp án: D
-Lời giải: 这张照片是谁的？ — Bức ảnh này là của ai? Câu dùng từ trong danh sách bài 1–10.
-Độ khó: Vừa
-Câu 157. Vận dụng: Câu “弟弟很小，但是他会写字。” có nghĩa là gì?
-A. Đây là ảnh của cả gia đình tôi.
-B. Em trai còn nhỏ nhưng đã biết viết chữ.
-C. Bức ảnh này là của ai?
+Câu 61. Vận dụng: Câu “这是我们全家的照片。” có nghĩa là gì?
+A. Bức ảnh này là của ai?
+B. Đây là ảnh của cả gia đình tôi.
+C. Thỉnh thoảng tôi xem ti vi cùng gia đình.
 D. Đây là bức ảnh chụp khi nào?
 Đáp án: B
-Lời giải: 弟弟很小，但是他会写字。 — Em trai còn nhỏ nhưng đã biết viết chữ. Câu dùng từ trong danh sách bài 1–10.
+Lời giải: 这是我们全家的照片。 — Đây là ảnh của cả gia đình tôi. Câu dùng từ trong danh sách bài 1–10.
 Độ khó: Vừa
-Câu 158. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Em trai còn nhỏ nhưng đã biết viết chữ.”.
-A. 我的家人都很好。
-B. 我爸爸是医生。
-C. 弟弟很小，但是他会写字。
-D. 你家有几口人？
-Đáp án: C
-Lời giải: 弟弟很小，但是他会写字。 — Em trai còn nhỏ nhưng đã biết viết chữ. Câu dùng từ trong danh sách bài 1–10.
-Độ khó: Vừa
-Câu 159. Vận dụng: Câu “我有时候跟家人一起看电视。” có nghĩa là gì?
-A. Con mèo này rất đáng yêu.
-B. Tôi muốn đến bệnh viện khám bệnh.
-C. Mẹ giận rồi.
-D. Thỉnh thoảng tôi xem ti vi cùng gia đình.
-Đáp án: D
-Lời giải: 我有时候跟家人一起看电视。 — Thỉnh thoảng tôi xem ti vi cùng gia đình. Câu dùng từ trong danh sách bài 1–10.
-Độ khó: Vừa
-Câu 160. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Thỉnh thoảng tôi xem ti vi cùng gia đình.”.
-A. 我弟弟今年十岁。
-B. 我有时候跟家人一起看电视。
-C. 妹妹正在唱歌。
-D. 姐姐在洗碗。
+Câu 62. Vận dụng: Câu “我家有一只狗。” có nghĩa là gì?
+A. Người nhà của tôi đều rất khỏe.
+B. Nhà tôi có một con chó.
+C. Gia đình bạn có mấy người?
+D. Em trai còn nhỏ nhưng đã biết viết chữ.
 Đáp án: B
+Lời giải: 我家有一只狗。 — Nhà tôi có một con chó. Câu dùng từ trong danh sách bài 1–10.
+Độ khó: Vừa
+Câu 63. Vận dụng: Câu “这只猫很可爱。” có nghĩa là gì?
+A. Chị gái đang rửa bát.
+B. Em gái đang hát.
+C. Anh ấy đang nói đùa.
+D. Con mèo này rất đáng yêu.
+Đáp án: D
+Lời giải: 这只猫很可爱。 — Con mèo này rất đáng yêu. Câu dùng từ trong danh sách bài 1–10.
+Độ khó: Vừa
+Câu 64. Vận dụng: Câu “哥哥正在洗衣服。” có nghĩa là gì?
+A. Em gái đang hát.
+B. Anh ấy đang nói đùa.
+C. Chị gái đang rửa bát.
+D. Anh trai đang giặt quần áo.
+Đáp án: D
+Lời giải: 哥哥正在洗衣服。 — Anh trai đang giặt quần áo. Câu dùng từ trong danh sách bài 1–10.
+Độ khó: Vừa
+Câu 65. Vận dụng: Câu “妹妹正在唱歌。” có nghĩa là gì?
+A. Em gái đang hát.
+B. Anh ấy đang nói đùa.
+C. Chị gái đang rửa bát.
+D. Anh trai đang giặt quần áo.
+Đáp án: A
+Lời giải: 妹妹正在唱歌。 — Em gái đang hát. Câu dùng từ trong danh sách bài 1–10.
+Độ khó: Vừa
+Câu 66. Vận dụng: Câu “这是什么时候的照片？” có nghĩa là gì?
+A. Anh ấy đang nói đùa.
+B. Đây là bức ảnh chụp khi nào?
+C. Đây là ảnh của cả gia đình tôi.
+D. Bức ảnh này là của ai?
+Đáp án: B
+Lời giải: 这是什么时候的照片？ — Đây là bức ảnh chụp khi nào? Câu dùng từ trong danh sách bài 1–10.
+Độ khó: Vừa
+Câu 67. Vận dụng: Câu “他在开玩笑。” có nghĩa là gì?
+A. Anh trai đang giặt quần áo.
+B. Em gái đang hát.
+C. Anh ấy đang nói đùa.
+D. Chị gái đang rửa bát.
+Đáp án: C
+Lời giải: 他在开玩笑。 — Anh ấy đang nói đùa. Câu dùng từ trong danh sách bài 1–10.
+Độ khó: Vừa
+Câu 68. Vận dụng: Câu “妈妈生气了。” có nghĩa là gì?
+A. Gia đình bạn có mấy người?
+B. Bây giờ bố đã ngủ rồi.
+C. Mẹ giận rồi.
+D. Mẹ cô ấy là luật sư.
+Đáp án: C
+Lời giải: 妈妈生气了。 — Mẹ giận rồi. Câu dùng từ trong danh sách bài 1–10.
+Độ khó: Vừa
+Câu 69. Vận dụng: Câu “我想去医院看病。” có nghĩa là gì?
+A. Tôi muốn đến bệnh viện khám bệnh.
+B. Bố tôi là bác sĩ.
+C. Năm nay em trai tôi mười tuổi.
+D. Nhà tôi có một con chó.
+Đáp án: A
+Lời giải: 我想去医院看病。 — Tôi muốn đến bệnh viện khám bệnh. Câu dùng từ trong danh sách bài 1–10.
+Độ khó: Vừa
+Câu 70. Vận dụng: Câu “我每天七点起床。” có nghĩa là gì?
+A. Bây giờ bố đã ngủ rồi.
+B. Bố tôi là bác sĩ.
+C. Nhà tôi có một con chó.
+D. Tôi thức dậy lúc bảy giờ mỗi ngày.
+Đáp án: D
+Lời giải: 我每天七点起床。 — Tôi thức dậy lúc bảy giờ mỗi ngày. Câu dùng từ trong danh sách bài 1–10.
+Độ khó: Vừa
+Câu 71. Vận dụng: Câu “爸爸现在睡觉了。” có nghĩa là gì?
+A. Bây giờ bố đã ngủ rồi.
+B. Bố tôi là bác sĩ.
+C. Mẹ giận rồi.
+D. Tôi thức dậy lúc bảy giờ mỗi ngày.
+Đáp án: A
+Lời giải: 爸爸现在睡觉了。 — Bây giờ bố đã ngủ rồi. Câu dùng từ trong danh sách bài 1–10.
+Độ khó: Vừa
+Câu 72. Vận dụng: Câu “姐姐在洗碗。” có nghĩa là gì?
+A. Em gái đang hát.
+B. Chị gái đang rửa bát.
+C. Anh ấy đang nói đùa.
+D. Anh trai đang giặt quần áo.
+Đáp án: B
+Lời giải: 姐姐在洗碗。 — Chị gái đang rửa bát. Câu dùng từ trong danh sách bài 1–10.
+Độ khó: Vừa
+Câu 73. Vận dụng: Câu “我的家人都很好。” có nghĩa là gì?
+A. Nhà tôi có một con chó.
+B. Đây là ảnh của cả gia đình tôi.
+C. Người nhà của tôi đều rất khỏe.
+D. Gia đình bạn có mấy người?
+Đáp án: C
+Lời giải: 我的家人都很好。 — Người nhà của tôi đều rất khỏe. Câu dùng từ trong danh sách bài 1–10.
+Độ khó: Vừa
+Câu 74. Vận dụng: Câu “这张照片是谁的？” có nghĩa là gì?
+A. Bức ảnh này là của ai?
+B. Đây là ảnh của cả gia đình tôi.
+C. Đây là bức ảnh chụp khi nào?
+D. Anh ấy đang nói đùa.
+Đáp án: A
+Lời giải: 这张照片是谁的？ — Bức ảnh này là của ai? Câu dùng từ trong danh sách bài 1–10.
+Độ khó: Vừa
+Câu 75. Vận dụng: Câu “弟弟很小，但是他会写字。” có nghĩa là gì?
+A. Năm nay em trai tôi mười tuổi.
+B. Em trai còn nhỏ nhưng đã biết viết chữ.
+C. Nhà tôi có một con chó.
+D. Em gái đang hát.
+Đáp án: B
+Lời giải: 弟弟很小，但是他会写字。 — Em trai còn nhỏ nhưng đã biết viết chữ. Câu dùng từ trong danh sách bài 1–10.
+Độ khó: Vừa
+Câu 76. Vận dụng: Câu “我有时候跟家人一起看电视。” có nghĩa là gì?
+A. Đây là ảnh của cả gia đình tôi.
+B. Gia đình bạn có mấy người?
+C. Thỉnh thoảng tôi xem ti vi cùng gia đình.
+D. Tôi muốn đến bệnh viện khám bệnh.
+Đáp án: C
 Lời giải: 我有时候跟家人一起看电视。 — Thỉnh thoảng tôi xem ti vi cùng gia đình. Câu dùng từ trong danh sách bài 1–10.
 Độ khó: Vừa
 [NGU PHAP]

@@ -10,7 +10,7 @@ function version(item){
 export const quizVersions=questions=>new Map(questions.map(item=>[item.id,version(item)]));
 export function sequentialQuestions(items,block){
  if(!Number.isInteger(block)||block<0||block>=Math.ceil(items.length/20))throw badRequest('Chặng luyện không tồn tại.');
- const start=Math.min(block*20,Math.max(0,items.length-20));return items.slice(start,start+20);
+ return items.slice(block*20,(block+1)*20);
 }
 export function compatibleQuiz(snapshot,questions,versions=quizVersions(questions)){
  const items=snapshot?.items;if(!Array.isArray(items)||!items.length||new Set(items.map(i=>i.id)).size!==items.length)return false;

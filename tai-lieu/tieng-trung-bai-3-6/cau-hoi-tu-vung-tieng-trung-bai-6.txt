@@ -71,1444 +71,700 @@ Chữ Hán 	Pinyin 	Nghĩa tiếng Việt 	Nhóm
 苹果公司 	Píngguǒ Gōngsī 	Công ty Apple 	Từ mở rộng
 公司 	gōngsī 	Công ty 	Từ mở rộng
 [CAU HOI]
-Câu 1. Trong bài học, “在” có nghĩa là gì?
-A. Điện thoại di động
-B. Ở, tại, đang
-C. Có thể, được phép
-D. Làm, tiến hành
-Đáp án: B
-Lời giải: 在 đọc là zài, nghĩa là Ở, tại, đang. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 287.
-Độ khó: Dễ
-Câu 2. Chọn Hán tự có phiên âm “zài” và nghĩa “Ở, tại, đang”.
-A. 下班
-B. 在
-C. 同学
-D. 电话
-Đáp án: B
-Lời giải: 在 đọc là zài, nghĩa là Ở, tại, đang. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 287.
-Độ khó: Dễ
-Câu 3. Trong bài học, “正在” có nghĩa là gì?
-A. Điện thoại
-B. Điện thoại di động
-C. Đang
-D. Xinh đẹp
+Câu 1. Chọn Hán tự có phiên âm “zài” và nghĩa “Ở, tại, đang”.
+A. 对
+B. 写
+C. 在
+D. 二
 Đáp án: C
-Lời giải: 正在 đọc là zhèngzài, nghĩa là Đang. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 288.
-Độ khó: Dễ
-Câu 4. Chọn Hán tự có phiên âm “zhèngzài” và nghĩa “Đang”.
-A. 工作
-B. 正在
-C. 苹果公司
-D. 地方
-Đáp án: B
-Lời giải: 正在 đọc là zhèngzài, nghĩa là Đang. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 288.
-Độ khó: Dễ
-Câu 5. Trong bài học, “苹果” có nghĩa là gì?
-A. Làm, đảm nhiệm
-B. Helen
-C. Táo
-D. Xấu, hỏng
-Đáp án: C
-Lời giải: 苹果 đọc là píngguǒ, nghĩa là Táo. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 289.
-Độ khó: Dễ
-Câu 6. Chọn Hán tự có phiên âm “píngguǒ” và nghĩa “Táo”.
-A. 留学生
-B. 工作
-C. 可以
-D. 苹果
+Lời giải: 在 đọc là zài, nghĩa là Ở, tại, đang. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 287.
+Độ khó: Vừa
+Câu 2. Chọn Hán tự có phiên âm “zhèngzài” và nghĩa “Đang”.
+A. 现在
+B. 没事
+C. 菠萝
+D. 正在
 Đáp án: D
-Lời giải: 苹果 đọc là píngguǒ, nghĩa là Táo. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 289.
-Độ khó: Dễ
-Câu 7. Trong bài học, “工作” có nghĩa là gì?
-A. Trung học phổ thông
-B. Nói
-C. Làm việc, công việc
-D. Thượng Hải
+Lời giải: 正在 đọc là zhèngzài, nghĩa là Đang. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 288.
+Độ khó: Vừa
+Câu 3. Chọn Hán tự có phiên âm “píngguǒ” và nghĩa “Táo”.
+A. 水果
+B. 超市
+C. 苹果
+D. 芒果
 Đáp án: C
-Lời giải: 工作 đọc là gōngzuò, nghĩa là Làm việc, công việc. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 290.
-Độ khó: Dễ
-Câu 8. Chọn Hán tự có phiên âm “gōngzuò” và nghĩa “Làm việc, công việc”.
-A. 手提电脑
-B. 对
-C. 会
+Lời giải: 苹果 đọc là píngguǒ, nghĩa là Táo. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 289.
+Độ khó: Vừa
+Câu 4. Chọn Hán tự có phiên âm “gōngzuò” và nghĩa “Làm việc, công việc”.
+A. 别的
+B. 美国
+C. 他们
 D. 工作
 Đáp án: D
 Lời giải: 工作 đọc là gōngzuò, nghĩa là Làm việc, công việc. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 290.
-Độ khó: Dễ
-Câu 9. Trong bài học, “看” có nghĩa là gì?
-A. Nhìn, xem, đọc
-B. Xấu, hỏng
-C. Dễ
-D. Công ty Apple
-Đáp án: A
-Lời giải: 看 đọc là kàn, nghĩa là Nhìn, xem, đọc. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 291.
-Độ khó: Dễ
-Câu 10. Chọn Hán tự có phiên âm “kàn” và nghĩa “Nhìn, xem, đọc”.
-A. 看
-B. 会
-C. 电脑
-D. 半
-Đáp án: A
-Lời giải: 看 đọc là kàn, nghĩa là Nhìn, xem, đọc. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 291.
-Độ khó: Dễ
-Câu 11. Trong bài học, “现在” có nghĩa là gì?
-A. Địa điểm, nơi chốn
-B. Bây giờ
-C. Nói
-D. Lên lớp, vào học
-Đáp án: B
-Lời giải: 现在 đọc là xiànzài, nghĩa là Bây giờ. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 292.
-Độ khó: Dễ
-Câu 12. Chọn Hán tự có phiên âm “xiànzài” và nghĩa “Bây giờ”.
-A. 中学
-B. 现在
-C. 留学
-D. 北京
-Đáp án: B
-Lời giải: 现在 đọc là xiànzài, nghĩa là Bây giờ. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 292.
-Độ khó: Dễ
-Câu 13. Trong bài học, “做” có nghĩa là gì?
-A. Làm
-B. Đang
-C. Helen
-D. Viết
-Đáp án: A
-Lời giải: 做 đọc là zuò, nghĩa là Làm. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 293.
-Độ khó: Dễ
-Câu 14. Chọn Hán tự có phiên âm “zuò” và nghĩa “Làm”.
-A. 小学
+Độ khó: Vừa
+Câu 5. Chọn Hán tự có phiên âm “kàn” và nghĩa “Nhìn, xem, đọc”.
+A. 吗
 B. 看
-C. 做
-D. 海伦
+C. 干
+D. 少
+Đáp án: B
+Lời giải: 看 đọc là kàn, nghĩa là Nhìn, xem, đọc. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 291.
+Độ khó: Vừa
+Câu 6. Chọn Hán tự có phiên âm “xiànzài” và nghĩa “Bây giờ”.
+A. 饭店
+B. 正在
+C. 现在
+D. 请坐
 Đáp án: C
+Lời giải: 现在 đọc là xiànzài, nghĩa là Bây giờ. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 292.
+Độ khó: Vừa
+Câu 7. Chọn Hán tự có phiên âm “zuò” và nghĩa “Làm”.
+A. 了
+B. 做
+C. 八
+D. 钱
+Đáp án: B
 Lời giải: 做 đọc là zuò, nghĩa là Làm. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 293.
-Độ khó: Dễ
-Câu 15. Trong bài học, “干” có nghĩa là gì?
-A. Làm
-B. Dễ
-C. Lên lớp, vào học
-D. Làm, xử lý
-Đáp án: A
-Lời giải: 干 đọc là gàn, nghĩa là Làm. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 294.
-Độ khó: Dễ
-Câu 16. Chọn Hán tự có phiên âm “gàn” và nghĩa “Làm”.
-A. 干
-B. 现在
-C. 英语
-D. 听
-Đáp án: A
-Lời giải: 干 đọc là gàn, nghĩa là Làm. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 294.
-Độ khó: Dễ
-Câu 17. Trong bài học, “当” có nghĩa là gì?
-A. Đọc; Học (ở cấp học nào đó), đọc
-B. Làm, đảm nhiệm
-C. Bây giờ
-D. Đồ vật
+Độ khó: Vừa
+Câu 8. Chọn Hán tự có phiên âm “gàn” và nghĩa “Làm”.
+A. 种
+B. 干
+C. 坏
+D. 斤
 Đáp án: B
+Lời giải: 干 đọc là gàn, nghĩa là Làm. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 294.
+Độ khó: Vừa
+Câu 9. Chọn Hán tự có phiên âm “dāng” và nghĩa “Làm, đảm nhiệm”.
+A. 当
+B. 有
+C. 想
+D. 好
+Đáp án: A
 Lời giải: 当 đọc là dāng, nghĩa là Làm, đảm nhiệm. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 295.
-Độ khó: Dễ
-Câu 18. Chọn Hán tự có phiên âm “dāng” và nghĩa “Làm, đảm nhiệm”.
-A. 北京
-B. 当
-C. 留学
-D. 难
-Đáp án: B
-Lời giải: 当 đọc là dāng, nghĩa là Làm, đảm nhiệm. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 295.
-Độ khó: Dễ
-Câu 19. Trong bài học, “办” có nghĩa là gì?
-A. Công ty Apple
-B. Làm, xử lý
-C. Du học
-D. Trung học
+Độ khó: Vừa
+Câu 10. Chọn Hán tự có phiên âm “bàn” và nghĩa “Làm, xử lý”.
+A. 忙
+B. 办
+C. 当
+D. 饭
 Đáp án: B
 Lời giải: 办 đọc là bàn, nghĩa là Làm, xử lý. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 296.
-Độ khó: Dễ
-Câu 20. Chọn Hán tự có phiên âm “bàn” và nghĩa “Làm, xử lý”.
-A. 大学
-B. 教
-C. 办
-D. 对
+Độ khó: Vừa
+Câu 11. Chọn Hán tự có phiên âm “nòng” và nghĩa “Làm, xử lý”.
+A. 想
+B. 贵
+C. 弄
+D. 小
 Đáp án: C
-Lời giải: 办 đọc là bàn, nghĩa là Làm, xử lý. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 296.
-Độ khó: Dễ
-Câu 21. Trong bài học, “弄” có nghĩa là gì?
-A. Đồng nghiệp
-B. Làm, xử lý
-C. Tiếng Anh
-D. Quần áo
-Đáp án: B
 Lời giải: 弄 đọc là nòng, nghĩa là Làm, xử lý. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 297.
-Độ khó: Dễ
-Câu 22. Chọn Hán tự có phiên âm “nòng” và nghĩa “Làm, xử lý”.
-A. 好看
-B. 弄
-C. 容易
-D. 干
+Độ khó: Vừa
+Câu 12. Chọn Hán tự có phiên âm “gǎo” và nghĩa “Làm, tiến hành”.
+A. 写
+B. 搞
+C. 美
+D. 看
 Đáp án: B
-Lời giải: 弄 đọc là nòng, nghĩa là Làm, xử lý. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 297.
-Độ khó: Dễ
-Câu 23. Trong bài học, “搞” có nghĩa là gì?
-A. Làm, tiến hành
-B. Xinh đẹp
-C. Nhìn, xem, đọc
-D. Tan học
-Đáp án: A
 Lời giải: 搞 đọc là gǎo, nghĩa là Làm, tiến hành. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 298.
-Độ khó: Dễ
-Câu 24. Chọn Hán tự có phiên âm “gǎo” và nghĩa “Làm, tiến hành”.
-A. 好看
-B. 衣服
-C. 高中
-D. 搞
-Đáp án: D
-Lời giải: 搞 đọc là gǎo, nghĩa là Làm, tiến hành. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 298.
-Độ khó: Dễ
-Câu 25. Trong bài học, “手机” có nghĩa là gì?
-A. Viết
-B. Đi làm
-C. Điện thoại di động
-D. Nghe
-Đáp án: C
-Lời giải: 手机 đọc là shǒujī, nghĩa là Điện thoại di động. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 299.
-Độ khó: Dễ
-Câu 26. Chọn Hán tự có phiên âm “shǒujī” và nghĩa “Điện thoại di động”.
-A. 图书馆
-B. 好看
-C. 搞
+Độ khó: Vừa
+Câu 13. Chọn Hán tự có phiên âm “shǒujī” và nghĩa “Điện thoại di động”.
+A. 请假
+B. 司机
+C. 飞机
 D. 手机
 Đáp án: D
 Lời giải: 手机 đọc là shǒujī, nghĩa là Điện thoại di động. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 299.
-Độ khó: Dễ
-Câu 27. Trong bài học, “电话” có nghĩa là gì?
-A. Có thể, có khả năng
-B. Điện thoại
-C. Nhìn, xem, đọc
-D. Tan học
-Đáp án: B
-Lời giải: 电话 đọc là diànhuà, nghĩa là Điện thoại. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 300.
-Độ khó: Dễ
-Câu 28. Chọn Hán tự có phiên âm “diànhuà” và nghĩa “Điện thoại”.
-A. 公司
-B. 办
-C. 好看
+Độ khó: Vừa
+Câu 14. Chọn Hán tự có phiên âm “diànhuà” và nghĩa “Điện thoại”.
+A. 门口
+B. 电脑
+C. 电视
 D. 电话
 Đáp án: D
 Lời giải: 电话 đọc là diànhuà, nghĩa là Điện thoại. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 300.
-Độ khó: Dễ
-Câu 29. Trong bài học, “电脑” có nghĩa là gì?
-A. Khó
-B. Bạn học
-C. Công ty
-D. Máy tính
-Đáp án: D
-Lời giải: 电脑 đọc là diànnǎo, nghĩa là Máy tính. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 301.
-Độ khó: Dễ
-Câu 30. Chọn Hán tự có phiên âm “diànnǎo” và nghĩa “Máy tính”.
-A. 电脑
-B. 汉语
-C. 电视机
-D. 打电话
-Đáp án: A
-Lời giải: 电脑 đọc là diànnǎo, nghĩa là Máy tính. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 301.
-Độ khó: Dễ
-Câu 31. Trong bài học, “电视” có nghĩa là gì?
-A. Thư viện
-B. Ti vi
-C. Đọc sách
-D. Nửa
+Độ khó: Vừa
+Câu 15. Chọn Hán tự có phiên âm “diànnǎo” và nghĩa “Máy tính”.
+A. 公司
+B. 电脑
+C. 电话
+D. 电视
 Đáp án: B
-Lời giải: 电视 đọc là diànshì, nghĩa là Ti vi. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 302.
-Độ khó: Dễ
-Câu 32. Chọn Hán tự có phiên âm “diànshì” và nghĩa “Ti vi”.
+Lời giải: 电脑 đọc là diànnǎo, nghĩa là Máy tính. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 301.
+Độ khó: Vừa
+Câu 16. Chọn Hán tự có phiên âm “diànshì” và nghĩa “Ti vi”.
 A. 电话
 B. 电视
-C. 上海
-D. 坏
+C. 杯子
+D. 电脑
 Đáp án: B
 Lời giải: 电视 đọc là diànshì, nghĩa là Ti vi. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 302.
-Độ khó: Dễ
-Câu 33. Trong bài học, “留学” có nghĩa là gì?
-A. Công ty
-B. Làm, đảm nhiệm
-C. Máy tính
-D. Du học
-Đáp án: D
-Lời giải: 留学 đọc là liúxué, nghĩa là Du học. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 303.
-Độ khó: Dễ
-Câu 34. Chọn Hán tự có phiên âm “liúxué” và nghĩa “Du học”.
-A. 搞
-B. 小学
-C. 留学
-D. 笔记本电脑
-Đáp án: C
-Lời giải: 留学 đọc là liúxué, nghĩa là Du học. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 303.
-Độ khó: Dễ
-Câu 35. Trong bài học, “留学生” có nghĩa là gì?
-A. Viết
-B. Du học sinh
-C. Nhìn, xem, đọc
-D. Số điện thoại
-Đáp án: B
-Lời giải: 留学生 đọc là liúxuéshēng, nghĩa là Du học sinh. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 304.
-Độ khó: Dễ
-Câu 36. Chọn Hán tự có phiên âm “liúxuéshēng” và nghĩa “Du học sinh”.
-A. 留学生
-B. 海伦
-C. 教学楼
-D. 外语
-Đáp án: A
-Lời giải: 留学生 đọc là liúxuéshēng, nghĩa là Du học sinh. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 304.
-Độ khó: Dễ
-Câu 37. Trong bài học, “学习” có nghĩa là gì?
-A. Đọc sách
-B. Học tập
-C. Nhìn, xem, đọc
-D. Tiếng Hán
-Đáp án: B
-Lời giải: 学习 đọc là xuéxí, nghĩa là Học tập. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 305.
-Độ khó: Dễ
-Câu 38. Chọn Hán tự có phiên âm “xuéxí” và nghĩa “Học tập”.
-A. 在
-B. 同学
-C. 海伦
-D. 学习
-Đáp án: D
-Lời giải: 学习 đọc là xuéxí, nghĩa là Học tập. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 305.
-Độ khó: Dễ
-Câu 39. Trong bài học, “上课” có nghĩa là gì?
-A. Tan học
-B. Dễ
-C. Trung học phổ thông
-D. Lên lớp, vào học
-Đáp án: D
-Lời giải: 上课 đọc là shàngkè, nghĩa là Lên lớp, vào học. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 306.
-Độ khó: Dễ
-Câu 40. Chọn Hán tự có phiên âm “shàngkè” và nghĩa “Lên lớp, vào học”.
-A. 坏
-B. 上课
-C. 笔记本电脑
-D. 中学
-Đáp án: B
-Lời giải: 上课 đọc là shàngkè, nghĩa là Lên lớp, vào học. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 306.
-Độ khó: Dễ
-Câu 41. Trong bài học, “上班” có nghĩa là gì?
-A. Đi làm
-B. Số điện thoại
-C. Viết
-D. Tiếng Anh
-Đáp án: A
-Lời giải: 上班 đọc là shàngbān, nghĩa là Đi làm. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 307.
-Độ khó: Dễ
-Câu 42. Chọn Hán tự có phiên âm “shàngbān” và nghĩa “Đi làm”.
-A. 上班
-B. 打电话
-C. 会
-D. 同事
-Đáp án: A
-Lời giải: 上班 đọc là shàngbān, nghĩa là Đi làm. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 307.
-Độ khó: Dễ
-Câu 43. Trong bài học, “同学” có nghĩa là gì?
-A. Có thể, được phép
-B. Tòa nhà dạy học
-C. Bạn học
-D. Đồng nghiệp
-Đáp án: C
-Lời giải: 同学 đọc là tóngxué, nghĩa là Bạn học. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 308.
-Độ khó: Dễ
-Câu 44. Chọn Hán tự có phiên âm “tóngxué” và nghĩa “Bạn học”.
-A. 做
-B. 同学
-C. 半
-D. 海伦
-Đáp án: B
-Lời giải: 同学 đọc là tóngxué, nghĩa là Bạn học. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 308.
-Độ khó: Dễ
-Câu 45. Trong bài học, “同事” có nghĩa là gì?
-A. Điện thoại
-B. Đồng nghiệp
-C. Điện thoại di động
-D. Nửa
-Đáp án: B
-Lời giải: 同事 đọc là tóngshì, nghĩa là Đồng nghiệp. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 309.
-Độ khó: Dễ
-Câu 46. Chọn Hán tự có phiên âm “tóngshì” và nghĩa “Đồng nghiệp”.
-A. 漂亮
-B. 同事
-C. 在
-D. 坏
-Đáp án: B
-Lời giải: 同事 đọc là tóngshì, nghĩa là Đồng nghiệp. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 309.
-Độ khó: Dễ
-Câu 47. Trong bài học, “坏” có nghĩa là gì?
-A. Tan học
-B. Tiếng Anh
-C. Tòa nhà dạy học
-D. Xấu, hỏng
-Đáp án: D
-Lời giải: 坏 đọc là huài, nghĩa là Xấu, hỏng. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 310.
-Độ khó: Dễ
-Câu 48. Chọn Hán tự có phiên âm “huài” và nghĩa “Xấu, hỏng”.
-A. 难
-B. 公司
-C. 坏
-D. 会
-Đáp án: C
-Lời giải: 坏 đọc là huài, nghĩa là Xấu, hỏng. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 310.
-Độ khó: Dễ
-Câu 49. Trong bài học, “对” có nghĩa là gì?
-A. Đồng nghiệp
-B. Bạn học
-C. Đúng
-D. Nói
-Đáp án: C
-Lời giải: 对 đọc là duì, nghĩa là Đúng. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 311.
-Độ khó: Dễ
-Câu 50. Chọn Hán tự có phiên âm “duì” và nghĩa “Đúng”.
-A. 能
+Độ khó: Vừa
+Câu 17. Chọn Hán tự có phiên âm “liúxué” và nghĩa “Du học”.
+A. 小学
 B. 留学
-C. 对
+C. 同学
+D. 大学
+Đáp án: B
+Lời giải: 留学 đọc là liúxué, nghĩa là Du học. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 303.
+Độ khó: Vừa
+Câu 18. Chọn Hán tự có phiên âm “liúxuéshēng” và nghĩa “Du học sinh”.
+A. 马先生
+B. 打电话
+C. 留学生
+D. 教学楼
+Đáp án: C
+Lời giải: 留学生 đọc là liúxuéshēng, nghĩa là Du học sinh. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 304.
+Độ khó: Vừa
+Câu 19. Chọn Hán tự có phiên âm “xuéxí” và nghĩa “Học tập”.
+A. 学习
+B. 学生
+C. 朋友
+D. 学校
+Đáp án: A
+Lời giải: 学习 đọc là xuéxí, nghĩa là Học tập. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 305.
+Độ khó: Vừa
+Câu 20. Chọn Hán tự có phiên âm “shàngkè” và nghĩa “Lên lớp, vào học”.
+A. 上课
+B. 下课
+C. 上班
+D. 上海
+Đáp án: A
+Lời giải: 上课 đọc là shàngkè, nghĩa là Lên lớp, vào học. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 306.
+Độ khó: Vừa
+Câu 21. Chọn Hán tự có phiên âm “shàngbān” và nghĩa “Đi làm”.
+A. 上班
+B. 上海
+C. 上午
+D. 上课
+Đáp án: A
+Lời giải: 上班 đọc là shàngbān, nghĩa là Đi làm. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 307.
+Độ khó: Vừa
+Câu 22. Chọn Hán tự có phiên âm “tóngxué” và nghĩa “Bạn học”.
+A. 同学
+B. 同事
+C. 中学
+D. 留学
+Đáp án: A
+Lời giải: 同学 đọc là tóngxué, nghĩa là Bạn học. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 308.
+Độ khó: Vừa
+Câu 23. Chọn Hán tự có phiên âm “tóngshì” và nghĩa “Đồng nghiệp”.
+A. 没事
+B. 同事
+C. 您好
+D. 同学
+Đáp án: B
+Lời giải: 同事 đọc là tóngshì, nghĩa là Đồng nghiệp. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 309.
+Độ khó: Vừa
+Câu 24. Chọn Hán tự có phiên âm “huài” và nghĩa “Xấu, hỏng”.
+A. 离
+B. 学
+C. 坏
+D. 做
+Đáp án: C
+Lời giải: 坏 đọc là huài, nghĩa là Xấu, hỏng. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 310.
+Độ khó: Vừa
+Câu 25. Chọn Hán tự có phiên âm “duì” và nghĩa “Đúng”.
+A. 写
+B. 再
+C. 正
+D. 对
+Đáp án: D
+Lời giải: 对 đọc là duì, nghĩa là Đúng. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 311.
+Độ khó: Vừa
+Câu 26. Chọn Hán tự có phiên âm “túshūguǎn” và nghĩa “Thư viện”.
+A. 电视机
+B. 没关系
+C. 图书馆
 D. 打电话
 Đáp án: C
-Lời giải: 对 đọc là duì, nghĩa là Đúng. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 311.
-Độ khó: Dễ
-Câu 51. Trong bài học, “图书馆” có nghĩa là gì?
-A. Máy ti vi
-B. Quần áo
-C. Thư viện
-D. Dễ
-Đáp án: C
 Lời giải: 图书馆 đọc là túshūguǎn, nghĩa là Thư viện. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 312.
-Độ khó: Dễ
-Câu 52. Chọn Hán tự có phiên âm “túshūguǎn” và nghĩa “Thư viện”.
-A. 电脑
-B. 图书馆
-C. 海伦
-D. 留学生
-Đáp án: B
-Lời giải: 图书馆 đọc là túshūguǎn, nghĩa là Thư viện. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 312.
-Độ khó: Dễ
-Câu 53. Trong bài học, “教学楼” có nghĩa là gì?
-A. Bắc Kinh
-B. Có thể, có khả năng
-C. Dạy
-D. Tòa nhà dạy học
-Đáp án: D
-Lời giải: 教学楼 đọc là jiàoxuélóu, nghĩa là Tòa nhà dạy học. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 313.
-Độ khó: Dễ
-Câu 54. Chọn Hán tự có phiên âm “jiàoxuélóu” và nghĩa “Tòa nhà dạy học”.
-A. 英语
-B. 在
-C. 上海
+Độ khó: Vừa
+Câu 27. Chọn Hán tự có phiên âm “jiàoxuélóu” và nghĩa “Tòa nhà dạy học”.
+A. 小哥哥
+B. 不用谢
+C. 留学生
 D. 教学楼
 Đáp án: D
 Lời giải: 教学楼 đọc là jiàoxuélóu, nghĩa là Tòa nhà dạy học. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 313.
-Độ khó: Dễ
-Câu 55. Trong bài học, “漂亮” có nghĩa là gì?
-A. Bạn học
-B. Xinh đẹp
-C. Khó
-D. Ở, tại, đang
-Đáp án: B
-Lời giải: 漂亮 đọc là piàoliang, nghĩa là Xinh đẹp. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 314.
-Độ khó: Dễ
-Câu 56. Chọn Hán tự có phiên âm “piàoliang” và nghĩa “Xinh đẹp”.
-A. 当
+Độ khó: Vừa
+Câu 28. Chọn Hán tự có phiên âm “piàoliang” và nghĩa “Xinh đẹp”.
+A. 榴莲
 B. 漂亮
-C. 同学
-D. 容易
+C. 请坐
+D. 宿舍
 Đáp án: B
 Lời giải: 漂亮 đọc là piàoliang, nghĩa là Xinh đẹp. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 314.
-Độ khó: Dễ
-Câu 57. Trong bài học, “好看” có nghĩa là gì?
-A. Làm, đảm nhiệm
-B. Học tập
-C. Bắc Kinh
-D. Đẹp, ưa nhìn
-Đáp án: D
-Lời giải: 好看 đọc là hǎokàn, nghĩa là Đẹp, ưa nhìn. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 315.
-Độ khó: Dễ
-Câu 58. Chọn Hán tự có phiên âm “hǎokàn” và nghĩa “Đẹp, ưa nhìn”.
-A. 打电话
-B. 上海
+Độ khó: Vừa
+Câu 29. Chọn Hán tự có phiên âm “hǎokàn” và nghĩa “Đẹp, ưa nhìn”.
+A. 明白
+B. 好吃
 C. 好看
-D. 外语
+D. 初中
 Đáp án: C
 Lời giải: 好看 đọc là hǎokàn, nghĩa là Đẹp, ưa nhìn. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 315.
-Độ khó: Dễ
-Câu 59. Trong bài học, “地方” có nghĩa là gì?
-A. Bắc Kinh
-B. Học
-C. Địa điểm, nơi chốn
-D. Trung học cơ sở
-Đáp án: C
-Lời giải: 地方 đọc là dìfang, nghĩa là Địa điểm, nơi chốn. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 316.
-Độ khó: Dễ
-Câu 60. Chọn Hán tự có phiên âm “dìfang” và nghĩa “Địa điểm, nơi chốn”.
-A. 漂亮
-B. 上课
+Độ khó: Vừa
+Câu 30. Chọn Hán tự có phiên âm “dìfang” và nghĩa “Địa điểm, nơi chốn”.
+A. 老师
+B. 牛奶
 C. 地方
-D. 电视
+D. 她们
 Đáp án: C
 Lời giải: 地方 đọc là dìfang, nghĩa là Địa điểm, nơi chốn. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 316.
-Độ khó: Dễ
-Câu 61. Trong bài học, “教” có nghĩa là gì?
-A. Dạy
-B. Bây giờ
-C. Học tập
-D. Làm, tiến hành
-Đáp án: A
-Lời giải: 教 đọc là jiāo, nghĩa là Dạy. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 317.
-Độ khó: Dễ
-Câu 62. Chọn Hán tự có phiên âm “jiāo” và nghĩa “Dạy”.
+Độ khó: Vừa
+Câu 31. Chọn Hán tự có phiên âm “jiāo” và nghĩa “Dạy”.
 A. 教
-B. 干
-C. 容易
-D. 难
+B. 少
+C. 不
+D. 七
 Đáp án: A
 Lời giải: 教 đọc là jiāo, nghĩa là Dạy. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 317.
-Độ khó: Dễ
-Câu 63. Trong bài học, “外语” có nghĩa là gì?
-A. Số điện thoại
-B. Đi làm
-C. Xinh đẹp
-D. Ngoại ngữ
-Đáp án: D
-Lời giải: 外语 đọc là wàiyǔ, nghĩa là Ngoại ngữ. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 318.
-Độ khó: Dễ
-Câu 64. Chọn Hán tự có phiên âm “wàiyǔ” và nghĩa “Ngoại ngữ”.
-A. 可以
-B. 图书馆
+Độ khó: Vừa
+Câu 32. Chọn Hán tự có phiên âm “wàiyǔ” và nghĩa “Ngoại ngữ”.
+A. 英语
+B. 汉语
 C. 外语
-D. 电话号码
+D. 下班
 Đáp án: C
 Lời giải: 外语 đọc là wàiyǔ, nghĩa là Ngoại ngữ. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 318.
-Độ khó: Dễ
-Câu 65. Trong bài học, “能” có nghĩa là gì?
-A. Đang
-B. Đúng
-C. Tan làm
-D. Có thể, có khả năng
-Đáp án: D
-Lời giải: 能 đọc là néng, nghĩa là Có thể, có khả năng. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 319.
-Độ khó: Dễ
-Câu 66. Chọn Hán tự có phiên âm “néng” và nghĩa “Có thể, có khả năng”.
+Độ khó: Vừa
+Câu 33. Chọn Hán tự có phiên âm “néng” và nghĩa “Có thể, có khả năng”.
 A. 弄
-B. 能
-C. 读
-D. 同事
-Đáp án: B
+B. 碗
+C. 能
+D. 马
+Đáp án: C
 Lời giải: 能 đọc là néng, nghĩa là Có thể, có khả năng. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 319.
-Độ khó: Dễ
-Câu 67. Trong bài học, “可以” có nghĩa là gì?
-A. Có thể, được phép
-B. Ở, tại, đang
-C. Helen
-D. Công ty Apple
-Đáp án: A
+Độ khó: Vừa
+Câu 34. Chọn Hán tự có phiên âm “kěyǐ” và nghĩa “Có thể, được phép”.
+A. 中午
+B. 好看
+C. 东西
+D. 可以
+Đáp án: D
 Lời giải: 可以 đọc là kěyǐ, nghĩa là Có thể, được phép. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 320.
-Độ khó: Dễ
-Câu 68. Chọn Hán tự có phiên âm “kěyǐ” và nghĩa “Có thể, được phép”.
-A. 电话号码
-B. 英语
-C. 可以
-D. 难
-Đáp án: C
-Lời giải: 可以 đọc là kěyǐ, nghĩa là Có thể, được phép. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 320.
-Độ khó: Dễ
-Câu 69. Trong bài học, “会” có nghĩa là gì?
-A. Dễ
-B. Máy tính xách tay
-C. Biết, sẽ
-D. Tòa nhà dạy học
-Đáp án: C
-Lời giải: 会 đọc là huì, nghĩa là Biết, sẽ. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 321.
-Độ khó: Dễ
-Câu 70. Chọn Hán tự có phiên âm “huì” và nghĩa “Biết, sẽ”.
-A. 电视
-B. 会
-C. 坏
-D. 留学生
-Đáp án: B
-Lời giải: 会 đọc là huì, nghĩa là Biết, sẽ. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 321.
-Độ khó: Dễ
-Câu 71. Trong bài học, “正” có nghĩa là gì?
-A. Đang
-B. Trung học phổ thông
-C. Lên lớp, vào học
-D. Marvin
+Độ khó: Vừa
+Câu 35. Chọn Hán tự có phiên âm “huì” và nghĩa “Biết, sẽ”.
+A. 会
+B. 了
+C. 马
+D. 都
 Đáp án: A
-Lời giải: 正 đọc là zhèng, nghĩa là Đang. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 325.
-Độ khó: Dễ
-Câu 72. Chọn Hán tự có phiên âm “zhèng” và nghĩa “Đang”.
-A. 看书
-B. 正
-C. 打电话
-D. 看
-Đáp án: B
-Lời giải: 正 đọc là zhèng, nghĩa là Đang. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 325.
-Độ khó: Dễ
-Câu 73. Trong bài học, “东西” có nghĩa là gì?
-A. Công ty Apple
-B. Tan học
-C. Đồ vật
-D. Điện thoại di động
+Lời giải: 会 đọc là huì, nghĩa là Biết, sẽ. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 321.
+Độ khó: Vừa
+Câu 36. Chọn Hán tự có phiên âm “zhèng” và nghĩa “Đang”.
+A. 小
+B. 当
+C. 正
+D. 一
 Đáp án: C
-Lời giải: 东西 đọc là dōngxi, nghĩa là Đồ vật. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 326.
-Độ khó: Dễ
-Câu 74. Chọn Hán tự có phiên âm “dōngxi” và nghĩa “Đồ vật”.
-A. 看
-B. 在
-C. 笔记本电脑
+Lời giải: 正 đọc là zhèng, nghĩa là Đang. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 325.
+Độ khó: Vừa
+Câu 37. Chọn Hán tự có phiên âm “dōngxi” và nghĩa “Đồ vật”.
+A. 人民
+B. 橙子
+C. 牛肉
 D. 东西
 Đáp án: D
 Lời giải: 东西 đọc là dōngxi, nghĩa là Đồ vật. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 326.
-Độ khó: Dễ
-Câu 75. Trong bài học, “半” có nghĩa là gì?
-A. Ở, tại, đang
-B. Nửa
-C. Bạn học
-D. Helen
-Đáp án: B
+Độ khó: Vừa
+Câu 38. Chọn Hán tự có phiên âm “bàn” và nghĩa “Nửa”.
+A. 半
+B. 条
+C. 来
+D. 第
+Đáp án: A
 Lời giải: 半 đọc là bàn, nghĩa là Nửa. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 327.
-Độ khó: Dễ
-Câu 76. Chọn Hán tự có phiên âm “bàn” và nghĩa “Nửa”.
-A. 打电话
-B. 半
+Độ khó: Vừa
+Câu 39. Chọn Hán tự có phiên âm “dǎ diànhuà” và nghĩa “Gọi điện thoại”.
+A. 留学生
+B. 打电话
+C. 一杯茶
+D. 英语书
+Đáp án: B
+Lời giải: 打电话 đọc là dǎ diànhuà, nghĩa là Gọi điện thoại. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 328.
+Độ khó: Vừa
+Câu 40. Chọn Hán tự có phiên âm “diànhuà hàomǎ” và nghĩa “Số điện thoại”.
+A. 电话号吗
+B. 电话号妈
 C. 电话号码
-D. 高中
-Đáp án: B
-Lời giải: 半 đọc là bàn, nghĩa là Nửa. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 327.
-Độ khó: Dễ
-Câu 77. Trong bài học, “打电话” có nghĩa là gì?
-A. Khó
-B. Máy tính xách tay
-C. Đẹp, ưa nhìn
-D. Gọi điện thoại
-Đáp án: D
-Lời giải: 打电话 đọc là dǎ diànhuà, nghĩa là Gọi điện thoại. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 328.
-Độ khó: Dễ
-Câu 78. Chọn Hán tự có phiên âm “dǎ diànhuà” và nghĩa “Gọi điện thoại”.
-A. 同学
-B. 大学
-C. 半
-D. 打电话
-Đáp án: D
-Lời giải: 打电话 đọc là dǎ diànhuà, nghĩa là Gọi điện thoại. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 328.
-Độ khó: Dễ
-Câu 79. Trong bài học, “电话号码” có nghĩa là gì?
-A. Có thể, có khả năng
-B. Đọc sách
-C. Số điện thoại
-D. Đúng
+D. 电话号骂
 Đáp án: C
 Lời giải: 电话号码 đọc là diànhuà hàomǎ, nghĩa là Số điện thoại. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 329.
-Độ khó: Dễ
-Câu 80. Chọn Hán tự có phiên âm “diànhuà hàomǎ” và nghĩa “Số điện thoại”.
+Độ khó: Vừa
+Câu 41. Chọn Hán tự có phiên âm “bǐjìběn diànnǎo” và nghĩa “Máy tính xách tay”.
+A. 一杯奶茶
+B. 电话号码
+C. 人民广场
+D. 笔记本电脑
+Đáp án: D
+Lời giải: 笔记本电脑 đọc là bǐjìběn diànnǎo, nghĩa là Máy tính xách tay. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 330.
+Độ khó: Vừa
+Câu 42. Chọn Hán tự có phiên âm “shǒutí diànnǎo” và nghĩa “Máy tính xách tay”.
 A. 电话号码
-B. 同学
-C. 容易
-D. 东西
-Đáp án: A
-Lời giải: 电话号码 đọc là diànhuà hàomǎ, nghĩa là Số điện thoại. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 329.
-Độ khó: Dễ
-Câu 81. Trong bài học, “笔记本电脑” có nghĩa là gì?
-A. Điện thoại di động
-B. Máy tính xách tay
-C. Đẹp, ưa nhìn
-D. Du học sinh
-Đáp án: B
-Lời giải: 笔记本电脑 đọc là bǐjìběn diànnǎo, nghĩa là Máy tính xách tay. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 330.
-Độ khó: Dễ
-Câu 82. Chọn Hán tự có phiên âm “bǐjìběn diànnǎo” và nghĩa “Máy tính xách tay”.
-A. 图书馆
-B. 海伦
-C. 笔记本电脑
-D. 半
+B. 一碗米饭
+C. 手提电脑
+D. 一杯奶茶
 Đáp án: C
-Lời giải: 笔记本电脑 đọc là bǐjìběn diànnǎo, nghĩa là Máy tính xách tay. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 330.
-Độ khó: Dễ
-Câu 83. Trong bài học, “手提电脑” có nghĩa là gì?
-A. Tiếng Hán
-B. Máy tính xách tay
-C. Tiểu học
-D. Máy tính
-Đáp án: B
 Lời giải: 手提电脑 đọc là shǒutí diànnǎo, nghĩa là Máy tính xách tay. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 331.
-Độ khó: Dễ
-Câu 84. Chọn Hán tự có phiên âm “shǒutí diànnǎo” và nghĩa “Máy tính xách tay”.
-A. 中学
-B. 手提电脑
-C. 大学
-D. 写
-Đáp án: B
-Lời giải: 手提电脑 đọc là shǒutí diànnǎo, nghĩa là Máy tính xách tay. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 331.
-Độ khó: Dễ
-Câu 85. Trong bài học, “电视机” có nghĩa là gì?
-A. Học tập
-B. Công ty Apple
-C. Nửa
-D. Máy ti vi
-Đáp án: D
-Lời giải: 电视机 đọc là diànshìjī, nghĩa là Máy ti vi. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 332.
-Độ khó: Dễ
-Câu 86. Chọn Hán tự có phiên âm “diànshìjī” và nghĩa “Máy ti vi”.
-A. 搞
-B. 能
-C. 初中
+Độ khó: Vừa
+Câu 43. Chọn Hán tự có phiên âm “diànshìjī” và nghĩa “Máy ti vi”.
+A. 电影院
+B. 黄文丽
+C. 图书馆
 D. 电视机
 Đáp án: D
 Lời giải: 电视机 đọc là diànshìjī, nghĩa là Máy ti vi. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 332.
-Độ khó: Dễ
-Câu 87. Trong bài học, “学” có nghĩa là gì?
-A. Học
-B. Máy tính xách tay
-C. Bắc Kinh
-D. Thư viện
-Đáp án: A
-Lời giải: 学 đọc là xué, nghĩa là Học. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 333.
-Độ khó: Dễ
-Câu 88. Chọn Hán tự có phiên âm “xué” và nghĩa “Học”.
-A. 半
-B. 好看
-C. 搞
+Độ khó: Vừa
+Câu 44. Chọn Hán tự có phiên âm “xué” và nghĩa “Học”.
+A. 还
+B. 难
+C. 能
 D. 学
 Đáp án: D
 Lời giải: 学 đọc là xué, nghĩa là Học. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 333.
-Độ khó: Dễ
-Câu 89. Trong bài học, “难” có nghĩa là gì?
-A. Đọc; Học (ở cấp học nào đó), đọc
-B. Trung học cơ sở
-C. Bắc Kinh
-D. Khó
-Đáp án: D
-Lời giải: 难 đọc là nán, nghĩa là Khó. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 334.
-Độ khó: Dễ
-Câu 90. Chọn Hán tự có phiên âm “nán” và nghĩa “Khó”.
-A. 学习
-B. 工作
-C. 难
-D. 公司
-Đáp án: C
-Lời giải: 难 đọc là nán, nghĩa là Khó. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 334.
-Độ khó: Dễ
-Câu 91. Trong bài học, “容易” có nghĩa là gì?
-A. Dễ
-B. Đọc sách
-C. Máy ti vi
-D. Du học sinh
-Đáp án: A
-Lời giải: 容易 đọc là róngyì, nghĩa là Dễ. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 335.
-Độ khó: Dễ
-Câu 92. Chọn Hán tự có phiên âm “róngyì” và nghĩa “Dễ”.
-A. 漂亮
-B. 容易
-C. 中学
-D. 坏
-Đáp án: B
-Lời giải: 容易 đọc là róngyì, nghĩa là Dễ. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 335.
-Độ khó: Dễ
-Câu 93. Trong bài học, “下课” có nghĩa là gì?
-A. Tan học
-B. Khó
-C. Đồ vật
-D. Ngoại ngữ
-Đáp án: A
-Lời giải: 下课 đọc là xiàkè, nghĩa là Tan học. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 336.
-Độ khó: Dễ
-Câu 94. Chọn Hán tự có phiên âm “xiàkè” và nghĩa “Tan học”.
-A. 下课
-B. 留学生
-C. 说
-D. 学习
-Đáp án: A
-Lời giải: 下课 đọc là xiàkè, nghĩa là Tan học. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 336.
-Độ khó: Dễ
-Câu 95. Trong bài học, “下班” có nghĩa là gì?
-A. Trung học cơ sở
-B. Táo
-C. Tan làm
-D. Nửa
-Đáp án: C
-Lời giải: 下班 đọc là xiàbān, nghĩa là Tan làm. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 337.
-Độ khó: Dễ
-Câu 96. Chọn Hán tự có phiên âm “xiàbān” và nghĩa “Tan làm”.
-A. 学习
-B. 下班
-C. 可以
-D. 漂亮
-Đáp án: B
-Lời giải: 下班 đọc là xiàbān, nghĩa là Tan làm. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 337.
-Độ khó: Dễ
-Câu 97. Trong bài học, “衣服” có nghĩa là gì?
-A. Công ty
-B. Máy tính xách tay
-C. Quần áo
-D. Đồ vật
-Đáp án: C
-Lời giải: 衣服 đọc là yīfu, nghĩa là Quần áo. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 338.
-Độ khó: Dễ
-Câu 98. Chọn Hán tự có phiên âm “yīfu” và nghĩa “Quần áo”.
-A. 外语
-B. 马文
-C. 衣服
-D. 海伦
-Đáp án: C
-Lời giải: 衣服 đọc là yīfu, nghĩa là Quần áo. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 338.
-Độ khó: Dễ
-Câu 99. Trong bài học, “看书” có nghĩa là gì?
-A. Xấu, hỏng
-B. Đọc sách
-C. Lên lớp, vào học
-D. Marvin
-Đáp án: B
-Lời giải: 看书 đọc là kàn shū, nghĩa là Đọc sách. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 339.
-Độ khó: Dễ
-Câu 100. Chọn Hán tự có phiên âm “kàn shū” và nghĩa “Đọc sách”.
-A. 电话
-B. 看书
-C. 好看
-D. 同事
-Đáp án: B
-Lời giải: 看书 đọc là kàn shū, nghĩa là Đọc sách. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 339.
-Độ khó: Dễ
-Câu 101. Trong bài học, “汉语” có nghĩa là gì?
-A. Thư viện
-B. Tiếng Hán
-C. Quần áo
-D. Máy ti vi
-Đáp án: B
-Lời giải: 汉语 đọc là Hànyǔ, nghĩa là Tiếng Hán. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 340.
-Độ khó: Dễ
-Câu 102. Chọn Hán tự có phiên âm “Hànyǔ” và nghĩa “Tiếng Hán”.
-A. 打电话
-B. 汉语
-C. 弄
-D. 衣服
-Đáp án: B
-Lời giải: 汉语 đọc là Hànyǔ, nghĩa là Tiếng Hán. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 340.
-Độ khó: Dễ
-Câu 103. Trong bài học, “英语” có nghĩa là gì?
-A. Tiếng Hán
-B. Đúng
-C. Có thể, được phép
-D. Tiếng Anh
-Đáp án: D
-Lời giải: 英语 đọc là Yīngyǔ, nghĩa là Tiếng Anh. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 341.
-Độ khó: Dễ
-Câu 104. Chọn Hán tự có phiên âm “Yīngyǔ” và nghĩa “Tiếng Anh”.
-A. 对
-B. 汉语
-C. 外语
-D. 英语
-Đáp án: D
-Lời giải: 英语 đọc là Yīngyǔ, nghĩa là Tiếng Anh. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 341.
-Độ khó: Dễ
-Câu 105. Trong bài học, “听” có nghĩa là gì?
-A. Trung học phổ thông
-B. Tiếng Hán
-C. Du học sinh
-D. Nghe
-Đáp án: D
-Lời giải: 听 đọc là tīng, nghĩa là Nghe. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 342.
-Độ khó: Dễ
-Câu 106. Chọn Hán tự có phiên âm “tīng” và nghĩa “Nghe”.
-A. 东西
-B. 弄
-C. 好看
-D. 听
-Đáp án: D
-Lời giải: 听 đọc là tīng, nghĩa là Nghe. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 342.
-Độ khó: Dễ
-Câu 107. Trong bài học, “说” có nghĩa là gì?
-A. Đẹp, ưa nhìn
-B. Nói
-C. Học tập
-D. Đang
-Đáp án: B
-Lời giải: 说 đọc là shuō, nghĩa là Nói. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 343.
-Độ khó: Dễ
-Câu 108. Chọn Hán tự có phiên âm “shuō” và nghĩa “Nói”.
-A. 北京
-B. 干
-C. 说
-D. 衣服
-Đáp án: C
-Lời giải: 说 đọc là shuō, nghĩa là Nói. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 343.
-Độ khó: Dễ
-Câu 109. Trong bài học, “读” có nghĩa là gì?
-A. Biết, sẽ
-B. Đọc; Học (ở cấp học nào đó), đọc
-C. Làm
-D. Du học
-Đáp án: B
-Lời giải: 读 đọc là dú, nghĩa là Đọc; Học (ở cấp học nào đó), đọc. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 344.
-Độ khó: Dễ
-Câu 110. Chọn Hán tự có phiên âm “dú” và nghĩa “Đọc; Học (ở cấp học nào đó), đọc”.
-A. 看书
-B. 读
-C. 图书馆
-D. 电话号码
-Đáp án: B
-Lời giải: 读 đọc là dú, nghĩa là Đọc; Học (ở cấp học nào đó), đọc. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 344.
-Độ khó: Dễ
-Câu 111. Trong bài học, “写” có nghĩa là gì?
-A. Viết
-B. Đồ vật
-C. Gọi điện thoại
-D. Học tập
-Đáp án: A
-Lời giải: 写 đọc là xiě, nghĩa là Viết. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 345.
-Độ khó: Dễ
-Câu 112. Chọn Hán tự có phiên âm “xiě” và nghĩa “Viết”.
-A. 写
-B. 手提电脑
-C. 北京
-D. 同学
-Đáp án: A
-Lời giải: 写 đọc là xiě, nghĩa là Viết. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 345.
-Độ khó: Dễ
-Câu 113. Trong bài học, “小学” có nghĩa là gì?
-A. Quần áo
-B. Bạn học
-C. Bây giờ
-D. Tiểu học
-Đáp án: D
-Lời giải: 小学 đọc là xiǎoxué, nghĩa là Tiểu học. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 349.
-Độ khó: Dễ
-Câu 114. Chọn Hán tự có phiên âm “xiǎoxué” và nghĩa “Tiểu học”.
-A. 英语
-B. 小学
-C. 正
-D. 能
-Đáp án: B
-Lời giải: 小学 đọc là xiǎoxué, nghĩa là Tiểu học. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 349.
-Độ khó: Dễ
-Câu 115. Trong bài học, “中学” có nghĩa là gì?
-A. Trung học
-B. Nhìn, xem, đọc
-C. Đang
-D. Học
-Đáp án: A
-Lời giải: 中学 đọc là zhōngxué, nghĩa là Trung học. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 350.
-Độ khó: Dễ
-Câu 116. Chọn Hán tự có phiên âm “zhōngxué” và nghĩa “Trung học”.
-A. 中学
-B. 现在
-C. 教学楼
-D. 留学生
-Đáp án: A
-Lời giải: 中学 đọc là zhōngxué, nghĩa là Trung học. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 350.
-Độ khó: Dễ
-Câu 117. Trong bài học, “初中” có nghĩa là gì?
-A. Trung học cơ sở
-B. Làm
-C. Tiếng Anh
-D. Xấu, hỏng
-Đáp án: A
-Lời giải: 初中 đọc là chūzhōng, nghĩa là Trung học cơ sở. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 351.
-Độ khó: Dễ
-Câu 118. Chọn Hán tự có phiên âm “chūzhōng” và nghĩa “Trung học cơ sở”.
-A. 初中
-B. 留学
-C. 可以
+Độ khó: Vừa
+Câu 45. Chọn Hán tự có phiên âm “nán” và nghĩa “Khó”.
+A. 少
+B. 小
+C. 写
 D. 难
+Đáp án: D
+Lời giải: 难 đọc là nán, nghĩa là Khó. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 334.
+Độ khó: Vừa
+Câu 46. Chọn Hán tự có phiên âm “róngyì” và nghĩa “Dễ”.
+A. 请坐
+B. 一共
+C. 容易
+D. 小姐
+Đáp án: C
+Lời giải: 容易 đọc là róngyì, nghĩa là Dễ. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 335.
+Độ khó: Vừa
+Câu 47. Chọn Hán tự có phiên âm “xiàkè” và nghĩa “Tan học”.
+A. 下课
+B. 下班
+C. 上课
+D. 下午
+Đáp án: A
+Lời giải: 下课 đọc là xiàkè, nghĩa là Tan học. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 336.
+Độ khó: Vừa
+Câu 48. Chọn Hán tự có phiên âm “xiàbān” và nghĩa “Tan làm”.
+A. 下课
+B. 下午
+C. 下班
+D. 上班
+Đáp án: C
+Lời giải: 下班 đọc là xiàbān, nghĩa là Tan làm. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 337.
+Độ khó: Vừa
+Câu 49. Chọn Hán tự có phiên âm “yīfu” và nghĩa “Quần áo”.
+A. 咖啡
+B. 饭馆
+C. 贵姓
+D. 衣服
+Đáp án: D
+Lời giải: 衣服 đọc là yīfu, nghĩa là Quần áo. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 338.
+Độ khó: Vừa
+Câu 50. Chọn Hán tự có phiên âm “kàn shū” và nghĩa “Đọc sách”.
+A. 她们
+B. 看书
+C. 学生
+D. 榴莲
+Đáp án: B
+Lời giải: 看书 đọc là kàn shū, nghĩa là Đọc sách. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 339.
+Độ khó: Vừa
+Câu 51. Chọn Hán tự có phiên âm “Hànyǔ” và nghĩa “Tiếng Hán”.
+A. 汉语
+B. 英语
+C. 外语
+D. 老板
+Đáp án: A
+Lời giải: 汉语 đọc là Hànyǔ, nghĩa là Tiếng Hán. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 340.
+Độ khó: Vừa
+Câu 52. Chọn Hán tự có phiên âm “Yīngyǔ” và nghĩa “Tiếng Anh”.
+A. 汉语
+B. 外语
+C. 英语
+D. 英国
+Đáp án: C
+Lời giải: 英语 đọc là Yīngyǔ, nghĩa là Tiếng Anh. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 341.
+Độ khó: Vừa
+Câu 53. Chọn Hán tự có phiên âm “tīng” và nghĩa “Nghe”.
+A. 请
+B. 听
+C. 难
+D. 喝
+Đáp án: B
+Lời giải: 听 đọc là tīng, nghĩa là Nghe. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 342.
+Độ khó: Vừa
+Câu 54. Chọn Hán tự có phiên âm “shuō” và nghĩa “Nói”.
+A. 远
+B. 说
+C. 美
+D. 近
+Đáp án: B
+Lời giải: 说 đọc là shuō, nghĩa là Nói. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 343.
+Độ khó: Vừa
+Câu 55. Chọn Hán tự có phiên âm “dú” và nghĩa “Đọc; Học (ở cấp học nào đó), đọc”.
+A. 读
+B. 杯
+C. 听
+D. 美
+Đáp án: A
+Lời giải: 读 đọc là dú, nghĩa là Đọc; Học (ở cấp học nào đó), đọc. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 344.
+Độ khó: Vừa
+Câu 56. Chọn Hán tự có phiên âm “xiě” và nghĩa “Viết”.
+A. 写
+B. 干
+C. 帅
+D. 吃
+Đáp án: A
+Lời giải: 写 đọc là xiě, nghĩa là Viết. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 345.
+Độ khó: Vừa
+Câu 57. Chọn Hán tự có phiên âm “xiǎoxué” và nghĩa “Tiểu học”.
+A. 大学
+B. 小学
+C. 留学
+D. 小姐
+Đáp án: B
+Lời giải: 小学 đọc là xiǎoxué, nghĩa là Tiểu học. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 349.
+Độ khó: Vừa
+Câu 58. Chọn Hán tự có phiên âm “zhōngxué” và nghĩa “Trung học”.
+A. 留学
+B. 大学
+C. 中学
+D. 中国
+Đáp án: C
+Lời giải: 中学 đọc là zhōngxué, nghĩa là Trung học. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 350.
+Độ khó: Vừa
+Câu 59. Chọn Hán tự có phiên âm “chūzhōng” và nghĩa “Trung học cơ sở”.
+A. 初中
+B. 高中
+C. 石榴
+D. 看书
 Đáp án: A
 Lời giải: 初中 đọc là chūzhōng, nghĩa là Trung học cơ sở. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 351.
-Độ khó: Dễ
-Câu 119. Trong bài học, “高中” có nghĩa là gì?
-A. Trung học phổ thông
-B. Học
-C. Máy tính xách tay
-D. Có thể, được phép
-Đáp án: A
-Lời giải: 高中 đọc là gāozhōng, nghĩa là Trung học phổ thông. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 352.
-Độ khó: Dễ
-Câu 120. Chọn Hán tự có phiên âm “gāozhōng” và nghĩa “Trung học phổ thông”.
-A. 学习
-B. 手提电脑
-C. 留学生
+Độ khó: Vừa
+Câu 60. Chọn Hán tự có phiên âm “gāozhōng” và nghĩa “Trung học phổ thông”.
+A. 高兴
+B. 这些
+C. 初中
 D. 高中
 Đáp án: D
 Lời giải: 高中 đọc là gāozhōng, nghĩa là Trung học phổ thông. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 352.
-Độ khó: Dễ
-Câu 121. Trong bài học, “大学” có nghĩa là gì?
-A. Nhìn, xem, đọc
-B. Đại học
-C. Tiểu học
-D. Máy tính xách tay
-Đáp án: B
+Độ khó: Vừa
+Câu 61. Chọn Hán tự có phiên âm “dàxué” và nghĩa “Đại học”.
+A. 太学
+B. 天学
+C. 犬学
+D. 大学
+Đáp án: D
 Lời giải: 大学 đọc là dàxué, nghĩa là Đại học. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 353.
-Độ khó: Dễ
-Câu 122. Chọn Hán tự có phiên âm “dàxué” và nghĩa “Đại học”.
-A. 公司
-B. 听
-C. 大学
-D. 电话
-Đáp án: C
-Lời giải: 大学 đọc là dàxué, nghĩa là Đại học. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 353.
-Độ khó: Dễ
-Câu 123. Trong bài học, “海伦” có nghĩa là gì?
-A. Trung học
-B. Táo
-C. Helen
-D. Bây giờ
-Đáp án: C
-Lời giải: 海伦 đọc là Hǎilún, nghĩa là Helen. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 358.
-Độ khó: Dễ
-Câu 124. Chọn Hán tự có phiên âm “Hǎilún” và nghĩa “Helen”.
+Độ khó: Vừa
+Câu 62. Chọn Hán tự có phiên âm “Hǎilún” và nghĩa “Helen”.
 A. 海伦
-B. 上海
-C. 弄
-D. 图书馆
+B. 还是
+C. 再见
+D. 飞机
 Đáp án: A
 Lời giải: 海伦 đọc là Hǎilún, nghĩa là Helen. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 358.
-Độ khó: Dễ
-Câu 125. Trong bài học, “马文” có nghĩa là gì?
-A. Marvin
-B. Bạn học
-C. Ngoại ngữ
-D. Đồng nghiệp
-Đáp án: A
-Lời giải: 马文 đọc là Mǎwén, nghĩa là Marvin. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 359.
-Độ khó: Dễ
-Câu 126. Chọn Hán tự có phiên âm “Mǎwén” và nghĩa “Marvin”.
-A. 正在
-B. 难
-C. 看书
+Độ khó: Vừa
+Câu 63. Chọn Hán tự có phiên âm “Mǎwén” và nghĩa “Marvin”.
+A. 高兴
+B. 老师
+C. 公司
 D. 马文
 Đáp án: D
 Lời giải: 马文 đọc là Mǎwén, nghĩa là Marvin. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 359.
-Độ khó: Dễ
-Câu 127. Trong bài học, “北京” có nghĩa là gì?
-A. Có thể, được phép
-B. Bắc Kinh
-C. Có thể, có khả năng
-D. Nghe
+Độ khó: Vừa
+Câu 64. Chọn Hán tự có phiên âm “Běijīng” và nghĩa “Bắc Kinh”.
+A. 便宜
+B. 北京
+C. 超市
+D. 广场
 Đáp án: B
 Lời giải: 北京 đọc là Běijīng, nghĩa là Bắc Kinh. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 360.
-Độ khó: Dễ
-Câu 128. Chọn Hán tự có phiên âm “Běijīng” và nghĩa “Bắc Kinh”.
-A. 北京
-B. 对
-C. 笔记本电脑
-D. 打电话
-Đáp án: A
-Lời giải: 北京 đọc là Běijīng, nghĩa là Bắc Kinh. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 360.
-Độ khó: Dễ
-Câu 129. Trong bài học, “上海” có nghĩa là gì?
-A. Ti vi
-B. Thượng Hải
-C. Gọi điện thoại
-D. Điện thoại di động
+Độ khó: Vừa
+Câu 65. Chọn Hán tự có phiên âm “Shànghǎi” và nghĩa “Thượng Hải”.
+A. 上班
+B. 上海
+C. 上午
+D. 上课
 Đáp án: B
 Lời giải: 上海 đọc là Shànghǎi, nghĩa là Thượng Hải. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 361.
-Độ khó: Dễ
-Câu 130. Chọn Hán tự có phiên âm “Shànghǎi” và nghĩa “Thượng Hải”.
-A. 上海
-B. 小学
-C. 初中
-D. 英语
-Đáp án: A
-Lời giải: 上海 đọc là Shànghǎi, nghĩa là Thượng Hải. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 361.
-Độ khó: Dễ
-Câu 131. Trong bài học, “苹果公司” có nghĩa là gì?
-A. Trung học phổ thông
-B. Địa điểm, nơi chốn
-C. Táo
-D. Công ty Apple
-Đáp án: D
-Lời giải: 苹果公司 đọc là Píngguǒ Gōngsī, nghĩa là Công ty Apple. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 362.
-Độ khó: Dễ
-Câu 132. Chọn Hán tự có phiên âm “Píngguǒ Gōngsī” và nghĩa “Công ty Apple”.
+Độ khó: Vừa
+Câu 66. Chọn Hán tự có phiên âm “Píngguǒ Gōngsī” và nghĩa “Công ty Apple”.
 A. 苹果公司
-B. 可以
-C. 电视机
-D. 容易
+B. 电话号码
+C. 手提电脑
+D. 人民广场
 Đáp án: A
 Lời giải: 苹果公司 đọc là Píngguǒ Gōngsī, nghĩa là Công ty Apple. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 362.
-Độ khó: Dễ
-Câu 133. Trong bài học, “公司” có nghĩa là gì?
-A. Công ty
-B. Quần áo
-C. Tan học
-D. Xấu, hỏng
-Đáp án: A
-Lời giải: 公司 đọc là gōngsī, nghĩa là Công ty. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 363.
-Độ khó: Dễ
-Câu 134. Chọn Hán tự có phiên âm “gōngsī” và nghĩa “Công ty”.
-A. 初中
+Độ khó: Vừa
+Câu 67. Chọn Hán tự có phiên âm “gōngsī” và nghĩa “Công ty”.
+A. 衣服
 B. 公司
-C. 教
-D. 汉语
+C. 老板
+D. 公斤
 Đáp án: B
 Lời giải: 公司 đọc là gōngsī, nghĩa là Công ty. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 363.
-Độ khó: Dễ
-Câu 135. Chọn phiên âm đúng của “海伦” với nghĩa “Helen”.
-A. xué
-B. Hǎilún
-C. shǒujī
-D. tóngxué
-Đáp án: B
-Lời giải: 海伦 đọc là Hǎilún, nghĩa là Helen. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 358.
-Độ khó: Dễ
-Câu 136. Chọn phiên âm đúng của “马文” với nghĩa “Marvin”.
-A. Mǎwén
-B. liúxué
-C. tóngxué
-D. gàn
-Đáp án: A
-Lời giải: 马文 đọc là Mǎwén, nghĩa là Marvin. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 359.
-Độ khó: Dễ
-Câu 137. Chọn phiên âm đúng của “北京” với nghĩa “Bắc Kinh”.
-A. dāng
-B. zuò
-C. chūzhōng
-D. Běijīng
-Đáp án: D
-Lời giải: 北京 đọc là Běijīng, nghĩa là Bắc Kinh. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 360.
-Độ khó: Dễ
-Câu 138. Chọn phiên âm đúng của “上海” với nghĩa “Thượng Hải”.
-A. Shànghǎi
-B. diànshì
-C. Yīngyǔ
-D. piàoliang
-Đáp án: A
-Lời giải: 上海 đọc là Shànghǎi, nghĩa là Thượng Hải. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 361.
-Độ khó: Dễ
-Câu 139. Chọn phiên âm đúng của “苹果公司” với nghĩa “Công ty Apple”.
-A. shàngkè
-B. jiāo
-C. Píngguǒ Gōngsī
-D. zuò
-Đáp án: C
-Lời giải: 苹果公司 đọc là Píngguǒ Gōngsī, nghĩa là Công ty Apple. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 362.
-Độ khó: Dễ
-Câu 140. Chọn phiên âm đúng của “公司” với nghĩa “Công ty”.
-A. bǐjìběn diànnǎo
-B. diànshì
-C. huì
-D. gōngsī
-Đáp án: D
-Lời giải: 公司 đọc là gōngsī, nghĩa là Công ty. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 363.
-Độ khó: Dễ
-Câu 141. Vận dụng: Câu “你在哪儿工作？” có nghĩa là gì?
-A. Bạn làm việc ở đâu?
-B. Tôi làm việc ở công ty Apple.
-C. Máy tính của cô ấy hỏng rồi.
-D. Marvin là bạn học của tôi.
-Đáp án: A
-Lời giải: 你在哪儿工作？ — Bạn làm việc ở đâu? Câu dùng từ trong danh sách bài 1–6.
 Độ khó: Vừa
-Câu 142. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Bạn làm việc ở đâu?”.
-A. 你在哪儿工作？
-B. 这是什么地方？
-C. 她的电脑坏了。
-D. 我在图书馆看书。
-Đáp án: A
-Lời giải: 你在哪儿工作？ — Bạn làm việc ở đâu? Câu dùng từ trong danh sách bài 1–6.
-Độ khó: Vừa
-Câu 143. Vận dụng: Câu “我在苹果公司工作。” có nghĩa là gì?
-A. Đây là điện thoại di động của tôi.
-B. Bây giờ tôi đi học.
-C. Đây là nơi nào?
-D. Tôi làm việc ở công ty Apple.
-Đáp án: D
-Lời giải: 我在苹果公司工作。 — Tôi làm việc ở công ty Apple. Câu dùng từ trong danh sách bài 1–6.
-Độ khó: Vừa
-Câu 144. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Tôi làm việc ở công ty Apple.”.
-A. 她的电脑坏了。
-B. 她正在看电视。
-C. 我在苹果公司工作。
-D. 我在大学学习英语。
-Đáp án: C
-Lời giải: 我在苹果公司工作。 — Tôi làm việc ở công ty Apple. Câu dùng từ trong danh sách bài 1–6.
-Độ khó: Vừa
-Câu 145. Vận dụng: Câu “她正在看电视。” có nghĩa là gì?
-A. Cô ấy đang xem ti vi.
-B. Tôi đọc sách ở thư viện.
-C. Bạn được phép đọc sách tiếng Hán.
-D. Anh ấy là du học sinh.
-Đáp án: A
-Lời giải: 她正在看电视。 — Cô ấy đang xem ti vi. Câu dùng từ trong danh sách bài 1–6.
-Độ khó: Vừa
-Câu 146. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Cô ấy đang xem ti vi.”.
-A. 马文是我的同学。
-B. 我在苹果公司工作。
-C. 她正在看电视。
-D. 你可以看汉语书。
-Đáp án: C
-Lời giải: 她正在看电视。 — Cô ấy đang xem ti vi. Câu dùng từ trong danh sách bài 1–6.
-Độ khó: Vừa
-Câu 147. Vận dụng: Câu “我现在去上课。” có nghĩa là gì?
-A. Đây là nơi nào?
-B. Đây là điện thoại di động của tôi.
-C. Tôi đọc sách ở thư viện.
-D. Bây giờ tôi đi học.
-Đáp án: D
-Lời giải: 我现在去上课。 — Bây giờ tôi đi học. Câu dùng từ trong danh sách bài 1–6.
-Độ khó: Vừa
-Câu 148. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Bây giờ tôi đi học.”.
-A. 我现在去上课。
-B. 老师教我们汉语。
-C. 我在图书馆看书。
-D. 他的衣服很好看。
-Đáp án: A
-Lời giải: 我现在去上课。 — Bây giờ tôi đi học. Câu dùng từ trong danh sách bài 1–6.
-Độ khó: Vừa
-Câu 149. Vận dụng: Câu “老师教我们汉语。” có nghĩa là gì?
-A. Quần áo của anh ấy rất đẹp.
-B. Tôi tan làm rồi.
-C. Thầy/cô dạy chúng tôi tiếng Hán.
-D. Máy tính của cô ấy hỏng rồi.
-Đáp án: C
-Lời giải: 老师教我们汉语。 — Thầy/cô dạy chúng tôi tiếng Hán. Câu dùng từ trong danh sách bài 1–6.
-Độ khó: Vừa
-Câu 150. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Thầy/cô dạy chúng tôi tiếng Hán.”.
-A. 汉语很难。
-B. 我在图书馆看书。
-C. 你在哪儿工作？
-D. 老师教我们汉语。
-Đáp án: D
-Lời giải: 老师教我们汉语。 — Thầy/cô dạy chúng tôi tiếng Hán. Câu dùng từ trong danh sách bài 1–6.
-Độ khó: Vừa
-Câu 151. Vận dụng: Câu “他是留学生。” có nghĩa là gì?
-A. Bây giờ tôi đi học.
-B. Anh ấy là du học sinh.
-C. Bạn có thể gọi điện thoại không?
-D. Tôi tan làm rồi.
-Đáp án: B
-Lời giải: 他是留学生。 — Anh ấy là du học sinh. Câu dùng từ trong danh sách bài 1–6.
-Độ khó: Vừa
-Câu 152. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Anh ấy là du học sinh.”.
-A. 她正在看电视。
-B. 我会说汉语。
-C. 你在哪儿工作？
-D. 他是留学生。
-Đáp án: D
-Lời giải: 他是留学生。 — Anh ấy là du học sinh. Câu dùng từ trong danh sách bài 1–6.
-Độ khó: Vừa
-Câu 153. Vận dụng: Câu “我在大学学习英语。” có nghĩa là gì?
-A. Tôi học tiếng Anh ở trường đại học.
-B. Bạn có thể gọi điện thoại không?
-C. Thầy/cô dạy chúng tôi tiếng Hán.
-D. Bạn được phép đọc sách tiếng Hán.
-Đáp án: A
-Lời giải: 我在大学学习英语。 — Tôi học tiếng Anh ở trường đại học. Câu dùng từ trong danh sách bài 1–6.
-Độ khó: Vừa
-Câu 154. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Tôi học tiếng Anh ở trường đại học.”.
-A. 马文是我的同学。
-B. 这是我的手机。
-C. 我会说汉语。
-D. 我在大学学习英语。
-Đáp án: D
-Lời giải: 我在大学学习英语。 — Tôi học tiếng Anh ở trường đại học. Câu dùng từ trong danh sách bài 1–6.
-Độ khó: Vừa
-Câu 155. Vận dụng: Câu “这是我的手机。” có nghĩa là gì?
-A. Đây là điện thoại di động của tôi.
-B. Thầy/cô dạy chúng tôi tiếng Hán.
-C. Cô ấy đang xem ti vi.
-D. Tôi biết nói tiếng Hán.
-Đáp án: A
-Lời giải: 这是我的手机。 — Đây là điện thoại di động của tôi. Câu dùng từ trong danh sách bài 1–6.
-Độ khó: Vừa
-Câu 156. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Đây là điện thoại di động của tôi.”.
-A. 我在苹果公司工作。
-B. 她的电脑坏了。
-C. 你在哪儿工作？
-D. 这是我的手机。
-Đáp án: D
-Lời giải: 这是我的手机。 — Đây là điện thoại di động của tôi. Câu dùng từ trong danh sách bài 1–6.
-Độ khó: Vừa
-Câu 157. Vận dụng: Câu “她的电脑坏了。” có nghĩa là gì?
-A. Marvin là bạn học của tôi.
-B. Bây giờ tôi đi học.
-C. Tôi tan làm rồi.
-D. Máy tính của cô ấy hỏng rồi.
-Đáp án: D
-Lời giải: 她的电脑坏了。 — Máy tính của cô ấy hỏng rồi. Câu dùng từ trong danh sách bài 1–6.
-Độ khó: Vừa
-Câu 158. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Máy tính của cô ấy hỏng rồi.”.
-A. 我会说汉语。
-B. 他的衣服很好看。
-C. 你在哪儿工作？
-D. 她的电脑坏了。
-Đáp án: D
-Lời giải: 她的电脑坏了。 — Máy tính của cô ấy hỏng rồi. Câu dùng từ trong danh sách bài 1–6.
-Độ khó: Vừa
-Câu 159. Vận dụng: Câu “我会说汉语。” có nghĩa là gì?
-A. Cô ấy đang xem ti vi.
-B. Bây giờ tôi đi học.
-C. Tôi biết nói tiếng Hán.
-D. Bạn được phép đọc sách tiếng Hán.
-Đáp án: C
-Lời giải: 我会说汉语。 — Tôi biết nói tiếng Hán. Câu dùng từ trong danh sách bài 1–6.
-Độ khó: Vừa
-Câu 160. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Tôi biết nói tiếng Hán.”.
-A. 你能打电话吗？
-B. 她的电脑坏了。
-C. 他的衣服很好看。
-D. 我会说汉语。
-Đáp án: D
-Lời giải: 我会说汉语。 — Tôi biết nói tiếng Hán. Câu dùng từ trong danh sách bài 1–6.
-Độ khó: Vừa
-Câu 161. Vận dụng: Câu “你可以看汉语书。” có nghĩa là gì?
-A. Bạn được phép đọc sách tiếng Hán.
-B. Anh ấy là du học sinh.
-C. Tôi học tiếng Anh ở trường đại học.
-D. Quần áo của anh ấy rất đẹp.
-Đáp án: A
-Lời giải: 你可以看汉语书。 — Bạn được phép đọc sách tiếng Hán. Câu dùng từ trong danh sách bài 1–6.
-Độ khó: Vừa
-Câu 162. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Bạn được phép đọc sách tiếng Hán.”.
-A. 海伦在上海工作。
-B. 他是留学生。
-C. 你可以看汉语书。
-D. 这是什么地方？
-Đáp án: C
-Lời giải: 你可以看汉语书。 — Bạn được phép đọc sách tiếng Hán. Câu dùng từ trong danh sách bài 1–6.
-Độ khó: Vừa
-Câu 163. Vận dụng: Câu “我下班了。” có nghĩa là gì?
-A. Đây là nơi nào?
+Câu 68. Vận dụng: Câu “你在哪儿工作？” có nghĩa là gì?
+A. Tôi làm việc ở công ty Apple.
 B. Helen làm việc ở Thượng Hải.
-C. Máy tính của cô ấy hỏng rồi.
-D. Tôi tan làm rồi.
+C. Tôi tan làm rồi.
+D. Bạn làm việc ở đâu?
 Đáp án: D
-Lời giải: 我下班了。 — Tôi tan làm rồi. Câu dùng từ trong danh sách bài 1–6.
+Lời giải: 你在哪儿工作？ — Bạn làm việc ở đâu? Câu dùng từ trong danh sách bài 1–6.
 Độ khó: Vừa
-Câu 164. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Tôi tan làm rồi.”.
-A. 我在图书馆看书。
-B. 她正在看电视。
-C. 我下班了。
-D. 他是留学生。
+Câu 69. Vận dụng: Câu “我在苹果公司工作。” có nghĩa là gì?
+A. Bạn làm việc ở đâu?
+B. Tôi tan làm rồi.
+C. Tôi làm việc ở công ty Apple.
+D. Helen làm việc ở Thượng Hải.
 Đáp án: C
-Lời giải: 我下班了。 — Tôi tan làm rồi. Câu dùng từ trong danh sách bài 1–6.
+Lời giải: 我在苹果公司工作。 — Tôi làm việc ở công ty Apple. Câu dùng từ trong danh sách bài 1–6.
 Độ khó: Vừa
-Câu 165. Vận dụng: Câu “我在图书馆看书。” có nghĩa là gì?
-A. Tôi đọc sách ở thư viện.
-B. Quần áo của anh ấy rất đẹp.
-C. Bạn được phép đọc sách tiếng Hán.
-D. Anh ấy là du học sinh.
-Đáp án: A
-Lời giải: 我在图书馆看书。 — Tôi đọc sách ở thư viện. Câu dùng từ trong danh sách bài 1–6.
-Độ khó: Vừa
-Câu 166. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Tôi đọc sách ở thư viện.”.
-A. 我在图书馆看书。
-B. 马文是我的同学。
-C. 你能打电话吗？
-D. 你可以看汉语书。
-Đáp án: A
-Lời giải: 我在图书馆看书。 — Tôi đọc sách ở thư viện. Câu dùng từ trong danh sách bài 1–6.
-Độ khó: Vừa
-Câu 167. Vận dụng: Câu “他的衣服很好看。” có nghĩa là gì?
-A. Tôi biết nói tiếng Hán.
-B. Quần áo của anh ấy rất đẹp.
-C. Bạn được phép đọc sách tiếng Hán.
-D. Tôi tan làm rồi.
-Đáp án: B
-Lời giải: 他的衣服很好看。 — Quần áo của anh ấy rất đẹp. Câu dùng từ trong danh sách bài 1–6.
-Độ khó: Vừa
-Câu 168. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Quần áo của anh ấy rất đẹp.”.
-A. 他是留学生。
-B. 她的电脑坏了。
-C. 他的衣服很好看。
-D. 我会说汉语。
-Đáp án: C
-Lời giải: 他的衣服很好看。 — Quần áo của anh ấy rất đẹp. Câu dùng từ trong danh sách bài 1–6.
-Độ khó: Vừa
-Câu 169. Vận dụng: Câu “我想去北京留学。” có nghĩa là gì?
-A. Tiếng Hán rất khó.
-B. Bạn có thể gọi điện thoại không?
-C. Tôi muốn đến Bắc Kinh du học.
-D. Thầy/cô dạy chúng tôi tiếng Hán.
-Đáp án: C
-Lời giải: 我想去北京留学。 — Tôi muốn đến Bắc Kinh du học. Câu dùng từ trong danh sách bài 1–6.
-Độ khó: Vừa
-Câu 170. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Tôi muốn đến Bắc Kinh du học.”.
-A. 汉语很难。
-B. 马文是我的同学。
-C. 我想去北京留学。
-D. 我在苹果公司工作。
-Đáp án: C
-Lời giải: 我想去北京留学。 — Tôi muốn đến Bắc Kinh du học. Câu dùng từ trong danh sách bài 1–6.
-Độ khó: Vừa
-Câu 171. Vận dụng: Câu “海伦在上海工作。” có nghĩa là gì?
-A. Helen làm việc ở Thượng Hải.
-B. Tiếng Hán rất khó.
-C. Máy tính của cô ấy hỏng rồi.
-D. Tôi muốn đến Bắc Kinh du học.
-Đáp án: A
-Lời giải: 海伦在上海工作。 — Helen làm việc ở Thượng Hải. Câu dùng từ trong danh sách bài 1–6.
-Độ khó: Vừa
-Câu 172. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Helen làm việc ở Thượng Hải.”.
-A. 我在大学学习英语。
-B. 海伦在上海工作。
-C. 马文是我的同学。
-D. 这是什么地方？
-Đáp án: B
-Lời giải: 海伦在上海工作。 — Helen làm việc ở Thượng Hải. Câu dùng từ trong danh sách bài 1–6.
-Độ khó: Vừa
-Câu 173. Vận dụng: Câu “马文是我的同学。” có nghĩa là gì?
-A. Bây giờ tôi đi học.
-B. Tôi đọc sách ở thư viện.
-C. Máy tính của cô ấy hỏng rồi.
-D. Marvin là bạn học của tôi.
-Đáp án: D
-Lời giải: 马文是我的同学。 — Marvin là bạn học của tôi. Câu dùng từ trong danh sách bài 1–6.
-Độ khó: Vừa
-Câu 174. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Marvin là bạn học của tôi.”.
-A. 你可以看汉语书。
-B. 我想去北京留学。
-C. 马文是我的同学。
-D. 我在苹果公司工作。
-Đáp án: C
-Lời giải: 马文是我的同学。 — Marvin là bạn học của tôi. Câu dùng từ trong danh sách bài 1–6.
-Độ khó: Vừa
-Câu 175. Vận dụng: Câu “这是什么地方？” có nghĩa là gì?
-A. Thầy/cô dạy chúng tôi tiếng Hán.
-B. Đây là nơi nào?
-C. Helen làm việc ở Thượng Hải.
+Câu 70. Vận dụng: Câu “她正在看电视。” có nghĩa là gì?
+A. Máy tính của cô ấy hỏng rồi.
+B. Anh ấy là du học sinh.
+C. Thầy/cô dạy chúng tôi tiếng Hán.
 D. Cô ấy đang xem ti vi.
+Đáp án: D
+Lời giải: 她正在看电视。 — Cô ấy đang xem ti vi. Câu dùng từ trong danh sách bài 1–6.
+Độ khó: Vừa
+Câu 71. Vận dụng: Câu “我现在去上课。” có nghĩa là gì?
+A. Marvin là bạn học của tôi.
+B. Tôi muốn đến Bắc Kinh du học.
+C. Bây giờ tôi đi học.
+D. Tôi học tiếng Anh ở trường đại học.
+Đáp án: C
+Lời giải: 我现在去上课。 — Bây giờ tôi đi học. Câu dùng từ trong danh sách bài 1–6.
+Độ khó: Vừa
+Câu 72. Vận dụng: Câu “老师教我们汉语。” có nghĩa là gì?
+A. Bạn được phép đọc sách tiếng Hán.
+B. Tiếng Hán rất khó.
+C. Tôi biết nói tiếng Hán.
+D. Thầy/cô dạy chúng tôi tiếng Hán.
+Đáp án: D
+Lời giải: 老师教我们汉语。 — Thầy/cô dạy chúng tôi tiếng Hán. Câu dùng từ trong danh sách bài 1–6.
+Độ khó: Vừa
+Câu 73. Vận dụng: Câu “他是留学生。” có nghĩa là gì?
+A. Quần áo của anh ấy rất đẹp.
+B. Marvin là bạn học của tôi.
+C. Tôi muốn đến Bắc Kinh du học.
+D. Anh ấy là du học sinh.
+Đáp án: D
+Lời giải: 他是留学生。 — Anh ấy là du học sinh. Câu dùng từ trong danh sách bài 1–6.
+Độ khó: Vừa
+Câu 74. Vận dụng: Câu “我在大学学习英语。” có nghĩa là gì?
+A. Bây giờ tôi đi học.
+B. Tôi học tiếng Anh ở trường đại học.
+C. Tôi biết nói tiếng Hán.
+D. Tôi đọc sách ở thư viện.
+Đáp án: B
+Lời giải: 我在大学学习英语。 — Tôi học tiếng Anh ở trường đại học. Câu dùng từ trong danh sách bài 1–6.
+Độ khó: Vừa
+Câu 75. Vận dụng: Câu “这是我的手机。” có nghĩa là gì?
+A. Marvin là bạn học của tôi.
+B. Đây là nơi nào?
+C. Đây là điện thoại di động của tôi.
+D. Bạn có thể gọi điện thoại không?
+Đáp án: C
+Lời giải: 这是我的手机。 — Đây là điện thoại di động của tôi. Câu dùng từ trong danh sách bài 1–6.
+Độ khó: Vừa
+Câu 76. Vận dụng: Câu “她的电脑坏了。” có nghĩa là gì?
+A. Marvin là bạn học của tôi.
+B. Quần áo của anh ấy rất đẹp.
+C. Máy tính của cô ấy hỏng rồi.
+D. Cô ấy đang xem ti vi.
+Đáp án: C
+Lời giải: 她的电脑坏了。 — Máy tính của cô ấy hỏng rồi. Câu dùng từ trong danh sách bài 1–6.
+Độ khó: Vừa
+Câu 77. Vận dụng: Câu “我会说汉语。” có nghĩa là gì?
+A. Bạn được phép đọc sách tiếng Hán.
+B. Thầy/cô dạy chúng tôi tiếng Hán.
+C. Tôi biết nói tiếng Hán.
+D. Tiếng Hán rất khó.
+Đáp án: C
+Lời giải: 我会说汉语。 — Tôi biết nói tiếng Hán. Câu dùng từ trong danh sách bài 1–6.
+Độ khó: Vừa
+Câu 78. Vận dụng: Câu “你可以看汉语书。” có nghĩa là gì?
+A. Tôi đọc sách ở thư viện.
+B. Bạn được phép đọc sách tiếng Hán.
+C. Tiếng Hán rất khó.
+D. Tôi biết nói tiếng Hán.
+Đáp án: B
+Lời giải: 你可以看汉语书。 — Bạn được phép đọc sách tiếng Hán. Câu dùng từ trong danh sách bài 1–6.
+Độ khó: Vừa
+Câu 79. Vận dụng: Câu “我下班了。” có nghĩa là gì?
+A. Tôi biết nói tiếng Hán.
+B. Marvin là bạn học của tôi.
+C. Tôi tan làm rồi.
+D. Tôi làm việc ở công ty Apple.
+Đáp án: C
+Lời giải: 我下班了。 — Tôi tan làm rồi. Câu dùng từ trong danh sách bài 1–6.
+Độ khó: Vừa
+Câu 80. Vận dụng: Câu “我在图书馆看书。” có nghĩa là gì?
+A. Bạn được phép đọc sách tiếng Hán.
+B. Tôi học tiếng Anh ở trường đại học.
+C. Tôi đọc sách ở thư viện.
+D. Tôi làm việc ở công ty Apple.
+Đáp án: C
+Lời giải: 我在图书馆看书。 — Tôi đọc sách ở thư viện. Câu dùng từ trong danh sách bài 1–6.
+Độ khó: Vừa
+Câu 81. Vận dụng: Câu “他的衣服很好看。” có nghĩa là gì?
+A. Tiếng Hán rất khó.
+B. Quần áo của anh ấy rất đẹp.
+C. Anh ấy là du học sinh.
+D. Máy tính của cô ấy hỏng rồi.
+Đáp án: B
+Lời giải: 他的衣服很好看。 — Quần áo của anh ấy rất đẹp. Câu dùng từ trong danh sách bài 1–6.
+Độ khó: Vừa
+Câu 82. Vận dụng: Câu “我想去北京留学。” có nghĩa là gì?
+A. Tôi muốn đến Bắc Kinh du học.
+B. Tôi học tiếng Anh ở trường đại học.
+C. Anh ấy là du học sinh.
+D. Bây giờ tôi đi học.
+Đáp án: A
+Lời giải: 我想去北京留学。 — Tôi muốn đến Bắc Kinh du học. Câu dùng từ trong danh sách bài 1–6.
+Độ khó: Vừa
+Câu 83. Vận dụng: Câu “海伦在上海工作。” có nghĩa là gì?
+A. Tôi làm việc ở công ty Apple.
+B. Helen làm việc ở Thượng Hải.
+C. Tôi tan làm rồi.
+D. Bạn làm việc ở đâu?
+Đáp án: B
+Lời giải: 海伦在上海工作。 — Helen làm việc ở Thượng Hải. Câu dùng từ trong danh sách bài 1–6.
+Độ khó: Vừa
+Câu 84. Vận dụng: Câu “马文是我的同学。” có nghĩa là gì?
+A. Đây là điện thoại di động của tôi.
+B. Marvin là bạn học của tôi.
+C. Anh ấy là du học sinh.
+D. Bây giờ tôi đi học.
+Đáp án: B
+Lời giải: 马文是我的同学。 — Marvin là bạn học của tôi. Câu dùng từ trong danh sách bài 1–6.
+Độ khó: Vừa
+Câu 85. Vận dụng: Câu “这是什么地方？” có nghĩa là gì?
+A. Anh ấy là du học sinh.
+B. Đây là nơi nào?
+C. Đây là điện thoại di động của tôi.
+D. Tôi biết nói tiếng Hán.
 Đáp án: B
 Lời giải: 这是什么地方？ — Đây là nơi nào? Câu dùng từ trong danh sách bài 1–6.
 Độ khó: Vừa
-Câu 176. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Đây là nơi nào?”.
-A. 这是什么地方？
-B. 我在图书馆看书。
-C. 汉语很难。
-D. 我想去北京留学。
-Đáp án: A
-Lời giải: 这是什么地方？ — Đây là nơi nào? Câu dùng từ trong danh sách bài 1–6.
-Độ khó: Vừa
-Câu 177. Vận dụng: Câu “汉语很难。” có nghĩa là gì?
-A. Tiếng Hán rất khó.
-B. Bạn làm việc ở đâu?
-C. Tôi biết nói tiếng Hán.
-D. Máy tính của cô ấy hỏng rồi.
-Đáp án: A
+Câu 86. Vận dụng: Câu “汉语很难。” có nghĩa là gì?
+A. Bạn được phép đọc sách tiếng Hán.
+B. Thầy/cô dạy chúng tôi tiếng Hán.
+C. Tiếng Hán rất khó.
+D. Tôi biết nói tiếng Hán.
+Đáp án: C
 Lời giải: 汉语很难。 — Tiếng Hán rất khó. Câu dùng từ trong danh sách bài 1–6.
 Độ khó: Vừa
-Câu 178. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Tiếng Hán rất khó.”.
-A. 马文是我的同学。
-B. 我现在去上课。
-C. 我在大学学习英语。
-D. 汉语很难。
-Đáp án: D
-Lời giải: 汉语很难。 — Tiếng Hán rất khó. Câu dùng từ trong danh sách bài 1–6.
-Độ khó: Vừa
-Câu 179. Vận dụng: Câu “你能打电话吗？” có nghĩa là gì?
+Câu 87. Vận dụng: Câu “你能打电话吗？” có nghĩa là gì?
 A. Thầy/cô dạy chúng tôi tiếng Hán.
-B. Bây giờ tôi đi học.
-C. Bạn có thể gọi điện thoại không?
-D. Bạn được phép đọc sách tiếng Hán.
-Đáp án: C
-Lời giải: 你能打电话吗？ — Bạn có thể gọi điện thoại không? Câu dùng từ trong danh sách bài 1–6.
-Độ khó: Vừa
-Câu 180. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Bạn có thể gọi điện thoại không?”.
-A. 她正在看电视。
-B. 我想去北京留学。
-C. 你能打电话吗？
-D. 我在大学学习英语。
-Đáp án: C
+B. Bạn có thể gọi điện thoại không?
+C. Đây là điện thoại di động của tôi.
+D. Bạn làm việc ở đâu?
+Đáp án: B
 Lời giải: 你能打电话吗？ — Bạn có thể gọi điện thoại không? Câu dùng từ trong danh sách bài 1–6.
 Độ khó: Vừa
 [NGU PHAP]

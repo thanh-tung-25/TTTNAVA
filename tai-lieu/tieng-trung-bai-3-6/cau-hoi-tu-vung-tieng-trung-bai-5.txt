@@ -76,1604 +76,740 @@ Chữ Hán 	Pinyin 	Nghĩa tiếng Việt 	Nhóm
 本 	běn 	Lượng từ cho sách 	Từ mở rộng
 块 	kuài 	Lượng từ cho miếng, khối 	Từ mở rộng
 [CAU HOI]
-Câu 1. Trong bài học, “要” có nghĩa là gì?
-A. Dưa chuột
-B. Muốn, cần, phải
-C. Một cốc trà
-D. Hay là
-Đáp án: B
+Câu 1. Chọn Hán tự có phiên âm “yào” và nghĩa “Muốn, cần, phải”.
+A. 少
+B. 想
+C. 快
+D. 要
+Đáp án: D
 Lời giải: 要 đọc là yào, nghĩa là Muốn, cần, phải. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 202.
-Độ khó: Dễ
-Câu 2. Chọn Hán tự có phiên âm “yào” và nghĩa “Muốn, cần, phải”.
-A. 朵
-B. 两
-C. 要
-D. 橘子
+Độ khó: Vừa
+Câu 2. Chọn Hán tự có phiên âm “xiǎng” và nghĩa “Muốn, nhớ, nghĩ”.
+A. 我
+B. 美
+C. 想
+D. 吗
 Đáp án: C
-Lời giải: 要 đọc là yào, nghĩa là Muốn, cần, phải. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 202.
-Độ khó: Dễ
-Câu 3. Trong bài học, “想” có nghĩa là gì?
-A. Cái cốc
-B. Muốn, nhớ, nghĩ
-C. Bánh bao
-D. Táo
+Lời giải: 想 đọc là xiǎng, nghĩa là Muốn, nhớ, nghĩ. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 203.
+Độ khó: Vừa
+Câu 3. Chọn Hán tự có phiên âm “chī” và nghĩa “Ăn”.
+A. 种
+B. 吃
+C. 这
+D. 碗
 Đáp án: B
-Lời giải: 想 đọc là xiǎng, nghĩa là Muốn, nhớ, nghĩ. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 203.
-Độ khó: Dễ
-Câu 4. Chọn Hán tự có phiên âm “xiǎng” và nghĩa “Muốn, nhớ, nghĩ”.
-A. 幅
-B. 橙子
-C. 青菜
-D. 想
-Đáp án: D
-Lời giải: 想 đọc là xiǎng, nghĩa là Muốn, nhớ, nghĩ. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 203.
-Độ khó: Dễ
-Câu 5. Trong bài học, “吃” có nghĩa là gì?
-A. Quán cơm, quán ăn
-B. Rau củ
-C. Một chút
-D. Ăn
-Đáp án: D
 Lời giải: 吃 đọc là chī, nghĩa là Ăn. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 204.
-Độ khó: Dễ
-Câu 6. Chọn Hán tự có phiên âm “chī” và nghĩa “Ăn”.
-A. 一点儿
-B. 张
-C. 水果
-D. 吃
-Đáp án: D
-Lời giải: 吃 đọc là chī, nghĩa là Ăn. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 204.
-Độ khó: Dễ
-Câu 7. Trong bài học, “茶” có nghĩa là gì?
-A. Trà
-B. Táo
-C. Lượng từ cho sách
-D. Hơi, có một chút
-Đáp án: A
-Lời giải: 茶 đọc là chá, nghĩa là Trà. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 205.
-Độ khó: Dễ
-Câu 8. Chọn Hán tự có phiên âm “chá” và nghĩa “Trà”.
-A. 第
-B. 青菜
-C. 面
+Độ khó: Vừa
+Câu 4. Chọn Hán tự có phiên âm “chá” và nghĩa “Trà”.
+A. 有
+B. 八
+C. 七
 D. 茶
 Đáp án: D
 Lời giải: 茶 đọc là chá, nghĩa là Trà. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 205.
-Độ khó: Dễ
-Câu 9. Trong bài học, “牛奶” có nghĩa là gì?
-A. Sữa bò
-B. Hai (dùng khi đếm số lượng)
-C. Lượng từ cho cây
-D. Sầu riêng
-Đáp án: A
+Độ khó: Vừa
+Câu 5. Chọn Hán tự có phiên âm “niúnǎi” và nghĩa “Sữa bò”.
+A. 生奶
+B. 年奶
+C. 牛奶
+D. 午奶
+Đáp án: C
 Lời giải: 牛奶 đọc là niúnǎi, nghĩa là Sữa bò. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 206.
-Độ khó: Dễ
-Câu 10. Chọn Hán tự có phiên âm “niúnǎi” và nghĩa “Sữa bò”.
-A. 牛奶
-B. 新鲜
-C. 菜
-D. 包子
-Đáp án: A
-Lời giải: 牛奶 đọc là niúnǎi, nghĩa là Sữa bò. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 206.
-Độ khó: Dễ
-Câu 11. Trong bài học, “喝” có nghĩa là gì?
-A. Lượng từ cho bông hoa
-B. Uống
-C. Sủi cảo
-D. Cái cốc
+Độ khó: Vừa
+Câu 6. Chọn Hán tự có phiên âm “hē” và nghĩa “Uống”.
+A. 竭
+B. 喝
+C. 揭
+D. 渴
 Đáp án: B
 Lời giải: 喝 đọc là hē, nghĩa là Uống. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 207.
-Độ khó: Dễ
-Câu 12. Chọn Hán tự có phiên âm “hē” và nghĩa “Uống”.
-A. 菠萝蜜
-B. 牛肉
-C. 喝
-D. 碗
-Đáp án: C
-Lời giải: 喝 đọc là hē, nghĩa là Uống. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 207.
-Độ khó: Dễ
-Câu 13. Trong bài học, “杯” có nghĩa là gì?
-A. Lượng từ cho miếng, khối
-B. Ly, cốc
-C. Dứa
-D. Thịt bò
-Đáp án: B
-Lời giải: 杯 đọc là bēi, nghĩa là Ly, cốc. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 208.
-Độ khó: Dễ
-Câu 14. Chọn Hán tự có phiên âm “bēi” và nghĩa “Ly, cốc”.
-A. 杯
-B. 第
-C. 奶茶
-D. 牛奶
-Đáp án: A
-Lời giải: 杯 đọc là bēi, nghĩa là Ly, cốc. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 208.
-Độ khó: Dễ
-Câu 15. Trong bài học, “杯子” có nghĩa là gì?
-A. Món ăn, rau
-B. Hay là
-C. Thịt bò
-D. Cái cốc
-Đáp án: D
-Lời giải: 杯子 đọc là bēizi, nghĩa là Cái cốc. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 209.
-Độ khó: Dễ
-Câu 16. Chọn Hán tự có phiên âm “bēizi” và nghĩa “Cái cốc”.
-A. 杯子
-B. 朵
-C. 两
-D. 菠萝
-Đáp án: A
-Lời giải: 杯子 đọc là bēizi, nghĩa là Cái cốc. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 209.
-Độ khó: Dễ
-Câu 17. Trong bài học, “一点儿” có nghĩa là gì?
-A. Mua
-B. Cà rốt
-C. Một chút
-D. Sầu riêng
-Đáp án: C
-Lời giải: 一点儿 đọc là yìdiǎnr, nghĩa là Một chút. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 210.
-Độ khó: Dễ
-Câu 18. Chọn Hán tự có phiên âm “yìdiǎnr” và nghĩa “Một chút”.
+Độ khó: Vừa
+Câu 7. Chọn Hán tự có phiên âm “bēi” và nghĩa “Ly, cốc”.
 A. 种
-B. 还是
-C. 一点儿
-D. 个
-Đáp án: C
+B. 杯
+C. 国
+D. 本
+Đáp án: B
+Lời giải: 杯 đọc là bēi, nghĩa là Ly, cốc. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 208.
+Độ khó: Vừa
+Câu 8. Chọn Hán tự có phiên âm “bēizi” và nghĩa “Cái cốc”.
+A. 杯子
+B. 包子
+C. 椰子
+D. 饺子
+Đáp án: A
+Lời giải: 杯子 đọc là bēizi, nghĩa là Cái cốc. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 209.
+Độ khó: Vừa
+Câu 9. Chọn Hán tự có phiên âm “yìdiǎnr” và nghĩa “Một chút”.
+A. 一点儿
+B. 有点儿
+C. 汉语书
+D. 一杯茶
+Đáp án: A
 Lời giải: 一点儿 đọc là yìdiǎnr, nghĩa là Một chút. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 210.
-Độ khó: Dễ
-Câu 19. Trong bài học, “买” có nghĩa là gì?
-A. Mua
-B. Lượng từ cho vật dài
-C. Thịt bò
-D. Rau xanh
-Đáp án: A
-Lời giải: 买 đọc là mǎi, nghĩa là Mua. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 211.
-Độ khó: Dễ
-Câu 20. Chọn Hán tự có phiên âm “mǎi” và nghĩa “Mua”.
+Độ khó: Vừa
+Câu 10. Chọn Hán tự có phiên âm “mǎi” và nghĩa “Mua”.
 A. 买
-B. 个
-C. 要
-D. 黄瓜
+B. 帅
+C. 贵
+D. 五
 Đáp án: A
 Lời giải: 买 đọc là mǎi, nghĩa là Mua. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 211.
-Độ khó: Dễ
-Câu 21. Trong bài học, “卖” có nghĩa là gì?
-A. Nhanh
-B. Bán
-C. Một bát cơm
-D. Trà sữa
-Đáp án: B
-Lời giải: 卖 đọc là mài, nghĩa là Bán. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 212.
-Độ khó: Dễ
-Câu 22. Chọn Hán tự có phiên âm “mài” và nghĩa “Bán”.
+Độ khó: Vừa
+Câu 11. Chọn Hán tự có phiên âm “mài” và nghĩa “Bán”.
 A. 卖
-B. 面
-C. 泡茶
-D. 碗
+B. 进
+C. 张
+D. 很
 Đáp án: A
 Lời giải: 卖 đọc là mài, nghĩa là Bán. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 212.
-Độ khó: Dễ
-Câu 23. Trong bài học, “个” có nghĩa là gì?
-A. Dừa
-B. Hơi, có một chút
-C. Dưa hấu
-D. Lượng từ chung
-Đáp án: D
-Lời giải: 个 đọc là gè, nghĩa là Lượng từ chung. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 213.
-Độ khó: Dễ
-Câu 24. Chọn Hán tự có phiên âm “gè” và nghĩa “Lượng từ chung”.
-A. 张
+Độ khó: Vừa
+Câu 12. Chọn Hán tự có phiên âm “gè” và nghĩa “Lượng từ chung”.
+A. 马
 B. 个
-C. 孩子
-D. 蔬菜
+C. 条
+D. 棵
 Đáp án: B
 Lời giải: 个 đọc là gè, nghĩa là Lượng từ chung. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 213.
-Độ khó: Dễ
-Câu 25. Trong bài học, “米饭” có nghĩa là gì?
-A. Cơm trắng
-B. Cà rốt
-C. Sầu riêng
-D. Rau xanh
-Đáp án: A
-Lời giải: 米饭 đọc là mǐfàn, nghĩa là Cơm trắng. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 214.
-Độ khó: Dễ
-Câu 26. Chọn Hán tự có phiên âm “mǐfàn” và nghĩa “Cơm trắng”.
-A. 米饭
-B. 榴莲
-C. 一杯奶茶
-D. 饭
-Đáp án: A
-Lời giải: 米饭 đọc là mǐfàn, nghĩa là Cơm trắng. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 214.
-Độ khó: Dễ
-Câu 27. Trong bài học, “斤” có nghĩa là gì?
-A. Ăn
-B. Dứa
-C. Cân Trung Quốc (500 g)
-D. Trà
-Đáp án: C
-Lời giải: 斤 đọc là jīn, nghĩa là Cân Trung Quốc (500 g). Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 215.
-Độ khó: Dễ
-Câu 28. Chọn Hán tự có phiên âm “jīn” và nghĩa “Cân Trung Quốc (500 g)”.
-A. 斤
-B. 个
-C. 几
-D. 买
-Đáp án: A
-Lời giải: 斤 đọc là jīn, nghĩa là Cân Trung Quốc (500 g). Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 215.
-Độ khó: Dễ
-Câu 29. Trong bài học, “还是” có nghĩa là gì?
-A. Bát
-B. Hơi, có một chút
-C. Một cốc trà
-D. Hay là
+Độ khó: Vừa
+Câu 13. Chọn Hán tự có phiên âm “mǐfàn” và nghĩa “Cơm trắng”.
+A. 朋友
+B. 杯子
+C. 包子
+D. 米饭
 Đáp án: D
-Lời giải: 还是 đọc là háishi, nghĩa là Hay là. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 216.
-Độ khó: Dễ
-Câu 30. Chọn Hán tự có phiên âm “háishi” và nghĩa “Hay là”.
+Lời giải: 米饭 đọc là mǐfàn, nghĩa là Cơm trắng. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 214.
+Độ khó: Vừa
+Câu 14. Chọn Hán tự có phiên âm “jīn” và nghĩa “Cân Trung Quốc (500 g)”.
+A. 六
+B. 斤
+C. 难
+D. 少
+Đáp án: B
+Lời giải: 斤 đọc là jīn, nghĩa là Cân Trung Quốc (500 g). Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 215.
+Độ khó: Vừa
+Câu 15. Chọn Hán tự có phiên âm “háishi” và nghĩa “Hay là”.
 A. 还是
-B. 块
-C. 碗
-D. 一共
+B. 请假
+C. 请问
+D. 我们
 Đáp án: A
 Lời giải: 还是 đọc là háishi, nghĩa là Hay là. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 216.
-Độ khó: Dễ
-Câu 31. Trong bài học, “碗” có nghĩa là gì?
-A. Ăn
-B. Cân Trung Quốc (500 g)
-C. Lựu
-D. Bát
+Độ khó: Vừa
+Câu 16. Chọn Hán tự có phiên âm “wǎn” và nghĩa “Bát”.
+A. 条
+B. 个
+C. 茶
+D. 碗
 Đáp án: D
 Lời giải: 碗 đọc là wǎn, nghĩa là Bát. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 217.
-Độ khó: Dễ
-Câu 32. Chọn Hán tự có phiên âm “wǎn” và nghĩa “Bát”.
-A. 卖
-B. 只
-C. 碗
-D. 要
-Đáp án: C
-Lời giải: 碗 đọc là wǎn, nghĩa là Bát. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 217.
-Độ khó: Dễ
-Câu 33. Trong bài học, “一共” có nghĩa là gì?
-A. Hai (dùng khi đếm số lượng)
-B. Một bát cơm
-C. Tổng cộng
-D. Bát
-Đáp án: C
+Độ khó: Vừa
+Câu 17. Chọn Hán tự có phiên âm “yígòng” và nghĩa “Tổng cộng”.
+A. 下午
+B. 小姐
+C. 名字
+D. 一共
+Đáp án: D
 Lời giải: 一共 đọc là yígòng, nghĩa là Tổng cộng. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 218.
-Độ khó: Dễ
-Câu 34. Chọn Hán tự có phiên âm “yígòng” và nghĩa “Tổng cộng”.
-A. 包子
-B. 树
-C. 一共
-D. 朵
-Đáp án: C
-Lời giải: 一共 đọc là yígòng, nghĩa là Tổng cộng. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 218.
-Độ khó: Dễ
-Câu 35. Trong bài học, “饿” có nghĩa là gì?
-A. Mấy
-B. Đói
-C. Quán cơm, quán ăn
-D. Bán
-Đáp án: B
-Lời giải: 饿 đọc là è, nghĩa là Đói. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 219.
-Độ khó: Dễ
-Câu 36. Chọn Hán tự có phiên âm “è” và nghĩa “Đói”.
-A. 第
-B. 快
-C. 有点儿
+Độ khó: Vừa
+Câu 18. Chọn Hán tự có phiên âm “è” và nghĩa “Đói”.
+A. 到
+B. 九
+C. 近
 D. 饿
 Đáp án: D
 Lời giải: 饿 đọc là è, nghĩa là Đói. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 219.
-Độ khó: Dễ
-Câu 37. Trong bài học, “快” có nghĩa là gì?
-A. Rau xanh
-B. Lượng từ cho tờ, vật phẳng
-C. Nhanh
-D. Bát
-Đáp án: C
-Lời giải: 快 đọc là kuài, nghĩa là Nhanh. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 220.
-Độ khó: Dễ
-Câu 38. Chọn Hán tự có phiên âm “kuài” và nghĩa “Nhanh”.
+Độ khó: Vừa
+Câu 19. Chọn Hán tự có phiên âm “kuài” và nghĩa “Nhanh”.
 A. 快
-B. 卖
-C. 公斤
-D. 芒果
+B. 三
+C. 饱
+D. 本
 Đáp án: A
 Lời giải: 快 đọc là kuài, nghĩa là Nhanh. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 220.
-Độ khó: Dễ
-Câu 39. Trong bài học, “孩子” có nghĩa là gì?
-A. Đứa trẻ
-B. Cà rốt
-C. Hai (dùng khi đếm số lượng)
-D. Táo
-Đáp án: A
-Lời giải: 孩子 đọc là háizi, nghĩa là Đứa trẻ. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 221.
-Độ khó: Dễ
-Câu 40. Chọn Hán tự có phiên âm “háizi” và nghĩa “Đứa trẻ”.
-A. 几
-B. 青菜
-C. 第
+Độ khó: Vừa
+Câu 20. Chọn Hán tự có phiên âm “háizi” và nghĩa “Đứa trẻ”.
+A. 包子
+B. 椰子
+C. 饺子
 D. 孩子
 Đáp án: D
 Lời giải: 孩子 đọc là háizi, nghĩa là Đứa trẻ. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 221.
-Độ khó: Dễ
-Câu 41. Trong bài học, “几” có nghĩa là gì?
-A. Ăn
-B. Mấy
-C. Sữa bò
-D. Nhớ
+Độ khó: Vừa
+Câu 21. Chọn Hán tự có phiên âm “jǐ” và nghĩa “Mấy”.
+A. 两
+B. 几
+C. 他
+D. 是
 Đáp án: B
 Lời giải: 几 đọc là jǐ, nghĩa là Mấy. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 222.
-Độ khó: Dễ
-Câu 42. Chọn Hán tự có phiên âm “jǐ” và nghĩa “Mấy”.
-A. 茶
-B. 块
-C. 几
-D. 饿
-Đáp án: C
-Lời giải: 几 đọc là jǐ, nghĩa là Mấy. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 222.
-Độ khó: Dễ
-Câu 43. Trong bài học, “第” có nghĩa là gì?
-A. Cân Trung Quốc (500 g)
-B. Tiền tố chỉ thứ tự
-C. Bát
-D. Sủi cảo
-Đáp án: B
-Lời giải: 第 đọc là dì, nghĩa là Tiền tố chỉ thứ tự. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 223.
-Độ khó: Dễ
-Câu 44. Chọn Hán tự có phiên âm “dì” và nghĩa “Tiền tố chỉ thứ tự”.
-A. 一碗米饭
-B. 第
-C. 一杯茶
-D. 饭店
-Đáp án: B
-Lời giải: 第 đọc là dì, nghĩa là Tiền tố chỉ thứ tự. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 223.
-Độ khó: Dễ
-Câu 45. Trong bài học, “别的” có nghĩa là gì?
-A. Cơm, bữa ăn
-B. Táo
-C. Khác
-D. Cà rốt
-Đáp án: C
-Lời giải: 别的 đọc là biéde, nghĩa là Khác. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 224.
-Độ khó: Dễ
-Câu 46. Chọn Hán tự có phiên âm “biéde” và nghĩa “Khác”.
-A. 斤
-B. 芒果
-C. 别的
-D. 牛肉
-Đáp án: C
-Lời giải: 别的 đọc là biéde, nghĩa là Khác. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 224.
-Độ khó: Dễ
-Câu 47. Trong bài học, “其他” có nghĩa là gì?
-A. Quýt
-B. Khác, những cái khác
-C. Một cốc trà
-D. Lượng từ cho vật dài
-Đáp án: B
-Lời giải: 其他 đọc là qítā, nghĩa là Khác, những cái khác. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 225.
-Độ khó: Dễ
-Câu 48. Chọn Hán tự có phiên âm “qítā” và nghĩa “Khác, những cái khác”.
-A. 要
-B. 其他
-C. 条
-D. 公斤
-Đáp án: B
-Lời giải: 其他 đọc là qítā, nghĩa là Khác, những cái khác. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 225.
-Độ khó: Dễ
-Câu 49. Trong bài học, “水果” có nghĩa là gì?
-A. Hoa quả, trái cây
-B. Một cốc trà sữa
-C. Muốn, cần, phải
-D. Nhanh
+Độ khó: Vừa
+Câu 22. Chọn Hán tự có phiên âm “dì” và nghĩa “Tiền tố chỉ thứ tự”.
+A. 第
+B. 不
+C. 也
+D. 字
 Đáp án: A
-Lời giải: 水果 đọc là shuǐguǒ, nghĩa là Hoa quả, trái cây. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 226.
-Độ khó: Dễ
-Câu 50. Chọn Hán tự có phiên âm “shuǐguǒ” và nghĩa “Hoa quả, trái cây”.
-A. 杯
-B. 西瓜
-C. 孩子
+Lời giải: 第 đọc là dì, nghĩa là Tiền tố chỉ thứ tự. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 223.
+Độ khó: Vừa
+Câu 23. Chọn Hán tự có phiên âm “biéde” và nghĩa “Khác”.
+A. 别的
+B. 利的
+C. 到的
+D. 列的
+Đáp án: A
+Lời giải: 别的 đọc là biéde, nghĩa là Khác. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 224.
+Độ khó: Vừa
+Câu 24. Chọn Hán tự có phiên âm “qítā” và nghĩa “Khác, những cái khác”.
+A. 其他
+B. 其她
+C. 其池
+D. 其地
+Đáp án: A
+Lời giải: 其他 đọc là qítā, nghĩa là Khác, những cái khác. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 225.
+Độ khó: Vừa
+Câu 25. Chọn Hán tự có phiên âm “shuǐguǒ” và nghĩa “Hoa quả, trái cây”.
+A. 榴莲
+B. 芒果
+C. 苹果
 D. 水果
 Đáp án: D
 Lời giải: 水果 đọc là shuǐguǒ, nghĩa là Hoa quả, trái cây. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 226.
-Độ khó: Dễ
-Câu 51. Trong bài học, “种” có nghĩa là gì?
-A. Một cốc trà sữa
-B. Loại
-C. Lượng từ cho miếng, khối
-D. Tiền tố chỉ thứ tự
-Đáp án: B
-Lời giải: 种 đọc là zhǒng, nghĩa là Loại. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 227.
-Độ khó: Dễ
-Câu 52. Chọn Hán tự có phiên âm “zhǒng” và nghĩa “Loại”.
-A. 牛奶
-B. 椰子
-C. 面
+Độ khó: Vừa
+Câu 26. Chọn Hán tự có phiên âm “zhǒng” và nghĩa “Loại”.
+A. 几
+B. 呢
+C. 钱
 D. 种
 Đáp án: D
 Lời giải: 种 đọc là zhǒng, nghĩa là Loại. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 227.
-Độ khó: Dễ
-Câu 53. Trong bài học, “树” có nghĩa là gì?
-A. Sủi cảo
-B. Sữa bò
-C. Bánh bao
-D. Cây
-Đáp án: D
+Độ khó: Vừa
+Câu 27. Chọn Hán tự có phiên âm “shù” và nghĩa “Cây”.
+A. 近
+B. 树
+C. 帅
+D. 进
+Đáp án: B
 Lời giải: 树 đọc là shù, nghĩa là Cây. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 228.
-Độ khó: Dễ
-Câu 54. Chọn Hán tự có phiên âm “shù” và nghĩa “Cây”.
-A. 树
-B. 蔬菜
-C. 朵
-D. 新鲜
-Đáp án: A
-Lời giải: 树 đọc là shù, nghĩa là Cây. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 228.
-Độ khó: Dễ
-Câu 55. Trong bài học, “记得” có nghĩa là gì?
-A. Nhớ
-B. Bánh màn thầu
-C. Xoài
-D. Hai (dùng khi đếm số lượng)
+Độ khó: Vừa
+Câu 28. Chọn Hán tự có phiên âm “jìde” và nghĩa “Nhớ”.
+A. 记得
+B. 朋友
+C. 请问
+D. 觉得
 Đáp án: A
 Lời giải: 记得 đọc là jìde, nghĩa là Nhớ. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 232.
-Độ khó: Dễ
-Câu 56. Chọn Hán tự có phiên âm “jìde” và nghĩa “Nhớ”.
-A. 其他
-B. 记得
-C. 孩子
-D. 还是
-Đáp án: B
-Lời giải: 记得 đọc là jìde, nghĩa là Nhớ. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 232.
-Độ khó: Dễ
-Câu 57. Trong bài học, “菜” có nghĩa là gì?
-A. Đói
-B. Món ăn, rau
-C. No
-D. Dưa hấu
+Độ khó: Vừa
+Câu 29. Chọn Hán tự có phiên âm “cài” và nghĩa “Món ăn, rau”.
+A. 是
+B. 菜
+C. 十
+D. 远
 Đáp án: B
 Lời giải: 菜 đọc là cài, nghĩa là Món ăn, rau. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 233.
-Độ khó: Dễ
-Câu 58. Chọn Hán tự có phiên âm “cài” và nghĩa “Món ăn, rau”.
-A. 橙子
-B. 番石榴
-C. 菜
-D. 面
-Đáp án: C
-Lời giải: 菜 đọc là cài, nghĩa là Món ăn, rau. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 233.
-Độ khó: Dễ
-Câu 59. Trong bài học, “牛肉” có nghĩa là gì?
-A. Một bát cơm
-B. Sủi cảo
-C. Lượng từ chung
-D. Thịt bò
-Đáp án: D
-Lời giải: 牛肉 đọc là niúròu, nghĩa là Thịt bò. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 234.
-Độ khó: Dễ
-Câu 60. Chọn Hán tự có phiên âm “niúròu” và nghĩa “Thịt bò”.
-A. 饭店
+Độ khó: Vừa
+Câu 30. Chọn Hán tự có phiên âm “niúròu” và nghĩa “Thịt bò”.
+A. 午肉
 B. 牛肉
-C. 椰子
+C. 生肉
+D. 年肉
+Đáp án: B
+Lời giải: 牛肉 đọc là niúròu, nghĩa là Thịt bò. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 234.
+Độ khó: Vừa
+Câu 31. Chọn Hán tự có phiên âm “qīngcài” và nghĩa “Rau xanh”.
+A. 青菜
+B. 蔬菜
+C. 奶茶
+D. 越南
+Đáp án: A
+Lời giải: 青菜 đọc là qīngcài, nghĩa là Rau xanh. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 235.
+Độ khó: Vừa
+Câu 32. Chọn Hán tự có phiên âm “shūcài” và nghĩa “Rau củ”.
+A. 苹果
+B. 这些
+C. 蔬菜
+D. 青菜
+Đáp án: C
+Lời giải: 蔬菜 đọc là shūcài, nghĩa là Rau củ. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 236.
+Độ khó: Vừa
+Câu 33. Chọn Hán tự có phiên âm “xīnxiān” và nghĩa “Tươi”.
+A. 宿舍
+B. 别的
+C. 新鲜
+D. 那些
+Đáp án: C
+Lời giải: 新鲜 đọc là xīnxiān, nghĩa là Tươi. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 237.
+Độ khó: Vừa
+Câu 34. Chọn Hán tự có phiên âm “mántou” và nghĩa “Bánh màn thầu”.
+A. 认识
+B. 馒头
+C. 其他
+D. 公斤
+Đáp án: B
+Lời giải: 馒头 đọc là mántou, nghĩa là Bánh màn thầu. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 238.
+Độ khó: Vừa
+Câu 35. Chọn Hán tự có phiên âm “bāozi” và nghĩa “Bánh bao”.
+A. 橙子
+B. 杯子
+C. 橘子
+D. 包子
+Đáp án: D
+Lời giải: 包子 đọc là bāozi, nghĩa là Bánh bao. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 239.
+Độ khó: Vừa
+Câu 36. Chọn Hán tự có phiên âm “jiǎozi” và nghĩa “Sủi cảo”.
+A. 孩子
+B. 包子
+C. 饺子
+D. 杯子
+Đáp án: C
+Lời giải: 饺子 đọc là jiǎozi, nghĩa là Sủi cảo. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 240.
+Độ khó: Vừa
+Câu 37. Chọn Hán tự có phiên âm “nǎichá” và nghĩa “Trà sữa”.
+A. 奶茶
+B. 中国
+C. 泡茶
+D. 香蕉
+Đáp án: A
+Lời giải: 奶茶 đọc là nǎichá, nghĩa là Trà sữa. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 241.
+Độ khó: Vừa
+Câu 38. Chọn Hán tự có phiên âm “pào chá” và nghĩa “Pha trà”.
+A. 大家
+B. 泡茶
+C. 奶茶
+D. 女士
+Đáp án: B
+Lời giải: 泡茶 đọc là pào chá, nghĩa là Pha trà. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 242.
+Độ khó: Vừa
+Câu 39. Chọn Hán tự có phiên âm “fàn” và nghĩa “Cơm, bữa ăn”.
+A. 喝
+B. 饭
+C. 有
+D. 块
+Đáp án: B
+Lời giải: 饭 đọc là fàn, nghĩa là Cơm, bữa ăn. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 243.
+Độ khó: Vừa
+Câu 40. Chọn Hán tự có phiên âm “fànguǎn” và nghĩa “Quán cơm, quán ăn”.
+A. 先生
+B. 饭馆
+C. 她们
+D. 饭店
+Đáp án: B
+Lời giải: 饭馆 đọc là fànguǎn, nghĩa là Quán cơm, quán ăn. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 244.
+Độ khó: Vừa
+Câu 41. Chọn Hán tự có phiên âm “fàndiàn” và nghĩa “Nhà hàng”.
+A. 请坐
+B. 饭店
+C. 饭馆
+D. 馒头
+Đáp án: B
+Lời giải: 饭店 đọc là fàndiàn, nghĩa là Nhà hàng. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 245.
+Độ khó: Vừa
+Câu 42. Chọn Hán tự có phiên âm “gōngjīn” và nghĩa “Kilôgam”.
+A. 公司
+B. 公斤
+C. 馒头
+D. 您好
+Đáp án: B
+Lời giải: 公斤 đọc là gōngjīn, nghĩa là Kilôgam. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 246.
+Độ khó: Vừa
+Câu 43. Chọn Hán tự có phiên âm “bǎo” và nghĩa “No”.
+A. 饱
+B. 离
+C. 远
+D. 吗
+Đáp án: A
+Lời giải: 饱 đọc là bǎo, nghĩa là No. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 247.
+Độ khó: Vừa
+Câu 44. Chọn Hán tự có phiên âm “màn” và nghĩa “Chậm”.
+A. 幅
+B. 慢
+C. 都
+D. 张
+Đáp án: B
+Lời giải: 慢 đọc là màn, nghĩa là Chậm. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 248.
+Độ khó: Vừa
+Câu 45. Chọn Hán tự có phiên âm “yǒudiǎnr” và nghĩa “Hơi, có một chút”.
+A. 日本人
+B. 中国人
+C. 一点儿
+D. 有点儿
+Đáp án: D
+Lời giải: 有点儿 đọc là yǒudiǎnr, nghĩa là Hơi, có một chút. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 249.
+Độ khó: Vừa
+Câu 46. Chọn Hán tự có phiên âm “liǎng” và nghĩa “Hai (dùng khi đếm số lượng)”.
+A. 美
+B. 叫
+C. 两
+D. 的
+Đáp án: C
+Lời giải: 两 đọc là liǎng, nghĩa là Hai (dùng khi đếm số lượng). Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 250.
+Độ khó: Vừa
+Câu 47. Chọn Hán tự có phiên âm “yì wǎn mǐfàn” và nghĩa “Một bát cơm”.
+A. 一杯奶茶
+B. 一碗米饭
+C. 一点儿
+D. 人民广场
+Đáp án: B
+Lời giải: 一碗米饭 đọc là yì wǎn mǐfàn, nghĩa là Một bát cơm. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 251.
+Độ khó: Vừa
+Câu 48. Chọn Hán tự có phiên âm “yì bēi chá” và nghĩa “Một cốc trà”.
+A. 一点儿
+B. 中国人
+C. 一杯茶
+D. 大家好
+Đáp án: C
+Lời giải: 一杯茶 đọc là yì bēi chá, nghĩa là Một cốc trà. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 252.
+Độ khó: Vừa
+Câu 49. Chọn Hán tự có phiên âm “yì bēi nǎichá” và nghĩa “Một cốc trà sữa”.
+A. 一碗米饭
+B. 一杯茶
+C. 人民广场
+D. 一杯奶茶
+Đáp án: D
+Lời giải: 一杯奶茶 đọc là yì bēi nǎichá, nghĩa là Một cốc trà sữa. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 253.
+Độ khó: Vừa
+Câu 50. Chọn Hán tự có phiên âm “píngguǒ” và nghĩa “Táo”.
+A. 馒头
+B. 苹果
+C. 水果
+D. 芒果
+Đáp án: B
+Lời giải: 苹果 đọc là píngguǒ, nghĩa là Táo. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 257.
+Độ khó: Vừa
+Câu 51. Chọn Hán tự có phiên âm “mángguǒ” và nghĩa “Xoài”.
+A. 水果
+B. 芒果
+C. 苹果
+D. 一共
+Đáp án: B
+Lời giải: 芒果 đọc là mángguǒ, nghĩa là Xoài. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 258.
+Độ khó: Vừa
+Câu 52. Chọn Hán tự có phiên âm “xiāngjiāo” và nghĩa “Chuối”.
+A. 门口
+B. 香蕉
+C. 姑娘
+D. 帅哥
+Đáp án: B
+Lời giải: 香蕉 đọc là xiāngjiāo, nghĩa là Chuối. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 259.
+Độ khó: Vừa
+Câu 53. Chọn Hán tự có phiên âm “yēzi” và nghĩa “Dừa”.
+A. 椰子
+B. 孩子
+C. 橙子
+D. 包子
+Đáp án: A
+Lời giải: 椰子 đọc là yēzi, nghĩa là Dừa. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 260.
+Độ khó: Vừa
+Câu 54. Chọn Hán tự có phiên âm “fānshíliu” và nghĩa “Ổi”.
+A. 番石榴
+B. 男朋友
+C. 对不起
+D. 英国人
+Đáp án: A
+Lời giải: 番石榴 đọc là fānshíliu, nghĩa là Ổi. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 261.
+Độ khó: Vừa
+Câu 55. Chọn Hán tự có phiên âm “shíliu” và nghĩa “Lựu”.
+A. 石榴
+B. 您好
+C. 帅哥
+D. 你们
+Đáp án: A
+Lời giải: 石榴 đọc là shíliu, nghĩa là Lựu. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 262.
+Độ khó: Vừa
+Câu 56. Chọn Hán tự có phiên âm “liúlián” và nghĩa “Sầu riêng”.
+A. 觉得
+B. 榴莲
+C. 美国
+D. 什么
+Đáp án: B
+Lời giải: 榴莲 đọc là liúlián, nghĩa là Sầu riêng. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 263.
+Độ khó: Vừa
+Câu 57. Chọn Hán tự có phiên âm “bōluómì” và nghĩa “Mít”.
+A. 有点儿
+B. 越南人
+C. 菠萝蜜
+D. 胡萝卜
+Đáp án: C
+Lời giải: 菠萝蜜 đọc là bōluómì, nghĩa là Mít. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 264.
+Độ khó: Vừa
+Câu 58. Chọn Hán tự có phiên âm “bōluó” và nghĩa “Dứa”.
+A. 菠萝
+B. 什么
+C. 广场
+D. 这些
+Đáp án: A
+Lời giải: 菠萝 đọc là bōluó, nghĩa là Dứa. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 265.
+Độ khó: Vừa
+Câu 59. Chọn Hán tự có phiên âm “xīguā” và nghĩa “Dưa hấu”.
+A. 学生
+B. 公斤
+C. 黄瓜
+D. 西瓜
+Đáp án: D
+Lời giải: 西瓜 đọc là xīguā, nghĩa là Dưa hấu. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 266.
+Độ khó: Vừa
+Câu 60. Chọn Hán tự có phiên âm “chéngzi” và nghĩa “Cam”.
+A. 包子
+B. 孩子
+C. 橙子
+D. 饺子
+Đáp án: C
+Lời giải: 橙子 đọc là chéngzi, nghĩa là Cam. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 267.
+Độ khó: Vừa
+Câu 61. Chọn Hán tự có phiên âm “júzi” và nghĩa “Quýt”.
+A. 椰子
+B. 饺子
+C. 橘子
+D. 孩子
+Đáp án: C
+Lời giải: 橘子 đọc là júzi, nghĩa là Quýt. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 268.
+Độ khó: Vừa
+Câu 62. Chọn Hán tự có phiên âm “huángguā” và nghĩa “Dưa chuột”.
+A. 黄瓜
+B. 西瓜
+C. 司机
+D. 下午
+Đáp án: A
+Lời giải: 黄瓜 đọc là huángguā, nghĩa là Dưa chuột. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 269.
+Độ khó: Vừa
+Câu 63. Chọn Hán tự có phiên âm “húluóbo” và nghĩa “Cà rốt”.
+A. 中国人
+B. 胡萝卜
+C. 菠萝蜜
+D. 对不起
+Đáp án: B
+Lời giải: 胡萝卜 đọc là húluóbo, nghĩa là Cà rốt. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 270.
+Độ khó: Vừa
+Câu 64. Chọn Hán tự có phiên âm “zhāng” và nghĩa “Lượng từ cho tờ, vật phẳng”.
+A. 男
+B. 三
+C. 一
+D. 张
+Đáp án: D
+Lời giải: 张 đọc là zhāng, nghĩa là Lượng từ cho tờ, vật phẳng. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 274.
+Độ khó: Vừa
+Câu 65. Chọn Hán tự có phiên âm “kē” và nghĩa “Lượng từ cho cây”.
+A. 国
+B. 棵
+C. 张
+D. 六
+Đáp án: B
+Lời giải: 棵 đọc là kē, nghĩa là Lượng từ cho cây. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 275.
+Độ khó: Vừa
+Câu 66. Chọn Hán tự có phiên âm “duǒ” và nghĩa “Lượng từ cho bông hoa”.
+A. 朵
+B. 卖
+C. 有
+D. 钱
+Đáp án: A
+Lời giải: 朵 đọc là duǒ, nghĩa là Lượng từ cho bông hoa. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 276.
+Độ khó: Vừa
+Câu 67. Chọn Hán tự có phiên âm “tiáo” và nghĩa “Lượng từ cho vật dài”.
+A. 小
+B. 我
+C. 吃
+D. 条
+Đáp án: D
+Lời giải: 条 đọc là tiáo, nghĩa là Lượng từ cho vật dài. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 277.
+Độ khó: Vừa
+Câu 68. Chọn Hán tự có phiên âm “zhī” và nghĩa “Lượng từ cho động vật”.
+A. 它
+B. 只
+C. 很
+D. 十
+Đáp án: B
+Lời giải: 只 đọc là zhī, nghĩa là Lượng từ cho động vật. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 278.
+Độ khó: Vừa
+Câu 69. Chọn Hán tự có phiên âm “fú” và nghĩa “Lượng từ cho tranh”.
+A. 还
+B. 幅
+C. 三
 D. 杯
 Đáp án: B
-Lời giải: 牛肉 đọc là niúròu, nghĩa là Thịt bò. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 234.
-Độ khó: Dễ
-Câu 61. Trong bài học, “青菜” có nghĩa là gì?
-A. Chuối
-B. Lượng từ cho sách
-C. Rau xanh
-D. Lượng từ cho động vật
-Đáp án: C
-Lời giải: 青菜 đọc là qīngcài, nghĩa là Rau xanh. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 235.
-Độ khó: Dễ
-Câu 62. Chọn Hán tự có phiên âm “qīngcài” và nghĩa “Rau xanh”.
-A. 青菜
-B. 碗
-C. 饭店
-D. 喝
-Đáp án: A
-Lời giải: 青菜 đọc là qīngcài, nghĩa là Rau xanh. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 235.
-Độ khó: Dễ
-Câu 63. Trong bài học, “蔬菜” có nghĩa là gì?
-A. Chậm
-B. Lượng từ cho cây
-C. Dứa
-D. Rau củ
-Đáp án: D
-Lời giải: 蔬菜 đọc là shūcài, nghĩa là Rau củ. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 236.
-Độ khó: Dễ
-Câu 64. Chọn Hán tự có phiên âm “shūcài” và nghĩa “Rau củ”.
-A. 菠萝蜜
-B. 蔬菜
-C. 牛肉
-D. 橙子
-Đáp án: B
-Lời giải: 蔬菜 đọc là shūcài, nghĩa là Rau củ. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 236.
-Độ khó: Dễ
-Câu 65. Trong bài học, “新鲜” có nghĩa là gì?
-A. Tươi
-B. Món ăn, rau
-C. Nhớ
-D. Mua
-Đáp án: A
-Lời giải: 新鲜 đọc là xīnxiān, nghĩa là Tươi. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 237.
-Độ khó: Dễ
-Câu 66. Chọn Hán tự có phiên âm “xīnxiān” và nghĩa “Tươi”.
-A. 公斤
-B. 橘子
-C. 茶
-D. 新鲜
-Đáp án: D
-Lời giải: 新鲜 đọc là xīnxiān, nghĩa là Tươi. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 237.
-Độ khó: Dễ
-Câu 67. Trong bài học, “馒头” có nghĩa là gì?
-A. Bánh bao
-B. Dưa hấu
-C. Bánh màn thầu
-D. Xoài
-Đáp án: C
-Lời giải: 馒头 đọc là mántou, nghĩa là Bánh màn thầu. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 238.
-Độ khó: Dễ
-Câu 68. Chọn Hán tự có phiên âm “mántou” và nghĩa “Bánh màn thầu”.
-A. 碗
-B. 馒头
-C. 慢
-D. 新鲜
-Đáp án: B
-Lời giải: 馒头 đọc là mántou, nghĩa là Bánh màn thầu. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 238.
-Độ khó: Dễ
-Câu 69. Trong bài học, “包子” có nghĩa là gì?
-A. Chuối
-B. Một chút
-C. Bánh bao
-D. Khác, những cái khác
-Đáp án: C
-Lời giải: 包子 đọc là bāozi, nghĩa là Bánh bao. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 239.
-Độ khó: Dễ
-Câu 70. Chọn Hán tự có phiên âm “bāozi” và nghĩa “Bánh bao”.
-A. 别的
-B. 斤
-C. 包子
-D. 菠萝
-Đáp án: C
-Lời giải: 包子 đọc là bāozi, nghĩa là Bánh bao. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 239.
-Độ khó: Dễ
-Câu 71. Trong bài học, “饺子” có nghĩa là gì?
-A. Sủi cảo
-B. Bánh bao
-C. Cơm trắng
-D. Một chút
-Đáp án: A
-Lời giải: 饺子 đọc là jiǎozi, nghĩa là Sủi cảo. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 240.
-Độ khó: Dễ
-Câu 72. Chọn Hán tự có phiên âm “jiǎozi” và nghĩa “Sủi cảo”.
-A. 本
-B. 泡茶
-C. 饺子
-D. 一碗米饭
-Đáp án: C
-Lời giải: 饺子 đọc là jiǎozi, nghĩa là Sủi cảo. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 240.
-Độ khó: Dễ
-Câu 73. Trong bài học, “奶茶” có nghĩa là gì?
-A. Sầu riêng
-B. Một cốc trà
-C. Trà sữa
-D. Một cốc trà sữa
-Đáp án: C
-Lời giải: 奶茶 đọc là nǎichá, nghĩa là Trà sữa. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 241.
-Độ khó: Dễ
-Câu 74. Chọn Hán tự có phiên âm “nǎichá” và nghĩa “Trà sữa”.
-A. 个
-B. 胡萝卜
-C. 奶茶
-D. 有点儿
-Đáp án: C
-Lời giải: 奶茶 đọc là nǎichá, nghĩa là Trà sữa. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 241.
-Độ khó: Dễ
-Câu 75. Trong bài học, “泡茶” có nghĩa là gì?
-A. Mít
-B. Lượng từ cho vật dài
-C. Tiền tố chỉ thứ tự
-D. Pha trà
-Đáp án: D
-Lời giải: 泡茶 đọc là pào chá, nghĩa là Pha trà. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 242.
-Độ khó: Dễ
-Câu 76. Chọn Hán tự có phiên âm “pào chá” và nghĩa “Pha trà”.
-A. 要
-B. 泡茶
-C. 饭店
-D. 第
-Đáp án: B
-Lời giải: 泡茶 đọc là pào chá, nghĩa là Pha trà. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 242.
-Độ khó: Dễ
-Câu 77. Trong bài học, “饭” có nghĩa là gì?
-A. Một cốc trà
-B. Sữa bò
-C. Hoa quả, trái cây
-D. Cơm, bữa ăn
-Đáp án: D
-Lời giải: 饭 đọc là fàn, nghĩa là Cơm, bữa ăn. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 243.
-Độ khó: Dễ
-Câu 78. Chọn Hán tự có phiên âm “fàn” và nghĩa “Cơm, bữa ăn”.
-A. 杯
-B. 牛肉
-C. 饭
-D. 一杯奶茶
-Đáp án: C
-Lời giải: 饭 đọc là fàn, nghĩa là Cơm, bữa ăn. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 243.
-Độ khó: Dễ
-Câu 79. Trong bài học, “饭馆” có nghĩa là gì?
-A. Lượng từ cho động vật
-B. Rau củ
-C. Một bát cơm
-D. Quán cơm, quán ăn
-Đáp án: D
-Lời giải: 饭馆 đọc là fànguǎn, nghĩa là Quán cơm, quán ăn. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 244.
-Độ khó: Dễ
-Câu 80. Chọn Hán tự có phiên âm “fànguǎn” và nghĩa “Quán cơm, quán ăn”.
-A. 饭馆
-B. 有点儿
-C. 面
-D. 第
-Đáp án: A
-Lời giải: 饭馆 đọc là fànguǎn, nghĩa là Quán cơm, quán ăn. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 244.
-Độ khó: Dễ
-Câu 81. Trong bài học, “饭店” có nghĩa là gì?
-A. Hay là
-B. Khác, những cái khác
-C. Ăn
-D. Nhà hàng
-Đáp án: D
-Lời giải: 饭店 đọc là fàndiàn, nghĩa là Nhà hàng. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 245.
-Độ khó: Dễ
-Câu 82. Chọn Hán tự có phiên âm “fàndiàn” và nghĩa “Nhà hàng”.
-A. 包子
-B. 青菜
-C. 饭店
-D. 新鲜
-Đáp án: C
-Lời giải: 饭店 đọc là fàndiàn, nghĩa là Nhà hàng. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 245.
-Độ khó: Dễ
-Câu 83. Trong bài học, “公斤” có nghĩa là gì?
-A. Quýt
-B. Đứa trẻ
-C. Chậm
-D. Kilôgam
-Đáp án: D
-Lời giải: 公斤 đọc là gōngjīn, nghĩa là Kilôgam. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 246.
-Độ khó: Dễ
-Câu 84. Chọn Hán tự có phiên âm “gōngjīn” và nghĩa “Kilôgam”.
-A. 一共
-B. 条
-C. 蔬菜
-D. 公斤
-Đáp án: D
-Lời giải: 公斤 đọc là gōngjīn, nghĩa là Kilôgam. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 246.
-Độ khó: Dễ
-Câu 85. Trong bài học, “饱” có nghĩa là gì?
-A. Lựu
-B. Thịt bò
-C. Đói
-D. No
-Đáp án: D
-Lời giải: 饱 đọc là bǎo, nghĩa là No. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 247.
-Độ khó: Dễ
-Câu 86. Chọn Hán tự có phiên âm “bǎo” và nghĩa “No”.
-A. 饭
-B. 张
-C. 饱
-D. 蔬菜
-Đáp án: C
-Lời giải: 饱 đọc là bǎo, nghĩa là No. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 247.
-Độ khó: Dễ
-Câu 87. Trong bài học, “慢” có nghĩa là gì?
-A. Loại
-B. Bánh bao
-C. Chậm
-D. Dưa hấu
-Đáp án: C
-Lời giải: 慢 đọc là màn, nghĩa là Chậm. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 248.
-Độ khó: Dễ
-Câu 88. Chọn Hán tự có phiên âm “màn” và nghĩa “Chậm”.
-A. 饭店
-B. 想
-C. 慢
-D. 饺子
-Đáp án: C
-Lời giải: 慢 đọc là màn, nghĩa là Chậm. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 248.
-Độ khó: Dễ
-Câu 89. Trong bài học, “有点儿” có nghĩa là gì?
-A. Lượng từ cho bông hoa
-B. Hơi, có một chút
-C. Trà sữa
-D. Táo
-Đáp án: B
-Lời giải: 有点儿 đọc là yǒudiǎnr, nghĩa là Hơi, có một chút. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 249.
-Độ khó: Dễ
-Câu 90. Chọn Hán tự có phiên âm “yǒudiǎnr” và nghĩa “Hơi, có một chút”.
-A. 苹果
-B. 饺子
-C. 想
-D. 有点儿
-Đáp án: D
-Lời giải: 有点儿 đọc là yǒudiǎnr, nghĩa là Hơi, có một chút. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 249.
-Độ khó: Dễ
-Câu 91. Trong bài học, “两” có nghĩa là gì?
-A. Dưa chuột
-B. Rau củ
-C. Nhanh
-D. Hai (dùng khi đếm số lượng)
-Đáp án: D
-Lời giải: 两 đọc là liǎng, nghĩa là Hai (dùng khi đếm số lượng). Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 250.
-Độ khó: Dễ
-Câu 92. Chọn Hán tự có phiên âm “liǎng” và nghĩa “Hai (dùng khi đếm số lượng)”.
-A. 买
-B. 两
-C. 棵
-D. 牛肉
-Đáp án: B
-Lời giải: 两 đọc là liǎng, nghĩa là Hai (dùng khi đếm số lượng). Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 250.
-Độ khó: Dễ
-Câu 93. Trong bài học, “一碗米饭” có nghĩa là gì?
-A. Muốn, nhớ, nghĩ
-B. Mua
-C. Một bát cơm
-D. Bánh màn thầu
-Đáp án: C
-Lời giải: 一碗米饭 đọc là yì wǎn mǐfàn, nghĩa là Một bát cơm. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 251.
-Độ khó: Dễ
-Câu 94. Chọn Hán tự có phiên âm “yì wǎn mǐfàn” và nghĩa “Một bát cơm”.
-A. 菠萝蜜
-B. 一碗米饭
-C. 菜
-D. 榴莲
-Đáp án: B
-Lời giải: 一碗米饭 đọc là yì wǎn mǐfàn, nghĩa là Một bát cơm. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 251.
-Độ khó: Dễ
-Câu 95. Trong bài học, “一杯茶” có nghĩa là gì?
-A. Dưa chuột
-B. Đói
-C. Một cốc trà
-D. Bán
-Đáp án: C
-Lời giải: 一杯茶 đọc là yì bēi chá, nghĩa là Một cốc trà. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 252.
-Độ khó: Dễ
-Câu 96. Chọn Hán tự có phiên âm “yì bēi chá” và nghĩa “Một cốc trà”.
-A. 第
-B. 胡萝卜
-C. 一杯茶
-D. 茶
-Đáp án: C
-Lời giải: 一杯茶 đọc là yì bēi chá, nghĩa là Một cốc trà. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 252.
-Độ khó: Dễ
-Câu 97. Trong bài học, “一杯奶茶” có nghĩa là gì?
-A. Hai (dùng khi đếm số lượng)
-B. Bán
-C. Một cốc trà sữa
-D. Mít
-Đáp án: C
-Lời giải: 一杯奶茶 đọc là yì bēi nǎichá, nghĩa là Một cốc trà sữa. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 253.
-Độ khó: Dễ
-Câu 98. Chọn Hán tự có phiên âm “yì bēi nǎichá” và nghĩa “Một cốc trà sữa”.
-A. 想
-B. 只
-C. 公斤
-D. 一杯奶茶
-Đáp án: D
-Lời giải: 一杯奶茶 đọc là yì bēi nǎichá, nghĩa là Một cốc trà sữa. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 253.
-Độ khó: Dễ
-Câu 99. Trong bài học, “苹果” có nghĩa là gì?
-A. Cân Trung Quốc (500 g)
-B. Cà rốt
-C. Khác
-D. Táo
-Đáp án: D
-Lời giải: 苹果 đọc là píngguǒ, nghĩa là Táo. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 257.
-Độ khó: Dễ
-Câu 100. Chọn Hán tự có phiên âm “píngguǒ” và nghĩa “Táo”.
-A. 苹果
-B. 棵
-C. 饭馆
-D. 菜
-Đáp án: A
-Lời giải: 苹果 đọc là píngguǒ, nghĩa là Táo. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 257.
-Độ khó: Dễ
-Câu 101. Trong bài học, “芒果” có nghĩa là gì?
-A. Bánh màn thầu
-B. Xoài
-C. Lượng từ cho vật dài
-D. No
-Đáp án: B
-Lời giải: 芒果 đọc là mángguǒ, nghĩa là Xoài. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 258.
-Độ khó: Dễ
-Câu 102. Chọn Hán tự có phiên âm “mángguǒ” và nghĩa “Xoài”.
-A. 芒果
-B. 馒头
-C. 公斤
-D. 条
-Đáp án: A
-Lời giải: 芒果 đọc là mángguǒ, nghĩa là Xoài. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 258.
-Độ khó: Dễ
-Câu 103. Trong bài học, “香蕉” có nghĩa là gì?
-A. Dứa
-B. Sủi cảo
-C. Chuối
-D. Một bát cơm
-Đáp án: C
-Lời giải: 香蕉 đọc là xiāngjiāo, nghĩa là Chuối. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 259.
-Độ khó: Dễ
-Câu 104. Chọn Hán tự có phiên âm “xiāngjiāo” và nghĩa “Chuối”.
-A. 香蕉
-B. 番石榴
-C. 个
-D. 饱
-Đáp án: A
-Lời giải: 香蕉 đọc là xiāngjiāo, nghĩa là Chuối. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 259.
-Độ khó: Dễ
-Câu 105. Trong bài học, “椰子” có nghĩa là gì?
-A. Một cốc trà
-B. Dừa
-C. Một chút
-D. Mua
-Đáp án: B
-Lời giải: 椰子 đọc là yēzi, nghĩa là Dừa. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 260.
-Độ khó: Dễ
-Câu 106. Chọn Hán tự có phiên âm “yēzi” và nghĩa “Dừa”.
-A. 吃
-B. 椰子
-C. 条
-D. 树
-Đáp án: B
-Lời giải: 椰子 đọc là yēzi, nghĩa là Dừa. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 260.
-Độ khó: Dễ
-Câu 107. Trong bài học, “番石榴” có nghĩa là gì?
-A. Thịt bò
-B. Ổi
-C. Hay là
-D. Khác
-Đáp án: B
-Lời giải: 番石榴 đọc là fānshíliu, nghĩa là Ổi. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 261.
-Độ khó: Dễ
-Câu 108. Chọn Hán tự có phiên âm “fānshíliu” và nghĩa “Ổi”.
-A. 个
-B. 包子
-C. 番石榴
-D. 树
-Đáp án: C
-Lời giải: 番石榴 đọc là fānshíliu, nghĩa là Ổi. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 261.
-Độ khó: Dễ
-Câu 109. Trong bài học, “石榴” có nghĩa là gì?
-A. Lượng từ chung
-B. Lựu
-C. Cái cốc
-D. Lượng từ cho tờ, vật phẳng
-Đáp án: B
-Lời giải: 石榴 đọc là shíliu, nghĩa là Lựu. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 262.
-Độ khó: Dễ
-Câu 110. Chọn Hán tự có phiên âm “shíliu” và nghĩa “Lựu”.
-A. 石榴
-B. 斤
-C. 一点儿
-D. 水果
-Đáp án: A
-Lời giải: 石榴 đọc là shíliu, nghĩa là Lựu. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 262.
-Độ khó: Dễ
-Câu 111. Trong bài học, “榴莲” có nghĩa là gì?
-A. Hay là
-B. Ăn
-C. Thịt bò
-D. Sầu riêng
-Đáp án: D
-Lời giải: 榴莲 đọc là liúlián, nghĩa là Sầu riêng. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 263.
-Độ khó: Dễ
-Câu 112. Chọn Hán tự có phiên âm “liúlián” và nghĩa “Sầu riêng”.
-A. 榴莲
-B. 香蕉
-C. 吃
-D. 别的
-Đáp án: A
-Lời giải: 榴莲 đọc là liúlián, nghĩa là Sầu riêng. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 263.
-Độ khó: Dễ
-Câu 113. Trong bài học, “菠萝蜜” có nghĩa là gì?
-A. Lựu
-B. Mít
-C. Trà
-D. Khác, những cái khác
-Đáp án: B
-Lời giải: 菠萝蜜 đọc là bōluómì, nghĩa là Mít. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 264.
-Độ khó: Dễ
-Câu 114. Chọn Hán tự có phiên âm “bōluómì” và nghĩa “Mít”.
-A. 牛肉
-B. 菠萝蜜
-C. 水果
-D. 还是
-Đáp án: B
-Lời giải: 菠萝蜜 đọc là bōluómì, nghĩa là Mít. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 264.
-Độ khó: Dễ
-Câu 115. Trong bài học, “菠萝” có nghĩa là gì?
-A. Dứa
-B. Nhớ
-C. Lượng từ cho bông hoa
-D. Bánh bao
-Đáp án: A
-Lời giải: 菠萝 đọc là bōluó, nghĩa là Dứa. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 265.
-Độ khó: Dễ
-Câu 116. Chọn Hán tự có phiên âm “bōluó” và nghĩa “Dứa”.
-A. 饭馆
-B. 菠萝
-C. 吃
-D. 奶茶
-Đáp án: B
-Lời giải: 菠萝 đọc là bōluó, nghĩa là Dứa. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 265.
-Độ khó: Dễ
-Câu 117. Trong bài học, “西瓜” có nghĩa là gì?
-A. Quýt
-B. Hay là
-C. Dứa
-D. Dưa hấu
-Đáp án: D
-Lời giải: 西瓜 đọc là xīguā, nghĩa là Dưa hấu. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 266.
-Độ khó: Dễ
-Câu 118. Chọn Hán tự có phiên âm “xīguā” và nghĩa “Dưa hấu”.
-A. 公斤
-B. 西瓜
-C. 幅
-D. 卖
-Đáp án: B
-Lời giải: 西瓜 đọc là xīguā, nghĩa là Dưa hấu. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 266.
-Độ khó: Dễ
-Câu 119. Trong bài học, “橙子” có nghĩa là gì?
-A. Nhà hàng
-B. Cơm trắng
-C. Hay là
-D. Cam
-Đáp án: D
-Lời giải: 橙子 đọc là chéngzi, nghĩa là Cam. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 267.
-Độ khó: Dễ
-Câu 120. Chọn Hán tự có phiên âm “chéngzi” và nghĩa “Cam”.
-A. 杯子
-B. 饭店
-C. 橙子
-D. 快
-Đáp án: C
-Lời giải: 橙子 đọc là chéngzi, nghĩa là Cam. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 267.
-Độ khó: Dễ
-Câu 121. Trong bài học, “橘子” có nghĩa là gì?
-A. Cam
-B. Sủi cảo
-C. Quýt
-D. Mua
-Đáp án: C
-Lời giải: 橘子 đọc là júzi, nghĩa là Quýt. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 268.
-Độ khó: Dễ
-Câu 122. Chọn Hán tự có phiên âm “júzi” và nghĩa “Quýt”.
-A. 奶茶
-B. 苹果
-C. 杯子
-D. 橘子
-Đáp án: D
-Lời giải: 橘子 đọc là júzi, nghĩa là Quýt. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 268.
-Độ khó: Dễ
-Câu 123. Trong bài học, “黄瓜” có nghĩa là gì?
-A. Rau xanh
-B. Dưa chuột
-C. Mít
-D. Uống
-Đáp án: B
-Lời giải: 黄瓜 đọc là huángguā, nghĩa là Dưa chuột. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 269.
-Độ khó: Dễ
-Câu 124. Chọn Hán tự có phiên âm “huángguā” và nghĩa “Dưa chuột”.
-A. 要
-B. 黄瓜
-C. 饭店
-D. 牛肉
-Đáp án: B
-Lời giải: 黄瓜 đọc là huángguā, nghĩa là Dưa chuột. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 269.
-Độ khó: Dễ
-Câu 125. Trong bài học, “胡萝卜” có nghĩa là gì?
-A. Táo
-B. Ổi
-C. Cà rốt
-D. Cây
-Đáp án: C
-Lời giải: 胡萝卜 đọc là húluóbo, nghĩa là Cà rốt. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 270.
-Độ khó: Dễ
-Câu 126. Chọn Hán tự có phiên âm “húluóbo” và nghĩa “Cà rốt”.
-A. 馒头
-B. 胡萝卜
-C. 牛奶
-D. 块
-Đáp án: B
-Lời giải: 胡萝卜 đọc là húluóbo, nghĩa là Cà rốt. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 270.
-Độ khó: Dễ
-Câu 127. Trong bài học, “张” có nghĩa là gì?
-A. Hai (dùng khi đếm số lượng)
-B. No
-C. Mấy
-D. Lượng từ cho tờ, vật phẳng
-Đáp án: D
-Lời giải: 张 đọc là zhāng, nghĩa là Lượng từ cho tờ, vật phẳng. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 274.
-Độ khó: Dễ
-Câu 128. Chọn Hán tự có phiên âm “zhāng” và nghĩa “Lượng từ cho tờ, vật phẳng”.
-A. 杯子
-B. 胡萝卜
-C. 张
-D. 一杯茶
-Đáp án: C
-Lời giải: 张 đọc là zhāng, nghĩa là Lượng từ cho tờ, vật phẳng. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 274.
-Độ khó: Dễ
-Câu 129. Trong bài học, “棵” có nghĩa là gì?
-A. Món ăn, rau
-B. Mít
-C. Nhà hàng
-D. Lượng từ cho cây
-Đáp án: D
-Lời giải: 棵 đọc là kē, nghĩa là Lượng từ cho cây. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 275.
-Độ khó: Dễ
-Câu 130. Chọn Hán tự có phiên âm “kē” và nghĩa “Lượng từ cho cây”.
-A. 杯子
-B. 棵
-C. 张
-D. 吃
-Đáp án: B
-Lời giải: 棵 đọc là kē, nghĩa là Lượng từ cho cây. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 275.
-Độ khó: Dễ
-Câu 131. Trong bài học, “朵” có nghĩa là gì?
-A. Kilôgam
-B. Chuối
-C. Mít
-D. Lượng từ cho bông hoa
-Đáp án: D
-Lời giải: 朵 đọc là duǒ, nghĩa là Lượng từ cho bông hoa. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 276.
-Độ khó: Dễ
-Câu 132. Chọn Hán tự có phiên âm “duǒ” và nghĩa “Lượng từ cho bông hoa”.
-A. 黄瓜
-B. 米饭
-C. 朵
-D. 新鲜
-Đáp án: C
-Lời giải: 朵 đọc là duǒ, nghĩa là Lượng từ cho bông hoa. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 276.
-Độ khó: Dễ
-Câu 133. Trong bài học, “条” có nghĩa là gì?
-A. Lượng từ cho bông hoa
-B. Lượng từ cho vật dài
-C. Sầu riêng
-D. Pha trà
-Đáp án: B
-Lời giải: 条 đọc là tiáo, nghĩa là Lượng từ cho vật dài. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 277.
-Độ khó: Dễ
-Câu 134. Chọn Hán tự có phiên âm “tiáo” và nghĩa “Lượng từ cho vật dài”.
-A. 条
-B. 西瓜
-C. 米饭
-D. 卖
-Đáp án: A
-Lời giải: 条 đọc là tiáo, nghĩa là Lượng từ cho vật dài. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 277.
-Độ khó: Dễ
-Câu 135. Trong bài học, “只” có nghĩa là gì?
-A. Lượng từ cho động vật
-B. Lượng từ cho cây
-C. Lượng từ cho tờ, vật phẳng
-D. Bánh bao
-Đáp án: A
-Lời giải: 只 đọc là zhī, nghĩa là Lượng từ cho động vật. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 278.
-Độ khó: Dễ
-Câu 136. Chọn Hán tự có phiên âm “zhī” và nghĩa “Lượng từ cho động vật”.
-A. 西瓜
-B. 饺子
-C. 只
-D. 香蕉
-Đáp án: C
-Lời giải: 只 đọc là zhī, nghĩa là Lượng từ cho động vật. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 278.
-Độ khó: Dễ
-Câu 137. Trong bài học, “幅” có nghĩa là gì?
-A. Táo
-B. Thịt bò
-C. Lượng từ cho tranh
-D. Một chút
-Đáp án: C
 Lời giải: 幅 đọc là fú, nghĩa là Lượng từ cho tranh. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 279.
-Độ khó: Dễ
-Câu 138. Chọn Hán tự có phiên âm “fú” và nghĩa “Lượng từ cho tranh”.
-A. 幅
-B. 苹果
-C. 西瓜
-D. 饺子
-Đáp án: A
-Lời giải: 幅 đọc là fú, nghĩa là Lượng từ cho tranh. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 279.
-Độ khó: Dễ
-Câu 139. Trong bài học, “面” có nghĩa là gì?
-A. Mít
-B. Lượng từ cho gương, cờ và một số vật có mặt phẳng
-C. Cam
-D. Dứa
-Đáp án: B
-Lời giải: 面 đọc là miàn, nghĩa là Lượng từ cho gương, cờ và một số vật có mặt phẳng. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 280.
-Độ khó: Dễ
-Câu 140. Chọn Hán tự có phiên âm “miàn” và nghĩa “Lượng từ cho gương, cờ và một số vật có mặt phẳng”.
-A. 快
-B. 水果
-C. 蔬菜
+Độ khó: Vừa
+Câu 70. Chọn Hán tự có phiên âm “miàn” và nghĩa “Lượng từ cho gương, cờ và một số vật có mặt phẳng”.
+A. 你
+B. 多
+C. 吃
 D. 面
 Đáp án: D
 Lời giải: 面 đọc là miàn, nghĩa là Lượng từ cho gương, cờ và một số vật có mặt phẳng. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 280.
-Độ khó: Dễ
-Câu 141. Trong bài học, “本” có nghĩa là gì?
-A. Đói
-B. Pha trà
-C. Sữa bò
-D. Lượng từ cho sách
-Đáp án: D
+Độ khó: Vừa
+Câu 71. Chọn Hán tự có phiên âm “běn” và nghĩa “Lượng từ cho sách”.
+A. 帅
+B. 四
+C. 本
+D. 门
+Đáp án: C
 Lời giải: 本 đọc là běn, nghĩa là Lượng từ cho sách. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 281.
-Độ khó: Dễ
-Câu 142. Chọn Hán tự có phiên âm “běn” và nghĩa “Lượng từ cho sách”.
-A. 香蕉
-B. 别的
-C. 饭
-D. 本
-Đáp án: D
-Lời giải: 本 đọc là běn, nghĩa là Lượng từ cho sách. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 281.
-Độ khó: Dễ
-Câu 143. Trong bài học, “块” có nghĩa là gì?
-A. Cân Trung Quốc (500 g)
-B. Kilôgam
-C. Lượng từ cho tranh
-D. Lượng từ cho miếng, khối
-Đáp án: D
+Độ khó: Vừa
+Câu 72. Chọn Hán tự có phiên âm “kuài” và nghĩa “Lượng từ cho miếng, khối”.
+A. 贵
+B. 几
+C. 块
+D. 旧
+Đáp án: C
 Lời giải: 块 đọc là kuài, nghĩa là Lượng từ cho miếng, khối. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 282.
-Độ khó: Dễ
-Câu 144. Chọn Hán tự có phiên âm “kuài” và nghĩa “Lượng từ cho miếng, khối”.
-A. 新鲜
-B. 卖
-C. 几
-D. 块
-Đáp án: D
-Lời giải: 块 đọc là kuài, nghĩa là Lượng từ cho miếng, khối. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 282.
-Độ khó: Dễ
-Câu 145. Chọn phiên âm đúng của “菠萝蜜” với nghĩa “Mít”.
-A. bǎo
-B. chéngzi
-C. bōluómì
-D. yǒudiǎnr
-Đáp án: C
-Lời giải: 菠萝蜜 đọc là bōluómì, nghĩa là Mít. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 264.
-Độ khó: Dễ
-Câu 146. Chọn phiên âm đúng của “菠萝” với nghĩa “Dứa”.
-A. bōluó
-B. bǎo
-C. háizi
-D. yì bēi nǎichá
-Đáp án: A
-Lời giải: 菠萝 đọc là bōluó, nghĩa là Dứa. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 265.
-Độ khó: Dễ
-Câu 147. Chọn phiên âm đúng của “西瓜” với nghĩa “Dưa hấu”.
-A. fàndiàn
-B. yì bēi chá
-C. xīguā
-D. liúlián
-Đáp án: C
-Lời giải: 西瓜 đọc là xīguā, nghĩa là Dưa hấu. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 266.
-Độ khó: Dễ
-Câu 148. Chọn phiên âm đúng của “橙子” với nghĩa “Cam”.
-A. chéngzi
-B. yì bēi nǎichá
-C. niúròu
-D. mǐfàn
-Đáp án: A
-Lời giải: 橙子 đọc là chéngzi, nghĩa là Cam. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 267.
-Độ khó: Dễ
-Câu 149. Chọn phiên âm đúng của “橘子” với nghĩa “Quýt”.
-A. júzi
-B. zhǒng
-C. fú
-D. chá
-Đáp án: A
-Lời giải: 橘子 đọc là júzi, nghĩa là Quýt. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 268.
-Độ khó: Dễ
-Câu 150. Chọn phiên âm đúng của “黄瓜” với nghĩa “Dưa chuột”.
-A. huángguā
-B. bōluómì
-C. xiāngjiāo
-D. yígòng
-Đáp án: A
-Lời giải: 黄瓜 đọc là huángguā, nghĩa là Dưa chuột. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 269.
-Độ khó: Dễ
-Câu 151. Chọn phiên âm đúng của “胡萝卜” với nghĩa “Cà rốt”.
-A. húluóbo
-B. yì bēi chá
-C. shuǐguǒ
-D. tiáo
-Đáp án: A
-Lời giải: 胡萝卜 đọc là húluóbo, nghĩa là Cà rốt. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 270.
-Độ khó: Dễ
-Câu 152. Chọn phiên âm đúng của “张” với nghĩa “Lượng từ cho tờ, vật phẳng”.
-A. zhāng
-B. shíliu
-C. bāozi
-D. qítā
-Đáp án: A
-Lời giải: 张 đọc là zhāng, nghĩa là Lượng từ cho tờ, vật phẳng. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 274.
-Độ khó: Dễ
-Câu 153. Chọn phiên âm đúng của “棵” với nghĩa “Lượng từ cho cây”.
-A. jǐ
-B. háizi
-C. kē
-D. jìde
-Đáp án: C
-Lời giải: 棵 đọc là kē, nghĩa là Lượng từ cho cây. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 275.
-Độ khó: Dễ
-Câu 154. Chọn phiên âm đúng của “朵” với nghĩa “Lượng từ cho bông hoa”.
-A. duǒ
-B. fàndiàn
-C. màn
-D. shuǐguǒ
-Đáp án: A
-Lời giải: 朵 đọc là duǒ, nghĩa là Lượng từ cho bông hoa. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 276.
-Độ khó: Dễ
-Câu 155. Chọn phiên âm đúng của “条” với nghĩa “Lượng từ cho vật dài”.
-A. tiáo
-B. qítā
-C. xiāngjiāo
-D. fú
-Đáp án: A
-Lời giải: 条 đọc là tiáo, nghĩa là Lượng từ cho vật dài. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 277.
-Độ khó: Dễ
-Câu 156. Chọn phiên âm đúng của “只” với nghĩa “Lượng từ cho động vật”.
-A. bēi
-B. zhī
-C. húluóbo
-D. yēzi
-Đáp án: B
-Lời giải: 只 đọc là zhī, nghĩa là Lượng từ cho động vật. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 278.
-Độ khó: Dễ
-Câu 157. Chọn phiên âm đúng của “幅” với nghĩa “Lượng từ cho tranh”.
-A. xiāngjiāo
-B. yígòng
-C. fú
-D. shù
-Đáp án: C
-Lời giải: 幅 đọc là fú, nghĩa là Lượng từ cho tranh. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 279.
-Độ khó: Dễ
-Câu 158. Chọn phiên âm đúng của “面” với nghĩa “Lượng từ cho gương, cờ và một số vật có mặt phẳng”.
-A. niúnǎi
-B. miàn
-C. liúlián
-D. gè
-Đáp án: B
-Lời giải: 面 đọc là miàn, nghĩa là Lượng từ cho gương, cờ và một số vật có mặt phẳng. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 280.
-Độ khó: Dễ
-Câu 159. Chọn phiên âm đúng của “本” với nghĩa “Lượng từ cho sách”.
-A. běn
-B. píngguǒ
-C. huángguā
-D. jǐ
-Đáp án: A
-Lời giải: 本 đọc là běn, nghĩa là Lượng từ cho sách. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 281.
-Độ khó: Dễ
-Câu 160. Chọn phiên âm đúng của “块” với nghĩa “Lượng từ cho miếng, khối”.
-A. pào chá
-B. dì
-C. fānshíliu
-D. kuài
-Đáp án: D
-Lời giải: 块 đọc là kuài, nghĩa là Lượng từ cho miếng, khối. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 282.
-Độ khó: Dễ
-Câu 161. Vận dụng: Câu “你要吃什么？” có nghĩa là gì?
-A. Tôi muốn mua hai chiếc bánh bao.
-B. Tôi muốn mua một quyển sách tiếng Hán.
-C. Bạn muốn ăn gì?
-D. Những loại hoa quả này rất rẻ.
-Đáp án: C
-Lời giải: 你要吃什么？ — Bạn muốn ăn gì? Câu dùng từ trong danh sách bài 1–5.
 Độ khó: Vừa
-Câu 162. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Bạn muốn ăn gì?”.
-A. 一共五十块钱。
-B. 他很饱。
-C. 我要买两公斤香蕉。
-D. 你要吃什么？
-Đáp án: D
-Lời giải: 你要吃什么？ — Bạn muốn ăn gì? Câu dùng từ trong danh sách bài 1–5.
-Độ khó: Vừa
-Câu 163. Vận dụng: Câu “我要一碗米饭。” có nghĩa là gì?
-A. Tôi muốn một bát cơm.
-B. Cái cây này rất to.
-C. Tôi muốn uống một cốc trà sữa.
-D. Tổng cộng năm mươi đồng.
-Đáp án: A
-Lời giải: 我要一碗米饭。 — Tôi muốn một bát cơm. Câu dùng từ trong danh sách bài 1–5.
-Độ khó: Vừa
-Câu 164. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Tôi muốn một bát cơm.”.
-A. 这些水果很便宜。
-B. 我要一碗米饭。
-C. 我要买两公斤香蕉。
-D. 我想喝一杯茶。
-Đáp án: B
-Lời giải: 我要一碗米饭。 — Tôi muốn một bát cơm. Câu dùng từ trong danh sách bài 1–5.
-Độ khó: Vừa
-Câu 165. Vận dụng: Câu “你喝茶还是牛奶？” có nghĩa là gì?
-A. Cái cây này rất to.
+Câu 73. Vận dụng: Câu “你要吃什么？” có nghĩa là gì?
+A. Bạn muốn ăn gì?
 B. Tôi muốn một bát cơm.
-C. Tôi muốn mua hai quyển sách tiếng Hán.
+C. Tôi muốn mua hai chiếc bánh bao.
+D. Cô ấy muốn ăn sủi cảo.
+Đáp án: A
+Lời giải: 你要吃什么？ — Bạn muốn ăn gì? Câu dùng từ trong danh sách bài 1–5.
+Độ khó: Vừa
+Câu 74. Vận dụng: Câu “我要一碗米饭。” có nghĩa là gì?
+A. Tôi muốn một bát cơm.
+B. Tôi muốn uống một cốc trà sữa.
+C. Tôi muốn uống một cốc trà.
+D. Tôi còn muốn thêm một chút cơm.
+Đáp án: A
+Lời giải: 我要一碗米饭。 — Tôi muốn một bát cơm. Câu dùng từ trong danh sách bài 1–5.
+Độ khó: Vừa
+Câu 75. Vận dụng: Câu “你喝茶还是牛奶？” có nghĩa là gì?
+A. Tôi muốn uống một cốc trà.
+B. Tôi muốn uống một cốc trà sữa.
+C. Bạn muốn ăn gì?
 D. Bạn uống trà hay sữa bò?
 Đáp án: D
 Lời giải: 你喝茶还是牛奶？ — Bạn uống trà hay sữa bò? Câu dùng từ trong danh sách bài 1–5.
 Độ khó: Vừa
-Câu 166. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Bạn uống trà hay sữa bò?”.
-A. 这是什么水果？
-B. 我想买两本汉语书。
-C. 你喝茶还是牛奶？
-D. 我要买两公斤香蕉。
-Đáp án: C
-Lời giải: 你喝茶还是牛奶？ — Bạn uống trà hay sữa bò? Câu dùng từ trong danh sách bài 1–5.
-Độ khó: Vừa
-Câu 167. Vận dụng: Câu “我想买两个包子。” có nghĩa là gì?
-A. Tôi muốn uống một cốc trà sữa.
-B. Tôi còn muốn thêm một chút cơm.
-C. Tôi muốn mua hai kilôgam chuối.
-D. Tôi muốn mua hai chiếc bánh bao.
-Đáp án: D
-Lời giải: 我想买两个包子。 — Tôi muốn mua hai chiếc bánh bao. Câu dùng từ trong danh sách bài 1–5.
-Độ khó: Vừa
-Câu 168. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Tôi muốn mua hai chiếc bánh bao.”.
-A. 我想买两个包子。
-B. 这些苹果很新鲜。
-C. 我要买两公斤香蕉。
-D. 我想喝一杯奶茶。
-Đáp án: A
-Lời giải: 我想买两个包子。 — Tôi muốn mua hai chiếc bánh bao. Câu dùng từ trong danh sách bài 1–5.
-Độ khó: Vừa
-Câu 169. Vận dụng: Câu “这些苹果很新鲜。” có nghĩa là gì?
-A. Những loại hoa quả này rất rẻ.
-B. Bạn muốn ăn gì?
-C. Tôi muốn mua hai quyển sách tiếng Hán.
-D. Những quả táo này rất tươi.
-Đáp án: D
-Lời giải: 这些苹果很新鲜。 — Những quả táo này rất tươi. Câu dùng từ trong danh sách bài 1–5.
-Độ khó: Vừa
-Câu 170. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Những quả táo này rất tươi.”.
-A. 这些苹果很新鲜。
-B. 我要其他的蔬菜。
-C. 我想喝一杯奶茶。
-D. 你喝茶还是牛奶？
-Đáp án: A
-Lời giải: 这些苹果很新鲜。 — Những quả táo này rất tươi. Câu dùng từ trong danh sách bài 1–5.
-Độ khó: Vừa
-Câu 171. Vận dụng: Câu “我有点儿饿。” có nghĩa là gì?
-A. Anh ấy rất no.
-B. Tôi muốn mua hai kilôgam chuối.
-C. Tôi hơi đói.
-D. Tôi muốn mua hai chiếc bánh bao.
-Đáp án: C
-Lời giải: 我有点儿饿。 — Tôi hơi đói. Câu dùng từ trong danh sách bài 1–5.
-Độ khó: Vừa
-Câu 172. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Tôi hơi đói.”.
-A. 你喝茶还是牛奶？
-B. 这棵树很大。
-C. 你要吃什么？
-D. 我有点儿饿。
-Đáp án: D
-Lời giải: 我有点儿饿。 — Tôi hơi đói. Câu dùng từ trong danh sách bài 1–5.
-Độ khó: Vừa
-Câu 173. Vận dụng: Câu “他很饱。” có nghĩa là gì?
-A. Anh ấy rất no.
+Câu 76. Vận dụng: Câu “我想买两个包子。” có nghĩa là gì?
+A. Tôi muốn mua hai quyển sách tiếng Hán.
 B. Tôi muốn mua hai chiếc bánh bao.
-C. Tôi còn muốn thêm một chút cơm.
-D. Tôi muốn một bát cơm.
-Đáp án: A
-Lời giải: 他很饱。 — Anh ấy rất no. Câu dùng từ trong danh sách bài 1–5.
-Độ khó: Vừa
-Câu 174. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Anh ấy rất no.”.
-A. 我想买两个包子。
-B. 我想买一本汉语书。
-C. 这是什么水果？
-D. 他很饱。
-Đáp án: D
-Lời giải: 他很饱。 — Anh ấy rất no. Câu dùng từ trong danh sách bài 1–5.
-Độ khó: Vừa
-Câu 175. Vận dụng: Câu “我想喝一杯奶茶。” có nghĩa là gì?
-A. Tôi muốn mua hai chiếc bánh bao.
-B. Tôi muốn uống một cốc trà sữa.
-C. Bạn uống trà hay sữa bò?
-D. Tôi muốn một bát cơm.
+C. Tôi muốn mua một quyển sách tiếng Hán.
+D. Tôi muốn mua hai kilôgam chuối.
 Đáp án: B
-Lời giải: 我想喝一杯奶茶。 — Tôi muốn uống một cốc trà sữa. Câu dùng từ trong danh sách bài 1–5.
+Lời giải: 我想买两个包子。 — Tôi muốn mua hai chiếc bánh bao. Câu dùng từ trong danh sách bài 1–5.
 Độ khó: Vừa
-Câu 176. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Tôi muốn uống một cốc trà sữa.”.
-A. 我想喝一杯奶茶。
-B. 这些水果很便宜。
-C. 一共五十块钱。
-D. 我想买两个包子。
-Đáp án: A
-Lời giải: 我想喝一杯奶茶。 — Tôi muốn uống một cốc trà sữa. Câu dùng từ trong danh sách bài 1–5.
+Câu 77. Vận dụng: Câu “这些苹果很新鲜。” có nghĩa là gì?
+A. Anh ấy rất no.
+B. Những quả táo này rất tươi.
+C. Những loại hoa quả này rất rẻ.
+D. Cái cây này rất to.
+Đáp án: B
+Lời giải: 这些苹果很新鲜。 — Những quả táo này rất tươi. Câu dùng từ trong danh sách bài 1–5.
 Độ khó: Vừa
-Câu 177. Vận dụng: Câu “牛肉多少钱一斤？” có nghĩa là gì?
-A. Tôi muốn uống một cốc trà.
-B. Anh ấy rất no.
-C. Tôi muốn mua hai kilôgam chuối.
-D. Thịt bò bao nhiêu tiền một cân Trung Quốc?
+Câu 78. Vận dụng: Câu “我有点儿饿。” có nghĩa là gì?
+A. Tôi muốn mua hai kilôgam chuối.
+B. Tôi muốn một bát cơm.
+C. Tôi muốn uống một cốc trà.
+D. Tôi hơi đói.
 Đáp án: D
-Lời giải: 牛肉多少钱一斤？ — Thịt bò bao nhiêu tiền một cân Trung Quốc? Câu dùng từ trong danh sách bài 1–5.
+Lời giải: 我有点儿饿。 — Tôi hơi đói. Câu dùng từ trong danh sách bài 1–5.
 Độ khó: Vừa
-Câu 178. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Thịt bò bao nhiêu tiền một cân Trung Quốc?”.
-A. 我还要一点儿米饭。
-B. 我有点儿饿。
-C. 牛肉多少钱一斤？
-D. 我想喝一杯奶茶。
-Đáp án: C
-Lời giải: 牛肉多少钱一斤？ — Thịt bò bao nhiêu tiền một cân Trung Quốc? Câu dùng từ trong danh sách bài 1–5.
-Độ khó: Vừa
-Câu 179. Vận dụng: Câu “一共五十块钱。” có nghĩa là gì?
-A. Bạn muốn ăn gì?
-B. Tôi hơi đói.
-C. Tổng cộng năm mươi đồng.
-D. Tôi muốn uống một cốc trà sữa.
-Đáp án: C
-Lời giải: 一共五十块钱。 — Tổng cộng năm mươi đồng. Câu dùng từ trong danh sách bài 1–5.
-Độ khó: Vừa
-Câu 180. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Tổng cộng năm mươi đồng.”.
-A. 他很饱。
-B. 牛肉多少钱一斤？
-C. 我想喝一杯茶。
-D. 一共五十块钱。
-Đáp án: D
-Lời giải: 一共五十块钱。 — Tổng cộng năm mươi đồng. Câu dùng từ trong danh sách bài 1–5.
-Độ khó: Vừa
-Câu 181. Vận dụng: Câu “我还要一点儿米饭。” có nghĩa là gì?
-A. Tôi còn muốn thêm một chút cơm.
+Câu 79. Vận dụng: Câu “他很饱。” có nghĩa là gì?
+A. Cái cây này rất to.
 B. Cô ấy muốn ăn sủi cảo.
-C. Tôi hơi đói.
-D. Tôi muốn mua một quyển sách tiếng Hán.
+C. Những quả táo này rất tươi.
+D. Anh ấy rất no.
+Đáp án: D
+Lời giải: 他很饱。 — Anh ấy rất no. Câu dùng từ trong danh sách bài 1–5.
+Độ khó: Vừa
+Câu 80. Vận dụng: Câu “我想喝一杯奶茶。” có nghĩa là gì?
+A. Tôi muốn uống một cốc trà sữa.
+B. Tôi muốn uống một cốc trà.
+C. Tôi muốn một bát cơm.
+D. Bạn uống trà hay sữa bò?
+Đáp án: A
+Lời giải: 我想喝一杯奶茶。 — Tôi muốn uống một cốc trà sữa. Câu dùng từ trong danh sách bài 1–5.
+Độ khó: Vừa
+Câu 81. Vận dụng: Câu “牛肉多少钱一斤？” có nghĩa là gì?
+A. Thịt bò bao nhiêu tiền một cân Trung Quốc?
+B. Tôi muốn mua một quyển sách tiếng Hán.
+C. Tôi muốn một bát cơm.
+D. Tôi muốn uống một cốc trà.
+Đáp án: A
+Lời giải: 牛肉多少钱一斤？ — Thịt bò bao nhiêu tiền một cân Trung Quốc? Câu dùng từ trong danh sách bài 1–5.
+Độ khó: Vừa
+Câu 82. Vận dụng: Câu “一共五十块钱。” có nghĩa là gì?
+A. Tổng cộng năm mươi đồng.
+B. Tôi còn muốn thêm một chút cơm.
+C. Tôi muốn uống một cốc trà sữa.
+D. Tôi muốn uống một cốc trà.
+Đáp án: A
+Lời giải: 一共五十块钱。 — Tổng cộng năm mươi đồng. Câu dùng từ trong danh sách bài 1–5.
+Độ khó: Vừa
+Câu 83. Vận dụng: Câu “我还要一点儿米饭。” có nghĩa là gì?
+A. Tôi còn muốn thêm một chút cơm.
+B. Tôi muốn một bát cơm.
+C. Tôi muốn uống một cốc trà.
+D. Tôi muốn uống một cốc trà sữa.
 Đáp án: A
 Lời giải: 我还要一点儿米饭。 — Tôi còn muốn thêm một chút cơm. Câu dùng từ trong danh sách bài 1–5.
 Độ khó: Vừa
-Câu 182. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Tôi còn muốn thêm một chút cơm.”.
-A. 我还要一点儿米饭。
-B. 我要一碗米饭。
-C. 我想买两个包子。
-D. 我想买两本汉语书。
-Đáp án: A
-Lời giải: 我还要一点儿米饭。 — Tôi còn muốn thêm một chút cơm. Câu dùng từ trong danh sách bài 1–5.
-Độ khó: Vừa
-Câu 183. Vận dụng: Câu “这些水果很便宜。” có nghĩa là gì?
-A. Những quả táo này rất tươi.
-B. Thịt bò bao nhiêu tiền một cân Trung Quốc?
-C. Tôi còn muốn thêm một chút cơm.
+Câu 84. Vận dụng: Câu “这些水果很便宜。” có nghĩa là gì?
+A. Đây là loại hoa quả gì?
+B. Cái cây này rất to.
+C. Những quả táo này rất tươi.
 D. Những loại hoa quả này rất rẻ.
 Đáp án: D
 Lời giải: 这些水果很便宜。 — Những loại hoa quả này rất rẻ. Câu dùng từ trong danh sách bài 1–5.
 Độ khó: Vừa
-Câu 184. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Những loại hoa quả này rất rẻ.”.
-A. 这棵树很大。
-B. 我想买一本汉语书。
-C. 我想买两本汉语书。
-D. 这些水果很便宜。
-Đáp án: D
-Lời giải: 这些水果很便宜。 — Những loại hoa quả này rất rẻ. Câu dùng từ trong danh sách bài 1–5.
-Độ khó: Vừa
-Câu 185. Vận dụng: Câu “我要买两公斤香蕉。” có nghĩa là gì?
-A. Tôi còn muốn thêm một chút cơm.
-B. Tôi muốn các loại rau củ khác.
-C. Tôi muốn một bát cơm.
+Câu 85. Vận dụng: Câu “我要买两公斤香蕉。” có nghĩa là gì?
+A. Tôi muốn mua hai chiếc bánh bao.
+B. Tôi muốn mua một quyển sách tiếng Hán.
+C. Tôi muốn mua hai quyển sách tiếng Hán.
 D. Tôi muốn mua hai kilôgam chuối.
 Đáp án: D
 Lời giải: 我要买两公斤香蕉。 — Tôi muốn mua hai kilôgam chuối. Câu dùng từ trong danh sách bài 1–5.
 Độ khó: Vừa
-Câu 186. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Tôi muốn mua hai kilôgam chuối.”.
-A. 我还要一点儿米饭。
-B. 我要一碗米饭。
-C. 他很饱。
-D. 我要买两公斤香蕉。
-Đáp án: D
-Lời giải: 我要买两公斤香蕉。 — Tôi muốn mua hai kilôgam chuối. Câu dùng từ trong danh sách bài 1–5.
-Độ khó: Vừa
-Câu 187. Vận dụng: Câu “她想吃饺子。” có nghĩa là gì?
-A. Tôi muốn mua hai chiếc bánh bao.
+Câu 86. Vận dụng: Câu “她想吃饺子。” có nghĩa là gì?
+A. Anh ấy rất no.
 B. Cô ấy muốn ăn sủi cảo.
-C. Tôi muốn mua hai kilôgam chuối.
-D. Tôi còn muốn thêm một chút cơm.
+C. Tôi muốn một bát cơm.
+D. Bạn muốn ăn gì?
 Đáp án: B
 Lời giải: 她想吃饺子。 — Cô ấy muốn ăn sủi cảo. Câu dùng từ trong danh sách bài 1–5.
 Độ khó: Vừa
-Câu 188. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Cô ấy muốn ăn sủi cảo.”.
-A. 她想吃饺子。
-B. 这棵树很大。
-C. 我要其他的蔬菜。
-D. 你喝茶还是牛奶？
-Đáp án: A
-Lời giải: 她想吃饺子。 — Cô ấy muốn ăn sủi cảo. Câu dùng từ trong danh sách bài 1–5.
-Độ khó: Vừa
-Câu 189. Vận dụng: Câu “我要其他的蔬菜。” có nghĩa là gì?
-A. Những quả táo này rất tươi.
-B. Tôi muốn mua một quyển sách tiếng Hán.
-C. Những loại hoa quả này rất rẻ.
-D. Tôi muốn các loại rau củ khác.
-Đáp án: D
-Lời giải: 我要其他的蔬菜。 — Tôi muốn các loại rau củ khác. Câu dùng từ trong danh sách bài 1–5.
-Độ khó: Vừa
-Câu 190. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Tôi muốn các loại rau củ khác.”.
-A. 我要其他的蔬菜。
-B. 我想买两个包子。
-C. 他很饱。
-D. 这些水果很便宜。
-Đáp án: A
-Lời giải: 我要其他的蔬菜。 — Tôi muốn các loại rau củ khác. Câu dùng từ trong danh sách bài 1–5.
-Độ khó: Vừa
-Câu 191. Vận dụng: Câu “我想买一本汉语书。” có nghĩa là gì?
-A. Tôi muốn mua một quyển sách tiếng Hán.
-B. Cô ấy muốn ăn sủi cảo.
-C. Tổng cộng năm mươi đồng.
-D. Những loại hoa quả này rất rẻ.
-Đáp án: A
-Lời giải: 我想买一本汉语书。 — Tôi muốn mua một quyển sách tiếng Hán. Câu dùng từ trong danh sách bài 1–5.
-Độ khó: Vừa
-Câu 192. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Tôi muốn mua một quyển sách tiếng Hán.”.
-A. 她想吃饺子。
-B. 这些水果很便宜。
-C. 我想买一本汉语书。
-D. 我想喝一杯茶。
-Đáp án: C
-Lời giải: 我想买一本汉语书。 — Tôi muốn mua một quyển sách tiếng Hán. Câu dùng từ trong danh sách bài 1–5.
-Độ khó: Vừa
-Câu 193. Vận dụng: Câu “这棵树很大。” có nghĩa là gì?
-A. Thịt bò bao nhiêu tiền một cân Trung Quốc?
+Câu 87. Vận dụng: Câu “我要其他的蔬菜。” có nghĩa là gì?
+A. Tôi muốn các loại rau củ khác.
 B. Tôi muốn mua hai kilôgam chuối.
-C. Cái cây này rất to.
-D. Bạn uống trà hay sữa bò?
-Đáp án: C
-Lời giải: 这棵树很大。 — Cái cây này rất to. Câu dùng từ trong danh sách bài 1–5.
-Độ khó: Vừa
-Câu 194. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Cái cây này rất to.”.
-A. 这棵树很大。
-B. 你要吃什么？
-C. 这是什么水果？
-D. 一共五十块钱。
+C. Tôi muốn uống một cốc trà.
+D. Tôi muốn một bát cơm.
 Đáp án: A
-Lời giải: 这棵树很大。 — Cái cây này rất to. Câu dùng từ trong danh sách bài 1–5.
+Lời giải: 我要其他的蔬菜。 — Tôi muốn các loại rau củ khác. Câu dùng từ trong danh sách bài 1–5.
 Độ khó: Vừa
-Câu 195. Vận dụng: Câu “我想买两本汉语书。” có nghĩa là gì?
-A. Đây là loại hoa quả gì?
-B. Tôi muốn mua hai quyển sách tiếng Hán.
-C. Tôi muốn mua một quyển sách tiếng Hán.
+Câu 88. Vận dụng: Câu “我想买一本汉语书。” có nghĩa là gì?
+A. Tôi muốn uống một cốc trà.
+B. Tôi muốn mua một quyển sách tiếng Hán.
+C. Tôi muốn một bát cơm.
+D. Tôi muốn mua hai quyển sách tiếng Hán.
+Đáp án: B
+Lời giải: 我想买一本汉语书。 — Tôi muốn mua một quyển sách tiếng Hán. Câu dùng từ trong danh sách bài 1–5.
+Độ khó: Vừa
+Câu 89. Vận dụng: Câu “这棵树很大。” có nghĩa là gì?
+A. Những loại hoa quả này rất rẻ.
+B. Cái cây này rất to.
+C. Những quả táo này rất tươi.
 D. Anh ấy rất no.
 Đáp án: B
+Lời giải: 这棵树很大。 — Cái cây này rất to. Câu dùng từ trong danh sách bài 1–5.
+Độ khó: Vừa
+Câu 90. Vận dụng: Câu “我想买两本汉语书。” có nghĩa là gì?
+A. Tôi muốn mua một quyển sách tiếng Hán.
+B. Tôi muốn mua hai chiếc bánh bao.
+C. Tôi muốn mua hai quyển sách tiếng Hán.
+D. Tôi muốn mua hai kilôgam chuối.
+Đáp án: C
 Lời giải: 我想买两本汉语书。 — Tôi muốn mua hai quyển sách tiếng Hán. Câu dùng từ trong danh sách bài 1–5.
 Độ khó: Vừa
-Câu 196. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Tôi muốn mua hai quyển sách tiếng Hán.”.
-A. 这些苹果很新鲜。
-B. 一共五十块钱。
-C. 她想吃饺子。
-D. 我想买两本汉语书。
+Câu 91. Vận dụng: Câu “这是什么水果？” có nghĩa là gì?
+A. Những loại hoa quả này rất rẻ.
+B. Bạn muốn ăn gì?
+C. Những quả táo này rất tươi.
+D. Đây là loại hoa quả gì?
 Đáp án: D
-Lời giải: 我想买两本汉语书。 — Tôi muốn mua hai quyển sách tiếng Hán. Câu dùng từ trong danh sách bài 1–5.
+Lời giải: 这是什么水果？ — Đây là loại hoa quả gì? Câu dùng từ trong danh sách bài 1–5.
 Độ khó: Vừa
-Câu 197. Vận dụng: Câu “这是什么水果？” có nghĩa là gì?
-A. Thịt bò bao nhiêu tiền một cân Trung Quốc?
-B. Đây là loại hoa quả gì?
-C. Bạn uống trà hay sữa bò?
-D. Tôi muốn mua hai chiếc bánh bao.
+Câu 92. Vận dụng: Câu “我想喝一杯茶。” có nghĩa là gì?
+A. Tôi muốn một bát cơm.
+B. Tôi muốn uống một cốc trà.
+C. Tôi muốn uống một cốc trà sữa.
+D. Tôi còn muốn thêm một chút cơm.
 Đáp án: B
-Lời giải: 这是什么水果？ — Đây là loại hoa quả gì? Câu dùng từ trong danh sách bài 1–5.
-Độ khó: Vừa
-Câu 198. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Đây là loại hoa quả gì?”.
-A. 这是什么水果？
-B. 我还要一点儿米饭。
-C. 我想买一本汉语书。
-D. 这棵树很大。
-Đáp án: A
-Lời giải: 这是什么水果？ — Đây là loại hoa quả gì? Câu dùng từ trong danh sách bài 1–5.
-Độ khó: Vừa
-Câu 199. Vận dụng: Câu “我想喝一杯茶。” có nghĩa là gì?
-A. Tôi muốn uống một cốc trà.
-B. Thịt bò bao nhiêu tiền một cân Trung Quốc?
-C. Bạn muốn ăn gì?
-D. Cô ấy muốn ăn sủi cảo.
-Đáp án: A
-Lời giải: 我想喝一杯茶。 — Tôi muốn uống một cốc trà. Câu dùng từ trong danh sách bài 1–5.
-Độ khó: Vừa
-Câu 200. Vận dụng: Chọn câu tiếng Trung phù hợp với nghĩa “Tôi muốn uống một cốc trà.”.
-A. 我想喝一杯茶。
-B. 我想买两本汉语书。
-C. 这些水果很便宜。
-D. 这是什么水果？
-Đáp án: A
 Lời giải: 我想喝一杯茶。 — Tôi muốn uống một cốc trà. Câu dùng từ trong danh sách bài 1–5.
 Độ khó: Vừa
 [NGU PHAP]

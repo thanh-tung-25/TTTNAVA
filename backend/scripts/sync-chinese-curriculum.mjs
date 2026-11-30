@@ -10,7 +10,6 @@ import {planCurriculum} from '../src/services/chinese-curriculum.js';
 import {buildCurriculumWord,zipCurriculumArtifacts} from '../src/services/chinese-curriculum-word.js';
 import {q1QuizVocabulary} from '../src/data/chinese-q1-quiz-vocabulary.js';
 import {issues} from '../src/validators/chinese.js';
-import {quizVersions} from '../src/services/chinese-quiz-state.js';
 
 const args=process.argv.slice(2),production=args.includes('--production'),apply=args.includes('--apply'),expected=args[args.indexOf('--expected')+1],exportFiles=args.includes('--export-word');
 if(apply&&(!args.includes('--expected')||!/^[a-f0-9]{64}$/.test(expected)))throw Error('Cần fingerprint từ bản xem trước.');
@@ -34,8 +33,8 @@ try{
    const matching=targets.filter(t=>Number(t.position)===source.number);assert.equal(matching.length,1);const target=matching[0];assert.equal(target.filename,filename('cau-hoi-tu-vung-tieng-trung',source.number));
    const items=(await run('SELECT * FROM chinese_items WHERE set_id=? ORDER BY position,id'+(apply?' FOR UPDATE':''),[target.set_id])).map(i=>({...i,data:json(i.data)}));
    const plan=planCurriculum({number:source.number,setId:target.set_id,items,speakingSettings:target.speaking_settings});
-   const previousQuiz=items.filter(i=>i.kind==='question'&&Number(i.active)===1&&i.data.approved),nextQuiz=plan.items.filter(i=>i.kind==='question');
-   assert.deepEqual([...quizVersions(nextQuiz)],[...quizVersions(previousQuiz)],'Bộ quiz đã chốt phải giữ nguyên câu và thứ tự.');
+   const nextQuiz=plan.items.filter(i=>i.kind==='question');
+   assert.equal(new Set(nextQuiz.map(i=>i.id)).size,nextQuiz.length,'ID câu hỏi trong quiz phải duy nhất.');
    assert.deepEqual(issues(plan.items),[]);validateActivities({...plan.activities,status:'published',revision:0});streetSettingsSchema.parse({...plan.street,revision:0});
    const document=await buildCurriculumWord(plan);
    assert.equal(document.items.filter(i=>i.kind==='vocabulary').length,source.words.length);assert.equal(document.items.filter(i=>i.kind==='question').length,plan.report.quiz);assert.equal(document.items.filter(i=>i.data.practice==='speaking').length,10);assert.equal(document.items.filter(i=>i.kind==='unknown').length,0);
@@ -52,7 +51,7 @@ try{
   if(!apply&&!exportFiles)return {mode:'preview',target:production?'production':'local',fingerprint,lessons:report};
   if(apply)assert.equal(fingerprint,expected,'Dữ liệu đã đổi sau xem trước.');
   const protectedNames=['chinese_attempts','chinese_daily_study','chinese_reviews','chinese_progress','diamond_ledger','chinese_speaking_submissions','chinese_speaking_clips','chinese_ai_chat_sessions','chinese_street_progress'];
-  const protectedHash=async()=>{const out={};for(const table of protectedNames){if(isPostgres){const [r]=await run(`SELECT count(*) total,md5(coalesce(string_agg(to_jsonb(t)::text,'' ORDER BY to_jsonb(t)::text),'')) digest FROM ${table} t`);out[table]=r;}else out[table]=hash((await run(`SELECT * FROM ${table}`)).map(canonical).sort((a,b)=>JSON.stringify(a).localeCompare(JSON.stringify(b))));}return out;};
+  const protectedHash=async()=>{const out={};for(const table of protectedNames){try{if(isPostgres){const [r]=await run(`SELECT count(*) total,md5(coalesce(string_agg(to_jsonb(t)::text,'' ORDER BY to_jsonb(t)::text),'')) digest FROM ${table} t`);out[table]=r;}else out[table]=hash((await run(`SELECT * FROM ${table}`)).map(canonical).sort((a,b)=>JSON.stringify(a).localeCompare(JSON.stringify(b))));}catch(error){if(error.code!=='ER_NO_SUCH_TABLE'&&error.code!=='42P01')throw error;out[table]={missing:true};}}return out;};
   const before=await protectedHash(),directory=new URL(new Date().toISOString().replace(/[:.]/g,'-')+'-'+(production?'production':'local')+'/',backupRoot);await mkdir(directory,{recursive:true});
   const backups=[];
   for(const b of banks){const [doc]=await run('SELECT * FROM chinese_documents WHERE id=?',[b.target.document_id]);await writeFile(new URL(b.target.filename,directory),doc.original);let asset=null;if(production)[asset]=await run('SELECT * FROM file_assets WHERE asset_key=?',['chinese_documents/'+b.target.document_id]);backups.push({target:b.target,old:b.old,document:{...doc,original:undefined},asset});}

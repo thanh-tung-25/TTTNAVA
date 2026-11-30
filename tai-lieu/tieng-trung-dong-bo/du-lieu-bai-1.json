@@ -218,10 +218,10 @@
       "title": "Từ mới bài 1",
       "prompt": "Chọn Hán tự có phiên âm “nǐ” và nghĩa “Bạn”.",
       "options": [
-        "旧",
+        "他",
         "你",
-        "们",
-        "女"
+        "伱",
+        "您"
       ],
       "accepted": [
         "你"
@@ -254,10 +254,10 @@
       "title": "Từ mới bài 1",
       "prompt": "Chọn Hán tự có phiên âm “wǒ” và nghĩa “Tôi”.",
       "options": [
-        "难",
+        "戒",
         "我",
-        "您",
-        "他"
+        "戎",
+        "找"
       ],
       "accepted": [
         "我"
@@ -272,10 +272,10 @@
       "title": "Từ mới bài 1",
       "prompt": "Chọn Hán tự có phiên âm “hǎo” và nghĩa “Tốt, khỏe”.",
       "options": [
+        "妇",
         "好",
-        "我",
-        "是",
-        "新"
+        "妈",
+        "如"
       ],
       "accepted": [
         "好"
@@ -290,10 +290,10 @@
       "title": "Từ mới bài 1",
       "prompt": "Chọn Hán tự có phiên âm “men” và nghĩa “Hậu tố chỉ số nhiều”.",
       "options": [
-        "好",
         "们",
         "门",
-        "您"
+        "问",
+        "闪"
       ],
       "accepted": [
         "们"
@@ -326,10 +326,10 @@
       "title": "Từ mới bài 1",
       "prompt": "Chọn Hán tự có phiên âm “xuésheng” và nghĩa “Học sinh, sinh viên”.",
       "options": [
-        "你们",
-        "他们",
+        "字生",
+        "党生",
         "学生",
-        "经理"
+        "觉生"
       ],
       "accepted": [
         "学生"
@@ -344,10 +344,10 @@
       "title": "Từ mới bài 1",
       "prompt": "Chọn Hán tự có phiên âm “shì” và nghĩa “Là”.",
       "options": [
-        "女",
+        "早",
         "是",
-        "好",
-        "你"
+        "旦",
+        "昰"
       ],
       "accepted": [
         "是"
@@ -364,8 +364,8 @@
       "options": [
         "大家",
         "太家",
-        "天家",
-        "犬家"
+        "大冢",
+        "天家"
       ],
       "accepted": [
         "大家"
@@ -417,9 +417,9 @@
       "prompt": "Chọn Hán tự có phiên âm “tā” và nghĩa “Nó”.",
       "options": [
         "它",
-        "我",
-        "他",
-        "难"
+        "宅",
+        "安",
+        "佗"
       ],
       "accepted": [
         "它"
@@ -435,9 +435,9 @@
       "prompt": "Chọn Hán tự có phiên âm “nǚ” và nghĩa “Nữ”.",
       "options": [
         "女",
-        "男",
-        "是",
-        "她"
+        "好",
+        "妈",
+        "如"
       ],
       "accepted": [
         "女"
@@ -452,10 +452,10 @@
       "title": "Từ mới bài 1",
       "prompt": "Chọn Hán tự có phiên âm “nán” và nghĩa “Nam”.",
       "options": [
-        "他",
+        "甥",
         "男",
-        "女",
-        "您"
+        "勇",
+        "界"
       ],
       "accepted": [
         "男"
@@ -470,10 +470,10 @@
       "title": "Từ mới bài 1",
       "prompt": "Chọn Hán tự có phiên âm “nán” và nghĩa “Khó”.",
       "options": [
-        "好",
-        "们",
-        "他",
-        "难"
+        "堆",
+        "谁",
+        "难",
+        "准"
       ],
       "accepted": [
         "难"
@@ -488,10 +488,10 @@
       "title": "Từ mới bài 1",
       "prompt": "Chọn Hán tự có phiên âm “xīn” và nghĩa “Mới”.",
       "options": [
-        "门",
+        "斩",
+        "亲",
         "新",
-        "你",
-        "它"
+        "薪"
       ],
       "accepted": [
         "新"
@@ -506,10 +506,10 @@
       "title": "Từ mới bài 1",
       "prompt": "Chọn Hán tự có phiên âm “jiù” và nghĩa “Cũ”.",
       "options": [
-        "好",
-        "我",
+        "目",
         "旧",
-        "她"
+        "日",
+        "白"
       ],
       "accepted": [
         "旧"
@@ -560,10 +560,10 @@
       "title": "Từ mới bài 1",
       "prompt": "Chọn Hán tự có phiên âm “nǐmen” và nghĩa “Các bạn”.",
       "options": [
+        "伱们",
         "你们",
-        "你好",
-        "我们",
-        "他们"
+        "你闪",
+        "你门"
       ],
       "accepted": [
         "你们"
@@ -578,10 +578,10 @@
       "title": "Từ mới bài 1",
       "prompt": "Chọn Hán tự có phiên âm “wǒmen” và nghĩa “Chúng tôi, chúng ta”.",
       "options": [
-        "我们",
-        "她们",
-        "他们",
-        "你们"
+        "戎们",
+        "找们",
+        "我问",
+        "我们"
       ],
       "accepted": [
         "我们"
@@ -597,9 +597,9 @@
       "prompt": "Chọn Hán tự có phiên âm “tāmen” và nghĩa “Họ”.",
       "options": [
         "他们",
-        "池们",
-        "地们",
-        "她们"
+        "他问",
+        "她们",
+        "他门"
       ],
       "accepted": [
         "他们"
@@ -615,8 +615,8 @@
       "prompt": "Chọn Hán tự có phiên âm “tāmen” và nghĩa “Họ (nữ)”.",
       "options": [
         "她们",
-        "池们",
-        "他们",
+        "她问",
+        "她门",
         "地们"
       ],
       "accepted": [
@@ -632,10 +632,10 @@
       "title": "Từ mới bài 1",
       "prompt": "Chọn Hán tự có phiên âm “nǐ hǎo” và nghĩa “Xin chào”.",
       "options": [
-        "您好",
-        "你们",
+        "伱好",
+        "你妇",
         "你好",
-        "我们"
+        "他好"
       ],
       "accepted": [
         "你好"
@@ -650,10 +650,10 @@
       "title": "Từ mới bài 1",
       "prompt": "Chọn Hán tự có phiên âm “nín hǎo” và nghĩa “Xin chào (lịch sự)”.",
       "options": [
+        "您妈",
+        "您妇",
         "您好",
-        "他们",
-        "你好",
-        "老板"
+        "您如"
       ],
       "accepted": [
         "您好"
@@ -668,10 +668,10 @@
       "title": "Từ mới bài 1",
       "prompt": "Chọn Hán tự có phiên âm “dàjiā hǎo” và nghĩa “Chào mọi người”.",
       "options": [
+        "大冢好",
         "太家好",
         "大家好",
-        "天家好",
-        "犬家好"
+        "大家妈"
       ],
       "accepted": [
         "大家好"
@@ -720,15 +720,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–1",
-      "prompt": "Vận dụng: Câu “你好！” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Xin chào!”.",
       "options": [
-        "Chào các bạn!",
-        "Chào thầy/cô!",
-        "Xin chào ngài! (lịch sự)",
-        "Xin chào!"
+        "你妇！",
+        "你好！",
+        "你妈！",
+        "你如！"
       ],
       "accepted": [
-        "Xin chào!"
+        "你好！"
       ],
       "explanation": "你好！ — Xin chào! Câu dùng từ trong danh sách bài 1.",
       "difficulty": "medium",
@@ -737,15 +737,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–1",
-      "prompt": "Vận dụng: Câu “您好！” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Xin chào ngài! (lịch sự)”.",
       "options": [
-        "Xin chào!",
-        "Chào mọi người!",
-        "Chào thầy/cô!",
-        "Xin chào ngài! (lịch sự)"
+        "您如！",
+        "您妈！",
+        "您好！",
+        "您妇！"
       ],
       "accepted": [
-        "Xin chào ngài! (lịch sự)"
+        "您好！"
       ],
       "explanation": "您好！ — Xin chào ngài! (lịch sự) Câu dùng từ trong danh sách bài 1.",
       "difficulty": "medium",
@@ -754,15 +754,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–1",
-      "prompt": "Vận dụng: Câu “老师好！” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Chào thầy/cô!”.",
       "options": [
-        "Xin chào!",
-        "Chào thầy/cô!",
-        "Chào mọi người!",
-        "Chào các bạn!"
+        "老师妈！",
+        "老师好！",
+        "老师如！",
+        "老师妇！"
       ],
       "accepted": [
-        "Chào thầy/cô!"
+        "老师好！"
       ],
       "explanation": "老师好！ — Chào thầy/cô! Câu dùng từ trong danh sách bài 1.",
       "difficulty": "medium",
@@ -771,15 +771,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–1",
-      "prompt": "Vận dụng: Câu “大家好！” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Chào mọi người!”.",
       "options": [
-        "Chào mọi người!",
-        "Chào thầy/cô!",
-        "Xin chào!",
-        "Chào các bạn!"
+        "大逐好！",
+        "大家好！",
+        "大冢好！",
+        "犬家好！"
       ],
       "accepted": [
-        "Chào mọi người!"
+        "大家好！"
       ],
       "explanation": "大家好！ — Chào mọi người! Câu dùng từ trong danh sách bài 1.",
       "difficulty": "medium",
@@ -788,15 +788,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–1",
-      "prompt": "Vận dụng: Câu “你们好！” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Chào các bạn!”.",
       "options": [
-        "Các bạn là giáo viên.",
-        "Xin chào!",
-        "Chào thầy/cô!",
-        "Chào các bạn!"
+        "您们好！",
+        "你们妇！",
+        "你们好！",
+        "伱们好！"
       ],
       "accepted": [
-        "Chào các bạn!"
+        "你们好！"
       ],
       "explanation": "你们好！ — Chào các bạn! Câu dùng từ trong danh sách bài 1.",
       "difficulty": "medium",
@@ -805,15 +805,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–1",
-      "prompt": "Vận dụng: Câu “我是老师。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi là giáo viên.”.",
       "options": [
-        "Tôi là giáo viên.",
-        "Chúng tôi là giáo viên.",
-        "Bạn là giáo viên.",
-        "Họ (nữ) là giáo viên."
+        "戎是老师。",
+        "我是老师。",
+        "找是老师。",
+        "我旦老师。"
       ],
       "accepted": [
-        "Tôi là giáo viên."
+        "我是老师。"
       ],
       "explanation": "我是老师。 — Tôi là giáo viên. Câu dùng từ trong danh sách bài 1.",
       "difficulty": "medium",
@@ -822,15 +822,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–1",
-      "prompt": "Vận dụng: Câu “我是学生。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi là học sinh.”.",
       "options": [
-        "Bạn là học sinh.",
-        "Họ là học sinh.",
-        "Tôi là học sinh.",
-        "Chúng tôi là học sinh."
+        "找是学生。",
+        "我是学生。",
+        "我是党生。",
+        "我早学生。"
       ],
       "accepted": [
-        "Tôi là học sinh."
+        "我是学生。"
       ],
       "explanation": "我是学生。 — Tôi là học sinh. Câu dùng từ trong danh sách bài 1.",
       "difficulty": "medium",
@@ -839,15 +839,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–1",
-      "prompt": "Vận dụng: Câu “你是老师。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Bạn là giáo viên.”.",
       "options": [
-        "Tôi là giáo viên.",
-        "Bạn là giáo viên.",
-        "Các bạn là giáo viên.",
-        "Họ (nữ) là giáo viên."
+        "你早老师。",
+        "你是老师。",
+        "您是老师。",
+        "你旦老师。"
       ],
       "accepted": [
-        "Bạn là giáo viên."
+        "你是老师。"
       ],
       "explanation": "你是老师。 — Bạn là giáo viên. Câu dùng từ trong danh sách bài 1.",
       "difficulty": "medium",
@@ -856,15 +856,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–1",
-      "prompt": "Vận dụng: Câu “你是学生。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Bạn là học sinh.”.",
       "options": [
-        "Tôi là học sinh.",
-        "Họ là học sinh.",
-        "Cô ấy là học sinh.",
-        "Bạn là học sinh."
+        "伱是学生。",
+        "你是字生。",
+        "你是学生。",
+        "你早学生。"
       ],
       "accepted": [
-        "Bạn là học sinh."
+        "你是学生。"
       ],
       "explanation": "你是学生。 — Bạn là học sinh. Câu dùng từ trong danh sách bài 1.",
       "difficulty": "medium",
@@ -873,15 +873,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–1",
-      "prompt": "Vận dụng: Câu “他是老师。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Anh ấy là giáo viên.”.",
       "options": [
-        "Anh ấy là giáo viên.",
-        "Tôi là giáo viên.",
-        "Họ (nữ) là giáo viên.",
-        "Bạn là giáo viên."
+        "他是老师。",
+        "她是老师。",
+        "他旦老师。",
+        "地是老师。"
       ],
       "accepted": [
-        "Anh ấy là giáo viên."
+        "他是老师。"
       ],
       "explanation": "他是老师。 — Anh ấy là giáo viên. Câu dùng từ trong danh sách bài 1.",
       "difficulty": "medium",
@@ -890,15 +890,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–1",
-      "prompt": "Vận dụng: Câu “她是学生。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Cô ấy là học sinh.”.",
       "options": [
-        "Họ là học sinh.",
-        "Bạn là học sinh.",
-        "Cô ấy là học sinh.",
-        "Tôi là học sinh."
+        "她早学生。",
+        "他是学生。",
+        "地是学生。",
+        "她是学生。"
       ],
       "accepted": [
-        "Cô ấy là học sinh."
+        "她是学生。"
       ],
       "explanation": "她是学生。 — Cô ấy là học sinh. Câu dùng từ trong danh sách bài 1.",
       "difficulty": "medium",
@@ -907,15 +907,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–1",
-      "prompt": "Vận dụng: Câu “我们是学生。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Chúng tôi là học sinh.”.",
       "options": [
-        "Bạn là học sinh.",
-        "Họ là học sinh.",
-        "Chúng tôi là học sinh.",
-        "Tôi là học sinh."
+        "我们昰学生。",
+        "我们是学生。",
+        "我们旦学生。",
+        "我闪是学生。"
       ],
       "accepted": [
-        "Chúng tôi là học sinh."
+        "我们是学生。"
       ],
       "explanation": "我们是学生。 — Chúng tôi là học sinh. Câu dùng từ trong danh sách bài 1.",
       "difficulty": "medium",
@@ -924,15 +924,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–1",
-      "prompt": "Vận dụng: Câu “你们是老师。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Các bạn là giáo viên.”.",
       "options": [
-        "Các bạn là giáo viên.",
-        "Bạn là giáo viên.",
-        "Tôi là giáo viên.",
-        "Họ (nữ) là giáo viên."
+        "你问是老师。",
+        "你们昰老师。",
+        "你门是老师。",
+        "你们是老师。"
       ],
       "accepted": [
-        "Các bạn là giáo viên."
+        "你们是老师。"
       ],
       "explanation": "你们是老师。 — Các bạn là giáo viên. Câu dùng từ trong danh sách bài 1.",
       "difficulty": "medium",
@@ -941,15 +941,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–1",
-      "prompt": "Vận dụng: Câu “他们是学生。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Họ là học sinh.”.",
       "options": [
-        "Bạn là học sinh.",
-        "Cô ấy là học sinh.",
-        "Tôi là học sinh.",
-        "Họ là học sinh."
+        "他们是觉生。",
+        "他们昰学生。",
+        "他门是学生。",
+        "他们是学生。"
       ],
       "accepted": [
-        "Họ là học sinh."
+        "他们是学生。"
       ],
       "explanation": "他们是学生。 — Họ là học sinh. Câu dùng từ trong danh sách bài 1.",
       "difficulty": "medium",
@@ -958,15 +958,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–1",
-      "prompt": "Vận dụng: Câu “她们是老师。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Họ (nữ) là giáo viên.”.",
       "options": [
-        "Bạn là giáo viên.",
-        "Tôi là giáo viên.",
-        "Anh ấy là giáo viên.",
-        "Họ (nữ) là giáo viên."
+        "她们早老师。",
+        "地们是老师。",
+        "她问是老师。",
+        "她们是老师。"
       ],
       "accepted": [
-        "Họ (nữ) là giáo viên."
+        "她们是老师。"
       ],
       "explanation": "她们是老师。 — Họ (nữ) là giáo viên. Câu dùng từ trong danh sách bài 1.",
       "difficulty": "medium",
@@ -975,15 +975,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–1",
-      "prompt": "Vận dụng: Câu “我是经理。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi là giám đốc.”.",
       "options": [
-        "Tôi là học sinh.",
-        "Cô ấy là giám đốc.",
-        "Tôi là giám đốc.",
-        "Tôi là giáo viên."
+        "我旦经理。",
+        "戒是经理。",
+        "戎是经理。",
+        "我是经理。"
       ],
       "accepted": [
-        "Tôi là giám đốc."
+        "我是经理。"
       ],
       "explanation": "我是经理。 — Tôi là giám đốc. Câu dùng từ trong danh sách bài 1.",
       "difficulty": "medium",
@@ -992,15 +992,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–1",
-      "prompt": "Vận dụng: Câu “他是老板。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Anh ấy là ông chủ.”.",
       "options": [
-        "Anh ấy là giáo viên.",
-        "Cô ấy là học sinh.",
-        "Anh ấy là ông chủ.",
-        "Họ là những ông chủ."
+        "他昰老板。",
+        "他旦老板。",
+        "他是老板。",
+        "她是老板。"
       ],
       "accepted": [
-        "Anh ấy là ông chủ."
+        "他是老板。"
       ],
       "explanation": "他是老板。 — Anh ấy là ông chủ. Câu dùng từ trong danh sách bài 1.",
       "difficulty": "medium",
@@ -1009,15 +1009,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–1",
-      "prompt": "Vận dụng: Câu “她是经理。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Cô ấy là giám đốc.”.",
       "options": [
-        "Cô ấy là học sinh.",
-        "Cô ấy là giám đốc.",
-        "Tôi là giám đốc.",
-        "Anh ấy là giáo viên."
+        "池是经理。",
+        "她是经理。",
+        "地是经理。",
+        "她昰经理。"
       ],
       "accepted": [
-        "Cô ấy là giám đốc."
+        "她是经理。"
       ],
       "explanation": "她是经理。 — Cô ấy là giám đốc. Câu dùng từ trong danh sách bài 1.",
       "difficulty": "medium",
@@ -1026,15 +1026,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–1",
-      "prompt": "Vận dụng: Câu “他们是老板。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Họ là những ông chủ.”.",
       "options": [
-        "Anh ấy là ông chủ.",
-        "Họ là học sinh.",
-        "Họ là những ông chủ.",
-        "Họ (nữ) là giáo viên."
+        "他们是老板。",
+        "他们早老板。",
+        "他闪是老板。",
+        "池们是老板。"
       ],
       "accepted": [
-        "Họ là những ông chủ."
+        "他们是老板。"
       ],
       "explanation": "他们是老板。 — Họ là những ông chủ. Câu dùng từ trong danh sách bài 1.",
       "difficulty": "medium",
@@ -1043,15 +1043,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–1",
-      "prompt": "Vận dụng: Câu “我们是老师。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Chúng tôi là giáo viên.”.",
       "options": [
-        "Chúng tôi là giáo viên.",
-        "Tôi là giáo viên.",
-        "Bạn là giáo viên.",
-        "Các bạn là giáo viên."
+        "我们是老师。",
+        "我闪是老师。",
+        "戒们是老师。",
+        "我们旦老师。"
       ],
       "accepted": [
-        "Chúng tôi là giáo viên."
+        "我们是老师。"
       ],
       "explanation": "我们是老师。 — Chúng tôi là giáo viên. Câu dùng từ trong danh sách bài 1.",
       "difficulty": "medium",

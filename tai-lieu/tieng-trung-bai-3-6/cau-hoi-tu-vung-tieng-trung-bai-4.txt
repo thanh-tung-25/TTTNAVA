@@ -54,11 +54,11 @@ Chữ Hán 	Pinyin 	Nghĩa tiếng Việt 	Nhóm
 客气 	kèqi 	Khách sáo, lịch sự 	Từ mở rộng
 [CAU HOI]
 Câu 1. Chọn Hán tự có phiên âm “xiǎojiě” và nghĩa “Cô, tiểu thư”.
-A. 英国
-B. 小姐
-C. 女士
-D. 哪儿
-Đáp án: B
+A. 尖姐
+B. 尘姐
+C. 小姐
+D. 少姐
+Đáp án: C
 Lời giải: 小姐 đọc là xiǎojiě, nghĩa là Cô, tiểu thư. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 146.
 Độ khó: Vừa
 Câu 2. Chọn Hán tự có phiên âm “shīfu” và nghĩa “Bác tài, thầy”.
@@ -70,26 +70,26 @@ D. 没有
 Lời giải: 师傅 đọc là shīfu, nghĩa là Bác tài, thầy. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 147.
 Độ khó: Vừa
 Câu 3. Chọn Hán tự có phiên âm “qù” và nghĩa “Đi”.
-A. 三
-B. 找
-C. 他
+A. 支
+B. 云
+C. 丢
 D. 去
 Đáp án: D
 Lời giải: 去 đọc là qù, nghĩa là Đi. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 148.
 Độ khó: Vừa
 Câu 4. Chọn Hán tự có phiên âm “nǎr” và nghĩa “Đâu, ở đâu”.
-A. 美女
-B. 特别
-C. 哪儿
-D. 哪里
-Đáp án: C
+A. 哪儿
+B. 阿儿
+C. 啊儿
+D. 那儿
+Đáp án: A
 Lời giải: 哪儿 đọc là nǎr, nghĩa là Đâu, ở đâu. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 149.
 Độ khó: Vừa
 Câu 5. Chọn Hán tự có phiên âm “nǎlǐ” và nghĩa “Đâu, ở đâu”.
 A. 哪里
-B. 没事
-C. 请假
-D. 哪儿
+B. 阿里
+C. 那里
+D. 啊里
 Đáp án: A
 Lời giải: 哪里 đọc là nǎlǐ, nghĩa là Đâu, ở đâu. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 150.
 Độ khó: Vừa
@@ -127,96 +127,96 @@ Lời giải: 明白 đọc là míngbai, nghĩa là Hiểu, hiểu rõ. Nguồn
 Độ khó: Vừa
 Câu 10. Chọn Hán tự có phiên âm “le” và nghĩa “Trợ từ chỉ sự hoàn thành hoặc thay đổi”.
 A. 了
-B. 块
-C. 都
-D. 到
+B. 孑
+C. 子
+D. 予
 Đáp án: A
 Lời giải: 了 đọc là le, nghĩa là Trợ từ chỉ sự hoàn thành hoặc thay đổi. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 155.
 Độ khó: Vừa
 Câu 11. Chọn Hán tự có phiên âm “yuǎn” và nghĩa “Xa”.
-A. 多
-B. 小
-C. 远
-D. 到
-Đáp án: C
+A. 远
+B. 运
+C. 园
+D. 达
+Đáp án: A
 Lời giải: 远 đọc là yuǎn, nghĩa là Xa. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 156.
 Độ khó: Vừa
 Câu 12. Chọn Hán tự có phiên âm “jìn” và nghĩa “Gần”.
-A. 字
-B. 十
-C. 一
+A. 斤
+B. 所
+C. 听
 D. 近
 Đáp án: D
 Lời giải: 近 đọc là jìn, nghĩa là Gần. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 157.
 Độ khó: Vừa
 Câu 13. Chọn Hán tự có phiên âm “lí” và nghĩa “Cách, cách xa”.
-A. 块
+A. 漓
 B. 离
-C. 二
-D. 她
+C. 璃
+D. 禽
 Đáp án: B
 Lời giải: 离 đọc là lí, nghĩa là Cách, cách xa. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 158.
 Độ khó: Vừa
 Câu 14. Chọn Hán tự có phiên âm “zhǎo” và nghĩa “Tìm, trả lại tiền thừa”.
-A. 谁
-B. 国
-C. 九
+A. 我
+B. 戎
+C. 戒
 D. 找
 Đáp án: D
 Lời giải: 找 đọc là zhǎo, nghĩa là Tìm, trả lại tiền thừa. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 159.
 Độ khó: Vừa
 Câu 15. Chọn Hán tự có phiên âm “duōshao” và nghĩa “Bao nhiêu”.
-A. 身体
-B. 她们
-C. 多少
-D. 英国
-Đáp án: C
+A. 多少
+B. 夕少
+C. 多小
+D. 多沙
+Đáp án: A
 Lời giải: 多少 đọc là duōshao, nghĩa là Bao nhiêu. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 160.
 Độ khó: Vừa
 Câu 16. Chọn Hán tự có phiên âm “qián” và nghĩa “Tiền”.
-A. 忙
-B. 门
-C. 七
-D. 钱
-Đáp án: D
+A. 浅
+B. 残
+C. 钱
+D. 线
+Đáp án: C
 Lời giải: 钱 đọc là qián, nghĩa là Tiền. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 161.
 Độ khó: Vừa
 Câu 17. Chọn Hán tự có phiên âm “kuài” và nghĩa “Đồng, tệ”.
-A. 块
-B. 呢
-C. 叫
-D. 小
-Đáp án: A
+A. 快
+B. 决
+C. 块
+D. 诀
+Đáp án: C
 Lời giải: 块 đọc là kuài, nghĩa là Đồng, tệ. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 162.
 Độ khó: Vừa
 Câu 18. Chọn Hán tự có phiên âm “duō” và nghĩa “Nhiều”.
 A. 多
-B. 离
-C. 一
-D. 坐
+B. 外
+C. 名
+D. 夕
 Đáp án: A
 Lời giải: 多 đọc là duō, nghĩa là Nhiều. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 163.
 Độ khó: Vừa
 Câu 19. Chọn Hán tự có phiên âm “shǎo” và nghĩa “Ít”.
-A. 那
-B. 字
-C. 少
-D. 找
-Đáp án: C
+A. 炒
+B. 沙
+C. 小
+D. 少
+Đáp án: D
 Lời giải: 少 đọc là shǎo, nghĩa là Ít. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 164.
 Độ khó: Vừa
 Câu 20. Chọn Hán tự có phiên âm “zài” và nghĩa “Lại, thêm lần nữa”.
 A. 再
-B. 五
-C. 问
-D. 们
+B. 两
+C. 冉
+D. 在
 Đáp án: A
 Lời giải: 再 đọc là zài, nghĩa là Lại, thêm lần nữa. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 165.
 Độ khó: Vừa
 Câu 21. Chọn Hán tự có phiên âm “zàijiàn” và nghĩa “Tạm biệt”.
-A. 你们
-B. 她们
-C. 毛笔
+A. 再现
+B. 冉见
+C. 再贝
 D. 再见
 Đáp án: D
 Lời giải: 再见 đọc là zàijiàn, nghĩa là Tạm biệt. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 166.
@@ -230,27 +230,27 @@ D. 哪儿
 Lời giải: 谢谢 đọc là xièxie, nghĩa là Cảm ơn. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 167.
 Độ khó: Vừa
 Câu 23. Chọn Hán tự có phiên âm “bú kèqi” và nghĩa “Không có gì”.
-A. 对不起
-B. 不用谢
-C. 越南人
+A. 木客气
+B. 个客气
+C. 下客气
 D. 不客气
 Đáp án: D
 Lời giải: 不客气 đọc là bú kèqi, nghĩa là Không có gì. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 168.
 Độ khó: Vừa
 Câu 24. Chọn Hán tự có phiên âm “zǎoshang” và nghĩa “Sáng sớm”.
 A. 早上
-B. 老板
-C. 晚上
-D. 高兴
+B. 早正
+C. 早土
+D. 早止
 Đáp án: A
 Lời giải: 早上 đọc là zǎoshang, nghĩa là Sáng sớm. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 172.
 Độ khó: Vừa
 Câu 25. Chọn Hán tự có phiên âm “shàngwǔ” và nghĩa “Buổi sáng”.
-A. 中午
-B. 下午
-C. 上午
-D. 学校
-Đáp án: C
+A. 正午
+B. 上午
+C. 土午
+D. 止午
+Đáp án: B
 Lời giải: 上午 đọc là shàngwǔ, nghĩa là Buổi sáng. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 173.
 Độ khó: Vừa
 Câu 26. Chọn Hán tự có phiên âm “zhōngwǔ” và nghĩa “Buổi trưa”.
@@ -262,41 +262,41 @@ D. 中午
 Lời giải: 中午 đọc là zhōngwǔ, nghĩa là Buổi trưa. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 174.
 Độ khó: Vừa
 Câu 27. Chọn Hán tự có phiên âm “xiàwǔ” và nghĩa “Buổi chiều”.
-A. 中午
-B. 觉得
-C. 上午
-D. 下午
-Đáp án: D
+A. 不午
+B. 卡午
+C. 下午
+D. 个午
+Đáp án: C
 Lời giải: 下午 đọc là xiàwǔ, nghĩa là Buổi chiều. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 175.
 Độ khó: Vừa
 Câu 28. Chọn Hán tự có phiên âm “wǎnshang” và nghĩa “Buổi tối”.
-A. 中国
-B. 晚上
-C. 早上
-D. 你好
-Đáp án: B
+A. 晚土
+B. 晚正
+C. 晚上
+D. 晚止
+Đáp án: C
 Lời giải: 晚上 đọc là wǎnshang, nghĩa là Buổi tối. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 176.
 Độ khó: Vừa
 Câu 29. Chọn Hán tự có phiên âm “bànyè” và nghĩa “Nửa đêm”.
-A. 贵姓
+A. 拌夜
 B. 半夜
-C. 毛笔
-D. 上午
+C. 羊夜
+D. 伴夜
 Đáp án: B
 Lời giải: 半夜 đọc là bànyè, nghĩa là Nửa đêm. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 177.
 Độ khó: Vừa
 Câu 30. Chọn Hán tự có phiên âm “lái” và nghĩa “Đến”.
-A. 都
-B. 来
-C. 了
-D. 是
-Đáp án: B
+A. 来
+B. 米
+C. 未
+D. 末
+Đáp án: A
 Lời giải: 来 đọc là lái, nghĩa là Đến. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 178.
 Độ khó: Vừa
 Câu 31. Chọn Hán tự có phiên âm “dào” và nghĩa “Đến, tới”.
-A. 人
-B. 小
-C. 美
+A. 至
+B. 倒
+C. 致
 D. 到
 Đáp án: D
 Lời giải: 到 đọc là dào, nghĩa là Đến, tới. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 179.
@@ -310,11 +310,11 @@ D. 飞机
 Lời giải: 司机 đọc là sījī, nghĩa là Tài xế. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 180.
 Độ khó: Vừa
 Câu 33. Chọn Hán tự có phiên âm “nǚshì” và nghĩa “Quý cô, quý bà”.
-A. 姑娘
-B. 帅哥
-C. 再见
-D. 女士
-Đáp án: D
+A. 好士
+B. 女士
+C. 如士
+D. 妈士
+Đáp án: B
 Lời giải: 女士 đọc là nǚshì, nghĩa là Quý cô, quý bà. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 181.
 Độ khó: Vừa
 Câu 34. Chọn Hán tự có phiên âm “gūniang” và nghĩa “Cô gái”.
@@ -334,35 +334,35 @@ D. 请坐
 Lời giải: 妹妹 đọc là mèimei, nghĩa là Em gái. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 183.
 Độ khó: Vừa
 Câu 36. Chọn Hán tự có phiên âm “xiǎojiějie” và nghĩa “Cô gái trẻ (thân mật)”.
-A. 小哥哥
-B. 泰国人
-C. 好朋友
-D. 小姐姐
-Đáp án: D
+A. 少姐姐
+B. 小姐姐
+C. 尘姐姐
+D. 尖姐姐
+Đáp án: B
 Lời giải: 小姐姐 đọc là xiǎojiějie, nghĩa là Cô gái trẻ (thân mật). Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 184.
 Độ khó: Vừa
 Câu 37. Chọn Hán tự có phiên âm “měinǚ” và nghĩa “Người đẹp”.
-A. 老师
-B. 门口
-C. 美女
-D. 美国
-Đáp án: C
+A. 美妈
+B. 羊女
+C. 羔女
+D. 美女
+Đáp án: D
 Lời giải: 美女 đọc là měinǚ, nghĩa là Người đẹp. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 185.
 Độ khó: Vừa
 Câu 38. Chọn Hán tự có phiên âm “xiǎogēge” và nghĩa “Chàng trai trẻ (thân mật)”.
 A. 小哥哥
-B. 哪国人
-C. 小姐姐
-D. 王女士
+B. 少哥哥
+C. 尖哥哥
+D. 尘哥哥
 Đáp án: A
 Lời giải: 小哥哥 đọc là xiǎogēge, nghĩa là Chàng trai trẻ (thân mật). Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 186.
 Độ khó: Vừa
 Câu 39. Chọn Hán tự có phiên âm “shuàigē” và nghĩa “Anh đẹp trai”.
-A. 咖啡
-B. 老师
-C. 帅哥
-D. 美女
-Đáp án: C
+A. 师哥
+B. 帅哥
+C. 吊哥
+D. 币哥
+Đáp án: B
 Lời giải: 帅哥 đọc là shuàigē, nghĩa là Anh đẹp trai. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 187.
 Độ khó: Vừa
 Câu 40. Chọn Hán tự có phiên âm “Rénmín Guǎngchǎng” và nghĩa “Quảng trường Nhân dân”.
@@ -374,11 +374,11 @@ D. 大民广场
 Lời giải: 人民广场 đọc là Rénmín Guǎngchǎng, nghĩa là Quảng trường Nhân dân. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 188.
 Độ khó: Vừa
 Câu 41. Chọn Hán tự có phiên âm “xuéxiào” và nghĩa “Trường học”.
-A. 学校
-B. 请坐
-C. 学生
-D. 小姐
-Đáp án: A
+A. 觉校
+B. 学校
+C. 党校
+D. 字校
+Đáp án: B
 Lời giải: 学校 đọc là xuéxiào, nghĩa là Trường học. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 189.
 Độ khó: Vừa
 Câu 42. Chọn Hán tự có phiên âm “gōngsī” và nghĩa “Công ty”.
@@ -430,11 +430,11 @@ D. 谢谢
 Lời giải: 感谢 đọc là gǎnxiè, nghĩa là Cảm ơn, biết ơn. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 195.
 Độ khó: Vừa
 Câu 48. Chọn Hán tự có phiên âm “bú yòng xiè” và nghĩa “Không cần cảm ơn”.
-A. 王女士
-B. 不客气
-C. 不用谢
-D. 没关系
-Đáp án: C
+A. 下用谢
+B. 木用谢
+C. 个用谢
+D. 不用谢
+Đáp án: D
 Lời giải: 不用谢 đọc là bú yòng xiè, nghĩa là Không cần cảm ơn. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 196.
 Độ khó: Vừa
 Câu 49. Chọn Hán tự có phiên âm “kèqi” và nghĩa “Khách sáo, lịch sự”.
@@ -445,163 +445,163 @@ D. 烤鸭
 Đáp án: C
 Lời giải: 客气 đọc là kèqi, nghĩa là Khách sáo, lịch sự. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 197.
 Độ khó: Vừa
-Câu 50. Vận dụng: Câu “你去哪儿？” có nghĩa là gì?
-A. Buổi chiều bạn có đến không?
-B. Tôi đi tìm thầy/cô.
-C. Buổi chiều tôi đi đến công ty.
-D. Bạn đi đâu?
-Đáp án: D
+Câu 50. Vận dụng: Chọn câu Hán tự có nghĩa “Bạn đi đâu?”.
+A. 您去哪儿？
+B. 你去哪儿？
+C. 你去那儿？
+D. 你支哪儿？
+Đáp án: B
 Lời giải: 你去哪儿？ — Bạn đi đâu? Câu dùng từ trong danh sách bài 1–4.
 Độ khó: Vừa
-Câu 51. Vận dụng: Câu “我去人民广场。” có nghĩa là gì?
-A. Tôi đi đến Quảng trường Nhân dân.
-B. Buổi tối anh ấy đi đến rạp chiếu phim.
-C. Buổi chiều tôi đi đến công ty.
-D. Buổi sáng cô ấy đi đến trường.
+Câu 51. Vận dụng: Chọn câu Hán tự có nghĩa “Tôi đi đến Quảng trường Nhân dân.”.
+A. 我去人民广场。
+B. 我丢人民广场。
+C. 我去八民广场。
+D. 我云人民广场。
 Đáp án: A
 Lời giải: 我去人民广场。 — Tôi đi đến Quảng trường Nhân dân. Câu dùng từ trong danh sách bài 1–4.
 Độ khó: Vừa
-Câu 52. Vận dụng: Câu “学校离公司很近。” có nghĩa là gì?
-A. Buổi chiều tôi đi đến công ty.
-B. Trường học ở rất gần công ty.
-C. Xin hỏi, siêu thị có xa trường học không?
-D. Bệnh viện ở rất xa trường học.
-Đáp án: B
+Câu 52. Vận dụng: Chọn câu Hán tự có nghĩa “Trường học ở rất gần công ty.”.
+A. 学校离公司恨近。
+B. 学校离公司很所。
+C. 学校离公司很斤。
+D. 学校离公司很近。
+Đáp án: D
 Lời giải: 学校离公司很近。 — Trường học ở rất gần công ty. Câu dùng từ trong danh sách bài 1–4.
 Độ khó: Vừa
-Câu 53. Vận dụng: Câu “医院离学校很远。” có nghĩa là gì?
-A. Buổi sáng cô ấy đi đến trường.
-B. Xin hỏi, siêu thị có xa trường học không?
-C. Bệnh viện ở rất xa trường học.
-D. Trường học ở rất gần công ty.
-Đáp án: C
+Câu 53. Vận dụng: Chọn câu Hán tự có nghĩa “Bệnh viện ở rất xa trường học.”.
+A. 医院禽学校很远。
+B. 医院璃学校很远。
+C. 医院离学校很运。
+D. 医院离学校很远。
+Đáp án: D
 Lời giải: 医院离学校很远。 — Bệnh viện ở rất xa trường học. Câu dùng từ trong danh sách bài 1–4.
 Độ khó: Vừa
-Câu 54. Vận dụng: Câu “请问，超市离学校远吗？” có nghĩa là gì?
-A. Xin hỏi, siêu thị có xa trường học không?
-B. Bệnh viện ở rất xa trường học.
-C. Buổi chiều bạn có đến không?
-D. Không có gì!
+Câu 54. Vận dụng: Chọn câu Hán tự có nghĩa “Xin hỏi, siêu thị có xa trường học không?”.
+A. 请问，超市离学校远吗？
+B. 情问，超市离学校远吗？
+C. 请问，超市离觉校远吗？
+D. 请问，超市禽学校远吗？
 Đáp án: A
 Lời giải: 请问，超市离学校远吗？ — Xin hỏi, siêu thị có xa trường học không? Câu dùng từ trong danh sách bài 1–4.
 Độ khó: Vừa
-Câu 55. Vận dụng: Câu “我知道了。” có nghĩa là gì?
-A. Tôi có tiền.
-B. Tôi hiểu rồi.
-C. Tạm biệt thầy/cô!
-D. Tôi biết rồi.
+Câu 55. Vận dụng: Chọn câu Hán tự có nghĩa “Tôi biết rồi.”.
+A. 我知道予。
+B. 找知道了。
+C. 戒知道了。
+D. 我知道了。
 Đáp án: D
 Lời giải: 我知道了。 — Tôi biết rồi. Câu dùng từ trong danh sách bài 1–4.
 Độ khó: Vừa
-Câu 56. Vận dụng: Câu “我明白了。” có nghĩa là gì?
-A. Tôi có tiền.
-B. Tôi biết rồi.
-C. Tôi đi tìm thầy/cô.
-D. Tôi hiểu rồi.
-Đáp án: D
+Câu 56. Vận dụng: Chọn câu Hán tự có nghĩa “Tôi hiểu rồi.”.
+A. 我明白孑。
+B. 我明白了。
+C. 找明白了。
+D. 我明白予。
+Đáp án: B
 Lời giải: 我明白了。 — Tôi hiểu rồi. Câu dùng từ trong danh sách bài 1–4.
 Độ khó: Vừa
-Câu 57. Vận dụng: Câu “多少钱？” có nghĩa là gì?
-A. Buổi chiều bạn có đến không?
-B. Buổi chiều tôi đi đến công ty.
-C. Bao nhiêu tiền?
-D. Tôi có tiền.
-Đáp án: C
+Câu 57. Vận dụng: Chọn câu Hán tự có nghĩa “Bao nhiêu tiền?”.
+A. 多少浅？
+B. 多少线？
+C. 多沙钱？
+D. 多少钱？
+Đáp án: D
 Lời giải: 多少钱？ — Bao nhiêu tiền? Câu dùng từ trong danh sách bài 1–4.
 Độ khó: Vừa
-Câu 58. Vận dụng: Câu “十块钱。” có nghĩa là gì?
-A. Mười đồng.
-B. Buổi chiều tôi đi đến công ty.
-C. Buổi sáng cô ấy đi đến trường.
-D. Buổi chiều bạn có đến không?
-Đáp án: A
+Câu 58. Vận dụng: Chọn câu Hán tự có nghĩa “Mười đồng.”.
+A. 十快钱。
+B. 十块钱。
+C. 土块钱。
+D. 十决钱。
+Đáp án: B
 Lời giải: 十块钱。 — Mười đồng. Câu dùng từ trong danh sách bài 1–4.
 Độ khó: Vừa
-Câu 59. Vận dụng: Câu “师傅，谢谢！” có nghĩa là gì?
-A. Tạm biệt thầy/cô!
-B. Cảm ơn bác tài!
-C. Không cần cảm ơn!
-D. Bạn đi đâu?
+Câu 59. Vận dụng: Chọn câu Hán tự có nghĩa “Cảm ơn bác tài!”.
+A. 再见，老师！
+B. 师傅，谢谢！
+C. 妹妹去宿舍。
+D. 我去找老师。
 Đáp án: B
 Lời giải: 师傅，谢谢！ — Cảm ơn bác tài! Câu dùng từ trong danh sách bài 1–4.
 Độ khó: Vừa
-Câu 60. Vận dụng: Câu “不客气！” có nghĩa là gì?
-A. Không có gì!
-B. Buổi chiều bạn có đến không?
-C. Xin hỏi, siêu thị có xa trường học không?
-D. Không cần cảm ơn!
-Đáp án: A
+Câu 60. Vận dụng: Chọn câu Hán tự có nghĩa “Không có gì!”.
+A. 木客气！
+B. 不客气！
+C. 下客气！
+D. 个客气！
+Đáp án: B
 Lời giải: 不客气！ — Không có gì! Câu dùng từ trong danh sách bài 1–4.
 Độ khó: Vừa
-Câu 61. Vận dụng: Câu “再见，老师！” có nghĩa là gì?
-A. Tạm biệt thầy/cô!
-B. Tôi đi tìm thầy/cô.
-C. Tôi có tiền.
-D. Tôi biết rồi.
-Đáp án: A
+Câu 61. Vận dụng: Chọn câu Hán tự có nghĩa “Tạm biệt thầy/cô!”.
+A. 再舰，老师！
+B. 在见，老师！
+C. 再见，老师！
+D. 冉见，老师！
+Đáp án: C
 Lời giải: 再见，老师！ — Tạm biệt thầy/cô! Câu dùng từ trong danh sách bài 1–4.
 Độ khó: Vừa
-Câu 62. Vận dụng: Câu “她上午去学校。” có nghĩa là gì?
-A. Buổi chiều tôi đi đến công ty.
-B. Buổi sáng cô ấy đi đến trường.
-C. Buổi chiều bạn có đến không?
-D. Buổi tối anh ấy đi đến rạp chiếu phim.
-Đáp án: B
+Câu 62. Vận dụng: Chọn câu Hán tự có nghĩa “Buổi sáng cô ấy đi đến trường.”.
+A. 她上午支学校。
+B. 她上午去党校。
+C. 她上午云学校。
+D. 她上午去学校。
+Đáp án: D
 Lời giải: 她上午去学校。 — Buổi sáng cô ấy đi đến trường. Câu dùng từ trong danh sách bài 1–4.
 Độ khó: Vừa
-Câu 63. Vận dụng: Câu “我下午去公司。” có nghĩa là gì?
-A. Buổi chiều tôi đi đến công ty.
-B. Buổi sáng cô ấy đi đến trường.
-C. Buổi tối anh ấy đi đến rạp chiếu phim.
-D. Buổi chiều bạn có đến không?
-Đáp án: A
+Câu 63. Vận dụng: Chọn câu Hán tự có nghĩa “Buổi chiều tôi đi đến công ty.”.
+A. 我卡午去公司。
+B. 我下午云公司。
+C. 我下午去公司。
+D. 戒下午去公司。
+Đáp án: C
 Lời giải: 我下午去公司。 — Buổi chiều tôi đi đến công ty. Câu dùng từ trong danh sách bài 1–4.
 Độ khó: Vừa
-Câu 64. Vận dụng: Câu “他晚上去电影院。” có nghĩa là gì?
-A. Buổi chiều bạn có đến không?
-B. Buổi tối anh ấy đi đến rạp chiếu phim.
-C. Buổi sáng cô ấy đi đến trường.
-D. Buổi chiều tôi đi đến công ty.
-Đáp án: B
+Câu 64. Vận dụng: Chọn câu Hán tự có nghĩa “Buổi tối anh ấy đi đến rạp chiếu phim.”.
+A. 他晚正去电影院。
+B. 他晚上云电影院。
+C. 他晚上去电影院。
+D. 他晚土去电影院。
+Đáp án: C
 Lời giải: 他晚上去电影院。 — Buổi tối anh ấy đi đến rạp chiếu phim. Câu dùng từ trong danh sách bài 1–4.
 Độ khó: Vừa
-Câu 65. Vận dụng: Câu “妹妹去宿舍。” có nghĩa là gì?
-A. Buổi sáng cô ấy đi đến trường.
-B. Em gái đi đến ký túc xá.
-C. Tôi đi đến Quảng trường Nhân dân.
-D. Buổi chiều tôi đi đến công ty.
-Đáp án: B
+Câu 65. Vận dụng: Chọn câu Hán tự có nghĩa “Em gái đi đến ký túc xá.”.
+A. 妹妹支宿舍。
+B. 妹妹云宿舍。
+C. 妹妹丢宿舍。
+D. 妹妹去宿舍。
+Đáp án: D
 Lời giải: 妹妹去宿舍。 — Em gái đi đến ký túc xá. Câu dùng từ trong danh sách bài 1–4.
 Độ khó: Vừa
-Câu 66. Vận dụng: Câu “我去找老师。” có nghĩa là gì?
-A. Tôi có tiền.
-B. Tạm biệt thầy/cô!
-C. Tôi đi tìm thầy/cô.
-D. Buổi chiều tôi đi đến công ty.
-Đáp án: C
+Câu 66. Vận dụng: Chọn câu Hán tự có nghĩa “Tôi đi tìm thầy/cô.”.
+A. 戎去找老师。
+B. 我去戎老师。
+C. 我丢找老师。
+D. 我去找老师。
+Đáp án: D
 Lời giải: 我去找老师。 — Tôi đi tìm thầy/cô. Câu dùng từ trong danh sách bài 1–4.
 Độ khó: Vừa
-Câu 67. Vận dụng: Câu “你下午来吗？” có nghĩa là gì?
-A. Không có gì!
-B. Buổi sáng cô ấy đi đến trường.
-C. Buổi chiều tôi đi đến công ty.
-D. Buổi chiều bạn có đến không?
-Đáp án: D
+Câu 67. Vận dụng: Chọn câu Hán tự có nghĩa “Buổi chiều bạn có đến không?”.
+A. 你下午来吗？
+B. 你不午来吗？
+C. 你卡午来吗？
+D. 你下午未吗？
+Đáp án: A
 Lời giải: 你下午来吗？ — Buổi chiều bạn có đến không? Câu dùng từ trong danh sách bài 1–4.
 Độ khó: Vừa
-Câu 68. Vận dụng: Câu “我有钱。” có nghĩa là gì?
-A. Bao nhiêu tiền?
-B. Tôi có tiền.
-C. Tôi hiểu rồi.
-D. Tôi đi tìm thầy/cô.
-Đáp án: B
+Câu 68. Vận dụng: Chọn câu Hán tự có nghĩa “Tôi có tiền.”.
+A. 我有钱。
+B. 戎有钱。
+C. 我朋钱。
+D. 戒有钱。
+Đáp án: A
 Lời giải: 我有钱。 — Tôi có tiền. Câu dùng từ trong danh sách bài 1–4.
 Độ khó: Vừa
-Câu 69. Vận dụng: Câu “不用谢！” có nghĩa là gì?
-A. Không có gì!
-B. Buổi chiều bạn có đến không?
-C. Cảm ơn bác tài!
-D. Không cần cảm ơn!
+Câu 69. Vận dụng: Chọn câu Hán tự có nghĩa “Không cần cảm ơn!”.
+A. 个用谢！
+B. 木用谢！
+C. 下用谢！
+D. 不用谢！
 Đáp án: D
 Lời giải: 不用谢！ — Không cần cảm ơn! Câu dùng từ trong danh sách bài 1–4.
 Độ khó: Vừa

@@ -492,10 +492,10 @@
       "title": "Từ mới bài 6",
       "prompt": "Chọn Hán tự có phiên âm “zài” và nghĩa “Ở, tại, đang”.",
       "options": [
-        "对",
-        "写",
+        "圭",
+        "存",
         "在",
-        "二"
+        "左"
       ],
       "accepted": [
         "在"
@@ -510,10 +510,10 @@
       "title": "Từ mới bài 6",
       "prompt": "Chọn Hán tự có phiên âm “zhèngzài” và nghĩa “Đang”.",
       "options": [
-        "现在",
-        "没事",
-        "菠萝",
-        "正在"
+        "正左",
+        "正存",
+        "正在",
+        "正圭"
       ],
       "accepted": [
         "正在"
@@ -564,10 +564,10 @@
       "title": "Từ mới bài 6",
       "prompt": "Chọn Hán tự có phiên âm “kàn” và nghĩa “Nhìn, xem, đọc”.",
       "options": [
-        "吗",
-        "看",
-        "干",
-        "少"
+        "者",
+        "着",
+        "省",
+        "看"
       ],
       "accepted": [
         "看"
@@ -582,10 +582,10 @@
       "title": "Từ mới bài 6",
       "prompt": "Chọn Hán tự có phiên âm “xiànzài” và nghĩa “Bây giờ”.",
       "options": [
-        "饭店",
-        "正在",
+        "现圭",
         "现在",
-        "请坐"
+        "现左",
+        "现存"
       ],
       "accepted": [
         "现在"
@@ -600,10 +600,10 @@
       "title": "Từ mới bài 6",
       "prompt": "Chọn Hán tự có phiên âm “zuò” và nghĩa “Làm”.",
       "options": [
-        "了",
-        "做",
-        "八",
-        "钱"
+        "昨",
+        "故",
+        "作",
+        "做"
       ],
       "accepted": [
         "做"
@@ -618,10 +618,10 @@
       "title": "Từ mới bài 6",
       "prompt": "Chọn Hán tự có phiên âm “gàn” và nghĩa “Làm”.",
       "options": [
-        "种",
+        "于",
         "干",
-        "坏",
-        "斤"
+        "千",
+        "土"
       ],
       "accepted": [
         "干"
@@ -636,10 +636,10 @@
       "title": "Từ mới bài 6",
       "prompt": "Chọn Hán tự có phiên âm “dāng” và nghĩa “Làm, đảm nhiệm”.",
       "options": [
+        "挡",
         "当",
-        "有",
-        "想",
-        "好"
+        "尝",
+        "党"
       ],
       "accepted": [
         "当"
@@ -654,10 +654,10 @@
       "title": "Từ mới bài 6",
       "prompt": "Chọn Hán tự có phiên âm “bàn” và nghĩa “Làm, xử lý”.",
       "options": [
-        "忙",
+        "为",
+        "劝",
         "办",
-        "当",
-        "饭"
+        "力"
       ],
       "accepted": [
         "办"
@@ -672,10 +672,10 @@
       "title": "Từ mới bài 6",
       "prompt": "Chọn Hán tự có phiên âm “nòng” và nghĩa “Làm, xử lý”.",
       "options": [
-        "想",
-        "贵",
-        "弄",
-        "小"
+        "井",
+        "并",
+        "开",
+        "弄"
       ],
       "accepted": [
         "弄"
@@ -690,10 +690,10 @@
       "title": "Từ mới bài 6",
       "prompt": "Chọn Hán tự có phiên âm “gǎo” và nghĩa “Làm, tiến hành”.",
       "options": [
-        "写",
-        "搞",
-        "美",
-        "看"
+        "敲",
+        "高",
+        "稿",
+        "搞"
       ],
       "accepted": [
         "搞"
@@ -708,9 +708,9 @@
       "title": "Từ mới bài 6",
       "prompt": "Chọn Hán tự có phiên âm “shǒujī” và nghĩa “Điện thoại di động”.",
       "options": [
-        "请假",
-        "司机",
-        "飞机",
+        "看机",
+        "毛机",
+        "掌机",
         "手机"
       ],
       "accepted": [
@@ -780,10 +780,10 @@
       "title": "Từ mới bài 6",
       "prompt": "Chọn Hán tự có phiên âm “liúxué” và nghĩa “Du học”.",
       "options": [
-        "小学",
+        "留党",
         "留学",
-        "同学",
-        "大学"
+        "留觉",
+        "留字"
       ],
       "accepted": [
         "留学"
@@ -798,10 +798,10 @@
       "title": "Từ mới bài 6",
       "prompt": "Chọn Hán tự có phiên âm “liúxuéshēng” và nghĩa “Du học sinh”.",
       "options": [
-        "马先生",
-        "打电话",
+        "留字生",
+        "留党生",
         "留学生",
-        "教学楼"
+        "留觉生"
       ],
       "accepted": [
         "留学生"
@@ -816,10 +816,10 @@
       "title": "Từ mới bài 6",
       "prompt": "Chọn Hán tự có phiên âm “xuéxí” và nghĩa “Học tập”.",
       "options": [
+        "党习",
+        "觉习",
         "学习",
-        "学生",
-        "朋友",
-        "学校"
+        "字习"
       ],
       "accepted": [
         "学习"
@@ -835,9 +835,9 @@
       "prompt": "Chọn Hán tự có phiên âm “shàngkè” và nghĩa “Lên lớp, vào học”.",
       "options": [
         "上课",
-        "下课",
-        "上班",
-        "上海"
+        "正课",
+        "土课",
+        "止课"
       ],
       "accepted": [
         "上课"
@@ -853,9 +853,9 @@
       "prompt": "Chọn Hán tự có phiên âm “shàngbān” và nghĩa “Đi làm”.",
       "options": [
         "上班",
-        "上海",
-        "上午",
-        "上课"
+        "止班",
+        "土班",
+        "正班"
       ],
       "accepted": [
         "上班"
@@ -870,10 +870,10 @@
       "title": "Từ mới bài 6",
       "prompt": "Chọn Hán tự có phiên âm “tóngxué” và nghĩa “Bạn học”.",
       "options": [
+        "同觉",
+        "同党",
         "同学",
-        "同事",
-        "中学",
-        "留学"
+        "同字"
       ],
       "accepted": [
         "同学"
@@ -888,10 +888,10 @@
       "title": "Từ mới bài 6",
       "prompt": "Chọn Hán tự có phiên âm “tóngshì” và nghĩa “Đồng nghiệp”.",
       "options": [
-        "没事",
-        "同事",
-        "您好",
-        "同学"
+        "同吏",
+        "同便",
+        "同使",
+        "同事"
       ],
       "accepted": [
         "同事"
@@ -906,10 +906,10 @@
       "title": "Từ mới bài 6",
       "prompt": "Chọn Hán tự có phiên âm “huài” và nghĩa “Xấu, hỏng”.",
       "options": [
-        "离",
-        "学",
+        "怀",
+        "块",
         "坏",
-        "做"
+        "杯"
       ],
       "accepted": [
         "坏"
@@ -924,9 +924,9 @@
       "title": "Từ mới bài 6",
       "prompt": "Chọn Hán tự có phiên âm “duì” và nghĩa “Đúng”.",
       "options": [
-        "写",
-        "再",
-        "正",
+        "时",
+        "村",
+        "讨",
         "对"
       ],
       "accepted": [
@@ -960,10 +960,10 @@
       "title": "Từ mới bài 6",
       "prompt": "Chọn Hán tự có phiên âm “jiàoxuélóu” và nghĩa “Tòa nhà dạy học”.",
       "options": [
-        "小哥哥",
-        "不用谢",
-        "留学生",
-        "教学楼"
+        "者学楼",
+        "教觉楼",
+        "教学楼",
+        "孝学楼"
       ],
       "accepted": [
         "教学楼"
@@ -996,10 +996,10 @@
       "title": "Từ mới bài 6",
       "prompt": "Chọn Hán tự có phiên âm “hǎokàn” và nghĩa “Đẹp, ưa nhìn”.",
       "options": [
-        "明白",
-        "好吃",
         "好看",
-        "初中"
+        "好省",
+        "妇看",
+        "好着"
       ],
       "accepted": [
         "好看"
@@ -1033,9 +1033,9 @@
       "prompt": "Chọn Hán tự có phiên âm “jiāo” và nghĩa “Dạy”.",
       "options": [
         "教",
-        "少",
-        "不",
-        "七"
+        "考",
+        "孝",
+        "者"
       ],
       "accepted": [
         "教"
@@ -1069,9 +1069,9 @@
       "prompt": "Chọn Hán tự có phiên âm “néng” và nghĩa “Có thể, có khả năng”.",
       "options": [
         "弄",
-        "碗",
         "能",
-        "马"
+        "態",
+        "熊"
       ],
       "accepted": [
         "能"
@@ -1105,9 +1105,9 @@
       "prompt": "Chọn Hán tự có phiên âm “huì” và nghĩa “Biết, sẽ”.",
       "options": [
         "会",
-        "了",
-        "马",
-        "都"
+        "云",
+        "全",
+        "合"
       ],
       "accepted": [
         "会"
@@ -1122,10 +1122,10 @@
       "title": "Từ mới bài 6",
       "prompt": "Chọn Hán tự có phiên âm “zhèng” và nghĩa “Đang”.",
       "options": [
-        "小",
-        "当",
-        "正",
-        "一"
+        "王",
+        "歪",
+        "止",
+        "正"
       ],
       "accepted": [
         "正"
@@ -1140,9 +1140,9 @@
       "title": "Từ mới bài 6",
       "prompt": "Chọn Hán tự có phiên âm “dōngxi” và nghĩa “Đồ vật”.",
       "options": [
-        "人民",
-        "橙子",
-        "牛肉",
+        "练西",
+        "冻西",
+        "东晒",
         "东西"
       ],
       "accepted": [
@@ -1159,9 +1159,9 @@
       "prompt": "Chọn Hán tự có phiên âm “bàn” và nghĩa “Nửa”.",
       "options": [
         "半",
-        "条",
-        "来",
-        "第"
+        "羊",
+        "拌",
+        "伴"
       ],
       "accepted": [
         "半"
@@ -1176,10 +1176,10 @@
       "title": "Từ mới bài 6",
       "prompt": "Chọn Hán tự có phiên âm “dǎ diànhuà” và nghĩa “Gọi điện thoại”.",
       "options": [
-        "留学生",
-        "打电话",
-        "一杯茶",
-        "英语书"
+        "订电话",
+        "丁电话",
+        "灯电话",
+        "打电话"
       ],
       "accepted": [
         "打电话"
@@ -1195,9 +1195,9 @@
       "prompt": "Chọn Hán tự có phiên âm “diànhuà hàomǎ” và nghĩa “Số điện thoại”.",
       "options": [
         "电话号吗",
-        "电话号妈",
         "电话号码",
-        "电话号骂"
+        "电话叶码",
+        "电话口码"
       ],
       "accepted": [
         "电话号码"
@@ -1212,9 +1212,9 @@
       "title": "Từ mới bài 6",
       "prompt": "Chọn Hán tự có phiên âm “bǐjìběn diànnǎo” và nghĩa “Máy tính xách tay”.",
       "options": [
-        "一杯奶茶",
-        "电话号码",
-        "人民广场",
+        "笔记末电脑",
+        "笔记木电脑",
+        "笔记未电脑",
         "笔记本电脑"
       ],
       "accepted": [
@@ -1230,10 +1230,10 @@
       "title": "Từ mới bài 6",
       "prompt": "Chọn Hán tự có phiên âm “shǒutí diànnǎo” và nghĩa “Máy tính xách tay”.",
       "options": [
-        "电话号码",
-        "一碗米饭",
+        "看提电脑",
+        "毛提电脑",
         "手提电脑",
-        "一杯奶茶"
+        "掌提电脑"
       ],
       "accepted": [
         "手提电脑"
@@ -1266,9 +1266,9 @@
       "title": "Từ mới bài 6",
       "prompt": "Chọn Hán tự có phiên âm “xué” và nghĩa “Học”.",
       "options": [
-        "还",
-        "难",
-        "能",
+        "觉",
+        "字",
+        "党",
         "学"
       ],
       "accepted": [
@@ -1284,9 +1284,9 @@
       "title": "Từ mới bài 6",
       "prompt": "Chọn Hán tự có phiên âm “nán” và nghĩa “Khó”.",
       "options": [
-        "少",
-        "小",
-        "写",
+        "堆",
+        "准",
+        "谁",
         "难"
       ],
       "accepted": [
@@ -1320,10 +1320,10 @@
       "title": "Từ mới bài 6",
       "prompt": "Chọn Hán tự có phiên âm “xiàkè” và nghĩa “Tan học”.",
       "options": [
+        "个课",
         "下课",
-        "下班",
-        "上课",
-        "下午"
+        "卡课",
+        "不课"
       ],
       "accepted": [
         "下课"
@@ -1338,10 +1338,10 @@
       "title": "Từ mới bài 6",
       "prompt": "Chọn Hán tự có phiên âm “xiàbān” và nghĩa “Tan làm”.",
       "options": [
-        "下课",
-        "下午",
+        "卡班",
+        "不班",
         "下班",
-        "上班"
+        "个班"
       ],
       "accepted": [
         "下班"
@@ -1374,10 +1374,10 @@
       "title": "Từ mới bài 6",
       "prompt": "Chọn Hán tự có phiên âm “kàn shū” và nghĩa “Đọc sách”.",
       "options": [
-        "她们",
         "看书",
-        "学生",
-        "榴莲"
+        "省书",
+        "者书",
+        "着书"
       ],
       "accepted": [
         "看书"
@@ -1428,10 +1428,10 @@
       "title": "Từ mới bài 6",
       "prompt": "Chọn Hán tự có phiên âm “tīng” và nghĩa “Nghe”.",
       "options": [
-        "请",
+        "近",
+        "折",
         "听",
-        "难",
-        "喝"
+        "所"
       ],
       "accepted": [
         "听"
@@ -1446,10 +1446,10 @@
       "title": "Từ mới bài 6",
       "prompt": "Chọn Hán tự có phiên âm “shuō” và nghĩa “Nói”.",
       "options": [
-        "远",
-        "说",
-        "美",
-        "近"
+        "悦",
+        "阅",
+        "脱",
+        "说"
       ],
       "accepted": [
         "说"
@@ -1464,10 +1464,10 @@
       "title": "Từ mới bài 6",
       "prompt": "Chọn Hán tự có phiên âm “dú” và nghĩa “Đọc; Học (ở cấp học nào đó), đọc”.",
       "options": [
+        "赎",
+        "续",
         "读",
-        "杯",
-        "听",
-        "美"
+        "卖"
       ],
       "accepted": [
         "读"
@@ -1483,9 +1483,9 @@
       "prompt": "Chọn Hán tự có phiên âm “xiě” và nghĩa “Viết”.",
       "options": [
         "写",
-        "干",
-        "帅",
-        "吃"
+        "与",
+        "冖",
+        "军"
       ],
       "accepted": [
         "写"
@@ -1500,10 +1500,10 @@
       "title": "Từ mới bài 6",
       "prompt": "Chọn Hán tự có phiên âm “xiǎoxué” và nghĩa “Tiểu học”.",
       "options": [
-        "大学",
+        "小党",
         "小学",
-        "留学",
-        "小姐"
+        "尘学",
+        "小觉"
       ],
       "accepted": [
         "小学"
@@ -1518,10 +1518,10 @@
       "title": "Từ mới bài 6",
       "prompt": "Chọn Hán tự có phiên âm “zhōngxué” và nghĩa “Trung học”.",
       "options": [
-        "留学",
-        "大学",
         "中学",
-        "中国"
+        "中觉",
+        "中字",
+        "中党"
       ],
       "accepted": [
         "中学"
@@ -1574,8 +1574,8 @@
       "options": [
         "太学",
         "天学",
-        "犬学",
-        "大学"
+        "大学",
+        "大觉"
       ],
       "accepted": [
         "大学"
@@ -1608,9 +1608,9 @@
       "title": "Từ mới bài 6",
       "prompt": "Chọn Hán tự có phiên âm “Mǎwén” và nghĩa “Marvin”.",
       "options": [
-        "高兴",
-        "老师",
-        "公司",
+        "妈文",
+        "吗文",
+        "码文",
         "马文"
       ],
       "accepted": [
@@ -1626,10 +1626,10 @@
       "title": "Từ mới bài 6",
       "prompt": "Chọn Hán tự có phiên âm “Běijīng” và nghĩa “Bắc Kinh”.",
       "options": [
-        "便宜",
+        "此京",
         "北京",
-        "超市",
-        "广场"
+        "兆京",
+        "比京"
       ],
       "accepted": [
         "北京"
@@ -1644,10 +1644,10 @@
       "title": "Từ mới bài 6",
       "prompt": "Chọn Hán tự có phiên âm “Shànghǎi” và nghĩa “Thượng Hải”.",
       "options": [
-        "上班",
         "上海",
-        "上午",
-        "上课"
+        "正海",
+        "土海",
+        "止海"
       ],
       "accepted": [
         "上海"
@@ -1696,15 +1696,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–6",
-      "prompt": "Vận dụng: Câu “你在哪儿工作？” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Bạn làm việc ở đâu?”.",
       "options": [
-        "Tôi làm việc ở công ty Apple.",
-        "Helen làm việc ở Thượng Hải.",
-        "Tôi tan làm rồi.",
-        "Bạn làm việc ở đâu?"
+        "他在哪儿工作？",
+        "伱在哪儿工作？",
+        "你在那儿工作？",
+        "你在哪儿工作？"
       ],
       "accepted": [
-        "Bạn làm việc ở đâu?"
+        "你在哪儿工作？"
       ],
       "explanation": "你在哪儿工作？ — Bạn làm việc ở đâu? Câu dùng từ trong danh sách bài 1–6.",
       "difficulty": "medium",
@@ -1713,15 +1713,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–6",
-      "prompt": "Vận dụng: Câu “我在苹果公司工作。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi làm việc ở công ty Apple.”.",
       "options": [
-        "Bạn làm việc ở đâu?",
-        "Tôi tan làm rồi.",
-        "Tôi làm việc ở công ty Apple.",
-        "Helen làm việc ở Thượng Hải."
+        "我存苹果公司工作。",
+        "我在苹果公司工作。",
+        "我左苹果公司工作。",
+        "找在苹果公司工作。"
       ],
       "accepted": [
-        "Tôi làm việc ở công ty Apple."
+        "我在苹果公司工作。"
       ],
       "explanation": "我在苹果公司工作。 — Tôi làm việc ở công ty Apple. Câu dùng từ trong danh sách bài 1–6.",
       "difficulty": "medium",
@@ -1730,15 +1730,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–6",
-      "prompt": "Vận dụng: Câu “她正在看电视。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Cô ấy đang xem ti vi.”.",
       "options": [
-        "Máy tính của cô ấy hỏng rồi.",
-        "Anh ấy là du học sinh.",
-        "Thầy/cô dạy chúng tôi tiếng Hán.",
-        "Cô ấy đang xem ti vi."
+        "她正在者电视。",
+        "他正在看电视。",
+        "她正在看电视。",
+        "池正在看电视。"
       ],
       "accepted": [
-        "Cô ấy đang xem ti vi."
+        "她正在看电视。"
       ],
       "explanation": "她正在看电视。 — Cô ấy đang xem ti vi. Câu dùng từ trong danh sách bài 1–6.",
       "difficulty": "medium",
@@ -1747,15 +1747,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–6",
-      "prompt": "Vận dụng: Câu “我现在去上课。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Bây giờ tôi đi học.”.",
       "options": [
-        "Marvin là bạn học của tôi.",
-        "Tôi muốn đến Bắc Kinh du học.",
-        "Bây giờ tôi đi học.",
-        "Tôi học tiếng Anh ở trường đại học."
+        "我现在去上课。",
+        "戒现在去上课。",
+        "找现在去上课。",
+        "我现在支上课。"
       ],
       "accepted": [
-        "Bây giờ tôi đi học."
+        "我现在去上课。"
       ],
       "explanation": "我现在去上课。 — Bây giờ tôi đi học. Câu dùng từ trong danh sách bài 1–6.",
       "difficulty": "medium",
@@ -1764,15 +1764,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–6",
-      "prompt": "Vận dụng: Câu “老师教我们汉语。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Thầy/cô dạy chúng tôi tiếng Hán.”.",
       "options": [
-        "Bạn được phép đọc sách tiếng Hán.",
-        "Tiếng Hán rất khó.",
-        "Tôi biết nói tiếng Hán.",
-        "Thầy/cô dạy chúng tôi tiếng Hán."
+        "老师教我们汉语。",
+        "老师教我闪汉语。",
+        "老师者我们汉语。",
+        "老师考我们汉语。"
       ],
       "accepted": [
-        "Thầy/cô dạy chúng tôi tiếng Hán."
+        "老师教我们汉语。"
       ],
       "explanation": "老师教我们汉语。 — Thầy/cô dạy chúng tôi tiếng Hán. Câu dùng từ trong danh sách bài 1–6.",
       "difficulty": "medium",
@@ -1781,15 +1781,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–6",
-      "prompt": "Vận dụng: Câu “他是留学生。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Anh ấy là du học sinh.”.",
       "options": [
-        "Quần áo của anh ấy rất đẹp.",
-        "Marvin là bạn học của tôi.",
-        "Tôi muốn đến Bắc Kinh du học.",
-        "Anh ấy là du học sinh."
+        "他旦留学生。",
+        "他是留学生。",
+        "池是留学生。",
+        "她是留学生。"
       ],
       "accepted": [
-        "Anh ấy là du học sinh."
+        "他是留学生。"
       ],
       "explanation": "他是留学生。 — Anh ấy là du học sinh. Câu dùng từ trong danh sách bài 1–6.",
       "difficulty": "medium",
@@ -1798,15 +1798,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–6",
-      "prompt": "Vận dụng: Câu “我在大学学习英语。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi học tiếng Anh ở trường đại học.”.",
       "options": [
-        "Bây giờ tôi đi học.",
-        "Tôi học tiếng Anh ở trường đại học.",
-        "Tôi biết nói tiếng Hán.",
-        "Tôi đọc sách ở thư viện."
+        "我左大学学习英语。",
+        "我在大学学习英语。",
+        "找在大学学习英语。",
+        "戒在大学学习英语。"
       ],
       "accepted": [
-        "Tôi học tiếng Anh ở trường đại học."
+        "我在大学学习英语。"
       ],
       "explanation": "我在大学学习英语。 — Tôi học tiếng Anh ở trường đại học. Câu dùng từ trong danh sách bài 1–6.",
       "difficulty": "medium",
@@ -1815,15 +1815,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–6",
-      "prompt": "Vận dụng: Câu “这是我的手机。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Đây là điện thoại di động của tôi.”.",
       "options": [
-        "Marvin là bạn học của tôi.",
-        "Đây là nơi nào?",
-        "Đây là điện thoại di động của tôi.",
-        "Bạn có thể gọi điện thoại không?"
+        "这是找的手机。",
+        "这是我的手机。",
+        "这旦我的手机。",
+        "这是我灼手机。"
       ],
       "accepted": [
-        "Đây là điện thoại di động của tôi."
+        "这是我的手机。"
       ],
       "explanation": "这是我的手机。 — Đây là điện thoại di động của tôi. Câu dùng từ trong danh sách bài 1–6.",
       "difficulty": "medium",
@@ -1832,15 +1832,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–6",
-      "prompt": "Vận dụng: Câu “她的电脑坏了。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Máy tính của cô ấy hỏng rồi.”.",
       "options": [
-        "Marvin là bạn học của tôi.",
-        "Quần áo của anh ấy rất đẹp.",
-        "Máy tính của cô ấy hỏng rồi.",
-        "Cô ấy đang xem ti vi."
+        "她勺电脑坏了。",
+        "她的电脑坏了。",
+        "她的电脑块了。",
+        "她的电脑坏子。"
       ],
       "accepted": [
-        "Máy tính của cô ấy hỏng rồi."
+        "她的电脑坏了。"
       ],
       "explanation": "她的电脑坏了。 — Máy tính của cô ấy hỏng rồi. Câu dùng từ trong danh sách bài 1–6.",
       "difficulty": "medium",
@@ -1849,15 +1849,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–6",
-      "prompt": "Vận dụng: Câu “我会说汉语。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi biết nói tiếng Hán.”.",
       "options": [
-        "Bạn được phép đọc sách tiếng Hán.",
-        "Thầy/cô dạy chúng tôi tiếng Hán.",
-        "Tôi biết nói tiếng Hán.",
-        "Tiếng Hán rất khó."
+        "我会说汉语。",
+        "戎会说汉语。",
+        "我会脱汉语。",
+        "我会悦汉语。"
       ],
       "accepted": [
-        "Tôi biết nói tiếng Hán."
+        "我会说汉语。"
       ],
       "explanation": "我会说汉语。 — Tôi biết nói tiếng Hán. Câu dùng từ trong danh sách bài 1–6.",
       "difficulty": "medium",
@@ -1866,15 +1866,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–6",
-      "prompt": "Vận dụng: Câu “你可以看汉语书。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Bạn được phép đọc sách tiếng Hán.”.",
       "options": [
-        "Tôi đọc sách ở thư viện.",
-        "Bạn được phép đọc sách tiếng Hán.",
-        "Tiếng Hán rất khó.",
-        "Tôi biết nói tiếng Hán."
+        "你可以省汉语书。",
+        "你可以看汉语书。",
+        "他可以看汉语书。",
+        "您可以看汉语书。"
       ],
       "accepted": [
-        "Bạn được phép đọc sách tiếng Hán."
+        "你可以看汉语书。"
       ],
       "explanation": "你可以看汉语书。 — Bạn được phép đọc sách tiếng Hán. Câu dùng từ trong danh sách bài 1–6.",
       "difficulty": "medium",
@@ -1883,15 +1883,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–6",
-      "prompt": "Vận dụng: Câu “我下班了。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi tan làm rồi.”.",
       "options": [
-        "Tôi biết nói tiếng Hán.",
-        "Marvin là bạn học của tôi.",
-        "Tôi tan làm rồi.",
-        "Tôi làm việc ở công ty Apple."
+        "我下班了。",
+        "我下班孑。",
+        "我下班予。",
+        "我个班了。"
       ],
       "accepted": [
-        "Tôi tan làm rồi."
+        "我下班了。"
       ],
       "explanation": "我下班了。 — Tôi tan làm rồi. Câu dùng từ trong danh sách bài 1–6.",
       "difficulty": "medium",
@@ -1900,15 +1900,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–6",
-      "prompt": "Vận dụng: Câu “我在图书馆看书。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi đọc sách ở thư viện.”.",
       "options": [
-        "Bạn được phép đọc sách tiếng Hán.",
-        "Tôi học tiếng Anh ở trường đại học.",
-        "Tôi đọc sách ở thư viện.",
-        "Tôi làm việc ở công ty Apple."
+        "戒在图书馆看书。",
+        "我在图书馆者书。",
+        "找在图书馆看书。",
+        "我在图书馆看书。"
       ],
       "accepted": [
-        "Tôi đọc sách ở thư viện."
+        "我在图书馆看书。"
       ],
       "explanation": "我在图书馆看书。 — Tôi đọc sách ở thư viện. Câu dùng từ trong danh sách bài 1–6.",
       "difficulty": "medium",
@@ -1917,15 +1917,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–6",
-      "prompt": "Vận dụng: Câu “他的衣服很好看。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Quần áo của anh ấy rất đẹp.”.",
       "options": [
-        "Tiếng Hán rất khó.",
-        "Quần áo của anh ấy rất đẹp.",
-        "Anh ấy là du học sinh.",
-        "Máy tính của cô ấy hỏng rồi."
+        "他的衣服很妇看。",
+        "他勺衣服很好看。",
+        "他的衣服很好看。",
+        "他约衣服很好看。"
       ],
       "accepted": [
-        "Quần áo của anh ấy rất đẹp."
+        "他的衣服很好看。"
       ],
       "explanation": "他的衣服很好看。 — Quần áo của anh ấy rất đẹp. Câu dùng từ trong danh sách bài 1–6.",
       "difficulty": "medium",
@@ -1934,15 +1934,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–6",
-      "prompt": "Vận dụng: Câu “我想去北京留学。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi muốn đến Bắc Kinh du học.”.",
       "options": [
-        "Tôi muốn đến Bắc Kinh du học.",
-        "Tôi học tiếng Anh ở trường đại học.",
-        "Anh ấy là du học sinh.",
-        "Bây giờ tôi đi học."
+        "我湘去北京留学。",
+        "我想去兆京留学。",
+        "我想云北京留学。",
+        "我想去北京留学。"
       ],
       "accepted": [
-        "Tôi muốn đến Bắc Kinh du học."
+        "我想去北京留学。"
       ],
       "explanation": "我想去北京留学。 — Tôi muốn đến Bắc Kinh du học. Câu dùng từ trong danh sách bài 1–6.",
       "difficulty": "medium",
@@ -1951,15 +1951,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–6",
-      "prompt": "Vận dụng: Câu “海伦在上海工作。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Helen làm việc ở Thượng Hải.”.",
       "options": [
-        "Tôi làm việc ở công ty Apple.",
-        "Helen làm việc ở Thượng Hải.",
-        "Tôi tan làm rồi.",
-        "Bạn làm việc ở đâu?"
+        "海伦在正海工作。",
+        "海伦存上海工作。",
+        "海伦左上海工作。",
+        "海伦在上海工作。"
       ],
       "accepted": [
-        "Helen làm việc ở Thượng Hải."
+        "海伦在上海工作。"
       ],
       "explanation": "海伦在上海工作。 — Helen làm việc ở Thượng Hải. Câu dùng từ trong danh sách bài 1–6.",
       "difficulty": "medium",
@@ -1968,15 +1968,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–6",
-      "prompt": "Vận dụng: Câu “马文是我的同学。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Marvin là bạn học của tôi.”.",
       "options": [
-        "Đây là điện thoại di động của tôi.",
-        "Marvin là bạn học của tôi.",
-        "Anh ấy là du học sinh.",
-        "Bây giờ tôi đi học."
+        "马文旦我的同学。",
+        "马文是我的同学。",
+        "码文是我的同学。",
+        "吗文是我的同学。"
       ],
       "accepted": [
-        "Marvin là bạn học của tôi."
+        "马文是我的同学。"
       ],
       "explanation": "马文是我的同学。 — Marvin là bạn học của tôi. Câu dùng từ trong danh sách bài 1–6.",
       "difficulty": "medium",
@@ -1985,15 +1985,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–6",
-      "prompt": "Vận dụng: Câu “这是什么地方？” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Đây là nơi nào?”.",
       "options": [
-        "Anh ấy là du học sinh.",
-        "Đây là nơi nào?",
-        "Đây là điện thoại di động của tôi.",
-        "Tôi biết nói tiếng Hán."
+        "这旦什么地方？",
+        "这是什么地方？",
+        "这昰什么地方？",
+        "达是什么地方？"
       ],
       "accepted": [
-        "Đây là nơi nào?"
+        "这是什么地方？"
       ],
       "explanation": "这是什么地方？ — Đây là nơi nào? Câu dùng từ trong danh sách bài 1–6.",
       "difficulty": "medium",
@@ -2002,15 +2002,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–6",
-      "prompt": "Vận dụng: Câu “汉语很难。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tiếng Hán rất khó.”.",
       "options": [
-        "Bạn được phép đọc sách tiếng Hán.",
-        "Thầy/cô dạy chúng tôi tiếng Hán.",
-        "Tiếng Hán rất khó.",
-        "Tôi biết nói tiếng Hán."
+        "汉语跟难。",
+        "汉语很难。",
+        "汉语很堆。",
+        "汉语很谁。"
       ],
       "accepted": [
-        "Tiếng Hán rất khó."
+        "汉语很难。"
       ],
       "explanation": "汉语很难。 — Tiếng Hán rất khó. Câu dùng từ trong danh sách bài 1–6.",
       "difficulty": "medium",
@@ -2019,15 +2019,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–6",
-      "prompt": "Vận dụng: Câu “你能打电话吗？” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Bạn có thể gọi điện thoại không?”.",
       "options": [
-        "Thầy/cô dạy chúng tôi tiếng Hán.",
-        "Bạn có thể gọi điện thoại không?",
-        "Đây là điện thoại di động của tôi.",
-        "Bạn làm việc ở đâu?"
+        "您能打电话吗？",
+        "你能打电话吗？",
+        "你態打电话吗？",
+        "伱能打电话吗？"
       ],
       "accepted": [
-        "Bạn có thể gọi điện thoại không?"
+        "你能打电话吗？"
       ],
       "explanation": "你能打电话吗？ — Bạn có thể gọi điện thoại không? Câu dùng từ trong danh sách bài 1–6.",
       "difficulty": "medium",

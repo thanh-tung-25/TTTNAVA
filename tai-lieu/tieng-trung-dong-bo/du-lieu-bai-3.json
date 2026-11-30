@@ -368,9 +368,9 @@
       "title": "Từ mới bài 3",
       "prompt": "Chọn Hán tự có phiên âm “zhè” và nghĩa “Đây, này”.",
       "options": [
+        "达",
+        "过",
         "女",
-        "叫",
-        "九",
         "这"
       ],
       "accepted": [
@@ -386,10 +386,10 @@
       "title": "Từ mới bài 3",
       "prompt": "Chọn Hán tự có phiên âm “nà” và nghĩa “Kia, đó”.",
       "options": [
-        "也",
-        "她",
+        "邦",
+        "哪",
         "那",
-        "门"
+        "邢"
       ],
       "accepted": [
         "那"
@@ -404,10 +404,10 @@
       "title": "Từ mới bài 3",
       "prompt": "Chọn Hán tự có phiên âm “de” và nghĩa “Của”.",
       "options": [
-        "大",
-        "的",
-        "国",
-        "好"
+        "约",
+        "灼",
+        "勺",
+        "的"
       ],
       "accepted": [
         "的"
@@ -458,10 +458,10 @@
       "title": "Từ mới bài 3",
       "prompt": "Chọn Hán tự có phiên âm “duìbuqǐ” và nghĩa “Xin lỗi”.",
       "options": [
-        "美国人",
+        "村不起",
+        "讨不起",
         "对不起",
-        "大家好",
-        "马先生"
+        "对个起"
       ],
       "accepted": [
         "对不起"
@@ -494,10 +494,10 @@
       "title": "Từ mới bài 3",
       "prompt": "Chọn Hán tự có phiên âm “yǒu” và nghĩa “Có”.",
       "options": [
-        "马",
+        "朋",
         "有",
-        "它",
-        "您"
+        "月",
+        "肴"
       ],
       "accepted": [
         "有"
@@ -512,9 +512,9 @@
       "title": "Từ mới bài 3",
       "prompt": "Chọn Hán tự có phiên âm “méiyǒu” và nghĩa “Không có”.",
       "options": [
-        "我们",
-        "非常",
-        "没事",
+        "没朋",
+        "没肴",
+        "没月",
         "没有"
       ],
       "accepted": [
@@ -602,10 +602,10 @@
       "title": "Từ mới bài 3",
       "prompt": "Chọn Hán tự có phiên âm “nǚshì” và nghĩa “Quý cô, quý bà”.",
       "options": [
+        "如士",
         "女士",
-        "日本",
-        "你们",
-        "身体"
+        "好士",
+        "妈士"
       ],
       "accepted": [
         "女士"
@@ -620,10 +620,10 @@
       "title": "Từ mới bài 3",
       "prompt": "Chọn Hán tự có phiên âm “mǎ” và nghĩa “Ngựa; họ Mã”.",
       "options": [
-        "好",
-        "五",
         "马",
-        "四"
+        "码",
+        "妈",
+        "吗"
       ],
       "accepted": [
         "马"
@@ -656,10 +656,10 @@
       "title": "Từ mới bài 3",
       "prompt": "Chọn Hán tự có phiên âm “yě” và nghĩa “Cũng”.",
       "options": [
-        "坐",
-        "旧",
+        "她",
+        "他",
         "也",
-        "进"
+        "地"
       ],
       "accepted": [
         "也"
@@ -674,10 +674,10 @@
       "title": "Từ mới bài 3",
       "prompt": "Chọn Hán tự có phiên âm “xiǎo” và nghĩa “Nhỏ”.",
       "options": [
-        "进",
-        "新",
         "小",
-        "女"
+        "少",
+        "尘",
+        "尖"
       ],
       "accepted": [
         "小"
@@ -692,10 +692,10 @@
       "title": "Từ mới bài 3",
       "prompt": "Chọn Hán tự có phiên âm “dōu” và nghĩa “Đều”.",
       "options": [
-        "的",
-        "呢",
+        "猪",
+        "诸",
         "都",
-        "们"
+        "者"
       ],
       "accepted": [
         "都"
@@ -710,9 +710,9 @@
       "title": "Từ mới bài 3",
       "prompt": "Chọn Hán tự có phiên âm “máng” và nghĩa “Bận”.",
       "options": [
-        "八",
-        "这",
-        "帅",
+        "忘",
+        "忌",
+        "快",
         "忙"
       ],
       "accepted": [
@@ -764,10 +764,10 @@
       "title": "Từ mới bài 3",
       "prompt": "Chọn Hán tự có phiên âm “jìn” và nghĩa “Vào”.",
       "options": [
-        "您",
+        "并",
         "进",
-        "问",
-        "十"
+        "井",
+        "讲"
       ],
       "accepted": [
         "进"
@@ -784,7 +784,7 @@
       "options": [
         "请进",
         "情进",
-        "清进",
+        "请并",
         "晴进"
       ],
       "accepted": [
@@ -800,10 +800,10 @@
       "title": "Từ mới bài 3",
       "prompt": "Chọn Hán tự có phiên âm “zuò” và nghĩa “Ngồi”.",
       "options": [
-        "也",
-        "大",
-        "坐",
-        "你"
+        "挫",
+        "做",
+        "座",
+        "坐"
       ],
       "accepted": [
         "坐"
@@ -820,7 +820,7 @@
       "options": [
         "请坐",
         "清坐",
-        "情坐",
+        "请做",
         "晴坐"
       ],
       "accepted": [
@@ -854,10 +854,10 @@
       "title": "Từ mới bài 3",
       "prompt": "Chọn Hán tự có phiên âm “hái” và nghĩa “Vẫn, còn”.",
       "options": [
-        "问",
-        "它",
+        "环",
         "还",
-        "他"
+        "坏",
+        "怀"
       ],
       "accepted": [
         "还"
@@ -872,10 +872,10 @@
       "title": "Từ mới bài 3",
       "prompt": "Chọn Hán tự có phiên âm “hǎochī” và nghĩa “Ngon”.",
       "options": [
+        "好乞",
         "好吃",
-        "门口",
-        "非常",
-        "贵姓"
+        "如吃",
+        "好叱"
       ],
       "accepted": [
         "好吃"
@@ -890,9 +890,9 @@
       "title": "Từ mới bài 3",
       "prompt": "Chọn Hán tự có phiên âm “zhèxiē” và nghĩa “Những cái này”.",
       "options": [
-        "便宜",
-        "毛笔",
+        "过些",
         "这些",
+        "达些",
         "那些"
       ],
       "accepted": [
@@ -908,10 +908,10 @@
       "title": "Từ mới bài 3",
       "prompt": "Chọn Hán tự có phiên âm “nàxiē” và nghĩa “Những cái kia”.",
       "options": [
-        "这些",
-        "英国",
+        "哪些",
+        "邦些",
         "那些",
-        "特别"
+        "邢些"
       ],
       "accepted": [
         "那些"
@@ -926,10 +926,10 @@
       "title": "Từ mới bài 3",
       "prompt": "Chọn Hán tự có phiên âm “méishì” và nghĩa “Không sao”.",
       "options": [
-        "请坐",
+        "没吏",
         "没事",
-        "没有",
-        "非常"
+        "没便",
+        "没使"
       ],
       "accepted": [
         "没事"
@@ -980,10 +980,10 @@
       "title": "Từ mới bài 3",
       "prompt": "Chọn Hán tự có phiên âm “nán péngyou” và nghĩa “Bạn trai”.",
       "options": [
-        "黄文丽",
         "男朋友",
-        "好朋友",
-        "女朋友"
+        "勇朋友",
+        "界朋友",
+        "甥朋友"
       ],
       "accepted": [
         "男朋友"
@@ -998,10 +998,10 @@
       "title": "Từ mới bài 3",
       "prompt": "Chọn Hán tự có phiên âm “nǚ péngyou” và nghĩa “Bạn gái”.",
       "options": [
-        "王女士",
+        "妈朋友",
+        "如朋友",
         "好朋友",
-        "女朋友",
-        "男朋友"
+        "女朋友"
       ],
       "accepted": [
         "女朋友"
@@ -1017,9 +1017,9 @@
       "prompt": "Chọn Hán tự có phiên âm “hǎo péngyou” và nghĩa “Bạn tốt, bạn thân”.",
       "options": [
         "好朋友",
-        "女朋友",
-        "越南人",
-        "男朋友"
+        "妈朋友",
+        "妇朋友",
+        "如朋友"
       ],
       "accepted": [
         "好朋友"
@@ -1052,10 +1052,10 @@
       "title": "Từ mới bài 3",
       "prompt": "Chọn Hán tự có phiên âm “Mǎ xiānsheng” và nghĩa “Ông Mã”.",
       "options": [
-        "中国人",
+        "码先生",
+        "吗先生",
         "马先生",
-        "日本人",
-        "哪国人"
+        "妈先生"
       ],
       "accepted": [
         "马先生"
@@ -1071,7 +1071,7 @@
       "prompt": "Chọn Hán tự có phiên âm “Wáng nǚshì” và nghĩa “Bà/cô Vương”.",
       "options": [
         "王女士",
-        "主女士",
+        "王好士",
         "丰女士",
         "玉女士"
       ],
@@ -1086,15 +1086,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–3",
-      "prompt": "Vận dụng: Câu “请进！” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Mời vào!”.",
       "options": [
-        "Không sao đâu!",
-        "Mời ngồi!",
-        "Mời vào!",
-        "Xin lỗi!"
+        "请进！",
+        "晴进！",
+        "请并！",
+        "请讲！"
       ],
       "accepted": [
-        "Mời vào!"
+        "请进！"
       ],
       "explanation": "请进！ — Mời vào! Câu dùng từ trong danh sách bài 1–3.",
       "difficulty": "medium",
@@ -1103,15 +1103,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–3",
-      "prompt": "Vận dụng: Câu “请坐！” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Mời ngồi!”.",
       "options": [
-        "Mời vào!",
-        "Xin lỗi!",
-        "Mời ngồi!",
-        "Xin hỏi, ngài có bận không?"
+        "清坐！",
+        "晴坐！",
+        "请坐！",
+        "请挫！"
       ],
       "accepted": [
-        "Mời ngồi!"
+        "请坐！"
       ],
       "explanation": "请坐！ — Mời ngồi! Câu dùng từ trong danh sách bài 1–3.",
       "difficulty": "medium",
@@ -1120,15 +1120,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–3",
-      "prompt": "Vận dụng: Câu “这是我的名片。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Đây là danh thiếp của tôi.”.",
       "options": [
-        "Đây là danh thiếp của tôi.",
-        "Tôi không có danh thiếp.",
-        "Cô ấy là bạn gái của tôi.",
-        "Anh ấy là bạn thân của tôi."
+        "这昰我的名片。",
+        "这旦我的名片。",
+        "这是我的名片。",
+        "这是戎的名片。"
       ],
       "accepted": [
-        "Đây là danh thiếp của tôi."
+        "这是我的名片。"
       ],
       "explanation": "这是我的名片。 — Đây là danh thiếp của tôi. Câu dùng từ trong danh sách bài 1–3.",
       "difficulty": "medium",
@@ -1137,15 +1137,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–3",
-      "prompt": "Vận dụng: Câu “那是他的朋友。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Kia là bạn của anh ấy.”.",
       "options": [
-        "Anh ấy là bạn thân của tôi.",
-        "Kia là bạn của anh ấy.",
-        "Những cuốn kia là sách tiếng Anh.",
-        "Cô ấy là bạn gái của tôi."
+        "那是池的朋友。",
+        "那是他灼朋友。",
+        "那是他的朋友。",
+        "那早他的朋友。"
       ],
       "accepted": [
-        "Kia là bạn của anh ấy."
+        "那是他的朋友。"
       ],
       "explanation": "那是他的朋友。 — Kia là bạn của anh ấy. Câu dùng từ trong danh sách bài 1–3.",
       "difficulty": "medium",
@@ -1154,15 +1154,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–3",
-      "prompt": "Vận dụng: Câu “我有朋友。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi có bạn bè.”.",
       "options": [
-        "Tôi không có danh thiếp.",
-        "Cô ấy là bạn gái của tôi.",
-        "Xin hỏi, ngài có bận không?",
-        "Tôi có bạn bè."
+        "戒有朋友。",
+        "我肴朋友。",
+        "我有朋友。",
+        "找有朋友。"
       ],
       "accepted": [
-        "Tôi có bạn bè."
+        "我有朋友。"
       ],
       "explanation": "我有朋友。 — Tôi có bạn bè. Câu dùng từ trong danh sách bài 1–3.",
       "difficulty": "medium",
@@ -1171,15 +1171,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–3",
-      "prompt": "Vận dụng: Câu “我没有名片。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi không có danh thiếp.”.",
       "options": [
-        "Tôi có bạn bè.",
-        "Xin hỏi, ngài có bận không?",
-        "Tôi không có danh thiếp.",
-        "Đây là danh thiếp của tôi."
+        "戒没有名片。",
+        "我没朋名片。",
+        "我没有名片。",
+        "找没有名片。"
       ],
       "accepted": [
-        "Tôi không có danh thiếp."
+        "我没有名片。"
       ],
       "explanation": "我没有名片。 — Tôi không có danh thiếp. Câu dùng từ trong danh sách bài 1–3.",
       "difficulty": "medium",
@@ -1188,15 +1188,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–3",
-      "prompt": "Vận dụng: Câu “很高兴认识你。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Rất vui được làm quen với bạn.”.",
       "options": [
-        "Tôi quen ông Mã.",
-        "Họ cũng rất bận.",
-        "Rất vui được làm quen với bạn.",
-        "Tôi có bạn bè."
+        "很高兴认识伱。",
+        "很高兴认识你。",
+        "恨高兴认识你。",
+        "很高兴认识您。"
       ],
       "accepted": [
-        "Rất vui được làm quen với bạn."
+        "很高兴认识你。"
       ],
       "explanation": "很高兴认识你。 — Rất vui được làm quen với bạn. Câu dùng từ trong danh sách bài 1–3.",
       "difficulty": "medium",
@@ -1205,15 +1205,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–3",
-      "prompt": "Vận dụng: Câu “我们都是学生。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Chúng tôi đều là học sinh.”.",
       "options": [
-        "Anh ấy là bạn thân của tôi.",
-        "Cô ấy là bạn gái của tôi.",
-        "Chúng tôi đều là học sinh.",
-        "Đây là danh thiếp của tôi."
+        "戒们都是学生。",
+        "我问都是学生。",
+        "我们都是学生。",
+        "我们都是党生。"
       ],
       "accepted": [
-        "Chúng tôi đều là học sinh."
+        "我们都是学生。"
       ],
       "explanation": "我们都是学生。 — Chúng tôi đều là học sinh. Câu dùng từ trong danh sách bài 1–3.",
       "difficulty": "medium",
@@ -1222,15 +1222,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–3",
-      "prompt": "Vận dụng: Câu “他们也很忙。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Họ cũng rất bận.”.",
       "options": [
-        "Tôi có bạn bè.",
-        "Xin hỏi, ngài có bận không?",
-        "Họ cũng rất bận.",
-        "Rất vui được làm quen với bạn."
+        "他门也很忙。",
+        "他们也很忌。",
+        "他们也很忙。",
+        "他们也很快。"
       ],
       "accepted": [
-        "Họ cũng rất bận."
+        "他们也很忙。"
       ],
       "explanation": "他们也很忙。 — Họ cũng rất bận. Câu dùng từ trong danh sách bài 1–3.",
       "difficulty": "medium",
@@ -1239,15 +1239,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–3",
-      "prompt": "Vận dụng: Câu “我觉得烤鸭很好吃。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi thấy vịt quay rất ngon.”.",
       "options": [
-        "Tôi có bạn bè.",
-        "Tôi quen ông Mã.",
-        "Sức khỏe của tôi rất tốt.",
-        "Tôi thấy vịt quay rất ngon."
+        "我觉得烤鸭很妈吃。",
+        "我觉得烤鸭很妇吃。",
+        "我觉得烤鸭根好吃。",
+        "我觉得烤鸭很好吃。"
       ],
       "accepted": [
-        "Tôi thấy vịt quay rất ngon."
+        "我觉得烤鸭很好吃。"
       ],
       "explanation": "我觉得烤鸭很好吃。 — Tôi thấy vịt quay rất ngon. Câu dùng từ trong danh sách bài 1–3.",
       "difficulty": "medium",
@@ -1256,15 +1256,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–3",
-      "prompt": "Vận dụng: Câu “这些是汉语书。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Những cuốn này là sách tiếng Hán.”.",
       "options": [
-        "Những cuốn kia là sách tiếng Anh.",
-        "Đây là bà Vương.",
-        "Những cuốn này là sách tiếng Hán.",
-        "Anh ấy là bạn thân của tôi."
+        "这些昰汉语书。",
+        "这些是汉语书。",
+        "达些是汉语书。",
+        "这些早汉语书。"
       ],
       "accepted": [
-        "Những cuốn này là sách tiếng Hán."
+        "这些是汉语书。"
       ],
       "explanation": "这些是汉语书。 — Những cuốn này là sách tiếng Hán. Câu dùng từ trong danh sách bài 1–3.",
       "difficulty": "medium",
@@ -1273,15 +1273,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–3",
-      "prompt": "Vận dụng: Câu “那些是英语书。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Những cuốn kia là sách tiếng Anh.”.",
       "options": [
-        "Kia là bạn của anh ấy.",
-        "Anh ấy là bạn thân của tôi.",
-        "Những cuốn kia là sách tiếng Anh.",
-        "Những cuốn này là sách tiếng Hán."
+        "哪些是英语书。",
+        "那些是英语书。",
+        "那些旦英语书。",
+        "那些早英语书。"
       ],
       "accepted": [
-        "Những cuốn kia là sách tiếng Anh."
+        "那些是英语书。"
       ],
       "explanation": "那些是英语书。 — Những cuốn kia là sách tiếng Anh. Câu dùng từ trong danh sách bài 1–3.",
       "difficulty": "medium",
@@ -1290,15 +1290,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–3",
-      "prompt": "Vận dụng: Câu “他是我的好朋友。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Anh ấy là bạn thân của tôi.”.",
       "options": [
-        "Anh ấy là bạn thân của tôi.",
-        "Đây là danh thiếp của tôi.",
-        "Kia là bạn của anh ấy.",
-        "Cô ấy là bạn gái của tôi."
+        "她是我的好朋友。",
+        "他是找的好朋友。",
+        "他是我约好朋友。",
+        "他是我的好朋友。"
       ],
       "accepted": [
-        "Anh ấy là bạn thân của tôi."
+        "他是我的好朋友。"
       ],
       "explanation": "他是我的好朋友。 — Anh ấy là bạn thân của tôi. Câu dùng từ trong danh sách bài 1–3.",
       "difficulty": "medium",
@@ -1307,15 +1307,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–3",
-      "prompt": "Vận dụng: Câu “她是我的女朋友。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Cô ấy là bạn gái của tôi.”.",
       "options": [
-        "Tôi có bạn bè.",
-        "Anh ấy là bạn thân của tôi.",
-        "Cô ấy là bạn gái của tôi.",
-        "Kia là bạn của anh ấy."
+        "她是戒的女朋友。",
+        "她是我灼女朋友。",
+        "池是我的女朋友。",
+        "她是我的女朋友。"
       ],
       "accepted": [
-        "Cô ấy là bạn gái của tôi."
+        "她是我的女朋友。"
       ],
       "explanation": "她是我的女朋友。 — Cô ấy là bạn gái của tôi. Câu dùng từ trong danh sách bài 1–3.",
       "difficulty": "medium",
@@ -1324,15 +1324,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–3",
-      "prompt": "Vận dụng: Câu “对不起！” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Xin lỗi!”.",
       "options": [
-        "Xin hỏi, ngài có bận không?",
-        "Xin lỗi!",
-        "Cô ấy là bạn gái của tôi.",
-        "Mời ngồi!"
+        "讨不起！",
+        "对不起！",
+        "对下起！",
+        "对个起！"
       ],
       "accepted": [
-        "Xin lỗi!"
+        "对不起！"
       ],
       "explanation": "对不起！ — Xin lỗi! Câu dùng từ trong danh sách bài 1–3.",
       "difficulty": "medium",
@@ -1341,15 +1341,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–3",
-      "prompt": "Vận dụng: Câu “没关系！” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Không sao đâu!”.",
       "options": [
-        "Đây là bà Vương.",
-        "Xin hỏi, ngài có bận không?",
-        "Tôi không có danh thiếp.",
-        "Không sao đâu!"
+        "我有朋友。",
+        "对不起！",
+        "没关系！",
+        "请进！"
       ],
       "accepted": [
-        "Không sao đâu!"
+        "没关系！"
       ],
       "explanation": "没关系！ — Không sao đâu! Câu dùng từ trong danh sách bài 1–3.",
       "difficulty": "medium",
@@ -1358,15 +1358,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–3",
-      "prompt": "Vận dụng: Câu “我的身体很好。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Sức khỏe của tôi rất tốt.”.",
       "options": [
-        "Đây là danh thiếp của tôi.",
-        "Sức khỏe của tôi rất tốt.",
-        "Cô ấy là bạn gái của tôi.",
-        "Tôi thấy vịt quay rất ngon."
+        "找的身体很好。",
+        "我的身体很好。",
+        "我灼身体很好。",
+        "我的身体很如。"
       ],
       "accepted": [
-        "Sức khỏe của tôi rất tốt."
+        "我的身体很好。"
       ],
       "explanation": "我的身体很好。 — Sức khỏe của tôi rất tốt. Câu dùng từ trong danh sách bài 1–3.",
       "difficulty": "medium",
@@ -1375,15 +1375,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–3",
-      "prompt": "Vận dụng: Câu “我认识马先生。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi quen ông Mã.”.",
       "options": [
-        "Tôi không có danh thiếp.",
-        "Tôi có bạn bè.",
-        "Tôi quen ông Mã.",
-        "Tôi thấy vịt quay rất ngon."
+        "我认识马先生。",
+        "我认识吗先生。",
+        "找认识马先生。",
+        "戒认识马先生。"
       ],
       "accepted": [
-        "Tôi quen ông Mã."
+        "我认识马先生。"
       ],
       "explanation": "我认识马先生。 — Tôi quen ông Mã. Câu dùng từ trong danh sách bài 1–3.",
       "difficulty": "medium",
@@ -1392,15 +1392,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–3",
-      "prompt": "Vận dụng: Câu “这是王女士。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Đây là bà Vương.”.",
       "options": [
-        "Cô ấy là bạn gái của tôi.",
-        "Đây là bà Vương.",
-        "Kia là bạn của anh ấy.",
-        "Đây là danh thiếp của tôi."
+        "达是王女士。",
+        "这是丰女士。",
+        "这早王女士。",
+        "这是王女士。"
       ],
       "accepted": [
-        "Đây là bà Vương."
+        "这是王女士。"
       ],
       "explanation": "这是王女士。 — Đây là bà Vương. Câu dùng từ trong danh sách bài 1–3.",
       "difficulty": "medium",
@@ -1409,15 +1409,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–3",
-      "prompt": "Vận dụng: Câu “请问，您忙吗？” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Xin hỏi, ngài có bận không?”.",
       "options": [
-        "Tôi có bạn bè.",
-        "Tôi không có danh thiếp.",
-        "Cô ấy là bạn gái của tôi.",
-        "Xin hỏi, ngài có bận không?"
+        "请问，您忙妈？",
+        "情问，您忙吗？",
+        "请问，您忙吗？",
+        "晴问，您忙吗？"
       ],
       "accepted": [
-        "Xin hỏi, ngài có bận không?"
+        "请问，您忙吗？"
       ],
       "explanation": "请问，您忙吗？ — Xin hỏi, ngài có bận không? Câu dùng từ trong danh sách bài 1–3.",
       "difficulty": "medium",

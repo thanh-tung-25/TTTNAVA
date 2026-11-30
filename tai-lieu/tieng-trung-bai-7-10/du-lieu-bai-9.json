@@ -431,9 +431,9 @@
       "prompt": "Chọn Hán tự có phiên âm “ài” và nghĩa “Yêu”.",
       "options": [
         "爱",
-        "了",
-        "冷",
-        "快"
+        "受",
+        "暖",
+        "爰"
       ],
       "accepted": [
         "爱"
@@ -538,10 +538,10 @@
       "title": "Từ mới bài 9",
       "prompt": "Chọn Hán tự có phiên âm “zǒulù” và nghĩa “Đi bộ”.",
       "options": [
-        "特别",
+        "起路",
         "走路",
-        "每年",
-        "学生"
+        "赶路",
+        "超路"
       ],
       "accepted": [
         "走路"
@@ -556,10 +556,10 @@
       "title": "Từ mới bài 9",
       "prompt": "Chọn Hán tự có phiên âm “zuò” và nghĩa “Ngồi, đi bằng phương tiện”.",
       "options": [
-        "杯",
-        "骑",
+        "挫",
+        "座",
         "坐",
-        "正"
+        "做"
       ],
       "accepted": [
         "坐"
@@ -574,10 +574,10 @@
       "title": "Từ mới bài 9",
       "prompt": "Chọn Hán tự có phiên âm “chūqù” và nghĩa “Đi ra ngoài”.",
       "options": [
-        "特别",
-        "出生",
-        "出来",
-        "出去"
+        "出支",
+        "出去",
+        "出云",
+        "出丢"
       ],
       "accepted": [
         "出去"
@@ -592,10 +592,10 @@
       "title": "Từ mới bài 9",
       "prompt": "Chọn Hán tự có phiên âm “chūlái” và nghĩa “Đi ra đây”.",
       "options": [
-        "上海",
-        "出去",
+        "出米",
         "出来",
-        "出生"
+        "出末",
+        "出未"
       ],
       "accepted": [
         "出来"
@@ -610,10 +610,10 @@
       "title": "Từ mới bài 9",
       "prompt": "Chọn Hán tự có phiên âm “wán” và nghĩa “Chơi”.",
       "options": [
-        "会",
-        "饿",
-        "再",
-        "玩"
+        "环",
+        "远",
+        "玩",
+        "完"
       ],
       "accepted": [
         "玩"
@@ -628,10 +628,10 @@
       "title": "Từ mới bài 9",
       "prompt": "Chọn Hán tự có phiên âm “chuān” và nghĩa “Mặc”.",
       "options": [
-        "茶",
-        "穿",
-        "很",
-        "本"
+        "空",
+        "突",
+        "窜",
+        "穿"
       ],
       "accepted": [
         "穿"
@@ -701,9 +701,9 @@
       "prompt": "Chọn Hán tự có phiên âm “tiānqì” và nghĩa “Thời tiết”.",
       "options": [
         "天气",
-        "公司",
-        "客气",
-        "后年"
+        "夫气",
+        "大气",
+        "太气"
       ],
       "accepted": [
         "天气"
@@ -719,9 +719,9 @@
       "prompt": "Chọn Hán tự có phiên âm “qíngtiān” và nghĩa “Trời nắng”.",
       "options": [
         "晴天",
-        "睛天",
+        "晴夫",
         "清天",
-        "情天"
+        "晴太"
       ],
       "accepted": [
         "晴天"
@@ -737,9 +737,9 @@
       "prompt": "Chọn Hán tự có phiên âm “yīntiān” và nghĩa “Trời âm u”.",
       "options": [
         "阴天",
-        "后天",
-        "每天",
-        "今天"
+        "阴太",
+        "阴夫",
+        "阴大"
       ],
       "accepted": [
         "阴天"
@@ -754,10 +754,10 @@
       "title": "Từ mới bài 9",
       "prompt": "Chọn Hán tự có phiên âm “xià yǔ tiān” và nghĩa “Ngày trời mưa”.",
       "options": [
-        "星期天",
-        "大后天",
+        "卡雨天",
         "下雨天",
-        "大前天"
+        "下雨大",
+        "下雨太"
       ],
       "accepted": [
         "下雨天"
@@ -772,10 +772,10 @@
       "title": "Từ mới bài 9",
       "prompt": "Chọn Hán tự có phiên âm “rè” và nghĩa “Nóng”.",
       "options": [
-        "真",
+        "熟",
         "热",
-        "骑",
-        "年"
+        "执",
+        "势"
       ],
       "accepted": [
         "热"
@@ -790,10 +790,10 @@
       "title": "Từ mới bài 9",
       "prompt": "Chọn Hán tự có phiên âm “bīng” và nghĩa “Băng, đá”.",
       "options": [
-        "往",
+        "水",
         "冰",
-        "四",
-        "牛"
+        "决",
+        "永"
       ],
       "accepted": [
         "冰"
@@ -826,10 +826,10 @@
       "title": "Từ mới bài 9",
       "prompt": "Chọn Hán tự có phiên âm “ba” và nghĩa “Trợ từ đề nghị, suy đoán”.",
       "options": [
-        "拐",
-        "小",
-        "呢",
-        "吧"
+        "吧",
+        "肥",
+        "把",
+        "吗"
       ],
       "accepted": [
         "吧"
@@ -844,10 +844,10 @@
       "title": "Từ mới bài 9",
       "prompt": "Chọn Hán tự có phiên âm “dǎ” và nghĩa “Đánh, gọi điện”.",
       "options": [
+        "订",
         "打",
-        "四",
-        "少",
-        "碗"
+        "丁",
+        "灯"
       ],
       "accepted": [
         "打"
@@ -862,10 +862,10 @@
       "title": "Từ mới bài 9",
       "prompt": "Chọn Hán tự có phiên âm “qiú” và nghĩa “Quả bóng, môn bóng”.",
       "options": [
-        "要",
         "球",
-        "在",
-        "多"
+        "珠",
+        "求",
+        "救"
       ],
       "accepted": [
         "球"
@@ -880,10 +880,10 @@
       "title": "Từ mới bài 9",
       "prompt": "Chọn Hán tự có phiên âm “yǒumíng” và nghĩa “Nổi tiếng”.",
       "options": [
-        "外语",
-        "没事",
-        "有名",
-        "衣服"
+        "月名",
+        "肴名",
+        "朋名",
+        "有名"
       ],
       "accepted": [
         "有名"
@@ -898,9 +898,9 @@
       "title": "Từ mới bài 9",
       "prompt": "Chọn Hán tự có phiên âm “hǎochī” và nghĩa “Ngon (đồ ăn)”.",
       "options": [
-        "好听",
-        "好喝",
-        "好看",
+        "如吃",
+        "好气",
+        "妈吃",
         "好吃"
       ],
       "accepted": [
@@ -916,8 +916,8 @@
       "title": "Từ mới bài 9",
       "prompt": "Chọn Hán tự có phiên âm “hǎohē” và nghĩa “Ngon (đồ uống)”.",
       "options": [
+        "如喝",
         "好竭",
-        "好揭",
         "好喝",
         "好渴"
       ],
@@ -934,10 +934,10 @@
       "title": "Từ mới bài 9",
       "prompt": "Chọn Hán tự có phiên âm “hǎotīng” và nghĩa “Hay (âm thanh)”.",
       "options": [
-        "好看",
-        "好喝",
         "好听",
-        "好吃"
+        "好折",
+        "如听",
+        "妇听"
       ],
       "accepted": [
         "好听"
@@ -953,9 +953,9 @@
       "prompt": "Chọn Hán tự có phiên âm “děng” và nghĩa “Đợi, chờ”.",
       "options": [
         "等",
-        "国",
-        "人",
-        "搞"
+        "诗",
+        "待",
+        "寺"
       ],
       "accepted": [
         "等"
@@ -1007,9 +1007,9 @@
       "prompt": "Chọn Hán tự có phiên âm “kāi” và nghĩa “Mở, lái”.",
       "options": [
         "开",
-        "每",
-        "马",
-        "菜"
+        "并",
+        "刑",
+        "井"
       ],
       "accepted": [
         "开"
@@ -1024,9 +1024,9 @@
       "title": "Từ mới bài 9",
       "prompt": "Chọn Hán tự có phiên âm “qí” và nghĩa “Cưỡi, đi xe”.",
       "options": [
-        "前",
-        "两",
-        "听",
+        "奇",
+        "椅",
+        "崎",
         "骑"
       ],
       "accepted": [
@@ -1042,10 +1042,10 @@
       "title": "Từ mới bài 9",
       "prompt": "Chọn Hán tự có phiên âm “qí chē” và nghĩa “Đi xe, đạp xe”.",
       "options": [
-        "开车",
-        "骑马",
+        "奇车",
+        "崎车",
         "骑车",
-        "留学"
+        "椅车"
       ],
       "accepted": [
         "骑车"
@@ -1060,10 +1060,10 @@
       "title": "Từ mới bài 9",
       "prompt": "Chọn Hán tự có phiên âm “qí mǎ” và nghĩa “Cưỡi ngựa”.",
       "options": [
-        "骑车",
+        "崎马",
         "骑马",
-        "客气",
-        "司机"
+        "骑码",
+        "椅马"
       ],
       "accepted": [
         "骑马"
@@ -1078,10 +1078,10 @@
       "title": "Từ mới bài 9",
       "prompt": "Chọn Hán tự có phiên âm “kāi chē” và nghĩa “Lái xe”.",
       "options": [
+        "并车",
         "开车",
-        "骑车",
-        "中国",
-        "石榴"
+        "刑车",
+        "井车"
       ],
       "accepted": [
         "开车"
@@ -1115,9 +1115,9 @@
       "prompt": "Chọn Hán tự có phiên âm “zuò dìtiě” và nghĩa “Đi tàu điện ngầm”.",
       "options": [
         "坐地铁",
-        "英语书",
-        "看电影",
-        "泰国人"
+        "挫地铁",
+        "座地铁",
+        "做地铁"
       ],
       "accepted": [
         "坐地铁"
@@ -1132,10 +1132,10 @@
       "title": "Từ mới bài 9",
       "prompt": "Chọn Hán tự có phiên âm “zuò gōngjiāochē” và nghĩa “Đi xe buýt”.",
       "options": [
-        "中国银行",
+        "挫公交车",
+        "做公交车",
         "坐公交车",
-        "坐出租车",
-        "这个星期"
+        "座公交车"
       ],
       "accepted": [
         "坐公交车"
@@ -1150,9 +1150,9 @@
       "title": "Từ mới bài 9",
       "prompt": "Chọn Hán tự có phiên âm “zuò chūzūchē” và nghĩa “Đi taxi”.",
       "options": [
-        "坐公交车",
-        "下个星期",
-        "一家公司",
+        "做出租车",
+        "座出租车",
+        "挫出租车",
         "坐出租车"
       ],
       "accepted": [
@@ -1168,10 +1168,10 @@
       "title": "Từ mới bài 9",
       "prompt": "Chọn Hán tự có phiên âm “dǎ qiú” và nghĩa “Chơi bóng”.",
       "options": [
-        "英语",
-        "打球",
-        "每天",
-        "打开"
+        "打求",
+        "订球",
+        "灯球",
+        "打球"
       ],
       "accepted": [
         "打球"
@@ -1186,10 +1186,10 @@
       "title": "Từ mới bài 9",
       "prompt": "Chọn Hán tự có phiên âm “dǎkāi” và nghĩa “Mở ra”.",
       "options": [
-        "高兴",
+        "丁开",
+        "订开",
         "打开",
-        "飞机",
-        "打球"
+        "打并"
       ],
       "accepted": [
         "打开"
@@ -1204,10 +1204,10 @@
       "title": "Từ mới bài 9",
       "prompt": "Chọn Hán tự có phiên âm “děngděng” và nghĩa “Đợi một chút; vân vân”.",
       "options": [
-        "认识",
-        "东西",
-        "大学",
-        "等等"
+        "诗等",
+        "等待",
+        "等等",
+        "待等"
       ],
       "accepted": [
         "等等"
@@ -1222,10 +1222,10 @@
       "title": "Từ mới bài 9",
       "prompt": "Chọn Hán tự có phiên âm “àihào” và nghĩa “Sở thích”.",
       "options": [
-        "门口",
-        "您好",
+        "爱妇",
+        "暖好",
         "爱好",
-        "你好"
+        "爱妈"
       ],
       "accepted": [
         "爱好"
@@ -1240,10 +1240,10 @@
       "title": "Từ mới bài 9",
       "prompt": "Chọn Hán tự có phiên âm “fēicháng” và nghĩa “Rất, vô cùng”.",
       "options": [
+        "非党",
         "非常",
-        "米饭",
-        "门票",
-        "黄瓜"
+        "非掌",
+        "非尝"
       ],
       "accepted": [
         "非常"
@@ -1276,10 +1276,10 @@
       "title": "Từ mới bài 9",
       "prompt": "Chọn Hán tự có phiên âm “cài” và nghĩa “Rau, món ăn”.",
       "options": [
+        "彩",
         "菜",
-        "钱",
-        "左",
-        "爱"
+        "采",
+        "左"
       ],
       "accepted": [
         "菜"
@@ -1294,10 +1294,10 @@
       "title": "Từ mới bài 9",
       "prompt": "Chọn Hán tự có phiên âm “lěng” và nghĩa “Lạnh”.",
       "options": [
-        "在",
         "冷",
-        "字",
-        "幅"
+        "令",
+        "铃",
+        "邻"
       ],
       "accepted": [
         "冷"
@@ -1330,9 +1330,9 @@
       "title": "Từ mới bài 9",
       "prompt": "Chọn Hán tự có phiên âm “Hánguó” và nghĩa “Hàn Quốc”.",
       "options": [
-        "中国",
-        "泰国",
-        "英国",
+        "韩园",
+        "韩囯",
+        "韩困",
         "韩国"
       ],
       "accepted": [
@@ -1348,10 +1348,10 @@
       "title": "Từ mới bài 9",
       "prompt": "Chọn Hán tự có phiên âm “Zhōngguó diànyǐng” và nghĩa “Phim Trung Quốc”.",
       "options": [
-        "中国银行",
+        "中困电影",
+        "中园电影",
         "中国电影",
-        "美国电影",
-        "韩国电影"
+        "中囯电影"
       ],
       "accepted": [
         "中国电影"
@@ -1366,9 +1366,9 @@
       "title": "Từ mới bài 9",
       "prompt": "Chọn Hán tự có phiên âm “Měiguó diànyǐng” và nghĩa “Phim Mỹ”.",
       "options": [
-        "韩国电影",
-        "手提电脑",
-        "中国电影",
+        "美囯电影",
+        "羔国电影",
+        "美困电影",
         "美国电影"
       ],
       "accepted": [
@@ -1384,10 +1384,10 @@
       "title": "Từ mới bài 9",
       "prompt": "Chọn Hán tự có phiên âm “Hánguó diànyǐng” và nghĩa “Phim Hàn Quốc”.",
       "options": [
+        "韩囯电影",
+        "韩困电影",
         "韩国电影",
-        "美国电影",
-        "手提电脑",
-        "中国电影"
+        "韩园电影"
       ],
       "accepted": [
         "韩国电影"
@@ -1400,15 +1400,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–9",
-      "prompt": "Vận dụng: Câu “你喜欢中国电影还是美国电影？” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Bạn thích phim Trung Quốc hay phim Mỹ?”.",
       "options": [
-        "Anh ấy thích cưỡi ngựa.",
-        "Bạn thích phim Trung Quốc hay phim Mỹ?",
-        "Tôi không thích những ngày trời mưa.",
-        "Bạn biết lái xe không?"
+        "你喜欢中国电影还是美国电影？",
+        "你喜欢中国电影还是美囯电影？",
+        "您喜欢中国电影还是美国电影？",
+        "你喜欢中国电影环是美国电影？"
       ],
       "accepted": [
-        "Bạn thích phim Trung Quốc hay phim Mỹ?"
+        "你喜欢中国电影还是美国电影？"
       ],
       "explanation": "你喜欢中国电影还是美国电影？ — Bạn thích phim Trung Quốc hay phim Mỹ? Câu dùng từ trong danh sách bài 1–9.",
       "difficulty": "medium",
@@ -1417,15 +1417,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–9",
-      "prompt": "Vận dụng: Câu “我坐地铁去公司。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi đi tàu điện ngầm đến công ty.”.",
       "options": [
-        "Anh ấy đi taxi đến bệnh viện.",
-        "Tôi đi tàu điện ngầm đến công ty.",
-        "Tôi muốn đến rạp chiếu phim xem phim.",
-        "Chúng ta đi bộ đến ngân hàng nhé."
+        "我做地铁去公司。",
+        "我座地铁去公司。",
+        "我坐地铁去公司。",
+        "我坐地铁云公司。"
       ],
       "accepted": [
-        "Tôi đi tàu điện ngầm đến công ty."
+        "我坐地铁去公司。"
       ],
       "explanation": "我坐地铁去公司。 — Tôi đi tàu điện ngầm đến công ty. Câu dùng từ trong danh sách bài 1–9.",
       "difficulty": "medium",
@@ -1434,15 +1434,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–9",
-      "prompt": "Vận dụng: Câu “她骑自行车去学校。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Cô ấy đạp xe đạp đến trường.”.",
       "options": [
-        "Cô ấy đạp xe đạp đến trường.",
-        "Quần áo của cô ấy vừa rẻ vừa đẹp.",
-        "Anh ấy đi taxi đến bệnh viện.",
-        "Cô ấy nói chuyện rất hay."
+        "池骑自行车去学校。",
+        "她骑自行车丢学校。",
+        "她骑自行车去学校。",
+        "她奇自行车去学校。"
       ],
       "accepted": [
-        "Cô ấy đạp xe đạp đến trường."
+        "她骑自行车去学校。"
       ],
       "explanation": "她骑自行车去学校。 — Cô ấy đạp xe đạp đến trường. Câu dùng từ trong danh sách bài 1–9.",
       "difficulty": "medium",
@@ -1451,15 +1451,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–9",
-      "prompt": "Vận dụng: Câu “我们走路去银行吧。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Chúng ta đi bộ đến ngân hàng nhé.”.",
       "options": [
-        "Anh ấy đi taxi đến bệnh viện.",
-        "Tôi đi tàu điện ngầm đến công ty.",
-        "Chúng ta đi bộ đến ngân hàng nhé.",
-        "Nhà hàng này rất nổi tiếng."
+        "我们走路去银行把。",
+        "我们走路去银行吧。",
+        "我们走路云银行吧。",
+        "我们走路丢银行吧。"
       ],
       "accepted": [
-        "Chúng ta đi bộ đến ngân hàng nhé."
+        "我们走路去银行吧。"
       ],
       "explanation": "我们走路去银行吧。 — Chúng ta đi bộ đến ngân hàng nhé. Câu dùng từ trong danh sách bài 1–9.",
       "difficulty": "medium",
@@ -1468,15 +1468,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–9",
-      "prompt": "Vận dụng: Câu “我想出去玩。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi muốn ra ngoài chơi.”.",
       "options": [
-        "Tôi chạy bộ mỗi sáng sớm.",
-        "Tôi muốn chơi bóng cùng bạn.",
-        "Tôi muốn đến rạp chiếu phim xem phim.",
-        "Tôi muốn ra ngoài chơi."
+        "戎想出去玩。",
+        "我想出去玩。",
+        "我想出丢玩。",
+        "我湘出去玩。"
       ],
       "accepted": [
-        "Tôi muốn ra ngoài chơi."
+        "我想出去玩。"
       ],
       "explanation": "我想出去玩。 — Tôi muốn ra ngoài chơi. Câu dùng từ trong danh sách bài 1–9.",
       "difficulty": "medium",
@@ -1485,15 +1485,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–9",
-      "prompt": "Vận dụng: Câu “她的衣服又便宜又好看。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Quần áo của cô ấy vừa rẻ vừa đẹp.”.",
       "options": [
-        "Cô ấy nói chuyện rất hay.",
-        "Cô ấy đạp xe đạp đến trường.",
-        "Anh ấy thích cưỡi ngựa.",
-        "Quần áo của cô ấy vừa rẻ vừa đẹp."
+        "她的衣服又便宜又好看。",
+        "她的衣服又便宜又好省。",
+        "她约衣服又便宜又好看。",
+        "她的衣服又便宜又妈看。"
       ],
       "accepted": [
-        "Quần áo của cô ấy vừa rẻ vừa đẹp."
+        "她的衣服又便宜又好看。"
       ],
       "explanation": "她的衣服又便宜又好看。 — Quần áo của cô ấy vừa rẻ vừa đẹp. Câu dùng từ trong danh sách bài 1–9.",
       "difficulty": "medium",
@@ -1502,15 +1502,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–9",
-      "prompt": "Vận dụng: Câu “今天的天气怎么样？” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Thời tiết hôm nay thế nào?”.",
       "options": [
-        "Nhà hàng này rất nổi tiếng.",
-        "Thời tiết hôm nay thế nào?",
-        "Món ăn này rất ngon.",
-        "Hôm nay trời nắng."
+        "今太的天气怎么样？",
+        "今天的大气怎么样？",
+        "今天勺天气怎么样？",
+        "今天的天气怎么样？"
       ],
       "accepted": [
-        "Thời tiết hôm nay thế nào?"
+        "今天的天气怎么样？"
       ],
       "explanation": "今天的天气怎么样？ — Thời tiết hôm nay thế nào? Câu dùng từ trong danh sách bài 1–9.",
       "difficulty": "medium",
@@ -1519,15 +1519,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–9",
-      "prompt": "Vận dụng: Câu “今天是晴天。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Hôm nay trời nắng.”.",
       "options": [
-        "Nhà hàng này rất nổi tiếng.",
-        "Thời tiết hôm nay thế nào?",
-        "Hôm nay trời nắng.",
-        "Cốc trà này rất ngon."
+        "今太是晴天。",
+        "今夫是晴天。",
+        "今天旦晴天。",
+        "今天是晴天。"
       ],
       "accepted": [
-        "Hôm nay trời nắng."
+        "今天是晴天。"
       ],
       "explanation": "今天是晴天。 — Hôm nay trời nắng. Câu dùng từ trong danh sách bài 1–9.",
       "difficulty": "medium",
@@ -1536,15 +1536,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–9",
-      "prompt": "Vận dụng: Câu “我不喜欢下雨天。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi không thích những ngày trời mưa.”.",
       "options": [
-        "Hôm nay trời nắng.",
-        "Tôi không thích những ngày trời mưa.",
-        "Anh ấy thích cưỡi ngựa.",
-        "Tôi muốn chơi bóng cùng bạn."
+        "我不喜欢下雨天。",
+        "戎不喜欢下雨天。",
+        "戒不喜欢下雨天。",
+        "我不喜欢卡雨天。"
       ],
       "accepted": [
-        "Tôi không thích những ngày trời mưa."
+        "我不喜欢下雨天。"
       ],
       "explanation": "我不喜欢下雨天。 — Tôi không thích những ngày trời mưa. Câu dùng từ trong danh sách bài 1–9.",
       "difficulty": "medium",
@@ -1553,15 +1553,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–9",
-      "prompt": "Vận dụng: Câu “这杯茶很好喝。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Cốc trà này rất ngon.”.",
       "options": [
-        "Cốc trà này rất ngon.",
-        "Nhà hàng này rất nổi tiếng.",
-        "Hôm nay trời nắng.",
-        "Món ăn này rất ngon."
+        "这怀茶很好喝。",
+        "这杯茶根好喝。",
+        "这杯茶很好喝。",
+        "这杯荼很好喝。"
       ],
       "accepted": [
-        "Cốc trà này rất ngon."
+        "这杯茶很好喝。"
       ],
       "explanation": "这杯茶很好喝。 — Cốc trà này rất ngon. Câu dùng từ trong danh sách bài 1–9.",
       "difficulty": "medium",
@@ -1570,15 +1570,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–9",
-      "prompt": "Vận dụng: Câu “她说话很好听。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Cô ấy nói chuyện rất hay.”.",
       "options": [
-        "Quần áo của cô ấy vừa rẻ vừa đẹp.",
-        "Cô ấy đạp xe đạp đến trường.",
-        "Nhà hàng này rất nổi tiếng.",
-        "Cô ấy nói chuyện rất hay."
+        "她阅话很好听。",
+        "她脱话很好听。",
+        "她悦话很好听。",
+        "她说话很好听。"
       ],
       "accepted": [
-        "Cô ấy nói chuyện rất hay."
+        "她说话很好听。"
       ],
       "explanation": "她说话很好听。 — Cô ấy nói chuyện rất hay. Câu dùng từ trong danh sách bài 1–9.",
       "difficulty": "medium",
@@ -1587,15 +1587,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–9",
-      "prompt": "Vận dụng: Câu “你会开车吗？” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Bạn biết lái xe không?”.",
       "options": [
-        "Tôi không thích những ngày trời mưa.",
-        "Cô ấy đạp xe đạp đến trường.",
-        "Bạn biết lái xe không?",
-        "Tôi muốn chơi bóng cùng bạn."
+        "他会开车吗？",
+        "您会开车吗？",
+        "你会开车吗？",
+        "伱会开车吗？"
       ],
       "accepted": [
-        "Bạn biết lái xe không?"
+        "你会开车吗？"
       ],
       "explanation": "你会开车吗？ — Bạn biết lái xe không? Câu dùng từ trong danh sách bài 1–9.",
       "difficulty": "medium",
@@ -1604,15 +1604,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–9",
-      "prompt": "Vận dụng: Câu “他坐出租车去医院。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Anh ấy đi taxi đến bệnh viện.”.",
       "options": [
-        "Anh ấy đi taxi đến bệnh viện.",
-        "Tôi đi tàu điện ngầm đến công ty.",
-        "Anh ấy thích cưỡi ngựa.",
-        "Cô ấy đạp xe đạp đến trường."
+        "池坐出租车去医院。",
+        "他做出租车去医院。",
+        "他坐出租车云医院。",
+        "他坐出租车去医院。"
       ],
       "accepted": [
-        "Anh ấy đi taxi đến bệnh viện."
+        "他坐出租车去医院。"
       ],
       "explanation": "他坐出租车去医院。 — Anh ấy đi taxi đến bệnh viện. Câu dùng từ trong danh sách bài 1–9.",
       "difficulty": "medium",
@@ -1621,15 +1621,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–9",
-      "prompt": "Vận dụng: Câu “我想跟朋友一起打球。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi muốn chơi bóng cùng bạn.”.",
       "options": [
-        "Tôi chạy bộ mỗi sáng sớm.",
-        "Tôi muốn chơi bóng cùng bạn.",
-        "Tôi muốn ra ngoài chơi.",
-        "Tôi muốn đến rạp chiếu phim xem phim."
+        "我想跟朋友二起打球。",
+        "我想跟朋友十起打球。",
+        "我想跟朋友一起打救。",
+        "我想跟朋友一起打球。"
       ],
       "accepted": [
-        "Tôi muốn chơi bóng cùng bạn."
+        "我想跟朋友一起打球。"
       ],
       "explanation": "我想跟朋友一起打球。 — Tôi muốn chơi bóng cùng bạn. Câu dùng từ trong danh sách bài 1–9.",
       "difficulty": "medium",
@@ -1638,15 +1638,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–9",
-      "prompt": "Vận dụng: Câu “请等一下。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Xin đợi một chút.”.",
       "options": [
-        "Xin đợi một chút.",
-        "Tôi muốn đến rạp chiếu phim xem phim.",
-        "Tôi chạy bộ mỗi sáng sớm.",
-        "Tôi muốn ra ngoài chơi."
+        "请诗一下。",
+        "请等二下。",
+        "请等一下。",
+        "请等十下。"
       ],
       "accepted": [
-        "Xin đợi một chút."
+        "请等一下。"
       ],
       "explanation": "请等一下。 — Xin đợi một chút. Câu dùng từ trong danh sách bài 1–9.",
       "difficulty": "medium",
@@ -1655,15 +1655,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–9",
-      "prompt": "Vận dụng: Câu “这家饭店很有名。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Nhà hàng này rất nổi tiếng.”.",
       "options": [
-        "Cô ấy nói chuyện rất hay.",
-        "Món ăn này rất ngon.",
-        "Cốc trà này rất ngon.",
-        "Nhà hàng này rất nổi tiếng."
+        "这家饭店很有名。",
+        "这家饭店很朋名。",
+        "这家饮店很有名。",
+        "这冢饭店很有名。"
       ],
       "accepted": [
-        "Nhà hàng này rất nổi tiếng."
+        "这家饭店很有名。"
       ],
       "explanation": "这家饭店很有名。 — Nhà hàng này rất nổi tiếng. Câu dùng từ trong danh sách bài 1–9.",
       "difficulty": "medium",
@@ -1672,15 +1672,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–9",
-      "prompt": "Vận dụng: Câu “这个菜很好吃。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Món ăn này rất ngon.”.",
       "options": [
-        "Món ăn này rất ngon.",
-        "Nhà hàng này rất nổi tiếng.",
-        "Hôm nay trời nắng.",
-        "Cốc trà này rất ngon."
+        "这个菜很如吃。",
+        "这个菜恨好吃。",
+        "这个菜根好吃。",
+        "这个菜很好吃。"
       ],
       "accepted": [
-        "Món ăn này rất ngon."
+        "这个菜很好吃。"
       ],
       "explanation": "这个菜很好吃。 — Món ăn này rất ngon. Câu dùng từ trong danh sách bài 1–9.",
       "difficulty": "medium",
@@ -1689,15 +1689,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–9",
-      "prompt": "Vận dụng: Câu “我想去电影院看电影。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi muốn đến rạp chiếu phim xem phim.”.",
       "options": [
-        "Tôi muốn ra ngoài chơi.",
-        "Tôi muốn đến rạp chiếu phim xem phim.",
-        "Tôi muốn chơi bóng cùng bạn.",
-        "Tôi đi tàu điện ngầm đến công ty."
+        "我箱去电影院看电影。",
+        "我霜去电影院看电影。",
+        "我想去电影院看电影。",
+        "我想去电影院省电影。"
       ],
       "accepted": [
-        "Tôi muốn đến rạp chiếu phim xem phim."
+        "我想去电影院看电影。"
       ],
       "explanation": "我想去电影院看电影。 — Tôi muốn đến rạp chiếu phim xem phim. Câu dùng từ trong danh sách bài 1–9.",
       "difficulty": "medium",
@@ -1706,15 +1706,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–9",
-      "prompt": "Vận dụng: Câu “我每天早上跑步。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi chạy bộ mỗi sáng sớm.”.",
       "options": [
-        "Tôi muốn ra ngoài chơi.",
-        "Tôi muốn chơi bóng cùng bạn.",
-        "Tôi chạy bộ mỗi sáng sớm.",
-        "Tôi muốn đến rạp chiếu phim xem phim."
+        "我悔天早上跑步。",
+        "戒每天早上跑步。",
+        "我海天早上跑步。",
+        "我每天早上跑步。"
       ],
       "accepted": [
-        "Tôi chạy bộ mỗi sáng sớm."
+        "我每天早上跑步。"
       ],
       "explanation": "我每天早上跑步。 — Tôi chạy bộ mỗi sáng sớm. Câu dùng từ trong danh sách bài 1–9.",
       "difficulty": "medium",
@@ -1723,15 +1723,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–9",
-      "prompt": "Vận dụng: Câu “他喜欢骑马。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Anh ấy thích cưỡi ngựa.”.",
       "options": [
-        "Anh ấy thích cưỡi ngựa.",
-        "Anh ấy đi taxi đến bệnh viện.",
-        "Tôi không thích những ngày trời mưa.",
-        "Bạn thích phim Trung Quốc hay phim Mỹ?"
+        "地喜欢骑马。",
+        "他喜欢奇马。",
+        "他喜欢骑马。",
+        "她喜欢骑马。"
       ],
       "accepted": [
-        "Anh ấy thích cưỡi ngựa."
+        "他喜欢骑马。"
       ],
       "explanation": "他喜欢骑马。 — Anh ấy thích cưỡi ngựa. Câu dùng từ trong danh sách bài 1–9.",
       "difficulty": "medium",

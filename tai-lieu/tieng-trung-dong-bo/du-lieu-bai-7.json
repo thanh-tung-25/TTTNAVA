@@ -494,10 +494,10 @@
       "title": "Từ mới bài 7",
       "prompt": "Chọn Hán tự có phiên âm “fùjìn” và nghĩa “Gần đây, lân cận”.",
       "options": [
-        "电视",
-        "老师",
-        "附近",
-        "最近"
+        "附听",
+        "附斤",
+        "附所",
+        "附近"
       ],
       "accepted": [
         "附近"
@@ -530,10 +530,10 @@
       "title": "Từ mới bài 7",
       "prompt": "Chọn Hán tự có phiên âm “jì” và nghĩa “Gửi”.",
       "options": [
-        "条",
+        "倚",
         "寄",
-        "三",
-        "它"
+        "奇",
+        "骑"
       ],
       "accepted": [
         "寄"
@@ -548,10 +548,10 @@
       "title": "Từ mới bài 7",
       "prompt": "Chọn Hán tự có phiên âm “kuàidì” và nghĩa “Chuyển phát nhanh”.",
       "options": [
+        "诀递",
         "快递",
-        "左边",
-        "邮局",
-        "蔬菜"
+        "块递",
+        "决递"
       ],
       "accepted": [
         "快递"
@@ -566,10 +566,10 @@
       "title": "Từ mới bài 7",
       "prompt": "Chọn Hán tự có phiên âm “shōu” và nghĩa “Nhận, thu”.",
       "options": [
-        "到",
-        "半",
-        "收",
-        "饿"
+        "放",
+        "改",
+        "攻",
+        "收"
       ],
       "accepted": [
         "收"
@@ -584,9 +584,9 @@
       "title": "Từ mới bài 7",
       "prompt": "Chọn Hán tự có phiên âm “qǔ” và nghĩa “Lấy, rút”.",
       "options": [
-        "接",
-        "住",
-        "手",
+        "聚",
+        "敢",
+        "最",
         "取"
       ],
       "accepted": [
@@ -603,9 +603,9 @@
       "prompt": "Chọn Hán tự có phiên âm “jiā” và nghĩa “Nhà; lượng từ cho cửa hàng, công ty”.",
       "options": [
         "往",
-        "边",
-        "家",
-        "碗"
+        "冢",
+        "逐",
+        "家"
       ],
       "accepted": [
         "家"
@@ -692,10 +692,10 @@
       "title": "Từ mới bài 7",
       "prompt": "Chọn Hán tự có phiên âm “shūdiàn” và nghĩa “Hiệu sách”.",
       "options": [
+        "书站",
         "书店",
-        "酒店",
-        "商店",
-        "饭店"
+        "书点",
+        "书占"
       ],
       "accepted": [
         "书店"
@@ -710,10 +710,10 @@
       "title": "Từ mới bài 7",
       "prompt": "Chọn Hán tự có phiên âm “diàn” và nghĩa “Cửa hàng, tiệm”.",
       "options": [
-        "教",
-        "不",
-        "字",
-        "店"
+        "站",
+        "店",
+        "点",
+        "占"
       ],
       "accepted": [
         "店"
@@ -728,10 +728,10 @@
       "title": "Từ mới bài 7",
       "prompt": "Chọn Hán tự có phiên âm “shāngdiàn” và nghĩa “Cửa hàng”.",
       "options": [
-        "书店",
-        "商场",
+        "商点",
+        "商站",
         "商店",
-        "酒店"
+        "商占"
       ],
       "accepted": [
         "商店"
@@ -764,10 +764,10 @@
       "title": "Từ mới bài 7",
       "prompt": "Chọn Hán tự có phiên âm “jiù” và nghĩa “Chính là, ngay, liền”.",
       "options": [
-        "男",
+        "京",
+        "凉",
         "就",
-        "二",
-        "树"
+        "惊"
       ],
       "accepted": [
         "就"
@@ -782,10 +782,10 @@
       "title": "Từ mới bài 7",
       "prompt": "Chọn Hán tự có phiên âm “sòng” và nghĩa “Tặng, đưa, tiễn”.",
       "options": [
-        "一",
-        "会",
+        "达",
+        "关",
         "送",
-        "个"
+        "美"
       ],
       "accepted": [
         "送"
@@ -800,10 +800,10 @@
       "title": "Từ mới bài 7",
       "prompt": "Chọn Hán tự có phiên âm “gěi” và nghĩa “Cho”.",
       "options": [
-        "右",
-        "坏",
+        "绘",
+        "结",
         "给",
-        "有"
+        "级"
       ],
       "accepted": [
         "给"
@@ -818,10 +818,10 @@
       "title": "Từ mới bài 7",
       "prompt": "Chọn Hán tự có phiên âm “jiē” và nghĩa “Đón, nhận”.",
       "options": [
-        "就",
-        "张",
+        "捷",
         "接",
-        "搞"
+        "授",
+        "挤"
       ],
       "accepted": [
         "接"
@@ -836,10 +836,10 @@
       "title": "Từ mới bài 7",
       "prompt": "Chọn Hán tự có phiên âm “zhù” và nghĩa “Sống, ở”.",
       "options": [
-        "能",
-        "人",
-        "正",
-        "住"
+        "往",
+        "注",
+        "住",
+        "柱"
       ],
       "accepted": [
         "住"
@@ -854,10 +854,10 @@
       "title": "Từ mới bài 7",
       "prompt": "Chọn Hán tự có phiên âm “gēn” và nghĩa “Với, cùng”.",
       "options": [
+        "恨",
         "跟",
-        "慢",
-        "张",
-        "店"
+        "根",
+        "很"
       ],
       "accepted": [
         "跟"
@@ -872,10 +872,10 @@
       "title": "Từ mới bài 7",
       "prompt": "Chọn Hán tự có phiên âm “yìqǐ” và nghĩa “Cùng nhau”.",
       "options": [
-        "饺子",
+        "十起",
+        "二起",
         "一起",
-        "一共",
-        "姑娘"
+        "丨起"
       ],
       "accepted": [
         "一起"
@@ -890,10 +890,10 @@
       "title": "Từ mới bài 7",
       "prompt": "Chọn Hán tự có phiên âm “cóng” và nghĩa “Từ”.",
       "options": [
-        "手",
-        "新",
-        "从",
-        "姓"
+        "众",
+        "丛",
+        "纵",
+        "从"
       ],
       "accepted": [
         "从"
@@ -908,10 +908,10 @@
       "title": "Từ mới bài 7",
       "prompt": "Chọn Hán tự có phiên âm “wǎng” và nghĩa “Hướng về, đi về phía”.",
       "options": [
-        "七",
-        "那",
+        "住",
+        "注",
         "往",
-        "门"
+        "柱"
       ],
       "accepted": [
         "往"
@@ -926,9 +926,9 @@
       "title": "Từ mới bài 7",
       "prompt": "Chọn Hán tự có phiên âm “qián” và nghĩa “Trước”.",
       "options": [
-        "第",
-        "他",
-        "干",
+        "煎",
+        "箭",
+        "剪",
         "前"
       ],
       "accepted": [
@@ -944,9 +944,9 @@
       "title": "Từ mới bài 7",
       "prompt": "Chọn Hán tự có phiên âm “hòu” và nghĩa “Sau”.",
       "options": [
-        "从",
-        "慢",
-        "就",
+        "石",
+        "司",
+        "右",
         "后"
       ],
       "accepted": [
@@ -962,10 +962,10 @@
       "title": "Từ mới bài 7",
       "prompt": "Chọn Hán tự có phiên âm “guǎi” và nghĩa “Rẽ”.",
       "options": [
-        "都",
+        "另",
         "拐",
-        "七",
-        "去"
+        "别",
+        "叧"
       ],
       "accepted": [
         "拐"
@@ -981,9 +981,9 @@
       "prompt": "Chọn Hán tự có phiên âm “duìmiàn” và nghĩa “Đối diện”.",
       "options": [
         "对面",
-        "里面",
-        "外面",
-        "中午"
+        "对百",
+        "对而",
+        "村面"
       ],
       "accepted": [
         "对面"
@@ -998,9 +998,9 @@
       "title": "Từ mới bài 7",
       "prompt": "Chọn Hán tự có phiên âm “pángbiān” và nghĩa “Bên cạnh”.",
       "options": [
-        "右边",
-        "东边",
-        "西边",
+        "旁功",
+        "旁劝",
+        "旁力",
         "旁边"
       ],
       "accepted": [
@@ -1016,10 +1016,10 @@
       "title": "Từ mới bài 7",
       "prompt": "Chọn Hán tự có phiên âm “wàimiàn” và nghĩa “Bên ngoài”.",
       "options": [
-        "里面",
-        "外语",
-        "对面",
-        "外面"
+        "外西",
+        "外百",
+        "外面",
+        "外而"
       ],
       "accepted": [
         "外面"
@@ -1034,10 +1034,10 @@
       "title": "Từ mới bài 7",
       "prompt": "Chọn Hán tự có phiên âm “lǐmiàn” và nghĩa “Bên trong”.",
       "options": [
-        "对面",
+        "里百",
         "里面",
-        "老师",
-        "外面"
+        "里西",
+        "里而"
       ],
       "accepted": [
         "里面"
@@ -1052,10 +1052,10 @@
       "title": "Từ mới bài 7",
       "prompt": "Chọn Hán tự có phiên âm “mǐ” và nghĩa “Mét”.",
       "options": [
-        "它",
         "米",
-        "很",
-        "教"
+        "木",
+        "来",
+        "未"
       ],
       "accepted": [
         "米"
@@ -1070,10 +1070,10 @@
       "title": "Từ mới bài 7",
       "prompt": "Chọn Hán tự có phiên âm “zuǒbian” và nghĩa “Bên trái”.",
       "options": [
-        "右边",
         "左边",
-        "南边",
-        "东边"
+        "在边",
+        "左功",
+        "存边"
       ],
       "accepted": [
         "左边"
@@ -1088,9 +1088,9 @@
       "title": "Từ mới bài 7",
       "prompt": "Chọn Hán tự có phiên âm “yòubian” và nghĩa “Bên phải”.",
       "options": [
-        "东边",
-        "右拐",
-        "北边",
+        "右力",
+        "右功",
+        "后边",
         "右边"
       ],
       "accepted": [
@@ -1106,9 +1106,9 @@
       "title": "Từ mới bài 7",
       "prompt": "Chọn Hán tự có phiên âm “dōng” và nghĩa “Đông”.",
       "options": [
-        "到",
-        "多",
-        "请",
+        "练",
+        "冻",
+        "陈",
         "东"
       ],
       "accepted": [
@@ -1124,10 +1124,10 @@
       "title": "Từ mới bài 7",
       "prompt": "Chọn Hán tự có phiên âm “xī” và nghĩa “Tây”.",
       "options": [
+        "洒",
         "西",
-        "看",
-        "谁",
-        "家"
+        "晒",
+        "四"
       ],
       "accepted": [
         "西"
@@ -1142,10 +1142,10 @@
       "title": "Từ mới bài 7",
       "prompt": "Chọn Hán tự có phiên âm “nán” và nghĩa “Nam”.",
       "options": [
-        "几",
         "南",
-        "字",
-        "他"
+        "楠",
+        "献",
+        "喃"
       ],
       "accepted": [
         "南"
@@ -1160,10 +1160,10 @@
       "title": "Từ mới bài 7",
       "prompt": "Chọn Hán tự có phiên âm “běi” và nghĩa “Bắc”.",
       "options": [
-        "进",
+        "此",
         "北",
-        "块",
-        "喝"
+        "兆",
+        "比"
       ],
       "accepted": [
         "北"
@@ -1178,10 +1178,10 @@
       "title": "Từ mới bài 7",
       "prompt": "Chọn Hán tự có phiên âm “biān” và nghĩa “Bên, phía”.",
       "options": [
-        "只",
+        "功",
         "边",
-        "送",
-        "住"
+        "劝",
+        "力"
       ],
       "accepted": [
         "边"
@@ -1197,9 +1197,9 @@
       "prompt": "Chọn Hán tự có phiên âm “ránhòu” và nghĩa “Sau đó”.",
       "options": [
         "然后",
-        "特别",
-        "谢谢",
-        "漂亮"
+        "然司",
+        "然右",
+        "然石"
       ],
       "accepted": [
         "然后"
@@ -1214,9 +1214,9 @@
       "title": "Từ mới bài 7",
       "prompt": "Chọn Hán tự có phiên âm “zuìjìn” và nghĩa “Gần đây, dạo này”.",
       "options": [
-        "馒头",
-        "附近",
-        "正在",
+        "最听",
+        "最斤",
+        "敢近",
         "最近"
       ],
       "accepted": [
@@ -1250,10 +1250,10 @@
       "title": "Từ mới bài 7",
       "prompt": "Chọn Hán tự có phiên âm “jiǔdiàn” và nghĩa “Khách sạn”.",
       "options": [
-        "商店",
-        "书店",
+        "酒点",
+        "酒占",
         "酒店",
-        "饭店"
+        "酒站"
       ],
       "accepted": [
         "酒店"
@@ -1268,9 +1268,9 @@
       "title": "Từ mới bài 7",
       "prompt": "Chọn Hán tự có phiên âm “fàndiàn” và nghĩa “Nhà hàng”.",
       "options": [
-        "书店",
-        "饭馆",
-        "商店",
+        "饭站",
+        "饮店",
+        "板店",
         "饭店"
       ],
       "accepted": [
@@ -1305,9 +1305,9 @@
       "prompt": "Chọn Hán tự có phiên âm “yì jiā gōngsī” và nghĩa “Một công ty”.",
       "options": [
         "一家公司",
-        "苹果公司",
-        "一碗米饭",
-        "一杯奶茶"
+        "二家公司",
+        "丨家公司",
+        "一冢公司"
       ],
       "accepted": [
         "一家公司"
@@ -1322,10 +1322,10 @@
       "title": "Từ mới bài 7",
       "prompt": "Chọn Hán tự có phiên âm “shàng” và nghĩa “Trên, lên”.",
       "options": [
-        "能",
-        "坏",
-        "帅",
-        "上"
+        "土",
+        "上",
+        "正",
+        "止"
       ],
       "accepted": [
         "上"
@@ -1340,10 +1340,10 @@
       "title": "Từ mới bài 7",
       "prompt": "Chọn Hán tự có phiên âm “xià” và nghĩa “Dưới, xuống”.",
       "options": [
-        "饿",
         "下",
-        "南",
-        "右"
+        "卡",
+        "不",
+        "个"
       ],
       "accepted": [
         "下"
@@ -1358,10 +1358,10 @@
       "title": "Từ mới bài 7",
       "prompt": "Chọn Hán tự có phiên âm “shǒu” và nghĩa “Tay”.",
       "options": [
-        "不",
         "手",
-        "上",
-        "棵"
+        "掌",
+        "看",
+        "毛"
       ],
       "accepted": [
         "手"
@@ -1394,10 +1394,10 @@
       "title": "Từ mới bài 7",
       "prompt": "Chọn Hán tự có phiên âm “zǒu” và nghĩa “Đi”.",
       "options": [
-        "看",
-        "北",
-        "走",
-        "是"
+        "赶",
+        "起",
+        "超",
+        "走"
       ],
       "accepted": [
         "走"
@@ -1413,9 +1413,9 @@
       "prompt": "Chọn Hán tự có phiên âm “zuǒ” và nghĩa “Trái”.",
       "options": [
         "左",
-        "干",
-        "男",
-        "哪"
+        "圭",
+        "在",
+        "存"
       ],
       "accepted": [
         "左"
@@ -1430,10 +1430,10 @@
       "title": "Từ mới bài 7",
       "prompt": "Chọn Hán tự có phiên âm “yòu” và nghĩa “Phải”.",
       "options": [
-        "找",
-        "你",
-        "右",
-        "去"
+        "古",
+        "石",
+        "后",
+        "右"
       ],
       "accepted": [
         "右"
@@ -1448,10 +1448,10 @@
       "title": "Từ mới bài 7",
       "prompt": "Chọn Hán tự có phiên âm “dōngbian” và nghĩa “Phía đông”.",
       "options": [
-        "北边",
+        "陈边",
         "东边",
-        "东西",
-        "南边"
+        "东功",
+        "东劝"
       ],
       "accepted": [
         "东边"
@@ -1466,10 +1466,10 @@
       "title": "Từ mới bài 7",
       "prompt": "Chọn Hán tự có phiên âm “xībian” và nghĩa “Phía tây”.",
       "options": [
-        "西瓜",
+        "晒边",
+        "西力",
         "西边",
-        "南边",
-        "北边"
+        "西功"
       ],
       "accepted": [
         "西边"
@@ -1484,9 +1484,9 @@
       "title": "Từ mới bài 7",
       "prompt": "Chọn Hán tự có phiên âm “nánbian” và nghĩa “Phía nam”.",
       "options": [
-        "北边",
-        "东边",
-        "西边",
+        "南劝",
+        "献边",
+        "南功",
         "南边"
       ],
       "accepted": [
@@ -1502,10 +1502,10 @@
       "title": "Từ mới bài 7",
       "prompt": "Chọn Hán tự có phiên âm “běibian” và nghĩa “Phía bắc”.",
       "options": [
-        "西边",
-        "右边",
+        "北功",
         "北边",
-        "东边"
+        "此边",
+        "比边"
       ],
       "accepted": [
         "北边"
@@ -1520,10 +1520,10 @@
       "title": "Từ mới bài 7",
       "prompt": "Chọn Hán tự có phiên âm “wǎng qián zǒu” và nghĩa “Đi về phía trước”.",
       "options": [
-        "往左走",
-        "往右走",
+        "住前走",
+        "柱前走",
         "往前走",
-        "电视机"
+        "往前赶"
       ],
       "accepted": [
         "往前走"
@@ -1538,9 +1538,9 @@
       "title": "Từ mới bài 7",
       "prompt": "Chọn Hán tự có phiên âm “wǎng zuǒ zǒu” và nghĩa “Đi về bên trái”.",
       "options": [
-        "往前走",
-        "往右走",
-        "美国人",
+        "住左走",
+        "往存走",
+        "往圭走",
         "往左走"
       ],
       "accepted": [
@@ -1556,10 +1556,10 @@
       "title": "Từ mới bài 7",
       "prompt": "Chọn Hán tự có phiên âm “wǎng yòu zǒu” và nghĩa “Đi về bên phải”.",
       "options": [
-        "往前走",
-        "汉语书",
-        "往右走",
-        "往左走"
+        "住右走",
+        "往后走",
+        "往古走",
+        "往右走"
       ],
       "accepted": [
         "往右走"
@@ -1575,9 +1575,9 @@
       "prompt": "Chọn Hán tự có phiên âm “zuǒ guǎi” và nghĩa “Rẽ trái”.",
       "options": [
         "左拐",
-        "经理",
-        "右拐",
-        "左边"
+        "左别",
+        "左另",
+        "存拐"
       ],
       "accepted": [
         "左拐"
@@ -1592,10 +1592,10 @@
       "title": "Từ mới bài 7",
       "prompt": "Chọn Hán tự có phiên âm “yòu guǎi” và nghĩa “Rẽ phải”.",
       "options": [
-        "左拐",
+        "右另",
         "右拐",
-        "右边",
-        "市场"
+        "石拐",
+        "后拐"
       ],
       "accepted": [
         "右拐"
@@ -1610,10 +1610,10 @@
       "title": "Từ mới bài 7",
       "prompt": "Chọn Hán tự có phiên âm “Zhōngguó Yínháng” và nghĩa “Ngân hàng Trung Quốc”.",
       "options": [
+        "中困银行",
         "中国银行",
-        "北京银行",
-        "四川饭店",
-        "人民广场"
+        "中园银行",
+        "中囯银行"
       ],
       "accepted": [
         "中国银行"
@@ -1628,9 +1628,9 @@
       "title": "Từ mới bài 7",
       "prompt": "Chọn Hán tự có phiên âm “Běijīng Yínháng” và nghĩa “Ngân hàng Bắc Kinh”.",
       "options": [
-        "四川饭店",
-        "人民广场",
-        "中国银行",
+        "兆京银行",
+        "比京银行",
+        "此京银行",
         "北京银行"
       ],
       "accepted": [
@@ -1646,10 +1646,10 @@
       "title": "Từ mới bài 7",
       "prompt": "Chọn Hán tự có phiên âm “Sìchuān Fàndiàn” và nghĩa “Nhà hàng Tứ Xuyên”.",
       "options": [
-        "手提电脑",
-        "一碗米饭",
-        "电话号码",
-        "四川饭店"
+        "回川饭店",
+        "四川饭店",
+        "四川饭站",
+        "四川饭点"
       ],
       "accepted": [
         "四川饭店"
@@ -1664,10 +1664,10 @@
       "title": "Từ mới bài 7",
       "prompt": "Chọn Hán tự có phiên âm “Quánjiā Chāoshì” và nghĩa “Siêu thị FamilyMart”.",
       "options": [
+        "全冢超市",
+        "全逐超市",
         "全家超市",
-        "一家公司",
-        "中国银行",
-        "一杯奶茶"
+        "一家公司"
       ],
       "accepted": [
         "全家超市"
@@ -1680,15 +1680,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–7",
-      "prompt": "Vận dụng: Câu “附近有银行吗？” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Gần đây có ngân hàng không?”.",
       "options": [
-        "Tôi muốn đến ngân hàng rút tiền.",
-        "Gần đây có ngân hàng không?",
-        "Từ công ty đến ngân hàng rất gần.",
-        "Ngân hàng ở ngay đối diện công ty."
+        "附近肴银行吗？",
+        "附近月银行吗？",
+        "附近有银行吗？",
+        "附近有银行骂？"
       ],
       "accepted": [
-        "Gần đây có ngân hàng không?"
+        "附近有银行吗？"
       ],
       "explanation": "附近有银行吗？ — Gần đây có ngân hàng không? Câu dùng từ trong danh sách bài 1–7.",
       "difficulty": "medium",
@@ -1697,15 +1697,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–7",
-      "prompt": "Vận dụng: Câu “我去邮局寄快递。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi đến bưu điện gửi chuyển phát nhanh.”.",
       "options": [
-        "Tôi đón bạn ở cửa ra vào.",
-        "Tôi mang hoa quả đến cho bạn.",
-        "Tôi đến bưu điện gửi chuyển phát nhanh.",
-        "Tôi muốn đến ngân hàng rút tiền."
+        "我去邮局倚快递。",
+        "我去邮局寄决递。",
+        "我丢邮局寄快递。",
+        "我去邮局寄快递。"
       ],
       "accepted": [
-        "Tôi đến bưu điện gửi chuyển phát nhanh."
+        "我去邮局寄快递。"
       ],
       "explanation": "我去邮局寄快递。 — Tôi đến bưu điện gửi chuyển phát nhanh. Câu dùng từ trong danh sách bài 1–7.",
       "difficulty": "medium",
@@ -1714,15 +1714,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–7",
-      "prompt": "Vận dụng: Câu “书店在超市旁边。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Hiệu sách ở bên cạnh siêu thị.”.",
       "options": [
-        "Sau đó đi về bên phải.",
-        "Hiệu sách ở bên cạnh siêu thị.",
-        "Khách sạn ở bên phải.",
-        "Ngân hàng Trung Quốc ở bên trái."
+        "书店在超市旁劝。",
+        "书店存超市旁边。",
+        "书店圭超市旁边。",
+        "书店在超市旁边。"
       ],
       "accepted": [
-        "Hiệu sách ở bên cạnh siêu thị."
+        "书店在超市旁边。"
       ],
       "explanation": "书店在超市旁边。 — Hiệu sách ở bên cạnh siêu thị. Câu dùng từ trong danh sách bài 1–7.",
       "difficulty": "medium",
@@ -1731,15 +1731,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–7",
-      "prompt": "Vận dụng: Câu “银行就在公司对面。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Ngân hàng ở ngay đối diện công ty.”.",
       "options": [
-        "Từ công ty đến ngân hàng rất gần.",
-        "Gần đây có ngân hàng không?",
-        "Ngân hàng Trung Quốc ở bên trái.",
-        "Ngân hàng ở ngay đối diện công ty."
+        "银行凉在公司对面。",
+        "银行就在公司对面。",
+        "银行惊在公司对面。",
+        "银行就存公司对面。"
       ],
       "accepted": [
-        "Ngân hàng ở ngay đối diện công ty."
+        "银行就在公司对面。"
       ],
       "explanation": "银行就在公司对面。 — Ngân hàng ở ngay đối diện công ty. Câu dùng từ trong danh sách bài 1–7.",
       "difficulty": "medium",
@@ -1748,15 +1748,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–7",
-      "prompt": "Vận dụng: Câu “请往前走。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Xin đi về phía trước.”.",
       "options": [
-        "Sau đó đi về bên phải.",
-        "Xin đi về phía trước.",
-        "Chúng ta cùng đi chợ.",
-        "Rẽ trái ở phía trước."
+        "请往箭走。",
+        "请往前走。",
+        "请往剪走。",
+        "晴往前走。"
       ],
       "accepted": [
-        "Xin đi về phía trước."
+        "请往前走。"
       ],
       "explanation": "请往前走。 — Xin đi về phía trước. Câu dùng từ trong danh sách bài 1–7.",
       "difficulty": "medium",
@@ -1765,15 +1765,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–7",
-      "prompt": "Vận dụng: Câu “前面左拐。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Rẽ trái ở phía trước.”.",
       "options": [
-        "Rẽ trái ở phía trước.",
-        "Xin đi về phía trước.",
-        "Ngân hàng Trung Quốc ở bên trái.",
-        "Tôi sống ở gần trường học."
+        "前面在拐。",
+        "前面左拐。",
+        "前百左拐。",
+        "前面存拐。"
       ],
       "accepted": [
-        "Rẽ trái ở phía trước."
+        "前面左拐。"
       ],
       "explanation": "前面左拐。 — Rẽ trái ở phía trước. Câu dùng từ trong danh sách bài 1–7.",
       "difficulty": "medium",
@@ -1782,15 +1782,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–7",
-      "prompt": "Vận dụng: Câu “然后往右走。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Sau đó đi về bên phải.”.",
       "options": [
-        "Hiệu sách ở bên cạnh siêu thị.",
-        "Khách sạn ở bên phải.",
-        "Xin đi về phía trước.",
-        "Sau đó đi về bên phải."
+        "然后柱右走。",
+        "然后往右走。",
+        "然右往右走。",
+        "然后往右超。"
       ],
       "accepted": [
-        "Sau đó đi về bên phải."
+        "然后往右走。"
       ],
       "explanation": "然后往右走。 — Sau đó đi về bên phải. Câu dùng từ trong danh sách bài 1–7.",
       "difficulty": "medium",
@@ -1799,15 +1799,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–7",
-      "prompt": "Vận dụng: Câu “我住在学校附近。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi sống ở gần trường học.”.",
       "options": [
-        "Tôi đi trung tâm thương mại cùng bạn.",
-        "Tôi sống ở gần trường học.",
-        "Bên ngoài trường học có cửa hàng.",
-        "Tôi đón bạn ở cửa ra vào."
+        "我住在党校附近。",
+        "我住在字校附近。",
+        "我住在学校附近。",
+        "找住在学校附近。"
       ],
       "accepted": [
-        "Tôi sống ở gần trường học."
+        "我住在学校附近。"
       ],
       "explanation": "我住在学校附近。 — Tôi sống ở gần trường học. Câu dùng từ trong danh sách bài 1–7.",
       "difficulty": "medium",
@@ -1816,15 +1816,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–7",
-      "prompt": "Vận dụng: Câu “我们一起去市场。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Chúng ta cùng đi chợ.”.",
       "options": [
-        "Tôi đi trung tâm thương mại cùng bạn.",
-        "Xin đi về phía trước.",
-        "Chúng ta cùng đi chợ.",
-        "Tôi mang hoa quả đến cho bạn."
+        "我们一起去市场。",
+        "我们二起去市场。",
+        "我们十起去市场。",
+        "我门一起去市场。"
       ],
       "accepted": [
-        "Chúng ta cùng đi chợ."
+        "我们一起去市场。"
       ],
       "explanation": "我们一起去市场。 — Chúng ta cùng đi chợ. Câu dùng từ trong danh sách bài 1–7.",
       "difficulty": "medium",
@@ -1833,15 +1833,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–7",
-      "prompt": "Vận dụng: Câu “这家商店很大。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Cửa hàng này rất lớn.”.",
       "options": [
-        "Bên ngoài trường học có cửa hàng.",
-        "Cửa hàng này rất lớn.",
-        "Căn phòng này rất tốt.",
-        "Từ công ty đến ngân hàng rất gần."
+        "这家商点很大。",
+        "达家商店很大。",
+        "这家商店很大。",
+        "这家商店很犬。"
       ],
       "accepted": [
-        "Cửa hàng này rất lớn."
+        "这家商店很大。"
       ],
       "explanation": "这家商店很大。 — Cửa hàng này rất lớn. Câu dùng từ trong danh sách bài 1–7.",
       "difficulty": "medium",
@@ -1850,15 +1850,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–7",
-      "prompt": "Vận dụng: Câu “我给你送水果。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi mang hoa quả đến cho bạn.”.",
       "options": [
-        "Tôi đón bạn ở cửa ra vào.",
-        "Tôi mang hoa quả đến cho bạn.",
-        "Tôi đi trung tâm thương mại cùng bạn.",
-        "Tôi muốn đến ngân hàng rút tiền."
+        "我绘你送水果。",
+        "找给你送水果。",
+        "我给你达水果。",
+        "我给你送水果。"
       ],
       "accepted": [
-        "Tôi mang hoa quả đến cho bạn."
+        "我给你送水果。"
       ],
       "explanation": "我给你送水果。 — Tôi mang hoa quả đến cho bạn. Câu dùng từ trong danh sách bài 1–7.",
       "difficulty": "medium",
@@ -1867,15 +1867,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–7",
-      "prompt": "Vận dụng: Câu “我跟朋友去商场。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi đi trung tâm thương mại cùng bạn.”.",
       "options": [
-        "Chúng ta cùng đi chợ.",
-        "Tôi mang hoa quả đến cho bạn.",
-        "Tôi đón bạn ở cửa ra vào.",
-        "Tôi đi trung tâm thương mại cùng bạn."
+        "我跟朋友去商场。",
+        "找跟朋友去商场。",
+        "我恨朋友去商场。",
+        "戎跟朋友去商场。"
       ],
       "accepted": [
-        "Tôi đi trung tâm thương mại cùng bạn."
+        "我跟朋友去商场。"
       ],
       "explanation": "我跟朋友去商场。 — Tôi đi trung tâm thương mại cùng bạn. Câu dùng từ trong danh sách bài 1–7.",
       "difficulty": "medium",
@@ -1884,15 +1884,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–7",
-      "prompt": "Vận dụng: Câu “中国银行在左边。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Ngân hàng Trung Quốc ở bên trái.”.",
       "options": [
-        "Ngân hàng ở ngay đối diện công ty.",
-        "Khách sạn ở bên phải.",
-        "Ngân hàng Trung Quốc ở bên trái.",
-        "Rẽ trái ở phía trước."
+        "中国银行圭左边。",
+        "中国银行存左边。",
+        "中国银行在圭边。",
+        "中国银行在左边。"
       ],
       "accepted": [
-        "Ngân hàng Trung Quốc ở bên trái."
+        "中国银行在左边。"
       ],
       "explanation": "中国银行在左边。 — Ngân hàng Trung Quốc ở bên trái. Câu dùng từ trong danh sách bài 1–7.",
       "difficulty": "medium",
@@ -1901,15 +1901,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–7",
-      "prompt": "Vận dụng: Câu “酒店在右边。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Khách sạn ở bên phải.”.",
       "options": [
-        "Khách sạn ở bên phải.",
-        "Ngân hàng Trung Quốc ở bên trái.",
-        "Sau đó đi về bên phải.",
-        "Hiệu sách ở bên cạnh siêu thị."
+        "酒店圭右边。",
+        "酒店在右边。",
+        "酒店在右劝。",
+        "酒占在右边。"
       ],
       "accepted": [
-        "Khách sạn ở bên phải."
+        "酒店在右边。"
       ],
       "explanation": "酒店在右边。 — Khách sạn ở bên phải. Câu dùng từ trong danh sách bài 1–7.",
       "difficulty": "medium",
@@ -1918,15 +1918,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–7",
-      "prompt": "Vận dụng: Câu “这个房间很好。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Căn phòng này rất tốt.”.",
       "options": [
-        "Từ công ty đến ngân hàng rất gần.",
-        "Gần đây có ngân hàng không?",
-        "Cửa hàng này rất lớn.",
-        "Căn phòng này rất tốt."
+        "这个房间跟好。",
+        "过个房间很好。",
+        "这个房间很妇。",
+        "这个房间很好。"
       ],
       "accepted": [
-        "Căn phòng này rất tốt."
+        "这个房间很好。"
       ],
       "explanation": "这个房间很好。 — Căn phòng này rất tốt. Câu dùng từ trong danh sách bài 1–7.",
       "difficulty": "medium",
@@ -1935,15 +1935,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–7",
-      "prompt": "Vận dụng: Câu “我在门口接你。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi đón bạn ở cửa ra vào.”.",
       "options": [
-        "Tôi đi trung tâm thương mại cùng bạn.",
-        "Tôi sống ở gần trường học.",
-        "Tôi mang hoa quả đến cho bạn.",
-        "Tôi đón bạn ở cửa ra vào."
+        "我在门口挤你。",
+        "我在门回接你。",
+        "我在门口接你。",
+        "我左门口接你。"
       ],
       "accepted": [
-        "Tôi đón bạn ở cửa ra vào."
+        "我在门口接你。"
       ],
       "explanation": "我在门口接你。 — Tôi đón bạn ở cửa ra vào. Câu dùng từ trong danh sách bài 1–7.",
       "difficulty": "medium",
@@ -1952,15 +1952,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–7",
-      "prompt": "Vận dụng: Câu “房子里面有电脑。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Bên trong ngôi nhà có máy tính.”.",
       "options": [
-        "Bên ngoài trường học có cửa hàng.",
-        "Gần đây có ngân hàng không?",
-        "Bên trong ngôi nhà có máy tính.",
-        "Ngân hàng Trung Quốc ở bên trái."
+        "房子里面肴电脑。",
+        "房子里面有电脑。",
+        "房子里而有电脑。",
+        "房子里百有电脑。"
       ],
       "accepted": [
-        "Bên trong ngôi nhà có máy tính."
+        "房子里面有电脑。"
       ],
       "explanation": "房子里面有电脑。 — Bên trong ngôi nhà có máy tính. Câu dùng từ trong danh sách bài 1–7.",
       "difficulty": "medium",
@@ -1969,15 +1969,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–7",
-      "prompt": "Vận dụng: Câu “学校外面有商店。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Bên ngoài trường học có cửa hàng.”.",
       "options": [
-        "Cửa hàng này rất lớn.",
-        "Tôi sống ở gần trường học.",
-        "Ngân hàng Trung Quốc ở bên trái.",
-        "Bên ngoài trường học có cửa hàng."
+        "学校外面肴商店。",
+        "学校外面有商店。",
+        "学校外面月商店。",
+        "学校外面朋商店。"
       ],
       "accepted": [
-        "Bên ngoài trường học có cửa hàng."
+        "学校外面有商店。"
       ],
       "explanation": "学校外面有商店。 — Bên ngoài trường học có cửa hàng. Câu dùng từ trong danh sách bài 1–7.",
       "difficulty": "medium",
@@ -1986,15 +1986,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–7",
-      "prompt": "Vận dụng: Câu “从公司到银行很近。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Từ công ty đến ngân hàng rất gần.”.",
       "options": [
-        "Tôi muốn đến ngân hàng rút tiền.",
-        "Ngân hàng ở ngay đối diện công ty.",
-        "Từ công ty đến ngân hàng rất gần.",
-        "Gần đây có ngân hàng không?"
+        "从公司到银行根近。",
+        "从公司到银行跟近。",
+        "从公司致银行很近。",
+        "从公司到银行很近。"
       ],
       "accepted": [
-        "Từ công ty đến ngân hàng rất gần."
+        "从公司到银行很近。"
       ],
       "explanation": "从公司到银行很近。 — Từ công ty đến ngân hàng rất gần. Câu dùng từ trong danh sách bài 1–7.",
       "difficulty": "medium",
@@ -2003,15 +2003,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–7",
-      "prompt": "Vận dụng: Câu “我想去银行取钱。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi muốn đến ngân hàng rút tiền.”.",
       "options": [
-        "Tôi mang hoa quả đến cho bạn.",
-        "Tôi muốn đến ngân hàng rút tiền.",
-        "Gần đây có ngân hàng không?",
-        "Từ công ty đến ngân hàng rất gần."
+        "我想去银行聚钱。",
+        "我想去银行取钱。",
+        "戒想去银行取钱。",
+        "我霜去银行取钱。"
       ],
       "accepted": [
-        "Tôi muốn đến ngân hàng rút tiền."
+        "我想去银行取钱。"
       ],
       "explanation": "我想去银行取钱。 — Tôi muốn đến ngân hàng rút tiền. Câu dùng từ trong danh sách bài 1–7.",
       "difficulty": "medium",

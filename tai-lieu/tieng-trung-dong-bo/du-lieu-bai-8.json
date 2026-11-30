@@ -594,10 +594,10 @@
       "title": "Từ mới bài 8",
       "prompt": "Chọn Hán tự có phiên âm “jīntiān” và nghĩa “Hôm nay”.",
       "options": [
+        "今太",
+        "今大",
         "今天",
-        "明天",
-        "每天",
-        "昨天"
+        "今夫"
       ],
       "accepted": [
         "今天"
@@ -612,10 +612,10 @@
       "title": "Từ mới bài 8",
       "prompt": "Chọn Hán tự có phiên âm “hào” và nghĩa “Ngày, số”.",
       "options": [
-        "条",
-        "幅",
-        "国",
-        "号"
+        "叶",
+        "口",
+        "号",
+        "亏"
       ],
       "accepted": [
         "号"
@@ -631,9 +631,9 @@
       "prompt": "Chọn Hán tự có phiên âm “jǐ” và nghĩa “Mấy”.",
       "options": [
         "几",
-        "树",
-        "谁",
-        "她"
+        "儿",
+        "凡",
+        "九"
       ],
       "accepted": [
         "几"
@@ -649,9 +649,9 @@
       "prompt": "Chọn Hán tự có phiên âm “yuè” và nghĩa “Tháng”.",
       "options": [
         "月",
-        "字",
-        "当",
-        "下"
+        "朋",
+        "目",
+        "用"
       ],
       "accepted": [
         "月"
@@ -667,9 +667,9 @@
       "prompt": "Chọn Hán tự có phiên âm “nián” và nghĩa “Năm”.",
       "options": [
         "年",
-        "帅",
-        "猪",
-        "斤"
+        "午",
+        "牛",
+        "生"
       ],
       "accepted": [
         "年"
@@ -684,10 +684,10 @@
       "title": "Từ mới bài 8",
       "prompt": "Chọn Hán tự có phiên âm “měi” và nghĩa “Mỗi”.",
       "options": [
-        "跟",
+        "海",
         "每",
-        "饱",
-        "听"
+        "悔",
+        "梅"
       ],
       "accepted": [
         "每"
@@ -702,9 +702,9 @@
       "title": "Từ mới bài 8",
       "prompt": "Chọn Hán tự có phiên âm “diǎn” và nghĩa “Giờ, điểm”.",
       "options": [
-        "过",
-        "边",
-        "这",
+        "店",
+        "站",
+        "占",
         "点"
       ],
       "accepted": [
@@ -720,10 +720,10 @@
       "title": "Từ mới bài 8",
       "prompt": "Chọn Hán tự có phiên âm “fēn” và nghĩa “Phút”.",
       "options": [
-        "手",
+        "公",
         "分",
-        "跟",
-        "喝"
+        "贫",
+        "盆"
       ],
       "accepted": [
         "分"
@@ -738,10 +738,10 @@
       "title": "Từ mới bài 8",
       "prompt": "Chọn Hán tự có phiên âm “xiǎoshí” và nghĩa “Tiếng, giờ (khoảng thời gian)”.",
       "options": [
-        "我们",
+        "少时",
         "小时",
-        "小姐",
-        "小学"
+        "尘时",
+        "尖时"
       ],
       "accepted": [
         "小时"
@@ -756,9 +756,9 @@
       "title": "Từ mới bài 8",
       "prompt": "Chọn Hán tự có phiên âm “chà” và nghĩa “Kém, thiếu”.",
       "options": [
-        "了",
-        "新",
-        "办",
+        "羞",
+        "着",
+        "羊",
         "差"
       ],
       "accepted": [
@@ -810,10 +810,10 @@
       "title": "Từ mới bài 8",
       "prompt": "Chọn Hán tự có phiên âm “shǔ” và nghĩa “Thuộc về, cầm tinh”.",
       "options": [
-        "姓",
+        "瞩",
+        "嘱",
         "属",
-        "八",
-        "马"
+        "屠"
       ],
       "accepted": [
         "属"
@@ -846,10 +846,10 @@
       "title": "Từ mới bài 8",
       "prompt": "Chọn Hán tự có phiên âm “kuàilè” và nghĩa “Vui vẻ”.",
       "options": [
-        "高兴",
-        "快递",
+        "决乐",
+        "块乐",
         "快乐",
-        "中学"
+        "诀乐"
       ],
       "accepted": [
         "快乐"
@@ -882,10 +882,10 @@
       "title": "Từ mới bài 8",
       "prompt": "Chọn Hán tự có phiên âm “zhēn” và nghĩa “Thật, thật là”.",
       "options": [
-        "钱",
-        "手",
+        "直",
+        "具",
         "真",
-        "店"
+        "慎"
       ],
       "accepted": [
         "真"
@@ -900,10 +900,10 @@
       "title": "Từ mới bài 8",
       "prompt": "Chọn Hán tự có phiên âm “tài…le” và nghĩa “Quá…”.",
       "options": [
-        "生日快乐",
-        "太……了",
-        "四川饭店",
-        "人民广场"
+        "太……予",
+        "太……子",
+        "太……孑",
+        "太……了"
       ],
       "accepted": [
         "太……了"
@@ -918,10 +918,10 @@
       "title": "Từ mới bài 8",
       "prompt": "Chọn Hán tự có phiên âm “shuō” và nghĩa “Nói”.",
       "options": [
-        "下",
-        "一",
+        "阅",
+        "脱",
         "说",
-        "左"
+        "悦"
       ],
       "accepted": [
         "说"
@@ -954,10 +954,10 @@
       "title": "Từ mới bài 8",
       "prompt": "Chọn Hán tự có phiên âm “liáotiān” và nghĩa “Trò chuyện”.",
       "options": [
+        "聊太",
+        "聊夫",
         "聊天",
-        "每天",
-        "前天",
-        "昨天"
+        "聊大"
       ],
       "accepted": [
         "聊天"
@@ -990,10 +990,10 @@
       "title": "Từ mới bài 8",
       "prompt": "Chọn Hán tự có phiên âm “zuì” và nghĩa “Nhất”.",
       "options": [
-        "离",
-        "见",
+        "聚",
         "最",
-        "再"
+        "敢",
+        "取"
       ],
       "accepted": [
         "最"
@@ -1008,10 +1008,10 @@
       "title": "Từ mới bài 8",
       "prompt": "Chọn Hán tự có phiên âm “shì” và nghĩa “Việc, chuyện”.",
       "options": [
-        "了",
+        "使",
         "事",
-        "门",
-        "见"
+        "便",
+        "吏"
       ],
       "accepted": [
         "事"
@@ -1044,10 +1044,10 @@
       "title": "Từ mới bài 8",
       "prompt": "Chọn Hán tự có phiên âm “yǒu kòngr” và nghĩa “Rảnh, có thời gian”.",
       "options": [
-        "小姐姐",
-        "一点儿",
-        "有空儿",
-        "有点儿"
+        "朋空儿",
+        "月空儿",
+        "肴空儿",
+        "有空儿"
       ],
       "accepted": [
         "有空儿"
@@ -1063,9 +1063,9 @@
       "prompt": "Chọn Hán tự có phiên âm “jiàn” và nghĩa “Gặp, nhìn thấy”.",
       "options": [
         "见",
-        "近",
-        "就",
-        "女"
+        "贝",
+        "现",
+        "舰"
       ],
       "accepted": [
         "见"
@@ -1080,10 +1080,10 @@
       "title": "Từ mới bài 8",
       "prompt": "Chọn Hán tự có phiên âm “cháng” và nghĩa “Nếm, thử”.",
       "options": [
-        "树",
-        "棵",
-        "二",
-        "尝"
+        "常",
+        "尝",
+        "党",
+        "掌"
       ],
       "accepted": [
         "尝"
@@ -1099,9 +1099,9 @@
       "prompt": "Chọn Hán tự có phiên âm “guo” và nghĩa “Đã từng (trợ từ kinh nghiệm)”.",
       "options": [
         "过",
-        "少",
-        "种",
-        "点"
+        "运",
+        "达",
+        "这"
       ],
       "accepted": [
         "过"
@@ -1170,10 +1170,10 @@
       "title": "Từ mới bài 8",
       "prompt": "Chọn Hán tự có phiên âm “zuótiān” và nghĩa “Hôm qua”.",
       "options": [
-        "每天",
-        "明天",
+        "昨夫",
+        "昨太",
         "昨天",
-        "前天"
+        "昨大"
       ],
       "accepted": [
         "昨天"
@@ -1188,10 +1188,10 @@
       "title": "Từ mới bài 8",
       "prompt": "Chọn Hán tự có phiên âm “míngtiān” và nghĩa “Ngày mai”.",
       "options": [
-        "每天",
-        "昨天",
-        "明白",
-        "明天"
+        "明夫",
+        "明天",
+        "明太",
+        "明大"
       ],
       "accepted": [
         "明天"
@@ -1206,10 +1206,10 @@
       "title": "Từ mới bài 8",
       "prompt": "Chọn Hán tự có phiên âm “qiántiān” và nghĩa “Hôm kia”.",
       "options": [
-        "昨天",
-        "明天",
-        "前天",
-        "今天"
+        "前太",
+        "前夫",
+        "煎天",
+        "前天"
       ],
       "accepted": [
         "前天"
@@ -1224,10 +1224,10 @@
       "title": "Từ mới bài 8",
       "prompt": "Chọn Hán tự có phiên âm “hòutiān” và nghĩa “Ngày kia”.",
       "options": [
-        "后年",
+        "后太",
         "后天",
-        "每天",
-        "前天"
+        "右天",
+        "后大"
       ],
       "accepted": [
         "后天"
@@ -1243,9 +1243,9 @@
       "prompt": "Chọn Hán tự có phiên âm “dàqiántiān” và nghĩa “Ba ngày trước”.",
       "options": [
         "天前天",
+        "大煎天",
         "大前天",
-        "犬前天",
-        "太前天"
+        "大箭天"
       ],
       "accepted": [
         "大前天"
@@ -1261,9 +1261,9 @@
       "prompt": "Chọn Hán tự có phiên âm “dàhòutiān” và nghĩa “Ba ngày sau”.",
       "options": [
         "大后天",
-        "犬后天",
-        "太后天",
-        "天后天"
+        "大司天",
+        "大后大",
+        "太后天"
       ],
       "accepted": [
         "大后天"
@@ -1278,10 +1278,10 @@
       "title": "Từ mới bài 8",
       "prompt": "Chọn Hán tự có phiên âm “tiān” và nghĩa “Trời, ngày”.",
       "options": [
+        "夫",
         "天",
-        "能",
-        "旧",
-        "做"
+        "太",
+        "大"
       ],
       "accepted": [
         "天"
@@ -1296,9 +1296,9 @@
       "title": "Từ mới bài 8",
       "prompt": "Chọn Hán tự có phiên âm “měitiān” và nghĩa “Mỗi ngày”.",
       "options": [
-        "每年",
-        "每月",
-        "后天",
+        "每大",
+        "悔天",
+        "梅天",
         "每天"
       ],
       "accepted": [
@@ -1314,10 +1314,10 @@
       "title": "Từ mới bài 8",
       "prompt": "Chọn Hán tự có phiên âm “měi yuè” và nghĩa “Mỗi tháng”.",
       "options": [
-        "每年",
-        "每天",
-        "每月",
-        "包子"
+        "每目",
+        "悔月",
+        "每用",
+        "每月"
       ],
       "accepted": [
         "每月"
@@ -1332,10 +1332,10 @@
       "title": "Từ mới bài 8",
       "prompt": "Chọn Hán tự có phiên âm “měi nián” và nghĩa “Mỗi năm”.",
       "options": [
-        "每天",
-        "每月",
-        "每年",
-        "明年"
+        "梅年",
+        "海年",
+        "悔年",
+        "每年"
       ],
       "accepted": [
         "每年"
@@ -1350,10 +1350,10 @@
       "title": "Từ mới bài 8",
       "prompt": "Chọn Hán tự có phiên âm “shàng ge xīngqī” và nghĩa “Tuần trước”.",
       "options": [
-        "这个星期",
+        "上大星期",
+        "上人星期",
         "上个星期",
-        "下个星期",
-        "全家超市"
+        "正个星期"
       ],
       "accepted": [
         "上个星期"
@@ -1368,10 +1368,10 @@
       "title": "Từ mới bài 8",
       "prompt": "Chọn Hán tự có phiên âm “zhè ge xīngqī” và nghĩa “Tuần này”.",
       "options": [
-        "上个星期",
+        "这介星期",
         "这个星期",
-        "下个星期",
-        "中国银行"
+        "这人星期",
+        "过个星期"
       ],
       "accepted": [
         "这个星期"
@@ -1386,10 +1386,10 @@
       "title": "Từ mới bài 8",
       "prompt": "Chọn Hán tự có phiên âm “xià ge xīngqī” và nghĩa “Tuần sau”.",
       "options": [
-        "这个星期",
+        "个个星期",
         "下个星期",
-        "上个星期",
-        "四川饭店"
+        "卡个星期",
+        "不个星期"
       ],
       "accepted": [
         "下个星期"
@@ -1404,10 +1404,10 @@
       "title": "Từ mới bài 8",
       "prompt": "Chọn Hán tự có phiên âm “shàng ge yuè” và nghĩa “Tháng trước”.",
       "options": [
-        "下个月",
-        "不用谢",
-        "这个月",
-        "上个月"
+        "止个月",
+        "上个月",
+        "上介月",
+        "正个月"
       ],
       "accepted": [
         "上个月"
@@ -1423,9 +1423,9 @@
       "prompt": "Chọn Hán tự có phiên âm “zhè ge yuè” và nghĩa “Tháng này”.",
       "options": [
         "这个月",
-        "下个月",
-        "好朋友",
-        "上个月"
+        "这个目",
+        "过个月",
+        "这大月"
       ],
       "accepted": [
         "这个月"
@@ -1440,10 +1440,10 @@
       "title": "Từ mới bài 8",
       "prompt": "Chọn Hán tự có phiên âm “xià ge yuè” và nghĩa “Tháng sau”.",
       "options": [
-        "上个月",
-        "这个月",
-        "有点儿",
-        "下个月"
+        "下大月",
+        "下个月",
+        "下介月",
+        "个个月"
       ],
       "accepted": [
         "下个月"
@@ -1458,10 +1458,10 @@
       "title": "Từ mới bài 8",
       "prompt": "Chọn Hán tự có phiên âm “qiánnián” và nghĩa “Năm kia”.",
       "options": [
-        "今年",
-        "每年",
-        "明年",
-        "前年"
+        "箭年",
+        "剪年",
+        "前年",
+        "前午"
       ],
       "accepted": [
         "前年"
@@ -1476,9 +1476,9 @@
       "title": "Từ mới bài 8",
       "prompt": "Chọn Hán tự có phiên âm “qùnián” và nghĩa “Năm ngoái”.",
       "options": [
-        "每年",
-        "今年",
-        "后年",
+        "去生",
+        "去牛",
+        "支年",
         "去年"
       ],
       "accepted": [
@@ -1495,9 +1495,9 @@
       "prompt": "Chọn Hán tự có phiên âm “jīnnián” và nghĩa “Năm nay”.",
       "options": [
         "今年",
-        "今天",
-        "后年",
-        "去年"
+        "今生",
+        "今午",
+        "今牛"
       ],
       "accepted": [
         "今年"
@@ -1512,10 +1512,10 @@
       "title": "Từ mới bài 8",
       "prompt": "Chọn Hán tự có phiên âm “míngnián” và nghĩa “Năm sau”.",
       "options": [
-        "后年",
+        "明牛",
         "明年",
-        "明白",
-        "每年"
+        "明午",
+        "明生"
       ],
       "accepted": [
         "明年"
@@ -1530,10 +1530,10 @@
       "title": "Từ mới bài 8",
       "prompt": "Chọn Hán tự có phiên âm “hòunián” và nghĩa “Năm sau nữa”.",
       "options": [
-        "后天",
-        "明年",
-        "今年",
-        "后年"
+        "后年",
+        "右年",
+        "司年",
+        "石年"
       ],
       "accepted": [
         "后年"
@@ -1548,10 +1548,10 @@
       "title": "Từ mới bài 8",
       "prompt": "Chọn Hán tự có phiên âm “dàqiánnián” và nghĩa “Ba năm trước”.",
       "options": [
-        "犬前年",
-        "天前年",
+        "大剪年",
         "太前年",
-        "大前年"
+        "大前年",
+        "大箭年"
       ],
       "accepted": [
         "大前年"
@@ -1566,10 +1566,10 @@
       "title": "Từ mới bài 8",
       "prompt": "Chọn Hán tự có phiên âm “dàhòunián” và nghĩa “Ba năm sau”.",
       "options": [
-        "太后年",
-        "天后年",
-        "大后年",
-        "犬后年"
+        "大后牛",
+        "大后生",
+        "大右年",
+        "大后年"
       ],
       "accepted": [
         "大后年"
@@ -1584,10 +1584,10 @@
       "title": "Từ mới bài 8",
       "prompt": "Chọn Hán tự có phiên âm “xīngqīyī” và nghĩa “Thứ Hai”.",
       "options": [
-        "星期六",
         "星期二",
+        "星期十",
         "星期一",
-        "星期五"
+        "星期丨"
       ],
       "accepted": [
         "星期一"
@@ -1602,10 +1602,10 @@
       "title": "Từ mới bài 8",
       "prompt": "Chọn Hán tự có phiên âm “xīngqī'èr” và nghĩa “Thứ Ba”.",
       "options": [
+        "星期土",
         "星期二",
         "星期三",
-        "星期六",
-        "星期五"
+        "星期干"
       ],
       "accepted": [
         "星期二"
@@ -1620,10 +1620,10 @@
       "title": "Từ mới bài 8",
       "prompt": "Chọn Hán tự có phiên âm “xīngqīsān” và nghĩa “Thứ Tư”.",
       "options": [
-        "星期四",
-        "星期天",
-        "星期三",
-        "星期六"
+        "星期丰",
+        "星期王",
+        "星期兰",
+        "星期三"
       ],
       "accepted": [
         "星期三"
@@ -1638,10 +1638,10 @@
       "title": "Từ mới bài 8",
       "prompt": "Chọn Hán tự có phiên âm “xīngqīsì” và nghĩa “Thứ Năm”.",
       "options": [
+        "星期囚",
+        "星期回",
         "星期四",
-        "星期日",
-        "星期三",
-        "星期一"
+        "星期西"
       ],
       "accepted": [
         "星期四"
@@ -1656,10 +1656,10 @@
       "title": "Từ mới bài 8",
       "prompt": "Chọn Hán tự có phiên âm “xīngqīwǔ” và nghĩa “Thứ Sáu”.",
       "options": [
-        "星期四",
-        "星期一",
+        "星期玉",
         "星期五",
-        "星期六"
+        "星期互",
+        "星期王"
       ],
       "accepted": [
         "星期五"
@@ -1675,9 +1675,9 @@
       "prompt": "Chọn Hán tự có phiên âm “xīngqīliù” và nghĩa “Thứ Bảy”.",
       "options": [
         "星期六",
-        "星期四",
-        "星期三",
-        "星期五"
+        "星期文",
+        "星期立",
+        "星期交"
       ],
       "accepted": [
         "星期六"
@@ -1710,9 +1710,9 @@
       "title": "Từ mới bài 8",
       "prompt": "Chọn Hán tự có phiên âm “xīngqītiān” và nghĩa “Chủ nhật”.",
       "options": [
-        "星期四",
-        "星期五",
-        "星期三",
+        "星期大",
+        "星期太",
+        "星期夫",
         "星期天"
       ],
       "accepted": [
@@ -1746,10 +1746,10 @@
       "title": "Từ mới bài 8",
       "prompt": "Chọn Hán tự có phiên âm “bàn” và nghĩa “Nửa”.",
       "options": [
-        "近",
+        "羊",
         "半",
-        "家",
-        "收"
+        "拌",
+        "伴"
       ],
       "accepted": [
         "半"
@@ -1764,9 +1764,9 @@
       "title": "Từ mới bài 8",
       "prompt": "Chọn Hán tự có phiên âm “yí kè” và nghĩa “Một khắc, 15 phút”.",
       "options": [
-        "最近",
-        "一起",
-        "一共",
+        "十刻",
+        "二刻",
+        "丨刻",
         "一刻"
       ],
       "accepted": [
@@ -1782,10 +1782,10 @@
       "title": "Từ mới bài 8",
       "prompt": "Chọn Hán tự có phiên âm “shuōhuà” và nghĩa “Nói chuyện”.",
       "options": [
-        "看书",
         "说话",
-        "电话",
-        "今年"
+        "脱话",
+        "悦话",
+        "阅话"
       ],
       "accepted": [
         "说话"
@@ -1819,9 +1819,9 @@
       "prompt": "Chọn Hán tự có phiên âm “bú tài” và nghĩa “Không quá, không được… lắm”.",
       "options": [
         "不太",
-        "快乐",
-        "看书",
-        "医院"
+        "木太",
+        "个太",
+        "下太"
       ],
       "accepted": [
         "不太"
@@ -1836,9 +1836,9 @@
       "title": "Từ mới bài 8",
       "prompt": "Chọn Hán tự có phiên âm “shēngrì kuàilè” và nghĩa “Chúc mừng sinh nhật”.",
       "options": [
+        "生日决乐",
         "生日快乐",
         "生白快乐",
-        "生曰快乐",
         "生目快乐"
       ],
       "accepted": [
@@ -1908,10 +1908,10 @@
       "title": "Từ mới bài 8",
       "prompt": "Chọn Hán tự có phiên âm “kàn diànyǐng” và nghĩa “Xem phim”.",
       "options": [
-        "好朋友",
         "看电影",
-        "王女士",
-        "打电话"
+        "者电影",
+        "省电影",
+        "着电影"
       ],
       "accepted": [
         "看电影"
@@ -2000,7 +2000,7 @@
       "options": [
         "龙",
         "西",
-        "从",
+        "尤",
         "寄"
       ],
       "accepted": [
@@ -2017,9 +2017,9 @@
       "prompt": "Chọn Hán tự có phiên âm “shé” và nghĩa “Rắn”.",
       "options": [
         "蛇",
-        "真",
-        "面",
-        "办"
+        "它",
+        "池",
+        "驰"
       ],
       "accepted": [
         "蛇"
@@ -2034,10 +2034,10 @@
       "title": "Từ mới bài 8",
       "prompt": "Chọn Hán tự có phiên âm “mǎ” và nghĩa “Ngựa”.",
       "options": [
-        "都",
+        "妈",
         "马",
-        "请",
-        "四"
+        "码",
+        "吗"
       ],
       "accepted": [
         "马"
@@ -2052,10 +2052,10 @@
       "title": "Từ mới bài 8",
       "prompt": "Chọn Hán tự có phiên âm “yáng” và nghĩa “Dê”.",
       "options": [
-        "忙",
+        "半",
         "羊",
-        "也",
-        "马"
+        "姜",
+        "美"
       ],
       "accepted": [
         "羊"
@@ -2088,10 +2088,10 @@
       "title": "Từ mới bài 8",
       "prompt": "Chọn Hán tự có phiên âm “jī” và nghĩa “Gà”.",
       "options": [
-        "哪",
+        "鸟",
         "鸡",
-        "男",
-        "送"
+        "鸣",
+        "鸭"
       ],
       "accepted": [
         "鸡"
@@ -2106,10 +2106,10 @@
       "title": "Từ mới bài 8",
       "prompt": "Chọn Hán tự có phiên âm “gǒu” và nghĩa “Chó”.",
       "options": [
-        "最",
+        "拘",
         "狗",
-        "不",
-        "住"
+        "够",
+        "句"
       ],
       "accepted": [
         "狗"
@@ -2124,10 +2124,10 @@
       "title": "Từ mới bài 8",
       "prompt": "Chọn Hán tự có phiên âm “zhū” và nghĩa “Lợn, heo”.",
       "options": [
-        "真",
+        "都",
         "猪",
-        "不",
-        "寄"
+        "者",
+        "诸"
       ],
       "accepted": [
         "猪"
@@ -2140,15 +2140,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–8",
-      "prompt": "Vận dụng: Câu “你的生日是几月几号？” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Sinh nhật của bạn là ngày mấy tháng mấy?”.",
       "options": [
-        "Chúc mừng sinh nhật!",
-        "Sinh nhật của bạn là ngày mấy tháng mấy?",
-        "Xin hãy giới thiệu bạn của bạn.",
-        "Ngày mai bạn có rảnh không?"
+        "你勺生日是几月几号？",
+        "你的生日是几月几号？",
+        "你的生日是凡月几号？",
+        "你的生日是儿月几号？"
       ],
       "accepted": [
-        "Sinh nhật của bạn là ngày mấy tháng mấy?"
+        "你的生日是几月几号？"
       ],
       "explanation": "你的生日是几月几号？ — Sinh nhật của bạn là ngày mấy tháng mấy? Câu dùng từ trong danh sách bài 1–8.",
       "difficulty": "medium",
@@ -2157,15 +2157,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–8",
-      "prompt": "Vận dụng: Câu “生日快乐！” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Chúc mừng sinh nhật!”.",
       "options": [
-        "Sinh nhật của bạn là ngày mấy tháng mấy?",
-        "Chúng ta gặp nhau vào tuần sau.",
-        "Chúc mừng sinh nhật!",
-        "Chiếc bánh ngọt này rất ngon."
+        "生日诀乐！",
+        "生日快乐！",
+        "生目快乐！",
+        "生曰快乐！"
       ],
       "accepted": [
-        "Chúc mừng sinh nhật!"
+        "生日快乐！"
       ],
       "explanation": "生日快乐！ — Chúc mừng sinh nhật! Câu dùng từ trong danh sách bài 1–8.",
       "difficulty": "medium",
@@ -2174,15 +2174,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–8",
-      "prompt": "Vận dụng: Câu “今天是星期五。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Hôm nay là thứ Sáu.”.",
       "options": [
-        "Năm nay cô ấy làm việc ở Bắc Kinh.",
-        "Hôm nay là thứ Sáu.",
-        "Hôm qua tôi đã đi xem phim.",
-        "Bây giờ là ba giờ rưỡi."
+        "今天是星期五。",
+        "今大是星期五。",
+        "今太是星期五。",
+        "今天是星期王。"
       ],
       "accepted": [
-        "Hôm nay là thứ Sáu."
+        "今天是星期五。"
       ],
       "explanation": "今天是星期五。 — Hôm nay là thứ Sáu. Câu dùng từ trong danh sách bài 1–8.",
       "difficulty": "medium",
@@ -2191,15 +2191,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–8",
-      "prompt": "Vận dụng: Câu “你明天有空儿吗？” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Ngày mai bạn có rảnh không?”.",
       "options": [
-        "Sinh nhật của bạn là ngày mấy tháng mấy?",
-        "Tôi học tiếng Hán mỗi ngày.",
-        "Tại sao bạn không đến trường?",
-        "Ngày mai bạn có rảnh không?"
+        "伱明天有空儿吗？",
+        "你明天有空儿吗？",
+        "他明天有空儿吗？",
+        "你明天月空儿吗？"
       ],
       "accepted": [
-        "Ngày mai bạn có rảnh không?"
+        "你明天有空儿吗？"
       ],
       "explanation": "你明天有空儿吗？ — Ngày mai bạn có rảnh không? Câu dùng từ trong danh sách bài 1–8.",
       "difficulty": "medium",
@@ -2208,15 +2208,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–8",
-      "prompt": "Vận dụng: Câu “我昨天去看电影了。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Hôm qua tôi đã đi xem phim.”.",
       "options": [
-        "Hôm nay là thứ Sáu.",
-        "Tôi đã từng đến Trung Quốc.",
-        "Hôm qua tôi đã đi xem phim.",
-        "Cô ấy đang xem phim truyền hình."
+        "我昨天去看电影子。",
+        "我昨天去看电影了。",
+        "我昨天去看电影孑。",
+        "我昨太去看电影了。"
       ],
       "accepted": [
-        "Hôm qua tôi đã đi xem phim."
+        "我昨天去看电影了。"
       ],
       "explanation": "我昨天去看电影了。 — Hôm qua tôi đã đi xem phim. Câu dùng từ trong danh sách bài 1–8.",
       "difficulty": "medium",
@@ -2225,15 +2225,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–8",
-      "prompt": "Vận dụng: Câu “这个蛋糕很好吃。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Chiếc bánh ngọt này rất ngon.”.",
       "options": [
-        "Năm nay cô ấy làm việc ở Bắc Kinh.",
-        "Hôm nay là thứ Sáu.",
-        "Bởi vì tôi rất bận.",
-        "Chiếc bánh ngọt này rất ngon."
+        "这个蛋糕很好气。",
+        "这个蛋糕很如吃。",
+        "这个蛋糕很好吃。",
+        "这个蛋糕很好乞。"
       ],
       "accepted": [
-        "Chiếc bánh ngọt này rất ngon."
+        "这个蛋糕很好吃。"
       ],
       "explanation": "这个蛋糕很好吃。 — Chiếc bánh ngọt này rất ngon. Câu dùng từ trong danh sách bài 1–8.",
       "difficulty": "medium",
@@ -2242,15 +2242,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–8",
-      "prompt": "Vận dụng: Câu “我每天学习汉语。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi học tiếng Hán mỗi ngày.”.",
       "options": [
-        "Tôi học tiếng Hán mỗi ngày.",
-        "Tôi cầm tinh con ngựa.",
-        "Tôi muốn nghỉ ngơi một tiếng.",
-        "Tôi đã từng đến Trung Quốc."
+        "戒每天学习汉语。",
+        "我每大学习汉语。",
+        "找每天学习汉语。",
+        "我每天学习汉语。"
       ],
       "accepted": [
-        "Tôi học tiếng Hán mỗi ngày."
+        "我每天学习汉语。"
       ],
       "explanation": "我每天学习汉语。 — Tôi học tiếng Hán mỗi ngày. Câu dùng từ trong danh sách bài 1–8.",
       "difficulty": "medium",
@@ -2259,15 +2259,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–8",
-      "prompt": "Vận dụng: Câu “我们下个星期见。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Chúng ta gặp nhau vào tuần sau.”.",
       "options": [
-        "Chúc mừng sinh nhật!",
-        "Chúng ta gặp nhau vào tuần sau.",
-        "Hôm nay là thứ Sáu.",
-        "Vé vào cửa bao nhiêu tiền?"
+        "戎们下个星期见。",
+        "我们下人星期见。",
+        "我们下个星期现。",
+        "我们下个星期见。"
       ],
       "accepted": [
-        "Chúng ta gặp nhau vào tuần sau."
+        "我们下个星期见。"
       ],
       "explanation": "我们下个星期见。 — Chúng ta gặp nhau vào tuần sau. Câu dùng từ trong danh sách bài 1–8.",
       "difficulty": "medium",
@@ -2276,15 +2276,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–8",
-      "prompt": "Vận dụng: Câu “她今年在北京工作。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Năm nay cô ấy làm việc ở Bắc Kinh.”.",
       "options": [
-        "Cô ấy đang xem phim truyền hình.",
-        "Cô ấy quá xinh đẹp!",
-        "Hôm nay là thứ Sáu.",
-        "Năm nay cô ấy làm việc ở Bắc Kinh."
+        "地今年在北京工作。",
+        "她今年在北京工作。",
+        "她今年左北京工作。",
+        "她今年在此京工作。"
       ],
       "accepted": [
-        "Năm nay cô ấy làm việc ở Bắc Kinh."
+        "她今年在北京工作。"
       ],
       "explanation": "她今年在北京工作。 — Năm nay cô ấy làm việc ở Bắc Kinh. Câu dùng từ trong danh sách bài 1–8.",
       "difficulty": "medium",
@@ -2293,15 +2293,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–8",
-      "prompt": "Vận dụng: Câu “我想休息一小时。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi muốn nghỉ ngơi một tiếng.”.",
       "options": [
-        "Tôi học tiếng Hán mỗi ngày.",
-        "Tôi muốn nghỉ ngơi một tiếng.",
-        "Tôi muốn trò chuyện với bạn.",
-        "Tôi cầm tinh con ngựa."
+        "我想休息一小时。",
+        "戒想休息一小时。",
+        "戎想休息一小时。",
+        "我想休息一尘时。"
       ],
       "accepted": [
-        "Tôi muốn nghỉ ngơi một tiếng."
+        "我想休息一小时。"
       ],
       "explanation": "我想休息一小时。 — Tôi muốn nghỉ ngơi một tiếng. Câu dùng từ trong danh sách bài 1–8.",
       "difficulty": "medium",
@@ -2310,15 +2310,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–8",
-      "prompt": "Vận dụng: Câu “你为什么不去学校？” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tại sao bạn không đến trường?”.",
       "options": [
-        "Tôi đã từng đến Trung Quốc.",
-        "Tại sao bạn không đến trường?",
-        "Tôi muốn trò chuyện với bạn.",
-        "Ngày mai bạn có rảnh không?"
+        "你为什么不丢学校？",
+        "你为什么不去字校？",
+        "你为什么不去学校？",
+        "你为什么个去学校？"
       ],
       "accepted": [
-        "Tại sao bạn không đến trường?"
+        "你为什么不去学校？"
       ],
       "explanation": "你为什么不去学校？ — Tại sao bạn không đến trường? Câu dùng từ trong danh sách bài 1–8.",
       "difficulty": "medium",
@@ -2327,15 +2327,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–8",
-      "prompt": "Vận dụng: Câu “因为我很忙。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Bởi vì tôi rất bận.”.",
       "options": [
-        "Bởi vì tôi rất bận.",
-        "Tôi muốn trò chuyện với bạn.",
-        "Chiếc bánh ngọt này rất ngon.",
-        "Xin hãy giới thiệu bạn của bạn."
+        "因为我很忘。",
+        "因为我根忙。",
+        "因为我很忙。",
+        "因为我很忌。"
       ],
       "accepted": [
-        "Bởi vì tôi rất bận."
+        "因为我很忙。"
       ],
       "explanation": "因为我很忙。 — Bởi vì tôi rất bận. Câu dùng từ trong danh sách bài 1–8.",
       "difficulty": "medium",
@@ -2344,15 +2344,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–8",
-      "prompt": "Vận dụng: Câu “她太漂亮了！” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Cô ấy quá xinh đẹp!”.",
       "options": [
-        "Ngày mai bạn có rảnh không?",
-        "Cô ấy đang xem phim truyền hình.",
-        "Cô ấy quá xinh đẹp!",
-        "Năm nay cô ấy làm việc ở Bắc Kinh."
+        "地太漂亮了！",
+        "池太漂亮了！",
+        "她太漂亮了！",
+        "他太漂亮了！"
       ],
       "accepted": [
-        "Cô ấy quá xinh đẹp!"
+        "她太漂亮了！"
       ],
       "explanation": "她太漂亮了！ — Cô ấy quá xinh đẹp! Câu dùng từ trong danh sách bài 1–8.",
       "difficulty": "medium",
@@ -2361,15 +2361,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–8",
-      "prompt": "Vận dụng: Câu “请介绍你的朋友。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Xin hãy giới thiệu bạn của bạn.”.",
       "options": [
-        "Xin hãy giới thiệu bạn của bạn.",
-        "Vé vào cửa bao nhiêu tiền?",
-        "Sinh nhật của bạn là ngày mấy tháng mấy?",
-        "Bởi vì tôi rất bận."
+        "请介绍伱的朋友。",
+        "晴介绍你的朋友。",
+        "请介绍你灼朋友。",
+        "请介绍你的朋友。"
       ],
       "accepted": [
-        "Xin hãy giới thiệu bạn của bạn."
+        "请介绍你的朋友。"
       ],
       "explanation": "请介绍你的朋友。 — Xin hãy giới thiệu bạn của bạn. Câu dùng từ trong danh sách bài 1–8.",
       "difficulty": "medium",
@@ -2378,15 +2378,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–8",
-      "prompt": "Vận dụng: Câu “我想跟你聊天。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi muốn trò chuyện với bạn.”.",
       "options": [
-        "Tôi muốn nghỉ ngơi một tiếng.",
-        "Tại sao bạn không đến trường?",
-        "Bởi vì tôi rất bận.",
-        "Tôi muốn trò chuyện với bạn."
+        "我想跟你聊大。",
+        "我湘跟你聊天。",
+        "我想跟你聊天。",
+        "我想很你聊天。"
       ],
       "accepted": [
-        "Tôi muốn trò chuyện với bạn."
+        "我想跟你聊天。"
       ],
       "explanation": "我想跟你聊天。 — Tôi muốn trò chuyện với bạn. Câu dùng từ trong danh sách bài 1–8.",
       "difficulty": "medium",
@@ -2395,15 +2395,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–8",
-      "prompt": "Vận dụng: Câu “她正在看电视剧。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Cô ấy đang xem phim truyền hình.”.",
       "options": [
-        "Cô ấy đang xem phim truyền hình.",
-        "Cô ấy quá xinh đẹp!",
-        "Năm nay cô ấy làm việc ở Bắc Kinh.",
-        "Hôm qua tôi đã đi xem phim."
+        "她止在看电视剧。",
+        "她正左看电视剧。",
+        "她王在看电视剧。",
+        "她正在看电视剧。"
       ],
       "accepted": [
-        "Cô ấy đang xem phim truyền hình."
+        "她正在看电视剧。"
       ],
       "explanation": "她正在看电视剧。 — Cô ấy đang xem phim truyền hình. Câu dùng từ trong danh sách bài 1–8.",
       "difficulty": "medium",
@@ -2412,15 +2412,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–8",
-      "prompt": "Vận dụng: Câu “门票多少钱？” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Vé vào cửa bao nhiêu tiền?”.",
       "options": [
-        "Sinh nhật của bạn là ngày mấy tháng mấy?",
-        "Chúng ta gặp nhau vào tuần sau.",
-        "Xin hãy giới thiệu bạn của bạn.",
-        "Vé vào cửa bao nhiêu tiền?"
+        "门票多少浅？",
+        "门票多小钱？",
+        "门票多少钱？",
+        "门票夕少钱？"
       ],
       "accepted": [
-        "Vé vào cửa bao nhiêu tiền?"
+        "门票多少钱？"
       ],
       "explanation": "门票多少钱？ — Vé vào cửa bao nhiêu tiền? Câu dùng từ trong danh sách bài 1–8.",
       "difficulty": "medium",
@@ -2429,15 +2429,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–8",
-      "prompt": "Vận dụng: Câu “我去过中国。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi đã từng đến Trung Quốc.”.",
       "options": [
-        "Hôm qua tôi đã đi xem phim.",
-        "Tôi muốn trò chuyện với bạn.",
-        "Tại sao bạn không đến trường?",
-        "Tôi đã từng đến Trung Quốc."
+        "我去过中国。",
+        "戒去过中国。",
+        "我去这中国。",
+        "我去过中困。"
       ],
       "accepted": [
-        "Tôi đã từng đến Trung Quốc."
+        "我去过中国。"
       ],
       "explanation": "我去过中国。 — Tôi đã từng đến Trung Quốc. Câu dùng từ trong danh sách bài 1–8.",
       "difficulty": "medium",
@@ -2446,15 +2446,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–8",
-      "prompt": "Vận dụng: Câu “我属马。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi cầm tinh con ngựa.”.",
       "options": [
-        "Tôi muốn nghỉ ngơi một tiếng.",
-        "Tôi học tiếng Hán mỗi ngày.",
-        "Tôi cầm tinh con ngựa.",
-        "Tôi muốn trò chuyện với bạn."
+        "戒属马。",
+        "我属码。",
+        "我属马。",
+        "找属马。"
       ],
       "accepted": [
-        "Tôi cầm tinh con ngựa."
+        "我属马。"
       ],
       "explanation": "我属马。 — Tôi cầm tinh con ngựa. Câu dùng từ trong danh sách bài 1–8.",
       "difficulty": "medium",
@@ -2463,15 +2463,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–8",
-      "prompt": "Vận dụng: Câu “现在是三点半。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Bây giờ là ba giờ rưỡi.”.",
       "options": [
-        "Hôm nay là thứ Sáu.",
-        "Xin hãy giới thiệu bạn của bạn.",
-        "Bây giờ là ba giờ rưỡi.",
-        "Sinh nhật của bạn là ngày mấy tháng mấy?"
+        "现存是三点半。",
+        "现在是三店半。",
+        "现在昰三点半。",
+        "现在是三点半。"
       ],
       "accepted": [
-        "Bây giờ là ba giờ rưỡi."
+        "现在是三点半。"
       ],
       "explanation": "现在是三点半。 — Bây giờ là ba giờ rưỡi. Câu dùng từ trong danh sách bài 1–8.",
       "difficulty": "medium",

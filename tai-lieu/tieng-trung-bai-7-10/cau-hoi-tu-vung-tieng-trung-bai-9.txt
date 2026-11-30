@@ -69,9 +69,9 @@ Lời giải: 喜欢 đọc là xǐhuan, nghĩa là Thích. Nguồn: danh sách 
 Độ khó: Vừa
 Câu 2. Chọn Hán tự có phiên âm “ài” và nghĩa “Yêu”.
 A. 爱
-B. 了
-C. 冷
-D. 快
+B. 受
+C. 暖
+D. 爰
 Đáp án: A
 Lời giải: 爱 đọc là ài, nghĩa là Yêu. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 547.
 Độ khó: Vừa
@@ -116,51 +116,51 @@ D. 公交车
 Lời giải: 摩托车 đọc là mótuōchē, nghĩa là Xe máy. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 552.
 Độ khó: Vừa
 Câu 8. Chọn Hán tự có phiên âm “zǒulù” và nghĩa “Đi bộ”.
-A. 特别
+A. 起路
 B. 走路
-C. 每年
-D. 学生
+C. 赶路
+D. 超路
 Đáp án: B
 Lời giải: 走路 đọc là zǒulù, nghĩa là Đi bộ. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 553.
 Độ khó: Vừa
 Câu 9. Chọn Hán tự có phiên âm “zuò” và nghĩa “Ngồi, đi bằng phương tiện”.
-A. 杯
-B. 骑
+A. 挫
+B. 座
 C. 坐
-D. 正
+D. 做
 Đáp án: C
 Lời giải: 坐 đọc là zuò, nghĩa là Ngồi, đi bằng phương tiện. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 554.
 Độ khó: Vừa
 Câu 10. Chọn Hán tự có phiên âm “chūqù” và nghĩa “Đi ra ngoài”.
-A. 特别
-B. 出生
-C. 出来
-D. 出去
-Đáp án: D
+A. 出支
+B. 出去
+C. 出云
+D. 出丢
+Đáp án: B
 Lời giải: 出去 đọc là chūqù, nghĩa là Đi ra ngoài. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 555.
 Độ khó: Vừa
 Câu 11. Chọn Hán tự có phiên âm “chūlái” và nghĩa “Đi ra đây”.
-A. 上海
-B. 出去
-C. 出来
-D. 出生
-Đáp án: C
+A. 出米
+B. 出来
+C. 出末
+D. 出未
+Đáp án: B
 Lời giải: 出来 đọc là chūlái, nghĩa là Đi ra đây. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 556.
 Độ khó: Vừa
 Câu 12. Chọn Hán tự có phiên âm “wán” và nghĩa “Chơi”.
-A. 会
-B. 饿
-C. 再
-D. 玩
-Đáp án: D
+A. 环
+B. 远
+C. 玩
+D. 完
+Đáp án: C
 Lời giải: 玩 đọc là wán, nghĩa là Chơi. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 557.
 Độ khó: Vừa
 Câu 13. Chọn Hán tự có phiên âm “chuān” và nghĩa “Mặc”.
-A. 茶
-B. 穿
-C. 很
-D. 本
-Đáp án: B
+A. 空
+B. 突
+C. 窜
+D. 穿
+Đáp án: D
 Lời giải: 穿 đọc là chuān, nghĩa là Mặc. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 558.
 Độ khó: Vừa
 Câu 14. Chọn Hán tự có phiên âm “yīfu” và nghĩa “Quần áo”.
@@ -189,49 +189,49 @@ Lời giải: 怎么样 đọc là zěnmeyàng, nghĩa là Thế nào. Nguồn: 
 Độ khó: Vừa
 Câu 17. Chọn Hán tự có phiên âm “tiānqì” và nghĩa “Thời tiết”.
 A. 天气
-B. 公司
-C. 客气
-D. 后年
+B. 夫气
+C. 大气
+D. 太气
 Đáp án: A
 Lời giải: 天气 đọc là tiānqì, nghĩa là Thời tiết. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 562.
 Độ khó: Vừa
 Câu 18. Chọn Hán tự có phiên âm “qíngtiān” và nghĩa “Trời nắng”.
 A. 晴天
-B. 睛天
+B. 晴夫
 C. 清天
-D. 情天
+D. 晴太
 Đáp án: A
 Lời giải: 晴天 đọc là qíngtiān, nghĩa là Trời nắng. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 563.
 Độ khó: Vừa
 Câu 19. Chọn Hán tự có phiên âm “yīntiān” và nghĩa “Trời âm u”.
 A. 阴天
-B. 后天
-C. 每天
-D. 今天
+B. 阴太
+C. 阴夫
+D. 阴大
 Đáp án: A
 Lời giải: 阴天 đọc là yīntiān, nghĩa là Trời âm u. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 564.
 Độ khó: Vừa
 Câu 20. Chọn Hán tự có phiên âm “xià yǔ tiān” và nghĩa “Ngày trời mưa”.
-A. 星期天
-B. 大后天
-C. 下雨天
-D. 大前天
-Đáp án: C
+A. 卡雨天
+B. 下雨天
+C. 下雨大
+D. 下雨太
+Đáp án: B
 Lời giải: 下雨天 đọc là xià yǔ tiān, nghĩa là Ngày trời mưa. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 565.
 Độ khó: Vừa
 Câu 21. Chọn Hán tự có phiên âm “rè” và nghĩa “Nóng”.
-A. 真
+A. 熟
 B. 热
-C. 骑
-D. 年
+C. 执
+D. 势
 Đáp án: B
 Lời giải: 热 đọc là rè, nghĩa là Nóng. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 566.
 Độ khó: Vừa
 Câu 22. Chọn Hán tự có phiên âm “bīng” và nghĩa “Băng, đá”.
-A. 往
+A. 水
 B. 冰
-C. 四
-D. 牛
+C. 决
+D. 永
 Đáp án: B
 Lời giải: 冰 đọc là bīng, nghĩa là Băng, đá. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 567.
 Độ khó: Vừa
@@ -244,66 +244,66 @@ D. 笔记本电脑
 Lời giải: 又……又…… đọc là yòu…yòu…, nghĩa là Vừa… vừa…. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 568.
 Độ khó: Vừa
 Câu 24. Chọn Hán tự có phiên âm “ba” và nghĩa “Trợ từ đề nghị, suy đoán”.
-A. 拐
-B. 小
-C. 呢
-D. 吧
-Đáp án: D
+A. 吧
+B. 肥
+C. 把
+D. 吗
+Đáp án: A
 Lời giải: 吧 đọc là ba, nghĩa là Trợ từ đề nghị, suy đoán. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 569.
 Độ khó: Vừa
 Câu 25. Chọn Hán tự có phiên âm “dǎ” và nghĩa “Đánh, gọi điện”.
-A. 打
-B. 四
-C. 少
-D. 碗
-Đáp án: A
+A. 订
+B. 打
+C. 丁
+D. 灯
+Đáp án: B
 Lời giải: 打 đọc là dǎ, nghĩa là Đánh, gọi điện. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 570.
 Độ khó: Vừa
 Câu 26. Chọn Hán tự có phiên âm “qiú” và nghĩa “Quả bóng, môn bóng”.
-A. 要
-B. 球
-C. 在
-D. 多
-Đáp án: B
+A. 球
+B. 珠
+C. 求
+D. 救
+Đáp án: A
 Lời giải: 球 đọc là qiú, nghĩa là Quả bóng, môn bóng. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 571.
 Độ khó: Vừa
 Câu 27. Chọn Hán tự có phiên âm “yǒumíng” và nghĩa “Nổi tiếng”.
-A. 外语
-B. 没事
-C. 有名
-D. 衣服
-Đáp án: C
+A. 月名
+B. 肴名
+C. 朋名
+D. 有名
+Đáp án: D
 Lời giải: 有名 đọc là yǒumíng, nghĩa là Nổi tiếng. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 572.
 Độ khó: Vừa
 Câu 28. Chọn Hán tự có phiên âm “hǎochī” và nghĩa “Ngon (đồ ăn)”.
-A. 好听
-B. 好喝
-C. 好看
+A. 如吃
+B. 好气
+C. 妈吃
 D. 好吃
 Đáp án: D
 Lời giải: 好吃 đọc là hǎochī, nghĩa là Ngon (đồ ăn). Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 573.
 Độ khó: Vừa
 Câu 29. Chọn Hán tự có phiên âm “hǎohē” và nghĩa “Ngon (đồ uống)”.
-A. 好竭
-B. 好揭
+A. 如喝
+B. 好竭
 C. 好喝
 D. 好渴
 Đáp án: C
 Lời giải: 好喝 đọc là hǎohē, nghĩa là Ngon (đồ uống). Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 574.
 Độ khó: Vừa
 Câu 30. Chọn Hán tự có phiên âm “hǎotīng” và nghĩa “Hay (âm thanh)”.
-A. 好看
-B. 好喝
-C. 好听
-D. 好吃
-Đáp án: C
+A. 好听
+B. 好折
+C. 如听
+D. 妇听
+Đáp án: A
 Lời giải: 好听 đọc là hǎotīng, nghĩa là Hay (âm thanh). Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 575.
 Độ khó: Vừa
 Câu 31. Chọn Hán tự có phiên âm “děng” và nghĩa “Đợi, chờ”.
 A. 等
-B. 国
-C. 人
-D. 搞
+B. 诗
+C. 待
+D. 寺
 Đáp án: A
 Lời giải: 等 đọc là děng, nghĩa là Đợi, chờ. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 576.
 Độ khó: Vừa
@@ -325,42 +325,42 @@ Lời giải: 电影 đọc là diànyǐng, nghĩa là Phim. Nguồn: danh sách
 Độ khó: Vừa
 Câu 34. Chọn Hán tự có phiên âm “kāi” và nghĩa “Mở, lái”.
 A. 开
-B. 每
-C. 马
-D. 菜
+B. 并
+C. 刑
+D. 井
 Đáp án: A
 Lời giải: 开 đọc là kāi, nghĩa là Mở, lái. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 582.
 Độ khó: Vừa
 Câu 35. Chọn Hán tự có phiên âm “qí” và nghĩa “Cưỡi, đi xe”.
-A. 前
-B. 两
-C. 听
+A. 奇
+B. 椅
+C. 崎
 D. 骑
 Đáp án: D
 Lời giải: 骑 đọc là qí, nghĩa là Cưỡi, đi xe. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 583.
 Độ khó: Vừa
 Câu 36. Chọn Hán tự có phiên âm “qí chē” và nghĩa “Đi xe, đạp xe”.
-A. 开车
-B. 骑马
+A. 奇车
+B. 崎车
 C. 骑车
-D. 留学
+D. 椅车
 Đáp án: C
 Lời giải: 骑车 đọc là qí chē, nghĩa là Đi xe, đạp xe. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 584.
 Độ khó: Vừa
 Câu 37. Chọn Hán tự có phiên âm “qí mǎ” và nghĩa “Cưỡi ngựa”.
-A. 骑车
+A. 崎马
 B. 骑马
-C. 客气
-D. 司机
+C. 骑码
+D. 椅马
 Đáp án: B
 Lời giải: 骑马 đọc là qí mǎ, nghĩa là Cưỡi ngựa. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 585.
 Độ khó: Vừa
 Câu 38. Chọn Hán tự có phiên âm “kāi chē” và nghĩa “Lái xe”.
-A. 开车
-B. 骑车
-C. 中国
-D. 石榴
-Đáp án: A
+A. 并车
+B. 开车
+C. 刑车
+D. 井车
+Đáp án: B
 Lời giải: 开车 đọc là kāi chē, nghĩa là Lái xe. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 586.
 Độ khó: Vừa
 Câu 39. Chọn Hán tự có phiên âm “pǎobù” và nghĩa “Chạy bộ”.
@@ -373,66 +373,66 @@ Lời giải: 跑步 đọc là pǎobù, nghĩa là Chạy bộ. Nguồn: danh s
 Độ khó: Vừa
 Câu 40. Chọn Hán tự có phiên âm “zuò dìtiě” và nghĩa “Đi tàu điện ngầm”.
 A. 坐地铁
-B. 英语书
-C. 看电影
-D. 泰国人
+B. 挫地铁
+C. 座地铁
+D. 做地铁
 Đáp án: A
 Lời giải: 坐地铁 đọc là zuò dìtiě, nghĩa là Đi tàu điện ngầm. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 588.
 Độ khó: Vừa
 Câu 41. Chọn Hán tự có phiên âm “zuò gōngjiāochē” và nghĩa “Đi xe buýt”.
-A. 中国银行
-B. 坐公交车
-C. 坐出租车
-D. 这个星期
-Đáp án: B
+A. 挫公交车
+B. 做公交车
+C. 坐公交车
+D. 座公交车
+Đáp án: C
 Lời giải: 坐公交车 đọc là zuò gōngjiāochē, nghĩa là Đi xe buýt. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 589.
 Độ khó: Vừa
 Câu 42. Chọn Hán tự có phiên âm “zuò chūzūchē” và nghĩa “Đi taxi”.
-A. 坐公交车
-B. 下个星期
-C. 一家公司
+A. 做出租车
+B. 座出租车
+C. 挫出租车
 D. 坐出租车
 Đáp án: D
 Lời giải: 坐出租车 đọc là zuò chūzūchē, nghĩa là Đi taxi. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 590.
 Độ khó: Vừa
 Câu 43. Chọn Hán tự có phiên âm “dǎ qiú” và nghĩa “Chơi bóng”.
-A. 英语
-B. 打球
-C. 每天
-D. 打开
-Đáp án: B
+A. 打求
+B. 订球
+C. 灯球
+D. 打球
+Đáp án: D
 Lời giải: 打球 đọc là dǎ qiú, nghĩa là Chơi bóng. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 591.
 Độ khó: Vừa
 Câu 44. Chọn Hán tự có phiên âm “dǎkāi” và nghĩa “Mở ra”.
-A. 高兴
-B. 打开
-C. 飞机
-D. 打球
-Đáp án: B
+A. 丁开
+B. 订开
+C. 打开
+D. 打并
+Đáp án: C
 Lời giải: 打开 đọc là dǎkāi, nghĩa là Mở ra. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 592.
 Độ khó: Vừa
 Câu 45. Chọn Hán tự có phiên âm “děngděng” và nghĩa “Đợi một chút; vân vân”.
-A. 认识
-B. 东西
-C. 大学
-D. 等等
-Đáp án: D
+A. 诗等
+B. 等待
+C. 等等
+D. 待等
+Đáp án: C
 Lời giải: 等等 đọc là děngděng, nghĩa là Đợi một chút; vân vân. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 593.
 Độ khó: Vừa
 Câu 46. Chọn Hán tự có phiên âm “àihào” và nghĩa “Sở thích”.
-A. 门口
-B. 您好
+A. 爱妇
+B. 暖好
 C. 爱好
-D. 你好
+D. 爱妈
 Đáp án: C
 Lời giải: 爱好 đọc là àihào, nghĩa là Sở thích. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 597.
 Độ khó: Vừa
 Câu 47. Chọn Hán tự có phiên âm “fēicháng” và nghĩa “Rất, vô cùng”.
-A. 非常
-B. 米饭
-C. 门票
-D. 黄瓜
-Đáp án: A
+A. 非党
+B. 非常
+C. 非掌
+D. 非尝
+Đáp án: B
 Lời giải: 非常 đọc là fēicháng, nghĩa là Rất, vô cùng. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 598.
 Độ khó: Vừa
 Câu 48. Chọn Hán tự có phiên âm “piányi” và nghĩa “Rẻ”.
@@ -444,19 +444,19 @@ D. 别的
 Lời giải: 便宜 đọc là piányi, nghĩa là Rẻ. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 599.
 Độ khó: Vừa
 Câu 49. Chọn Hán tự có phiên âm “cài” và nghĩa “Rau, món ăn”.
-A. 菜
-B. 钱
-C. 左
-D. 爱
-Đáp án: A
+A. 彩
+B. 菜
+C. 采
+D. 左
+Đáp án: B
 Lời giải: 菜 đọc là cài, nghĩa là Rau, món ăn. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 600.
 Độ khó: Vừa
 Câu 50. Chọn Hán tự có phiên âm “lěng” và nghĩa “Lạnh”.
-A. 在
-B. 冷
-C. 字
-D. 幅
-Đáp án: B
+A. 冷
+B. 令
+C. 铃
+D. 邻
+Đáp án: A
 Lời giải: 冷 đọc là lěng, nghĩa là Lạnh. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 601.
 Độ khó: Vừa
 Câu 51. Chọn Hán tự có phiên âm “míngxīng” và nghĩa “Ngôi sao, người nổi tiếng”.
@@ -468,195 +468,195 @@ D. 明星
 Lời giải: 明星 đọc là míngxīng, nghĩa là Ngôi sao, người nổi tiếng. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 602.
 Độ khó: Vừa
 Câu 52. Chọn Hán tự có phiên âm “Hánguó” và nghĩa “Hàn Quốc”.
-A. 中国
-B. 泰国
-C. 英国
+A. 韩园
+B. 韩囯
+C. 韩困
 D. 韩国
 Đáp án: D
 Lời giải: 韩国 đọc là Hánguó, nghĩa là Hàn Quốc. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 603.
 Độ khó: Vừa
 Câu 53. Chọn Hán tự có phiên âm “Zhōngguó diànyǐng” và nghĩa “Phim Trung Quốc”.
-A. 中国银行
-B. 中国电影
-C. 美国电影
-D. 韩国电影
-Đáp án: B
+A. 中困电影
+B. 中园电影
+C. 中国电影
+D. 中囯电影
+Đáp án: C
 Lời giải: 中国电影 đọc là Zhōngguó diànyǐng, nghĩa là Phim Trung Quốc. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 604.
 Độ khó: Vừa
 Câu 54. Chọn Hán tự có phiên âm “Měiguó diànyǐng” và nghĩa “Phim Mỹ”.
-A. 韩国电影
-B. 手提电脑
-C. 中国电影
+A. 美囯电影
+B. 羔国电影
+C. 美困电影
 D. 美国电影
 Đáp án: D
 Lời giải: 美国电影 đọc là Měiguó diànyǐng, nghĩa là Phim Mỹ. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 605.
 Độ khó: Vừa
 Câu 55. Chọn Hán tự có phiên âm “Hánguó diànyǐng” và nghĩa “Phim Hàn Quốc”.
-A. 韩国电影
-B. 美国电影
-C. 手提电脑
-D. 中国电影
-Đáp án: A
+A. 韩囯电影
+B. 韩困电影
+C. 韩国电影
+D. 韩园电影
+Đáp án: C
 Lời giải: 韩国电影 đọc là Hánguó diànyǐng, nghĩa là Phim Hàn Quốc. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 606.
 Độ khó: Vừa
-Câu 56. Vận dụng: Câu “你喜欢中国电影还是美国电影？” có nghĩa là gì?
-A. Anh ấy thích cưỡi ngựa.
-B. Bạn thích phim Trung Quốc hay phim Mỹ?
-C. Tôi không thích những ngày trời mưa.
-D. Bạn biết lái xe không?
-Đáp án: B
+Câu 56. Vận dụng: Chọn câu Hán tự có nghĩa “Bạn thích phim Trung Quốc hay phim Mỹ?”.
+A. 你喜欢中国电影还是美国电影？
+B. 你喜欢中国电影还是美囯电影？
+C. 您喜欢中国电影还是美国电影？
+D. 你喜欢中国电影环是美国电影？
+Đáp án: A
 Lời giải: 你喜欢中国电影还是美国电影？ — Bạn thích phim Trung Quốc hay phim Mỹ? Câu dùng từ trong danh sách bài 1–9.
 Độ khó: Vừa
-Câu 57. Vận dụng: Câu “我坐地铁去公司。” có nghĩa là gì?
-A. Anh ấy đi taxi đến bệnh viện.
-B. Tôi đi tàu điện ngầm đến công ty.
-C. Tôi muốn đến rạp chiếu phim xem phim.
-D. Chúng ta đi bộ đến ngân hàng nhé.
-Đáp án: B
+Câu 57. Vận dụng: Chọn câu Hán tự có nghĩa “Tôi đi tàu điện ngầm đến công ty.”.
+A. 我做地铁去公司。
+B. 我座地铁去公司。
+C. 我坐地铁去公司。
+D. 我坐地铁云公司。
+Đáp án: C
 Lời giải: 我坐地铁去公司。 — Tôi đi tàu điện ngầm đến công ty. Câu dùng từ trong danh sách bài 1–9.
 Độ khó: Vừa
-Câu 58. Vận dụng: Câu “她骑自行车去学校。” có nghĩa là gì?
-A. Cô ấy đạp xe đạp đến trường.
-B. Quần áo của cô ấy vừa rẻ vừa đẹp.
-C. Anh ấy đi taxi đến bệnh viện.
-D. Cô ấy nói chuyện rất hay.
-Đáp án: A
+Câu 58. Vận dụng: Chọn câu Hán tự có nghĩa “Cô ấy đạp xe đạp đến trường.”.
+A. 池骑自行车去学校。
+B. 她骑自行车丢学校。
+C. 她骑自行车去学校。
+D. 她奇自行车去学校。
+Đáp án: C
 Lời giải: 她骑自行车去学校。 — Cô ấy đạp xe đạp đến trường. Câu dùng từ trong danh sách bài 1–9.
 Độ khó: Vừa
-Câu 59. Vận dụng: Câu “我们走路去银行吧。” có nghĩa là gì?
-A. Anh ấy đi taxi đến bệnh viện.
-B. Tôi đi tàu điện ngầm đến công ty.
-C. Chúng ta đi bộ đến ngân hàng nhé.
-D. Nhà hàng này rất nổi tiếng.
-Đáp án: C
+Câu 59. Vận dụng: Chọn câu Hán tự có nghĩa “Chúng ta đi bộ đến ngân hàng nhé.”.
+A. 我们走路去银行把。
+B. 我们走路去银行吧。
+C. 我们走路云银行吧。
+D. 我们走路丢银行吧。
+Đáp án: B
 Lời giải: 我们走路去银行吧。 — Chúng ta đi bộ đến ngân hàng nhé. Câu dùng từ trong danh sách bài 1–9.
 Độ khó: Vừa
-Câu 60. Vận dụng: Câu “我想出去玩。” có nghĩa là gì?
-A. Tôi chạy bộ mỗi sáng sớm.
-B. Tôi muốn chơi bóng cùng bạn.
-C. Tôi muốn đến rạp chiếu phim xem phim.
-D. Tôi muốn ra ngoài chơi.
-Đáp án: D
+Câu 60. Vận dụng: Chọn câu Hán tự có nghĩa “Tôi muốn ra ngoài chơi.”.
+A. 戎想出去玩。
+B. 我想出去玩。
+C. 我想出丢玩。
+D. 我湘出去玩。
+Đáp án: B
 Lời giải: 我想出去玩。 — Tôi muốn ra ngoài chơi. Câu dùng từ trong danh sách bài 1–9.
 Độ khó: Vừa
-Câu 61. Vận dụng: Câu “她的衣服又便宜又好看。” có nghĩa là gì?
-A. Cô ấy nói chuyện rất hay.
-B. Cô ấy đạp xe đạp đến trường.
-C. Anh ấy thích cưỡi ngựa.
-D. Quần áo của cô ấy vừa rẻ vừa đẹp.
-Đáp án: D
+Câu 61. Vận dụng: Chọn câu Hán tự có nghĩa “Quần áo của cô ấy vừa rẻ vừa đẹp.”.
+A. 她的衣服又便宜又好看。
+B. 她的衣服又便宜又好省。
+C. 她约衣服又便宜又好看。
+D. 她的衣服又便宜又妈看。
+Đáp án: A
 Lời giải: 她的衣服又便宜又好看。 — Quần áo của cô ấy vừa rẻ vừa đẹp. Câu dùng từ trong danh sách bài 1–9.
 Độ khó: Vừa
-Câu 62. Vận dụng: Câu “今天的天气怎么样？” có nghĩa là gì?
-A. Nhà hàng này rất nổi tiếng.
-B. Thời tiết hôm nay thế nào?
-C. Món ăn này rất ngon.
-D. Hôm nay trời nắng.
-Đáp án: B
+Câu 62. Vận dụng: Chọn câu Hán tự có nghĩa “Thời tiết hôm nay thế nào?”.
+A. 今太的天气怎么样？
+B. 今天的大气怎么样？
+C. 今天勺天气怎么样？
+D. 今天的天气怎么样？
+Đáp án: D
 Lời giải: 今天的天气怎么样？ — Thời tiết hôm nay thế nào? Câu dùng từ trong danh sách bài 1–9.
 Độ khó: Vừa
-Câu 63. Vận dụng: Câu “今天是晴天。” có nghĩa là gì?
-A. Nhà hàng này rất nổi tiếng.
-B. Thời tiết hôm nay thế nào?
-C. Hôm nay trời nắng.
-D. Cốc trà này rất ngon.
-Đáp án: C
+Câu 63. Vận dụng: Chọn câu Hán tự có nghĩa “Hôm nay trời nắng.”.
+A. 今太是晴天。
+B. 今夫是晴天。
+C. 今天旦晴天。
+D. 今天是晴天。
+Đáp án: D
 Lời giải: 今天是晴天。 — Hôm nay trời nắng. Câu dùng từ trong danh sách bài 1–9.
 Độ khó: Vừa
-Câu 64. Vận dụng: Câu “我不喜欢下雨天。” có nghĩa là gì?
-A. Hôm nay trời nắng.
-B. Tôi không thích những ngày trời mưa.
-C. Anh ấy thích cưỡi ngựa.
-D. Tôi muốn chơi bóng cùng bạn.
-Đáp án: B
+Câu 64. Vận dụng: Chọn câu Hán tự có nghĩa “Tôi không thích những ngày trời mưa.”.
+A. 我不喜欢下雨天。
+B. 戎不喜欢下雨天。
+C. 戒不喜欢下雨天。
+D. 我不喜欢卡雨天。
+Đáp án: A
 Lời giải: 我不喜欢下雨天。 — Tôi không thích những ngày trời mưa. Câu dùng từ trong danh sách bài 1–9.
 Độ khó: Vừa
-Câu 65. Vận dụng: Câu “这杯茶很好喝。” có nghĩa là gì?
-A. Cốc trà này rất ngon.
-B. Nhà hàng này rất nổi tiếng.
-C. Hôm nay trời nắng.
-D. Món ăn này rất ngon.
-Đáp án: A
+Câu 65. Vận dụng: Chọn câu Hán tự có nghĩa “Cốc trà này rất ngon.”.
+A. 这怀茶很好喝。
+B. 这杯茶根好喝。
+C. 这杯茶很好喝。
+D. 这杯荼很好喝。
+Đáp án: C
 Lời giải: 这杯茶很好喝。 — Cốc trà này rất ngon. Câu dùng từ trong danh sách bài 1–9.
 Độ khó: Vừa
-Câu 66. Vận dụng: Câu “她说话很好听。” có nghĩa là gì?
-A. Quần áo của cô ấy vừa rẻ vừa đẹp.
-B. Cô ấy đạp xe đạp đến trường.
-C. Nhà hàng này rất nổi tiếng.
-D. Cô ấy nói chuyện rất hay.
+Câu 66. Vận dụng: Chọn câu Hán tự có nghĩa “Cô ấy nói chuyện rất hay.”.
+A. 她阅话很好听。
+B. 她脱话很好听。
+C. 她悦话很好听。
+D. 她说话很好听。
 Đáp án: D
 Lời giải: 她说话很好听。 — Cô ấy nói chuyện rất hay. Câu dùng từ trong danh sách bài 1–9.
 Độ khó: Vừa
-Câu 67. Vận dụng: Câu “你会开车吗？” có nghĩa là gì?
-A. Tôi không thích những ngày trời mưa.
-B. Cô ấy đạp xe đạp đến trường.
-C. Bạn biết lái xe không?
-D. Tôi muốn chơi bóng cùng bạn.
+Câu 67. Vận dụng: Chọn câu Hán tự có nghĩa “Bạn biết lái xe không?”.
+A. 他会开车吗？
+B. 您会开车吗？
+C. 你会开车吗？
+D. 伱会开车吗？
 Đáp án: C
 Lời giải: 你会开车吗？ — Bạn biết lái xe không? Câu dùng từ trong danh sách bài 1–9.
 Độ khó: Vừa
-Câu 68. Vận dụng: Câu “他坐出租车去医院。” có nghĩa là gì?
-A. Anh ấy đi taxi đến bệnh viện.
-B. Tôi đi tàu điện ngầm đến công ty.
-C. Anh ấy thích cưỡi ngựa.
-D. Cô ấy đạp xe đạp đến trường.
-Đáp án: A
+Câu 68. Vận dụng: Chọn câu Hán tự có nghĩa “Anh ấy đi taxi đến bệnh viện.”.
+A. 池坐出租车去医院。
+B. 他做出租车去医院。
+C. 他坐出租车云医院。
+D. 他坐出租车去医院。
+Đáp án: D
 Lời giải: 他坐出租车去医院。 — Anh ấy đi taxi đến bệnh viện. Câu dùng từ trong danh sách bài 1–9.
 Độ khó: Vừa
-Câu 69. Vận dụng: Câu “我想跟朋友一起打球。” có nghĩa là gì?
-A. Tôi chạy bộ mỗi sáng sớm.
-B. Tôi muốn chơi bóng cùng bạn.
-C. Tôi muốn ra ngoài chơi.
-D. Tôi muốn đến rạp chiếu phim xem phim.
-Đáp án: B
+Câu 69. Vận dụng: Chọn câu Hán tự có nghĩa “Tôi muốn chơi bóng cùng bạn.”.
+A. 我想跟朋友二起打球。
+B. 我想跟朋友十起打球。
+C. 我想跟朋友一起打救。
+D. 我想跟朋友一起打球。
+Đáp án: D
 Lời giải: 我想跟朋友一起打球。 — Tôi muốn chơi bóng cùng bạn. Câu dùng từ trong danh sách bài 1–9.
 Độ khó: Vừa
-Câu 70. Vận dụng: Câu “请等一下。” có nghĩa là gì?
-A. Xin đợi một chút.
-B. Tôi muốn đến rạp chiếu phim xem phim.
-C. Tôi chạy bộ mỗi sáng sớm.
-D. Tôi muốn ra ngoài chơi.
-Đáp án: A
+Câu 70. Vận dụng: Chọn câu Hán tự có nghĩa “Xin đợi một chút.”.
+A. 请诗一下。
+B. 请等二下。
+C. 请等一下。
+D. 请等十下。
+Đáp án: C
 Lời giải: 请等一下。 — Xin đợi một chút. Câu dùng từ trong danh sách bài 1–9.
 Độ khó: Vừa
-Câu 71. Vận dụng: Câu “这家饭店很有名。” có nghĩa là gì?
-A. Cô ấy nói chuyện rất hay.
-B. Món ăn này rất ngon.
-C. Cốc trà này rất ngon.
-D. Nhà hàng này rất nổi tiếng.
-Đáp án: D
+Câu 71. Vận dụng: Chọn câu Hán tự có nghĩa “Nhà hàng này rất nổi tiếng.”.
+A. 这家饭店很有名。
+B. 这家饭店很朋名。
+C. 这家饮店很有名。
+D. 这冢饭店很有名。
+Đáp án: A
 Lời giải: 这家饭店很有名。 — Nhà hàng này rất nổi tiếng. Câu dùng từ trong danh sách bài 1–9.
 Độ khó: Vừa
-Câu 72. Vận dụng: Câu “这个菜很好吃。” có nghĩa là gì?
-A. Món ăn này rất ngon.
-B. Nhà hàng này rất nổi tiếng.
-C. Hôm nay trời nắng.
-D. Cốc trà này rất ngon.
-Đáp án: A
+Câu 72. Vận dụng: Chọn câu Hán tự có nghĩa “Món ăn này rất ngon.”.
+A. 这个菜很如吃。
+B. 这个菜恨好吃。
+C. 这个菜根好吃。
+D. 这个菜很好吃。
+Đáp án: D
 Lời giải: 这个菜很好吃。 — Món ăn này rất ngon. Câu dùng từ trong danh sách bài 1–9.
 Độ khó: Vừa
-Câu 73. Vận dụng: Câu “我想去电影院看电影。” có nghĩa là gì?
-A. Tôi muốn ra ngoài chơi.
-B. Tôi muốn đến rạp chiếu phim xem phim.
-C. Tôi muốn chơi bóng cùng bạn.
-D. Tôi đi tàu điện ngầm đến công ty.
-Đáp án: B
+Câu 73. Vận dụng: Chọn câu Hán tự có nghĩa “Tôi muốn đến rạp chiếu phim xem phim.”.
+A. 我箱去电影院看电影。
+B. 我霜去电影院看电影。
+C. 我想去电影院看电影。
+D. 我想去电影院省电影。
+Đáp án: C
 Lời giải: 我想去电影院看电影。 — Tôi muốn đến rạp chiếu phim xem phim. Câu dùng từ trong danh sách bài 1–9.
 Độ khó: Vừa
-Câu 74. Vận dụng: Câu “我每天早上跑步。” có nghĩa là gì?
-A. Tôi muốn ra ngoài chơi.
-B. Tôi muốn chơi bóng cùng bạn.
-C. Tôi chạy bộ mỗi sáng sớm.
-D. Tôi muốn đến rạp chiếu phim xem phim.
-Đáp án: C
+Câu 74. Vận dụng: Chọn câu Hán tự có nghĩa “Tôi chạy bộ mỗi sáng sớm.”.
+A. 我悔天早上跑步。
+B. 戒每天早上跑步。
+C. 我海天早上跑步。
+D. 我每天早上跑步。
+Đáp án: D
 Lời giải: 我每天早上跑步。 — Tôi chạy bộ mỗi sáng sớm. Câu dùng từ trong danh sách bài 1–9.
 Độ khó: Vừa
-Câu 75. Vận dụng: Câu “他喜欢骑马。” có nghĩa là gì?
-A. Anh ấy thích cưỡi ngựa.
-B. Anh ấy đi taxi đến bệnh viện.
-C. Tôi không thích những ngày trời mưa.
-D. Bạn thích phim Trung Quốc hay phim Mỹ?
-Đáp án: A
+Câu 75. Vận dụng: Chọn câu Hán tự có nghĩa “Anh ấy thích cưỡi ngựa.”.
+A. 地喜欢骑马。
+B. 他喜欢奇马。
+C. 他喜欢骑马。
+D. 她喜欢骑马。
+Đáp án: C
 Lời giải: 他喜欢骑马。 — Anh ấy thích cưỡi ngựa. Câu dùng từ trong danh sách bài 1–9.
 Độ khó: Vừa
 [NGU PHAP]

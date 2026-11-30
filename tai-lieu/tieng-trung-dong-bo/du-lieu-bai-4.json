@@ -374,10 +374,10 @@
       "title": "Từ mới bài 4",
       "prompt": "Chọn Hán tự có phiên âm “xiǎojiě” và nghĩa “Cô, tiểu thư”.",
       "options": [
-        "英国",
+        "尖姐",
+        "尘姐",
         "小姐",
-        "女士",
-        "哪儿"
+        "少姐"
       ],
       "accepted": [
         "小姐"
@@ -410,9 +410,9 @@
       "title": "Từ mới bài 4",
       "prompt": "Chọn Hán tự có phiên âm “qù” và nghĩa “Đi”.",
       "options": [
-        "三",
-        "找",
-        "他",
+        "支",
+        "云",
+        "丢",
         "去"
       ],
       "accepted": [
@@ -428,10 +428,10 @@
       "title": "Từ mới bài 4",
       "prompt": "Chọn Hán tự có phiên âm “nǎr” và nghĩa “Đâu, ở đâu”.",
       "options": [
-        "美女",
-        "特别",
         "哪儿",
-        "哪里"
+        "阿儿",
+        "啊儿",
+        "那儿"
       ],
       "accepted": [
         "哪儿"
@@ -447,9 +447,9 @@
       "prompt": "Chọn Hán tự có phiên âm “nǎlǐ” và nghĩa “Đâu, ở đâu”.",
       "options": [
         "哪里",
-        "没事",
-        "请假",
-        "哪儿"
+        "阿里",
+        "那里",
+        "啊里"
       ],
       "accepted": [
         "哪里"
@@ -537,9 +537,9 @@
       "prompt": "Chọn Hán tự có phiên âm “le” và nghĩa “Trợ từ chỉ sự hoàn thành hoặc thay đổi”.",
       "options": [
         "了",
-        "块",
-        "都",
-        "到"
+        "孑",
+        "子",
+        "予"
       ],
       "accepted": [
         "了"
@@ -554,10 +554,10 @@
       "title": "Từ mới bài 4",
       "prompt": "Chọn Hán tự có phiên âm “yuǎn” và nghĩa “Xa”.",
       "options": [
-        "多",
-        "小",
         "远",
-        "到"
+        "运",
+        "园",
+        "达"
       ],
       "accepted": [
         "远"
@@ -572,9 +572,9 @@
       "title": "Từ mới bài 4",
       "prompt": "Chọn Hán tự có phiên âm “jìn” và nghĩa “Gần”.",
       "options": [
-        "字",
-        "十",
-        "一",
+        "斤",
+        "所",
+        "听",
         "近"
       ],
       "accepted": [
@@ -590,10 +590,10 @@
       "title": "Từ mới bài 4",
       "prompt": "Chọn Hán tự có phiên âm “lí” và nghĩa “Cách, cách xa”.",
       "options": [
-        "块",
+        "漓",
         "离",
-        "二",
-        "她"
+        "璃",
+        "禽"
       ],
       "accepted": [
         "离"
@@ -608,9 +608,9 @@
       "title": "Từ mới bài 4",
       "prompt": "Chọn Hán tự có phiên âm “zhǎo” và nghĩa “Tìm, trả lại tiền thừa”.",
       "options": [
-        "谁",
-        "国",
-        "九",
+        "我",
+        "戎",
+        "戒",
         "找"
       ],
       "accepted": [
@@ -626,10 +626,10 @@
       "title": "Từ mới bài 4",
       "prompt": "Chọn Hán tự có phiên âm “duōshao” và nghĩa “Bao nhiêu”.",
       "options": [
-        "身体",
-        "她们",
         "多少",
-        "英国"
+        "夕少",
+        "多小",
+        "多沙"
       ],
       "accepted": [
         "多少"
@@ -644,10 +644,10 @@
       "title": "Từ mới bài 4",
       "prompt": "Chọn Hán tự có phiên âm “qián” và nghĩa “Tiền”.",
       "options": [
-        "忙",
-        "门",
-        "七",
-        "钱"
+        "浅",
+        "残",
+        "钱",
+        "线"
       ],
       "accepted": [
         "钱"
@@ -662,10 +662,10 @@
       "title": "Từ mới bài 4",
       "prompt": "Chọn Hán tự có phiên âm “kuài” và nghĩa “Đồng, tệ”.",
       "options": [
+        "快",
+        "决",
         "块",
-        "呢",
-        "叫",
-        "小"
+        "诀"
       ],
       "accepted": [
         "块"
@@ -681,9 +681,9 @@
       "prompt": "Chọn Hán tự có phiên âm “duō” và nghĩa “Nhiều”.",
       "options": [
         "多",
-        "离",
-        "一",
-        "坐"
+        "外",
+        "名",
+        "夕"
       ],
       "accepted": [
         "多"
@@ -698,10 +698,10 @@
       "title": "Từ mới bài 4",
       "prompt": "Chọn Hán tự có phiên âm “shǎo” và nghĩa “Ít”.",
       "options": [
-        "那",
-        "字",
-        "少",
-        "找"
+        "炒",
+        "沙",
+        "小",
+        "少"
       ],
       "accepted": [
         "少"
@@ -717,9 +717,9 @@
       "prompt": "Chọn Hán tự có phiên âm “zài” và nghĩa “Lại, thêm lần nữa”.",
       "options": [
         "再",
-        "五",
-        "问",
-        "们"
+        "两",
+        "冉",
+        "在"
       ],
       "accepted": [
         "再"
@@ -734,9 +734,9 @@
       "title": "Từ mới bài 4",
       "prompt": "Chọn Hán tự có phiên âm “zàijiàn” và nghĩa “Tạm biệt”.",
       "options": [
-        "你们",
-        "她们",
-        "毛笔",
+        "再现",
+        "冉见",
+        "再贝",
         "再见"
       ],
       "accepted": [
@@ -770,9 +770,9 @@
       "title": "Từ mới bài 4",
       "prompt": "Chọn Hán tự có phiên âm “bú kèqi” và nghĩa “Không có gì”.",
       "options": [
-        "对不起",
-        "不用谢",
-        "越南人",
+        "木客气",
+        "个客气",
+        "下客气",
         "不客气"
       ],
       "accepted": [
@@ -789,9 +789,9 @@
       "prompt": "Chọn Hán tự có phiên âm “zǎoshang” và nghĩa “Sáng sớm”.",
       "options": [
         "早上",
-        "老板",
-        "晚上",
-        "高兴"
+        "早正",
+        "早土",
+        "早止"
       ],
       "accepted": [
         "早上"
@@ -806,10 +806,10 @@
       "title": "Từ mới bài 4",
       "prompt": "Chọn Hán tự có phiên âm “shàngwǔ” và nghĩa “Buổi sáng”.",
       "options": [
-        "中午",
-        "下午",
+        "正午",
         "上午",
-        "学校"
+        "土午",
+        "止午"
       ],
       "accepted": [
         "上午"
@@ -842,10 +842,10 @@
       "title": "Từ mới bài 4",
       "prompt": "Chọn Hán tự có phiên âm “xiàwǔ” và nghĩa “Buổi chiều”.",
       "options": [
-        "中午",
-        "觉得",
-        "上午",
-        "下午"
+        "不午",
+        "卡午",
+        "下午",
+        "个午"
       ],
       "accepted": [
         "下午"
@@ -860,10 +860,10 @@
       "title": "Từ mới bài 4",
       "prompt": "Chọn Hán tự có phiên âm “wǎnshang” và nghĩa “Buổi tối”.",
       "options": [
-        "中国",
+        "晚土",
+        "晚正",
         "晚上",
-        "早上",
-        "你好"
+        "晚止"
       ],
       "accepted": [
         "晚上"
@@ -878,10 +878,10 @@
       "title": "Từ mới bài 4",
       "prompt": "Chọn Hán tự có phiên âm “bànyè” và nghĩa “Nửa đêm”.",
       "options": [
-        "贵姓",
+        "拌夜",
         "半夜",
-        "毛笔",
-        "上午"
+        "羊夜",
+        "伴夜"
       ],
       "accepted": [
         "半夜"
@@ -896,10 +896,10 @@
       "title": "Từ mới bài 4",
       "prompt": "Chọn Hán tự có phiên âm “lái” và nghĩa “Đến”.",
       "options": [
-        "都",
         "来",
-        "了",
-        "是"
+        "米",
+        "未",
+        "末"
       ],
       "accepted": [
         "来"
@@ -914,9 +914,9 @@
       "title": "Từ mới bài 4",
       "prompt": "Chọn Hán tự có phiên âm “dào” và nghĩa “Đến, tới”.",
       "options": [
-        "人",
-        "小",
-        "美",
+        "至",
+        "倒",
+        "致",
         "到"
       ],
       "accepted": [
@@ -950,10 +950,10 @@
       "title": "Từ mới bài 4",
       "prompt": "Chọn Hán tự có phiên âm “nǚshì” và nghĩa “Quý cô, quý bà”.",
       "options": [
-        "姑娘",
-        "帅哥",
-        "再见",
-        "女士"
+        "好士",
+        "女士",
+        "如士",
+        "妈士"
       ],
       "accepted": [
         "女士"
@@ -1004,10 +1004,10 @@
       "title": "Từ mới bài 4",
       "prompt": "Chọn Hán tự có phiên âm “xiǎojiějie” và nghĩa “Cô gái trẻ (thân mật)”.",
       "options": [
-        "小哥哥",
-        "泰国人",
-        "好朋友",
-        "小姐姐"
+        "少姐姐",
+        "小姐姐",
+        "尘姐姐",
+        "尖姐姐"
       ],
       "accepted": [
         "小姐姐"
@@ -1022,10 +1022,10 @@
       "title": "Từ mới bài 4",
       "prompt": "Chọn Hán tự có phiên âm “měinǚ” và nghĩa “Người đẹp”.",
       "options": [
-        "老师",
-        "门口",
-        "美女",
-        "美国"
+        "美妈",
+        "羊女",
+        "羔女",
+        "美女"
       ],
       "accepted": [
         "美女"
@@ -1041,9 +1041,9 @@
       "prompt": "Chọn Hán tự có phiên âm “xiǎogēge” và nghĩa “Chàng trai trẻ (thân mật)”.",
       "options": [
         "小哥哥",
-        "哪国人",
-        "小姐姐",
-        "王女士"
+        "少哥哥",
+        "尖哥哥",
+        "尘哥哥"
       ],
       "accepted": [
         "小哥哥"
@@ -1058,10 +1058,10 @@
       "title": "Từ mới bài 4",
       "prompt": "Chọn Hán tự có phiên âm “shuàigē” và nghĩa “Anh đẹp trai”.",
       "options": [
-        "咖啡",
-        "老师",
+        "师哥",
         "帅哥",
-        "美女"
+        "吊哥",
+        "币哥"
       ],
       "accepted": [
         "帅哥"
@@ -1094,10 +1094,10 @@
       "title": "Từ mới bài 4",
       "prompt": "Chọn Hán tự có phiên âm “xuéxiào” và nghĩa “Trường học”.",
       "options": [
+        "觉校",
         "学校",
-        "请坐",
-        "学生",
-        "小姐"
+        "党校",
+        "字校"
       ],
       "accepted": [
         "学校"
@@ -1220,10 +1220,10 @@
       "title": "Từ mới bài 4",
       "prompt": "Chọn Hán tự có phiên âm “bú yòng xiè” và nghĩa “Không cần cảm ơn”.",
       "options": [
-        "王女士",
-        "不客气",
-        "不用谢",
-        "没关系"
+        "下用谢",
+        "木用谢",
+        "个用谢",
+        "不用谢"
       ],
       "accepted": [
         "不用谢"
@@ -1254,15 +1254,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–4",
-      "prompt": "Vận dụng: Câu “你去哪儿？” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Bạn đi đâu?”.",
       "options": [
-        "Buổi chiều bạn có đến không?",
-        "Tôi đi tìm thầy/cô.",
-        "Buổi chiều tôi đi đến công ty.",
-        "Bạn đi đâu?"
+        "您去哪儿？",
+        "你去哪儿？",
+        "你去那儿？",
+        "你支哪儿？"
       ],
       "accepted": [
-        "Bạn đi đâu?"
+        "你去哪儿？"
       ],
       "explanation": "你去哪儿？ — Bạn đi đâu? Câu dùng từ trong danh sách bài 1–4.",
       "difficulty": "medium",
@@ -1271,15 +1271,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–4",
-      "prompt": "Vận dụng: Câu “我去人民广场。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi đi đến Quảng trường Nhân dân.”.",
       "options": [
-        "Tôi đi đến Quảng trường Nhân dân.",
-        "Buổi tối anh ấy đi đến rạp chiếu phim.",
-        "Buổi chiều tôi đi đến công ty.",
-        "Buổi sáng cô ấy đi đến trường."
+        "我去人民广场。",
+        "我丢人民广场。",
+        "我去八民广场。",
+        "我云人民广场。"
       ],
       "accepted": [
-        "Tôi đi đến Quảng trường Nhân dân."
+        "我去人民广场。"
       ],
       "explanation": "我去人民广场。 — Tôi đi đến Quảng trường Nhân dân. Câu dùng từ trong danh sách bài 1–4.",
       "difficulty": "medium",
@@ -1288,15 +1288,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–4",
-      "prompt": "Vận dụng: Câu “学校离公司很近。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Trường học ở rất gần công ty.”.",
       "options": [
-        "Buổi chiều tôi đi đến công ty.",
-        "Trường học ở rất gần công ty.",
-        "Xin hỏi, siêu thị có xa trường học không?",
-        "Bệnh viện ở rất xa trường học."
+        "学校离公司恨近。",
+        "学校离公司很所。",
+        "学校离公司很斤。",
+        "学校离公司很近。"
       ],
       "accepted": [
-        "Trường học ở rất gần công ty."
+        "学校离公司很近。"
       ],
       "explanation": "学校离公司很近。 — Trường học ở rất gần công ty. Câu dùng từ trong danh sách bài 1–4.",
       "difficulty": "medium",
@@ -1305,15 +1305,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–4",
-      "prompt": "Vận dụng: Câu “医院离学校很远。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Bệnh viện ở rất xa trường học.”.",
       "options": [
-        "Buổi sáng cô ấy đi đến trường.",
-        "Xin hỏi, siêu thị có xa trường học không?",
-        "Bệnh viện ở rất xa trường học.",
-        "Trường học ở rất gần công ty."
+        "医院禽学校很远。",
+        "医院璃学校很远。",
+        "医院离学校很运。",
+        "医院离学校很远。"
       ],
       "accepted": [
-        "Bệnh viện ở rất xa trường học."
+        "医院离学校很远。"
       ],
       "explanation": "医院离学校很远。 — Bệnh viện ở rất xa trường học. Câu dùng từ trong danh sách bài 1–4.",
       "difficulty": "medium",
@@ -1322,15 +1322,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–4",
-      "prompt": "Vận dụng: Câu “请问，超市离学校远吗？” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Xin hỏi, siêu thị có xa trường học không?”.",
       "options": [
-        "Xin hỏi, siêu thị có xa trường học không?",
-        "Bệnh viện ở rất xa trường học.",
-        "Buổi chiều bạn có đến không?",
-        "Không có gì!"
+        "请问，超市离学校远吗？",
+        "情问，超市离学校远吗？",
+        "请问，超市离觉校远吗？",
+        "请问，超市禽学校远吗？"
       ],
       "accepted": [
-        "Xin hỏi, siêu thị có xa trường học không?"
+        "请问，超市离学校远吗？"
       ],
       "explanation": "请问，超市离学校远吗？ — Xin hỏi, siêu thị có xa trường học không? Câu dùng từ trong danh sách bài 1–4.",
       "difficulty": "medium",
@@ -1339,15 +1339,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–4",
-      "prompt": "Vận dụng: Câu “我知道了。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi biết rồi.”.",
       "options": [
-        "Tôi có tiền.",
-        "Tôi hiểu rồi.",
-        "Tạm biệt thầy/cô!",
-        "Tôi biết rồi."
+        "我知道予。",
+        "找知道了。",
+        "戒知道了。",
+        "我知道了。"
       ],
       "accepted": [
-        "Tôi biết rồi."
+        "我知道了。"
       ],
       "explanation": "我知道了。 — Tôi biết rồi. Câu dùng từ trong danh sách bài 1–4.",
       "difficulty": "medium",
@@ -1356,15 +1356,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–4",
-      "prompt": "Vận dụng: Câu “我明白了。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi hiểu rồi.”.",
       "options": [
-        "Tôi có tiền.",
-        "Tôi biết rồi.",
-        "Tôi đi tìm thầy/cô.",
-        "Tôi hiểu rồi."
+        "我明白孑。",
+        "我明白了。",
+        "找明白了。",
+        "我明白予。"
       ],
       "accepted": [
-        "Tôi hiểu rồi."
+        "我明白了。"
       ],
       "explanation": "我明白了。 — Tôi hiểu rồi. Câu dùng từ trong danh sách bài 1–4.",
       "difficulty": "medium",
@@ -1373,15 +1373,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–4",
-      "prompt": "Vận dụng: Câu “多少钱？” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Bao nhiêu tiền?”.",
       "options": [
-        "Buổi chiều bạn có đến không?",
-        "Buổi chiều tôi đi đến công ty.",
-        "Bao nhiêu tiền?",
-        "Tôi có tiền."
+        "多少浅？",
+        "多少线？",
+        "多沙钱？",
+        "多少钱？"
       ],
       "accepted": [
-        "Bao nhiêu tiền?"
+        "多少钱？"
       ],
       "explanation": "多少钱？ — Bao nhiêu tiền? Câu dùng từ trong danh sách bài 1–4.",
       "difficulty": "medium",
@@ -1390,15 +1390,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–4",
-      "prompt": "Vận dụng: Câu “十块钱。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Mười đồng.”.",
       "options": [
-        "Mười đồng.",
-        "Buổi chiều tôi đi đến công ty.",
-        "Buổi sáng cô ấy đi đến trường.",
-        "Buổi chiều bạn có đến không?"
+        "十快钱。",
+        "十块钱。",
+        "土块钱。",
+        "十决钱。"
       ],
       "accepted": [
-        "Mười đồng."
+        "十块钱。"
       ],
       "explanation": "十块钱。 — Mười đồng. Câu dùng từ trong danh sách bài 1–4.",
       "difficulty": "medium",
@@ -1407,15 +1407,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–4",
-      "prompt": "Vận dụng: Câu “师傅，谢谢！” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Cảm ơn bác tài!”.",
       "options": [
-        "Tạm biệt thầy/cô!",
-        "Cảm ơn bác tài!",
-        "Không cần cảm ơn!",
-        "Bạn đi đâu?"
+        "再见，老师！",
+        "师傅，谢谢！",
+        "妹妹去宿舍。",
+        "我去找老师。"
       ],
       "accepted": [
-        "Cảm ơn bác tài!"
+        "师傅，谢谢！"
       ],
       "explanation": "师傅，谢谢！ — Cảm ơn bác tài! Câu dùng từ trong danh sách bài 1–4.",
       "difficulty": "medium",
@@ -1424,15 +1424,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–4",
-      "prompt": "Vận dụng: Câu “不客气！” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Không có gì!”.",
       "options": [
-        "Không có gì!",
-        "Buổi chiều bạn có đến không?",
-        "Xin hỏi, siêu thị có xa trường học không?",
-        "Không cần cảm ơn!"
+        "木客气！",
+        "不客气！",
+        "下客气！",
+        "个客气！"
       ],
       "accepted": [
-        "Không có gì!"
+        "不客气！"
       ],
       "explanation": "不客气！ — Không có gì! Câu dùng từ trong danh sách bài 1–4.",
       "difficulty": "medium",
@@ -1441,15 +1441,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–4",
-      "prompt": "Vận dụng: Câu “再见，老师！” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tạm biệt thầy/cô!”.",
       "options": [
-        "Tạm biệt thầy/cô!",
-        "Tôi đi tìm thầy/cô.",
-        "Tôi có tiền.",
-        "Tôi biết rồi."
+        "再舰，老师！",
+        "在见，老师！",
+        "再见，老师！",
+        "冉见，老师！"
       ],
       "accepted": [
-        "Tạm biệt thầy/cô!"
+        "再见，老师！"
       ],
       "explanation": "再见，老师！ — Tạm biệt thầy/cô! Câu dùng từ trong danh sách bài 1–4.",
       "difficulty": "medium",
@@ -1458,15 +1458,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–4",
-      "prompt": "Vận dụng: Câu “她上午去学校。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Buổi sáng cô ấy đi đến trường.”.",
       "options": [
-        "Buổi chiều tôi đi đến công ty.",
-        "Buổi sáng cô ấy đi đến trường.",
-        "Buổi chiều bạn có đến không?",
-        "Buổi tối anh ấy đi đến rạp chiếu phim."
+        "她上午支学校。",
+        "她上午去党校。",
+        "她上午云学校。",
+        "她上午去学校。"
       ],
       "accepted": [
-        "Buổi sáng cô ấy đi đến trường."
+        "她上午去学校。"
       ],
       "explanation": "她上午去学校。 — Buổi sáng cô ấy đi đến trường. Câu dùng từ trong danh sách bài 1–4.",
       "difficulty": "medium",
@@ -1475,15 +1475,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–4",
-      "prompt": "Vận dụng: Câu “我下午去公司。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Buổi chiều tôi đi đến công ty.”.",
       "options": [
-        "Buổi chiều tôi đi đến công ty.",
-        "Buổi sáng cô ấy đi đến trường.",
-        "Buổi tối anh ấy đi đến rạp chiếu phim.",
-        "Buổi chiều bạn có đến không?"
+        "我卡午去公司。",
+        "我下午云公司。",
+        "我下午去公司。",
+        "戒下午去公司。"
       ],
       "accepted": [
-        "Buổi chiều tôi đi đến công ty."
+        "我下午去公司。"
       ],
       "explanation": "我下午去公司。 — Buổi chiều tôi đi đến công ty. Câu dùng từ trong danh sách bài 1–4.",
       "difficulty": "medium",
@@ -1492,15 +1492,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–4",
-      "prompt": "Vận dụng: Câu “他晚上去电影院。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Buổi tối anh ấy đi đến rạp chiếu phim.”.",
       "options": [
-        "Buổi chiều bạn có đến không?",
-        "Buổi tối anh ấy đi đến rạp chiếu phim.",
-        "Buổi sáng cô ấy đi đến trường.",
-        "Buổi chiều tôi đi đến công ty."
+        "他晚正去电影院。",
+        "他晚上云电影院。",
+        "他晚上去电影院。",
+        "他晚土去电影院。"
       ],
       "accepted": [
-        "Buổi tối anh ấy đi đến rạp chiếu phim."
+        "他晚上去电影院。"
       ],
       "explanation": "他晚上去电影院。 — Buổi tối anh ấy đi đến rạp chiếu phim. Câu dùng từ trong danh sách bài 1–4.",
       "difficulty": "medium",
@@ -1509,15 +1509,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–4",
-      "prompt": "Vận dụng: Câu “妹妹去宿舍。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Em gái đi đến ký túc xá.”.",
       "options": [
-        "Buổi sáng cô ấy đi đến trường.",
-        "Em gái đi đến ký túc xá.",
-        "Tôi đi đến Quảng trường Nhân dân.",
-        "Buổi chiều tôi đi đến công ty."
+        "妹妹支宿舍。",
+        "妹妹云宿舍。",
+        "妹妹丢宿舍。",
+        "妹妹去宿舍。"
       ],
       "accepted": [
-        "Em gái đi đến ký túc xá."
+        "妹妹去宿舍。"
       ],
       "explanation": "妹妹去宿舍。 — Em gái đi đến ký túc xá. Câu dùng từ trong danh sách bài 1–4.",
       "difficulty": "medium",
@@ -1526,15 +1526,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–4",
-      "prompt": "Vận dụng: Câu “我去找老师。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi đi tìm thầy/cô.”.",
       "options": [
-        "Tôi có tiền.",
-        "Tạm biệt thầy/cô!",
-        "Tôi đi tìm thầy/cô.",
-        "Buổi chiều tôi đi đến công ty."
+        "戎去找老师。",
+        "我去戎老师。",
+        "我丢找老师。",
+        "我去找老师。"
       ],
       "accepted": [
-        "Tôi đi tìm thầy/cô."
+        "我去找老师。"
       ],
       "explanation": "我去找老师。 — Tôi đi tìm thầy/cô. Câu dùng từ trong danh sách bài 1–4.",
       "difficulty": "medium",
@@ -1543,15 +1543,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–4",
-      "prompt": "Vận dụng: Câu “你下午来吗？” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Buổi chiều bạn có đến không?”.",
       "options": [
-        "Không có gì!",
-        "Buổi sáng cô ấy đi đến trường.",
-        "Buổi chiều tôi đi đến công ty.",
-        "Buổi chiều bạn có đến không?"
+        "你下午来吗？",
+        "你不午来吗？",
+        "你卡午来吗？",
+        "你下午未吗？"
       ],
       "accepted": [
-        "Buổi chiều bạn có đến không?"
+        "你下午来吗？"
       ],
       "explanation": "你下午来吗？ — Buổi chiều bạn có đến không? Câu dùng từ trong danh sách bài 1–4.",
       "difficulty": "medium",
@@ -1560,15 +1560,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–4",
-      "prompt": "Vận dụng: Câu “我有钱。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi có tiền.”.",
       "options": [
-        "Bao nhiêu tiền?",
-        "Tôi có tiền.",
-        "Tôi hiểu rồi.",
-        "Tôi đi tìm thầy/cô."
+        "我有钱。",
+        "戎有钱。",
+        "我朋钱。",
+        "戒有钱。"
       ],
       "accepted": [
-        "Tôi có tiền."
+        "我有钱。"
       ],
       "explanation": "我有钱。 — Tôi có tiền. Câu dùng từ trong danh sách bài 1–4.",
       "difficulty": "medium",
@@ -1577,15 +1577,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–4",
-      "prompt": "Vận dụng: Câu “不用谢！” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Không cần cảm ơn!”.",
       "options": [
-        "Không có gì!",
-        "Buổi chiều bạn có đến không?",
-        "Cảm ơn bác tài!",
-        "Không cần cảm ơn!"
+        "个用谢！",
+        "木用谢！",
+        "下用谢！",
+        "不用谢！"
       ],
       "accepted": [
-        "Không cần cảm ơn!"
+        "不用谢！"
       ],
       "explanation": "不用谢！ — Không cần cảm ơn! Câu dùng từ trong danh sách bài 1–4.",
       "difficulty": "medium",

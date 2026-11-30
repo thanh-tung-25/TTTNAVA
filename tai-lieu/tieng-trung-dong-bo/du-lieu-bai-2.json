@@ -368,10 +368,10 @@
       "title": "Từ mới bài 2",
       "prompt": "Chọn Hán tự có phiên âm “jiào” và nghĩa “Gọi, tên là”.",
       "options": [
-        "你",
+        "叶",
         "叫",
-        "六",
-        "他"
+        "扣",
+        "叩"
       ],
       "accepted": [
         "叫"
@@ -386,10 +386,10 @@
       "title": "Từ mới bài 2",
       "prompt": "Chọn Hán tự có phiên âm “bù” và nghĩa “Không”.",
       "options": [
-        "二",
+        "个",
+        "下",
         "不",
-        "七",
-        "是"
+        "木"
       ],
       "accepted": [
         "不"
@@ -422,10 +422,10 @@
       "title": "Từ mới bài 2",
       "prompt": "Chọn Hán tự có phiên âm “shéi / shuí” và nghĩa “Ai”.",
       "options": [
-        "贵",
-        "们",
-        "零",
-        "谁"
+        "堆",
+        "准",
+        "谁",
+        "难"
       ],
       "accepted": [
         "谁"
@@ -441,9 +441,9 @@
       "prompt": "Chọn Hán tự có phiên âm “míngzi” và nghĩa “Tên”.",
       "options": [
         "名字",
-        "学生",
-        "烤鸭",
-        "老师"
+        "名孚",
+        "名学",
+        "名季"
       ],
       "accepted": [
         "名字"
@@ -459,9 +459,9 @@
       "prompt": "Chọn Hán tự có phiên âm “guìxìng” và nghĩa “Quý danh, quý tính”.",
       "options": [
         "贵姓",
-        "飞机",
-        "非常",
-        "你们"
+        "贵牲",
+        "贵胜",
+        "费姓"
       ],
       "accepted": [
         "贵姓"
@@ -478,8 +478,8 @@
       "options": [
         "呢",
         "吗",
-        "新",
-        "谁"
+        "吧",
+        "呗"
       ],
       "accepted": [
         "呢"
@@ -494,10 +494,10 @@
       "title": "Từ mới bài 2",
       "prompt": "Chọn Hán tự có phiên âm “nǎ” và nghĩa “Nào”.",
       "options": [
-        "男",
+        "啊",
         "哪",
-        "四",
-        "谁"
+        "阿",
+        "那"
       ],
       "accepted": [
         "哪"
@@ -512,10 +512,10 @@
       "title": "Từ mới bài 2",
       "prompt": "Chọn Hán tự có phiên âm “guó” và nghĩa “Quốc gia”.",
       "options": [
-        "好",
+        "园",
+        "囯",
         "国",
-        "男",
-        "是"
+        "困"
       ],
       "accepted": [
         "国"
@@ -548,10 +548,10 @@
       "title": "Từ mới bài 2",
       "prompt": "Chọn Hán tự có phiên âm “měi” và nghĩa “Đẹp, Mỹ”.",
       "options": [
-        "人",
-        "姓",
-        "一",
-        "美"
+        "姜",
+        "羔",
+        "美",
+        "羊"
       ],
       "accepted": [
         "美"
@@ -566,10 +566,10 @@
       "title": "Từ mới bài 2",
       "prompt": "Chọn Hán tự có phiên âm “shuài” và nghĩa “Đẹp trai”.",
       "options": [
-        "它",
-        "谁",
-        "五",
-        "帅"
+        "师",
+        "帅",
+        "吊",
+        "币"
       ],
       "accepted": [
         "帅"
@@ -602,9 +602,9 @@
       "title": "Từ mới bài 2",
       "prompt": "Chọn Hán tự có phiên âm “hěn” và nghĩa “Rất”.",
       "options": [
-        "呢",
-        "吗",
-        "她",
+        "跟",
+        "恨",
+        "根",
         "很"
       ],
       "accepted": [
@@ -692,10 +692,10 @@
       "title": "Từ mới bài 2",
       "prompt": "Chọn Hán tự có phiên âm “zì” và nghĩa “Chữ”.",
       "options": [
+        "季",
+        "孚",
         "字",
-        "帅",
-        "国",
-        "们"
+        "学"
       ],
       "accepted": [
         "字"
@@ -710,10 +710,10 @@
       "title": "Từ mới bài 2",
       "prompt": "Chọn Hán tự có phiên âm “guì” và nghĩa “Đắt, quý”.",
       "options": [
+        "遗",
         "贵",
-        "字",
-        "二",
-        "您"
+        "费",
+        "贺"
       ],
       "accepted": [
         "贵"
@@ -746,10 +746,10 @@
       "title": "Từ mới bài 2",
       "prompt": "Chọn Hán tự có phiên âm “xìng” và nghĩa “Họ”.",
       "options": [
-        "男",
+        "牲",
         "姓",
-        "门",
-        "好"
+        "胜",
+        "性"
       ],
       "accepted": [
         "姓"
@@ -764,10 +764,10 @@
       "title": "Từ mới bài 2",
       "prompt": "Chọn Hán tự có phiên âm “fēicháng” và nghĩa “Vô cùng, rất”.",
       "options": [
-        "英国",
-        "名字",
         "非常",
-        "泰国"
+        "非掌",
+        "非尝",
+        "非党"
       ],
       "accepted": [
         "非常"
@@ -800,10 +800,10 @@
       "title": "Từ mới bài 2",
       "prompt": "Chọn Hán tự có phiên âm “Yuènán” và nghĩa “Việt Nam”.",
       "options": [
-        "贵姓",
-        "英国",
+        "越楠",
+        "越喃",
         "越南",
-        "老板"
+        "越献"
       ],
       "accepted": [
         "越南"
@@ -818,10 +818,10 @@
       "title": "Từ mới bài 2",
       "prompt": "Chọn Hán tự có phiên âm “Zhōngguó” và nghĩa “Trung Quốc”.",
       "options": [
-        "美国",
-        "泰国",
+        "中困",
+        "中囯",
         "中国",
-        "英国"
+        "中园"
       ],
       "accepted": [
         "中国"
@@ -837,7 +837,7 @@
       "prompt": "Chọn Hán tự có phiên âm “Rìběn” và nghĩa “Nhật Bản”.",
       "options": [
         "白本",
-        "曰本",
+        "日未",
         "日本",
         "目本"
       ],
@@ -854,10 +854,10 @@
       "title": "Từ mới bài 2",
       "prompt": "Chọn Hán tự có phiên âm “Měiguó” và nghĩa “Mỹ”.",
       "options": [
-        "英国",
-        "中国",
+        "美困",
         "美国",
-        "泰国"
+        "姜国",
+        "羊国"
       ],
       "accepted": [
         "美国"
@@ -872,10 +872,10 @@
       "title": "Từ mới bài 2",
       "prompt": "Chọn Hán tự có phiên âm “Tàiguó” và nghĩa “Thái Lan”.",
       "options": [
-        "中国",
+        "泰园",
+        "泰囯",
         "泰国",
-        "美国",
-        "英国"
+        "泰困"
       ],
       "accepted": [
         "泰国"
@@ -890,10 +890,10 @@
       "title": "Từ mới bài 2",
       "prompt": "Chọn Hán tự có phiên âm “Yīngguó” và nghĩa “Anh”.",
       "options": [
-        "泰国",
-        "美国",
-        "中国",
-        "英国"
+        "英园",
+        "英困",
+        "英国",
+        "英囯"
       ],
       "accepted": [
         "英国"
@@ -908,9 +908,9 @@
       "title": "Từ mới bài 2",
       "prompt": "Chọn Hán tự có phiên âm “Yuènán rén” và nghĩa “Người Việt Nam”.",
       "options": [
-        "越南八",
+        "越喃人",
+        "越献人",
         "越南人",
-        "越南入",
         "越南大"
       ],
       "accepted": [
@@ -926,10 +926,10 @@
       "title": "Từ mới bài 2",
       "prompt": "Chọn Hán tự có phiên âm “Zhōngguó rén” và nghĩa “Người Trung Quốc”.",
       "options": [
-        "中国大",
         "中国八",
         "中国入",
-        "中国人"
+        "中国人",
+        "中困人"
       ],
       "accepted": [
         "中国人"
@@ -944,10 +944,10 @@
       "title": "Từ mới bài 2",
       "prompt": "Chọn Hán tự có phiên âm “Rìběn rén” và nghĩa “Người Nhật”.",
       "options": [
+        "日木人",
         "曰本人",
         "日本大",
-        "日本人",
-        "目本人"
+        "日本人"
       ],
       "accepted": [
         "日本人"
@@ -962,9 +962,9 @@
       "title": "Từ mới bài 2",
       "prompt": "Chọn Hán tự có phiên âm “Měiguó rén” và nghĩa “Người Mỹ”.",
       "options": [
-        "美国大",
+        "美囯人",
         "美国八",
-        "美国入",
+        "羔国人",
         "美国人"
       ],
       "accepted": [
@@ -980,7 +980,7 @@
       "title": "Từ mới bài 2",
       "prompt": "Chọn Hán tự có phiên âm “Tàiguó rén” và nghĩa “Người Thái Lan”.",
       "options": [
-        "泰国大",
+        "泰困人",
         "泰国人",
         "泰国八",
         "泰国入"
@@ -1016,10 +1016,10 @@
       "title": "Từ mới bài 2",
       "prompt": "Chọn Hán tự có phiên âm “nǎ guó rén” và nghĩa “Người nước nào”.",
       "options": [
+        "那国人",
         "哪国人",
-        "哪国入",
         "哪国大",
-        "哪国八"
+        "哪囯人"
       ],
       "accepted": [
         "哪国人"
@@ -1034,10 +1034,10 @@
       "title": "Từ mới bài 2",
       "prompt": "Chọn Hán tự có phiên âm “líng” và nghĩa “0”.",
       "options": [
+        "需",
         "零",
-        "吗",
-        "他",
-        "六"
+        "雷",
+        "雪"
       ],
       "accepted": [
         "零"
@@ -1052,10 +1052,10 @@
       "title": "Từ mới bài 2",
       "prompt": "Chọn Hán tự có phiên âm “yī” và nghĩa “1”.",
       "options": [
+        "二",
+        "丨",
         "一",
-        "难",
-        "姓",
-        "四"
+        "十"
       ],
       "accepted": [
         "一"
@@ -1071,9 +1071,9 @@
       "prompt": "Chọn Hán tự có phiên âm “èr” và nghĩa “2”.",
       "options": [
         "二",
-        "人",
+        "土",
         "三",
-        "五"
+        "干"
       ],
       "accepted": [
         "二"
@@ -1089,9 +1089,9 @@
       "prompt": "Chọn Hán tự có phiên âm “sān” và nghĩa “3”.",
       "options": [
         "三",
-        "叫",
-        "新",
-        "谁"
+        "王",
+        "兰",
+        "丰"
       ],
       "accepted": [
         "三"
@@ -1106,10 +1106,10 @@
       "title": "Từ mới bài 2",
       "prompt": "Chọn Hán tự có phiên âm “sì” và nghĩa “4”.",
       "options": [
-        "帅",
-        "吗",
+        "囚",
         "四",
-        "女"
+        "西",
+        "回"
       ],
       "accepted": [
         "四"
@@ -1124,10 +1124,10 @@
       "title": "Từ mới bài 2",
       "prompt": "Chọn Hán tự có phiên âm “wǔ” và nghĩa “5”.",
       "options": [
-        "们",
+        "互",
+        "玉",
         "五",
-        "难",
-        "吗"
+        "王"
       ],
       "accepted": [
         "五"
@@ -1142,9 +1142,9 @@
       "title": "Từ mới bài 2",
       "prompt": "Chọn Hán tự có phiên âm “liù” và nghĩa “6”.",
       "options": [
-        "是",
-        "好",
-        "五",
+        "立",
+        "交",
+        "文",
         "六"
       ],
       "accepted": [
@@ -1160,10 +1160,10 @@
       "title": "Từ mới bài 2",
       "prompt": "Chọn Hán tự có phiên âm “qī” và nghĩa “7”.",
       "options": [
-        "男",
         "七",
-        "六",
-        "你"
+        "切",
+        "匕",
+        "化"
       ],
       "accepted": [
         "七"
@@ -1178,9 +1178,9 @@
       "title": "Từ mới bài 2",
       "prompt": "Chọn Hán tự có phiên âm “bā” và nghĩa “8”.",
       "options": [
-        "字",
-        "你",
-        "叫",
+        "人",
+        "入",
+        "公",
         "八"
       ],
       "accepted": [
@@ -1197,9 +1197,9 @@
       "prompt": "Chọn Hán tự có phiên âm “jiǔ” và nghĩa “9”.",
       "options": [
         "九",
-        "好",
-        "二",
-        "叫"
+        "凡",
+        "丸",
+        "几"
       ],
       "accepted": [
         "九"
@@ -1215,9 +1215,9 @@
       "prompt": "Chọn Hán tự có phiên âm “shí” và nghĩa “10”.",
       "options": [
         "十",
-        "五",
-        "女",
-        "字"
+        "土",
+        "干",
+        "千"
       ],
       "accepted": [
         "十"
@@ -1230,15 +1230,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–2",
-      "prompt": "Vận dụng: Câu “你是哪国人？” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Bạn là người nước nào?”.",
       "options": [
-        "Bạn có phải là người Nhật không?",
-        "Bạn là người nước nào?",
-        "Bạn tên là gì?",
-        "Tôi là người Anh."
+        "你是啊国人？",
+        "你是哪国人？",
+        "你是哪国大？",
+        "你是哪困人？"
       ],
       "accepted": [
-        "Bạn là người nước nào?"
+        "你是哪国人？"
       ],
       "explanation": "你是哪国人？ — Bạn là người nước nào? Câu dùng từ trong danh sách bài 1–2.",
       "difficulty": "medium",
@@ -1247,15 +1247,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–2",
-      "prompt": "Vận dụng: Câu “我是越南人。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi là người Việt Nam.”.",
       "options": [
-        "Bạn là người nước nào?",
-        "Tôi là người Anh.",
-        "Tôi là người Việt Nam.",
-        "Họ là người Thái Lan."
+        "戒是越南人。",
+        "我是越南大。",
+        "戎是越南人。",
+        "我是越南人。"
       ],
       "accepted": [
-        "Tôi là người Việt Nam."
+        "我是越南人。"
       ],
       "explanation": "我是越南人。 — Tôi là người Việt Nam. Câu dùng từ trong danh sách bài 1–2.",
       "difficulty": "medium",
@@ -1264,15 +1264,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–2",
-      "prompt": "Vận dụng: Câu “他是中国人。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Anh ấy là người Trung Quốc.”.",
       "options": [
-        "Tôi là người Anh.",
-        "Cô ấy là người Mỹ.",
-        "Anh ấy là người Trung Quốc.",
-        "Anh ấy là ai?"
+        "他是中国人。",
+        "他是中国八。",
+        "他旦中国人。",
+        "地是中国人。"
       ],
       "accepted": [
-        "Anh ấy là người Trung Quốc."
+        "他是中国人。"
       ],
       "explanation": "他是中国人。 — Anh ấy là người Trung Quốc. Câu dùng từ trong danh sách bài 1–2.",
       "difficulty": "medium",
@@ -1281,15 +1281,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–2",
-      "prompt": "Vận dụng: Câu “她是美国人。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Cô ấy là người Mỹ.”.",
       "options": [
-        "Cô ấy là người Mỹ.",
-        "Tôi là người Anh.",
-        "Anh ấy là người Trung Quốc.",
-        "Bạn có phải là người Nhật không?"
+        "他是美国人。",
+        "她是美国八。",
+        "她是美困人。",
+        "她是美国人。"
       ],
       "accepted": [
-        "Cô ấy là người Mỹ."
+        "她是美国人。"
       ],
       "explanation": "她是美国人。 — Cô ấy là người Mỹ. Câu dùng từ trong danh sách bài 1–2.",
       "difficulty": "medium",
@@ -1298,15 +1298,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–2",
-      "prompt": "Vận dụng: Câu “你是日本人吗？” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Bạn có phải là người Nhật không?”.",
       "options": [
-        "Bạn là người nước nào?",
-        "Cô ấy không phải là giám đốc.",
-        "Cô ấy là người Mỹ.",
-        "Bạn có phải là người Nhật không?"
+        "你是日未人吗？",
+        "你是日本人妈？",
+        "你是日本入吗？",
+        "你是日本人吗？"
       ],
       "accepted": [
-        "Bạn có phải là người Nhật không?"
+        "你是日本人吗？"
       ],
       "explanation": "你是日本人吗？ — Bạn có phải là người Nhật không? Câu dùng từ trong danh sách bài 1–2.",
       "difficulty": "medium",
@@ -1315,15 +1315,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–2",
-      "prompt": "Vận dụng: Câu “我是英国人。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi là người Anh.”.",
       "options": [
-        "Tôi là người Anh.",
-        "Họ là người Thái Lan.",
-        "Tôi là người Việt Nam.",
-        "Anh ấy là người Trung Quốc."
+        "我是英困人。",
+        "我是英囯人。",
+        "我是英国人。",
+        "找是英国人。"
       ],
       "accepted": [
-        "Tôi là người Anh."
+        "我是英国人。"
       ],
       "explanation": "我是英国人。 — Tôi là người Anh. Câu dùng từ trong danh sách bài 1–2.",
       "difficulty": "medium",
@@ -1332,15 +1332,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–2",
-      "prompt": "Vận dụng: Câu “他们是泰国人。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Họ là người Thái Lan.”.",
       "options": [
-        "Bạn là người nước nào?",
-        "Họ là người Thái Lan.",
-        "Tôi là người Việt Nam.",
-        "Tôi là người Anh."
+        "他们是泰园人。",
+        "他们是泰国人。",
+        "他们是泰困人。",
+        "他门是泰国人。"
       ],
       "accepted": [
-        "Họ là người Thái Lan."
+        "他们是泰国人。"
       ],
       "explanation": "他们是泰国人。 — Họ là người Thái Lan. Câu dùng từ trong danh sách bài 1–2.",
       "difficulty": "medium",
@@ -1349,15 +1349,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–2",
-      "prompt": "Vận dụng: Câu “你叫什么名字？” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Bạn tên là gì?”.",
       "options": [
-        "Ai là giáo viên?",
-        "Bạn là người nước nào?",
-        "Bạn tên là gì?",
-        "Bạn có phải là người Nhật không?"
+        "你叫什么名字？",
+        "你叫什么名孚？",
+        "你叶什么名字？",
+        "您叫什么名字？"
       ],
       "accepted": [
-        "Bạn tên là gì?"
+        "你叫什么名字？"
       ],
       "explanation": "你叫什么名字？ — Bạn tên là gì? Câu dùng từ trong danh sách bài 1–2.",
       "difficulty": "medium",
@@ -1366,15 +1366,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–2",
-      "prompt": "Vận dụng: Câu “您贵姓？” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Ngài họ gì? (lịch sự)”.",
       "options": [
-        "Họ là người Thái Lan.",
-        "Ngài họ gì? (lịch sự)",
-        "Bạn tên là gì?",
-        "Ai là giáo viên?"
+        "您贵姓？",
+        "您贺姓？",
+        "您贵牲？",
+        "您贵性？"
       ],
       "accepted": [
-        "Ngài họ gì? (lịch sự)"
+        "您贵姓？"
       ],
       "explanation": "您贵姓？ — Ngài họ gì? (lịch sự) Câu dùng từ trong danh sách bài 1–2.",
       "difficulty": "medium",
@@ -1383,15 +1383,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–2",
-      "prompt": "Vận dụng: Câu “他是谁？” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Anh ấy là ai?”.",
       "options": [
-        "Anh ấy rất đẹp trai.",
-        "Anh ấy là người Trung Quốc.",
-        "Anh ấy là ai?",
-        "Tôi là người Anh."
+        "她是谁？",
+        "他是谁？",
+        "他是难？",
+        "他旦谁？"
       ],
       "accepted": [
-        "Anh ấy là ai?"
+        "他是谁？"
       ],
       "explanation": "他是谁？ — Anh ấy là ai? Câu dùng từ trong danh sách bài 1–2.",
       "difficulty": "medium",
@@ -1400,15 +1400,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–2",
-      "prompt": "Vận dụng: Câu “谁是老师？” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Ai là giáo viên?”.",
       "options": [
-        "Ai là giáo viên?",
-        "Bạn tên là gì?",
-        "Anh ấy là ai?",
-        "Tôi không phải là giáo viên."
+        "谁早老师？",
+        "准是老师？",
+        "谁是老师？",
+        "堆是老师？"
       ],
       "accepted": [
-        "Ai là giáo viên?"
+        "谁是老师？"
       ],
       "explanation": "谁是老师？ — Ai là giáo viên? Câu dùng từ trong danh sách bài 1–2.",
       "difficulty": "medium",
@@ -1417,15 +1417,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–2",
-      "prompt": "Vận dụng: Câu “我不是老师。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi không phải là giáo viên.”.",
       "options": [
-        "Bạn có phải là người Nhật không?",
-        "Tôi không phải là giáo viên.",
-        "Cô ấy không phải là giám đốc.",
-        "Ai là giáo viên?"
+        "我不早老师。",
+        "我不旦老师。",
+        "找不是老师。",
+        "我不是老师。"
       ],
       "accepted": [
-        "Tôi không phải là giáo viên."
+        "我不是老师。"
       ],
       "explanation": "我不是老师。 — Tôi không phải là giáo viên. Câu dùng từ trong danh sách bài 1–2.",
       "difficulty": "medium",
@@ -1434,15 +1434,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–2",
-      "prompt": "Vận dụng: Câu “她不是经理。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Cô ấy không phải là giám đốc.”.",
       "options": [
-        "Bạn có phải là người Nhật không?",
-        "Cô ấy là người Mỹ.",
-        "Tôi không phải là giáo viên.",
-        "Cô ấy không phải là giám đốc."
+        "她个是经理。",
+        "她不旦经理。",
+        "她不是经理。",
+        "她木是经理。"
       ],
       "accepted": [
-        "Cô ấy không phải là giám đốc."
+        "她不是经理。"
       ],
       "explanation": "她不是经理。 — Cô ấy không phải là giám đốc. Câu dùng từ trong danh sách bài 1–2.",
       "difficulty": "medium",
@@ -1451,15 +1451,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–2",
-      "prompt": "Vận dụng: Câu “他很帅。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Anh ấy rất đẹp trai.”.",
       "options": [
-        "Anh ấy là người Trung Quốc.",
-        "Anh ấy rất đẹp trai.",
-        "Cô ấy rất đẹp.",
-        "Anh ấy là ai?"
+        "他恨帅。",
+        "他很帅。",
+        "他跟帅。",
+        "他很师。"
       ],
       "accepted": [
-        "Anh ấy rất đẹp trai."
+        "他很帅。"
       ],
       "explanation": "他很帅。 — Anh ấy rất đẹp trai. Câu dùng từ trong danh sách bài 1–2.",
       "difficulty": "medium",
@@ -1468,15 +1468,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–2",
-      "prompt": "Vận dụng: Câu “她很美。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Cô ấy rất đẹp.”.",
       "options": [
-        "Cô ấy rất đẹp.",
-        "Anh ấy rất đẹp trai.",
-        "Cô ấy là người Mỹ.",
-        "Cô ấy không phải là giám đốc."
+        "她很羊。",
+        "她恨美。",
+        "她根美。",
+        "她很美。"
       ],
       "accepted": [
-        "Cô ấy rất đẹp."
+        "她很美。"
       ],
       "explanation": "她很美。 — Cô ấy rất đẹp. Câu dùng từ trong danh sách bài 1–2.",
       "difficulty": "medium",
@@ -1485,15 +1485,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–2",
-      "prompt": "Vận dụng: Câu “咖啡很贵。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Cà phê rất đắt.”.",
       "options": [
-        "Cô ấy rất đẹp.",
-        "Máy bay rất mới.",
-        "Cà phê rất đắt.",
-        "Bút lông rất đắt."
+        "咖啡根贵。",
+        "咖啡很费。",
+        "咖啡很贺。",
+        "咖啡很贵。"
       ],
       "accepted": [
-        "Cà phê rất đắt."
+        "咖啡很贵。"
       ],
       "explanation": "咖啡很贵。 — Cà phê rất đắt. Câu dùng từ trong danh sách bài 1–2.",
       "difficulty": "medium",
@@ -1502,15 +1502,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–2",
-      "prompt": "Vận dụng: Câu “烤鸭很便宜。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Vịt quay rất rẻ.”.",
       "options": [
-        "Máy bay rất mới.",
-        "Vịt quay rất rẻ.",
-        "Cô ấy rất đẹp.",
-        "Anh ấy rất đẹp trai."
+        "烤鸭根便宜。",
+        "烤鸭很便宜。",
+        "烤鸭跟便宜。",
+        "烤鸭恨便宜。"
       ],
       "accepted": [
-        "Vịt quay rất rẻ."
+        "烤鸭很便宜。"
       ],
       "explanation": "烤鸭很便宜。 — Vịt quay rất rẻ. Câu dùng từ trong danh sách bài 1–2.",
       "difficulty": "medium",
@@ -1519,15 +1519,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–2",
-      "prompt": "Vận dụng: Câu “毛笔很贵。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Bút lông rất đắt.”.",
       "options": [
-        "Cô ấy rất đẹp.",
-        "Cà phê rất đắt.",
-        "Máy bay rất mới.",
-        "Bút lông rất đắt."
+        "毛笔很遗。",
+        "毛笔根贵。",
+        "毛笔恨贵。",
+        "毛笔很贵。"
       ],
       "accepted": [
-        "Bút lông rất đắt."
+        "毛笔很贵。"
       ],
       "explanation": "毛笔很贵。 — Bút lông rất đắt. Câu dùng từ trong danh sách bài 1–2.",
       "difficulty": "medium",
@@ -1536,15 +1536,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–2",
-      "prompt": "Vận dụng: Câu “飞机很新。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Máy bay rất mới.”.",
       "options": [
-        "Máy bay rất mới.",
-        "Cô ấy rất đẹp.",
-        "Anh ấy rất đẹp trai.",
-        "Vịt quay rất rẻ."
+        "飞机很亲。",
+        "飞机恨新。",
+        "飞机跟新。",
+        "飞机很新。"
       ],
       "accepted": [
-        "Máy bay rất mới."
+        "飞机很新。"
       ],
       "explanation": "飞机很新。 — Máy bay rất mới. Câu dùng từ trong danh sách bài 1–2.",
       "difficulty": "medium",
@@ -1553,15 +1553,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–2",
-      "prompt": "Vận dụng: Câu “你呢？” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Còn bạn thì sao?”.",
       "options": [
-        "Bạn có phải là người Nhật không?",
-        "Còn bạn thì sao?",
-        "Bạn là người nước nào?",
-        "Bạn tên là gì?"
+        "你呢？",
+        "伱呢？",
+        "他呢？",
+        "你吧？"
       ],
       "accepted": [
-        "Còn bạn thì sao?"
+        "你呢？"
       ],
       "explanation": "你呢？ — Còn bạn thì sao? Câu dùng từ trong danh sách bài 1–2.",
       "difficulty": "medium",

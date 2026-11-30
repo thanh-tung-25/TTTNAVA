@@ -520,9 +520,9 @@
       "title": "Từ mới bài 5",
       "prompt": "Chọn Hán tự có phiên âm “yào” và nghĩa “Muốn, cần, phải”.",
       "options": [
-        "少",
-        "想",
-        "快",
+        "腰",
+        "耍",
+        "票",
         "要"
       ],
       "accepted": [
@@ -538,10 +538,10 @@
       "title": "Từ mới bài 5",
       "prompt": "Chọn Hán tự có phiên âm “xiǎng” và nghĩa “Muốn, nhớ, nghĩ”.",
       "options": [
-        "我",
-        "美",
-        "想",
-        "吗"
+        "霜",
+        "箱",
+        "湘",
+        "想"
       ],
       "accepted": [
         "想"
@@ -556,10 +556,10 @@
       "title": "Từ mới bài 5",
       "prompt": "Chọn Hán tự có phiên âm “chī” và nghĩa “Ăn”.",
       "options": [
-        "种",
+        "乞",
+        "气",
         "吃",
-        "这",
-        "碗"
+        "叱"
       ],
       "accepted": [
         "吃"
@@ -574,9 +574,9 @@
       "title": "Từ mới bài 5",
       "prompt": "Chọn Hán tự có phiên âm “chá” và nghĩa “Trà”.",
       "options": [
-        "有",
-        "八",
-        "七",
+        "余",
+        "荼",
+        "涂",
         "茶"
       ],
       "accepted": [
@@ -628,10 +628,10 @@
       "title": "Từ mới bài 5",
       "prompt": "Chọn Hán tự có phiên âm “bēi” và nghĩa “Ly, cốc”.",
       "options": [
-        "种",
         "杯",
-        "国",
-        "本"
+        "坏",
+        "怀",
+        "环"
       ],
       "accepted": [
         "杯"
@@ -646,10 +646,10 @@
       "title": "Từ mới bài 5",
       "prompt": "Chọn Hán tự có phiên âm “bēizi” và nghĩa “Cái cốc”.",
       "options": [
+        "怀子",
+        "环子",
         "杯子",
-        "包子",
-        "椰子",
-        "饺子"
+        "坏子"
       ],
       "accepted": [
         "杯子"
@@ -664,10 +664,10 @@
       "title": "Từ mới bài 5",
       "prompt": "Chọn Hán tự có phiên âm “yìdiǎnr” và nghĩa “Một chút”.",
       "options": [
+        "一店儿",
         "一点儿",
-        "有点儿",
-        "汉语书",
-        "一杯茶"
+        "一占儿",
+        "一站儿"
       ],
       "accepted": [
         "一点儿"
@@ -683,9 +683,9 @@
       "prompt": "Chọn Hán tự có phiên âm “mǎi” và nghĩa “Mua”.",
       "options": [
         "买",
-        "帅",
-        "贵",
-        "五"
+        "头",
+        "卖",
+        "实"
       ],
       "accepted": [
         "买"
@@ -700,10 +700,10 @@
       "title": "Từ mới bài 5",
       "prompt": "Chọn Hán tự có phiên âm “mài” và nghĩa “Bán”.",
       "options": [
+        "续",
         "卖",
-        "进",
-        "张",
-        "很"
+        "读",
+        "买"
       ],
       "accepted": [
         "卖"
@@ -718,10 +718,10 @@
       "title": "Từ mới bài 5",
       "prompt": "Chọn Hán tự có phiên âm “gè” và nghĩa “Lượng từ chung”.",
       "options": [
-        "马",
+        "介",
+        "人",
         "个",
-        "条",
-        "棵"
+        "大"
       ],
       "accepted": [
         "个"
@@ -736,10 +736,10 @@
       "title": "Từ mới bài 5",
       "prompt": "Chọn Hán tự có phiên âm “mǐfàn” và nghĩa “Cơm trắng”.",
       "options": [
-        "朋友",
-        "杯子",
-        "包子",
-        "米饭"
+        "来饭",
+        "米饭",
+        "米饮",
+        "米饱"
       ],
       "accepted": [
         "米饭"
@@ -754,10 +754,10 @@
       "title": "Từ mới bài 5",
       "prompt": "Chọn Hán tự có phiên âm “jīn” và nghĩa “Cân Trung Quốc (500 g)”.",
       "options": [
-        "六",
+        "斥",
         "斤",
-        "难",
-        "少"
+        "近",
+        "所"
       ],
       "accepted": [
         "斤"
@@ -772,10 +772,10 @@
       "title": "Từ mới bài 5",
       "prompt": "Chọn Hán tự có phiên âm “háishi” và nghĩa “Hay là”.",
       "options": [
+        "怀是",
+        "还旦",
         "还是",
-        "请假",
-        "请问",
-        "我们"
+        "还昰"
       ],
       "accepted": [
         "还是"
@@ -790,9 +790,9 @@
       "title": "Từ mới bài 5",
       "prompt": "Chọn Hán tự có phiên âm “wǎn” và nghĩa “Bát”.",
       "options": [
-        "条",
-        "个",
-        "茶",
+        "惋",
+        "豌",
+        "腕",
         "碗"
       ],
       "accepted": [
@@ -808,9 +808,9 @@
       "title": "Từ mới bài 5",
       "prompt": "Chọn Hán tự có phiên âm “yígòng” và nghĩa “Tổng cộng”.",
       "options": [
-        "下午",
-        "小姐",
-        "名字",
+        "二共",
+        "丨共",
+        "十共",
         "一共"
       ],
       "accepted": [
@@ -826,9 +826,9 @@
       "title": "Từ mới bài 5",
       "prompt": "Chọn Hán tự có phiên âm “è” và nghĩa “Đói”.",
       "options": [
-        "到",
-        "九",
-        "近",
+        "峨",
+        "俄",
+        "鹅",
         "饿"
       ],
       "accepted": [
@@ -845,9 +845,9 @@
       "prompt": "Chọn Hán tự có phiên âm “kuài” và nghĩa “Nhanh”.",
       "options": [
         "快",
-        "三",
-        "饱",
-        "本"
+        "诀",
+        "块",
+        "决"
       ],
       "accepted": [
         "快"
@@ -880,10 +880,10 @@
       "title": "Từ mới bài 5",
       "prompt": "Chọn Hán tự có phiên âm “jǐ” và nghĩa “Mấy”.",
       "options": [
-        "两",
-        "几",
-        "他",
-        "是"
+        "九",
+        "儿",
+        "凡",
+        "几"
       ],
       "accepted": [
         "几"
@@ -899,9 +899,9 @@
       "prompt": "Chọn Hán tự có phiên âm “dì” và nghĩa “Tiền tố chỉ thứ tự”.",
       "options": [
         "第",
-        "不",
-        "也",
-        "字"
+        "笛",
+        "弟",
+        "梯"
       ],
       "accepted": [
         "第"
@@ -917,9 +917,9 @@
       "prompt": "Chọn Hán tự có phiên âm “biéde” và nghĩa “Khác”.",
       "options": [
         "别的",
+        "别勺",
         "利的",
-        "到的",
-        "列的"
+        "到的"
       ],
       "accepted": [
         "别的"
@@ -970,9 +970,9 @@
       "title": "Từ mới bài 5",
       "prompt": "Chọn Hán tự có phiên âm “zhǒng” và nghĩa “Loại”.",
       "options": [
-        "几",
-        "呢",
-        "钱",
+        "和",
+        "冲",
+        "钟",
         "种"
       ],
       "accepted": [
@@ -988,10 +988,10 @@
       "title": "Từ mới bài 5",
       "prompt": "Chọn Hán tự có phiên âm “shù” và nghĩa “Cây”.",
       "options": [
-        "近",
+        "村",
         "树",
-        "帅",
-        "进"
+        "对",
+        "权"
       ],
       "accepted": [
         "树"
@@ -1026,8 +1026,8 @@
       "options": [
         "是",
         "菜",
-        "十",
-        "远"
+        "采",
+        "彩"
       ],
       "accepted": [
         "菜"
@@ -1062,8 +1062,8 @@
       "options": [
         "青菜",
         "蔬菜",
-        "奶茶",
-        "越南"
+        "青采",
+        "青彩"
       ],
       "accepted": [
         "青菜"
@@ -1078,10 +1078,10 @@
       "title": "Từ mới bài 5",
       "prompt": "Chọn Hán tự có phiên âm “shūcài” và nghĩa “Rau củ”.",
       "options": [
-        "苹果",
-        "这些",
+        "蔬采",
         "蔬菜",
-        "青菜"
+        "青菜",
+        "蔬彩"
       ],
       "accepted": [
         "蔬菜"
@@ -1096,10 +1096,10 @@
       "title": "Từ mới bài 5",
       "prompt": "Chọn Hán tự có phiên âm “xīnxiān” và nghĩa “Tươi”.",
       "options": [
-        "宿舍",
-        "别的",
+        "亲鲜",
         "新鲜",
-        "那些"
+        "斩鲜",
+        "薪鲜"
       ],
       "accepted": [
         "新鲜"
@@ -1168,10 +1168,10 @@
       "title": "Từ mới bài 5",
       "prompt": "Chọn Hán tự có phiên âm “nǎichá” và nghĩa “Trà sữa”.",
       "options": [
+        "奶涂",
+        "奶荼",
         "奶茶",
-        "中国",
-        "泡茶",
-        "香蕉"
+        "奶余"
       ],
       "accepted": [
         "奶茶"
@@ -1186,10 +1186,10 @@
       "title": "Từ mới bài 5",
       "prompt": "Chọn Hán tự có phiên âm “pào chá” và nghĩa “Pha trà”.",
       "options": [
-        "大家",
-        "泡茶",
-        "奶茶",
-        "女士"
+        "泡涂",
+        "泡荼",
+        "泡余",
+        "泡茶"
       ],
       "accepted": [
         "泡茶"
@@ -1204,10 +1204,10 @@
       "title": "Từ mới bài 5",
       "prompt": "Chọn Hán tự có phiên âm “fàn” và nghĩa “Cơm, bữa ăn”.",
       "options": [
-        "喝",
+        "饮",
         "饭",
-        "有",
-        "块"
+        "板",
+        "饱"
       ],
       "accepted": [
         "饭"
@@ -1222,10 +1222,10 @@
       "title": "Từ mới bài 5",
       "prompt": "Chọn Hán tự có phiên âm “fànguǎn” và nghĩa “Quán cơm, quán ăn”.",
       "options": [
-        "先生",
+        "饮馆",
+        "板馆",
         "饭馆",
-        "她们",
-        "饭店"
+        "饱馆"
       ],
       "accepted": [
         "饭馆"
@@ -1240,10 +1240,10 @@
       "title": "Từ mới bài 5",
       "prompt": "Chọn Hán tự có phiên âm “fàndiàn” và nghĩa “Nhà hàng”.",
       "options": [
-        "请坐",
-        "饭店",
-        "饭馆",
-        "馒头"
+        "饭站",
+        "饭点",
+        "饭占",
+        "饭店"
       ],
       "accepted": [
         "饭店"
@@ -1258,10 +1258,10 @@
       "title": "Từ mới bài 5",
       "prompt": "Chọn Hán tự có phiên âm “gōngjīn” và nghĩa “Kilôgam”.",
       "options": [
-        "公司",
+        "公近",
+        "公所",
         "公斤",
-        "馒头",
-        "您好"
+        "公斥"
       ],
       "accepted": [
         "公斤"
@@ -1276,10 +1276,10 @@
       "title": "Từ mới bài 5",
       "prompt": "Chọn Hán tự có phiên âm “bǎo” và nghĩa “No”.",
       "options": [
+        "抱",
+        "泡",
         "饱",
-        "离",
-        "远",
-        "吗"
+        "跑"
       ],
       "accepted": [
         "饱"
@@ -1294,10 +1294,10 @@
       "title": "Từ mới bài 5",
       "prompt": "Chọn Hán tự có phiên âm “màn” và nghĩa “Chậm”.",
       "options": [
-        "幅",
+        "馒",
+        "曼",
         "慢",
-        "都",
-        "张"
+        "漫"
       ],
       "accepted": [
         "慢"
@@ -1312,9 +1312,9 @@
       "title": "Từ mới bài 5",
       "prompt": "Chọn Hán tự có phiên âm “yǒudiǎnr” và nghĩa “Hơi, có một chút”.",
       "options": [
-        "日本人",
-        "中国人",
-        "一点儿",
+        "有店儿",
+        "月点儿",
+        "有站儿",
         "有点儿"
       ],
       "accepted": [
@@ -1330,10 +1330,10 @@
       "title": "Từ mới bài 5",
       "prompt": "Chọn Hán tự có phiên âm “liǎng” và nghĩa “Hai (dùng khi đếm số lượng)”.",
       "options": [
-        "美",
-        "叫",
-        "两",
-        "的"
+        "雨",
+        "再",
+        "而",
+        "两"
       ],
       "accepted": [
         "两"
@@ -1348,10 +1348,10 @@
       "title": "Từ mới bài 5",
       "prompt": "Chọn Hán tự có phiên âm “yì wǎn mǐfàn” và nghĩa “Một bát cơm”.",
       "options": [
-        "一杯奶茶",
         "一碗米饭",
-        "一点儿",
-        "人民广场"
+        "一碗米饱",
+        "一碗来饭",
+        "一碗米板"
       ],
       "accepted": [
         "一碗米饭"
@@ -1366,10 +1366,10 @@
       "title": "Từ mới bài 5",
       "prompt": "Chọn Hán tự có phiên âm “yì bēi chá” và nghĩa “Một cốc trà”.",
       "options": [
-        "一点儿",
-        "中国人",
+        "丨杯茶",
         "一杯茶",
-        "大家好"
+        "一怀茶",
+        "十杯茶"
       ],
       "accepted": [
         "一杯茶"
@@ -1384,9 +1384,9 @@
       "title": "Từ mới bài 5",
       "prompt": "Chọn Hán tự có phiên âm “yì bēi nǎichá” và nghĩa “Một cốc trà sữa”.",
       "options": [
-        "一碗米饭",
-        "一杯茶",
-        "人民广场",
+        "丨杯奶茶",
+        "一怀奶茶",
+        "一杯奶余",
         "一杯奶茶"
       ],
       "accepted": [
@@ -1564,10 +1564,10 @@
       "title": "Từ mới bài 5",
       "prompt": "Chọn Hán tự có phiên âm “xīguā” và nghĩa “Dưa hấu”.",
       "options": [
-        "学生",
-        "公斤",
-        "黄瓜",
-        "西瓜"
+        "洒瓜",
+        "四瓜",
+        "西瓜",
+        "晒瓜"
       ],
       "accepted": [
         "西瓜"
@@ -1654,9 +1654,9 @@
       "title": "Từ mới bài 5",
       "prompt": "Chọn Hán tự có phiên âm “zhāng” và nghĩa “Lượng từ cho tờ, vật phẳng”.",
       "options": [
-        "男",
-        "三",
-        "一",
+        "账",
+        "帐",
+        "涨",
         "张"
       ],
       "accepted": [
@@ -1672,10 +1672,10 @@
       "title": "Từ mới bài 5",
       "prompt": "Chọn Hán tự có phiên âm “kē” và nghĩa “Lượng từ cho cây”.",
       "options": [
-        "国",
-        "棵",
-        "张",
-        "六"
+        "果",
+        "颗",
+        "课",
+        "棵"
       ],
       "accepted": [
         "棵"
@@ -1690,10 +1690,10 @@
       "title": "Từ mới bài 5",
       "prompt": "Chọn Hán tự có phiên âm “duǒ” và nghĩa “Lượng từ cho bông hoa”.",
       "options": [
+        "设",
+        "机",
         "朵",
-        "卖",
-        "有",
-        "钱"
+        "没"
       ],
       "accepted": [
         "朵"
@@ -1708,10 +1708,10 @@
       "title": "Từ mới bài 5",
       "prompt": "Chọn Hán tự có phiên âm “tiáo” và nghĩa “Lượng từ cho vật dài”.",
       "options": [
-        "小",
-        "我",
-        "吃",
-        "条"
+        "杂",
+        "休",
+        "条",
+        "亲"
       ],
       "accepted": [
         "条"
@@ -1726,10 +1726,10 @@
       "title": "Từ mới bài 5",
       "prompt": "Chọn Hán tự có phiên âm “zhī” và nghĩa “Lượng từ cho động vật”.",
       "options": [
-        "它",
+        "叽",
         "只",
-        "很",
-        "十"
+        "织",
+        "叹"
       ],
       "accepted": [
         "只"
@@ -1744,10 +1744,10 @@
       "title": "Từ mới bài 5",
       "prompt": "Chọn Hán tự có phiên âm “fú” và nghĩa “Lượng từ cho tranh”.",
       "options": [
-        "还",
         "幅",
-        "三",
-        "杯"
+        "福",
+        "蝠",
+        "富"
       ],
       "accepted": [
         "幅"
@@ -1762,9 +1762,9 @@
       "title": "Từ mới bài 5",
       "prompt": "Chọn Hán tự có phiên âm “miàn” và nghĩa “Lượng từ cho gương, cờ và một số vật có mặt phẳng”.",
       "options": [
-        "你",
-        "多",
-        "吃",
+        "百",
+        "而",
+        "西",
         "面"
       ],
       "accepted": [
@@ -1780,10 +1780,10 @@
       "title": "Từ mới bài 5",
       "prompt": "Chọn Hán tự có phiên âm “běn” và nghĩa “Lượng từ cho sách”.",
       "options": [
-        "帅",
-        "四",
+        "末",
         "本",
-        "门"
+        "木",
+        "未"
       ],
       "accepted": [
         "本"
@@ -1798,10 +1798,10 @@
       "title": "Từ mới bài 5",
       "prompt": "Chọn Hán tự có phiên âm “kuài” và nghĩa “Lượng từ cho miếng, khối”.",
       "options": [
-        "贵",
-        "几",
-        "块",
-        "旧"
+        "快",
+        "决",
+        "诀",
+        "块"
       ],
       "accepted": [
         "块"
@@ -1814,15 +1814,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–5",
-      "prompt": "Vận dụng: Câu “你要吃什么？” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Bạn muốn ăn gì?”.",
       "options": [
-        "Bạn muốn ăn gì?",
-        "Tôi muốn một bát cơm.",
-        "Tôi muốn mua hai chiếc bánh bao.",
-        "Cô ấy muốn ăn sủi cảo."
+        "你要叱什么？",
+        "你票吃什么？",
+        "你腰吃什么？",
+        "你要吃什么？"
       ],
       "accepted": [
-        "Bạn muốn ăn gì?"
+        "你要吃什么？"
       ],
       "explanation": "你要吃什么？ — Bạn muốn ăn gì? Câu dùng từ trong danh sách bài 1–5.",
       "difficulty": "medium",
@@ -1831,15 +1831,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–5",
-      "prompt": "Vận dụng: Câu “我要一碗米饭。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi muốn một bát cơm.”.",
       "options": [
-        "Tôi muốn một bát cơm.",
-        "Tôi muốn uống một cốc trà sữa.",
-        "Tôi muốn uống một cốc trà.",
-        "Tôi còn muốn thêm một chút cơm."
+        "我要一腕米饭。",
+        "我要一碗米饭。",
+        "我要一惋米饭。",
+        "我要一碗米饮。"
       ],
       "accepted": [
-        "Tôi muốn một bát cơm."
+        "我要一碗米饭。"
       ],
       "explanation": "我要一碗米饭。 — Tôi muốn một bát cơm. Câu dùng từ trong danh sách bài 1–5.",
       "difficulty": "medium",
@@ -1848,15 +1848,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–5",
-      "prompt": "Vận dụng: Câu “你喝茶还是牛奶？” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Bạn uống trà hay sữa bò?”.",
       "options": [
-        "Tôi muốn uống một cốc trà.",
-        "Tôi muốn uống một cốc trà sữa.",
-        "Bạn muốn ăn gì?",
-        "Bạn uống trà hay sữa bò?"
+        "你喝茶还是牛奶？",
+        "你渴茶还是牛奶？",
+        "你喝茶还是生奶？",
+        "你揭茶还是牛奶？"
       ],
       "accepted": [
-        "Bạn uống trà hay sữa bò?"
+        "你喝茶还是牛奶？"
       ],
       "explanation": "你喝茶还是牛奶？ — Bạn uống trà hay sữa bò? Câu dùng từ trong danh sách bài 1–5.",
       "difficulty": "medium",
@@ -1865,15 +1865,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–5",
-      "prompt": "Vận dụng: Câu “我想买两个包子。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi muốn mua hai chiếc bánh bao.”.",
       "options": [
-        "Tôi muốn mua hai quyển sách tiếng Hán.",
-        "Tôi muốn mua hai chiếc bánh bao.",
-        "Tôi muốn mua một quyển sách tiếng Hán.",
-        "Tôi muốn mua hai kilôgam chuối."
+        "我想头两个包子。",
+        "我想买两个包子。",
+        "戎想买两个包子。",
+        "我想买两人包子。"
       ],
       "accepted": [
-        "Tôi muốn mua hai chiếc bánh bao."
+        "我想买两个包子。"
       ],
       "explanation": "我想买两个包子。 — Tôi muốn mua hai chiếc bánh bao. Câu dùng từ trong danh sách bài 1–5.",
       "difficulty": "medium",
@@ -1882,15 +1882,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–5",
-      "prompt": "Vận dụng: Câu “这些苹果很新鲜。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Những quả táo này rất tươi.”.",
       "options": [
-        "Anh ấy rất no.",
-        "Những quả táo này rất tươi.",
-        "Những loại hoa quả này rất rẻ.",
-        "Cái cây này rất to."
+        "这些苹果很薪鲜。",
+        "这些苹果很新鲜。",
+        "这些苹果恨新鲜。",
+        "过些苹果很新鲜。"
       ],
       "accepted": [
-        "Những quả táo này rất tươi."
+        "这些苹果很新鲜。"
       ],
       "explanation": "这些苹果很新鲜。 — Những quả táo này rất tươi. Câu dùng từ trong danh sách bài 1–5.",
       "difficulty": "medium",
@@ -1899,15 +1899,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–5",
-      "prompt": "Vận dụng: Câu “我有点儿饿。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi hơi đói.”.",
       "options": [
-        "Tôi muốn mua hai kilôgam chuối.",
-        "Tôi muốn một bát cơm.",
-        "Tôi muốn uống một cốc trà.",
-        "Tôi hơi đói."
+        "戒有点儿饿。",
+        "戎有点儿饿。",
+        "我有点儿饿。",
+        "我有占儿饿。"
       ],
       "accepted": [
-        "Tôi hơi đói."
+        "我有点儿饿。"
       ],
       "explanation": "我有点儿饿。 — Tôi hơi đói. Câu dùng từ trong danh sách bài 1–5.",
       "difficulty": "medium",
@@ -1916,15 +1916,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–5",
-      "prompt": "Vận dụng: Câu “他很饱。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Anh ấy rất no.”.",
       "options": [
-        "Cái cây này rất to.",
-        "Cô ấy muốn ăn sủi cảo.",
-        "Những quả táo này rất tươi.",
-        "Anh ấy rất no."
+        "他根饱。",
+        "地很饱。",
+        "他很饱。",
+        "她很饱。"
       ],
       "accepted": [
-        "Anh ấy rất no."
+        "他很饱。"
       ],
       "explanation": "他很饱。 — Anh ấy rất no. Câu dùng từ trong danh sách bài 1–5.",
       "difficulty": "medium",
@@ -1933,15 +1933,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–5",
-      "prompt": "Vận dụng: Câu “我想喝一杯奶茶。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi muốn uống một cốc trà sữa.”.",
       "options": [
-        "Tôi muốn uống một cốc trà sữa.",
-        "Tôi muốn uống một cốc trà.",
-        "Tôi muốn một bát cơm.",
-        "Bạn uống trà hay sữa bò?"
+        "我想喝一杯奶茶。",
+        "我想喝一环奶茶。",
+        "我箱喝一杯奶茶。",
+        "我湘喝一杯奶茶。"
       ],
       "accepted": [
-        "Tôi muốn uống một cốc trà sữa."
+        "我想喝一杯奶茶。"
       ],
       "explanation": "我想喝一杯奶茶。 — Tôi muốn uống một cốc trà sữa. Câu dùng từ trong danh sách bài 1–5.",
       "difficulty": "medium",
@@ -1950,15 +1950,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–5",
-      "prompt": "Vận dụng: Câu “牛肉多少钱一斤？” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Thịt bò bao nhiêu tiền một cân Trung Quốc?”.",
       "options": [
-        "Thịt bò bao nhiêu tiền một cân Trung Quốc?",
-        "Tôi muốn mua một quyển sách tiếng Hán.",
-        "Tôi muốn một bát cơm.",
-        "Tôi muốn uống một cốc trà."
+        "牛肉多少钱一斤？",
+        "牛肉外少钱一斤？",
+        "牛肉夕少钱一斤？",
+        "牛肉多少残一斤？"
       ],
       "accepted": [
-        "Thịt bò bao nhiêu tiền một cân Trung Quốc?"
+        "牛肉多少钱一斤？"
       ],
       "explanation": "牛肉多少钱一斤？ — Thịt bò bao nhiêu tiền một cân Trung Quốc? Câu dùng từ trong danh sách bài 1–5.",
       "difficulty": "medium",
@@ -1967,15 +1967,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–5",
-      "prompt": "Vận dụng: Câu “一共五十块钱。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tổng cộng năm mươi đồng.”.",
       "options": [
-        "Tổng cộng năm mươi đồng.",
-        "Tôi còn muốn thêm một chút cơm.",
-        "Tôi muốn uống một cốc trà sữa.",
-        "Tôi muốn uống một cốc trà."
+        "二共五十块钱。",
+        "一共五十块钱。",
+        "一共五十块线。",
+        "丨共五十块钱。"
       ],
       "accepted": [
-        "Tổng cộng năm mươi đồng."
+        "一共五十块钱。"
       ],
       "explanation": "一共五十块钱。 — Tổng cộng năm mươi đồng. Câu dùng từ trong danh sách bài 1–5.",
       "difficulty": "medium",
@@ -1984,15 +1984,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–5",
-      "prompt": "Vận dụng: Câu “我还要一点儿米饭。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi còn muốn thêm một chút cơm.”.",
       "options": [
-        "Tôi còn muốn thêm một chút cơm.",
-        "Tôi muốn một bát cơm.",
-        "Tôi muốn uống một cốc trà.",
-        "Tôi muốn uống một cốc trà sữa."
+        "我还要十点儿米饭。",
+        "我还要一点儿米饭。",
+        "我还要一占儿米饭。",
+        "我还票一点儿米饭。"
       ],
       "accepted": [
-        "Tôi còn muốn thêm một chút cơm."
+        "我还要一点儿米饭。"
       ],
       "explanation": "我还要一点儿米饭。 — Tôi còn muốn thêm một chút cơm. Câu dùng từ trong danh sách bài 1–5.",
       "difficulty": "medium",
@@ -2001,15 +2001,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–5",
-      "prompt": "Vận dụng: Câu “这些水果很便宜。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Những loại hoa quả này rất rẻ.”.",
       "options": [
-        "Đây là loại hoa quả gì?",
-        "Cái cây này rất to.",
-        "Những quả táo này rất tươi.",
-        "Những loại hoa quả này rất rẻ."
+        "这些水果根便宜。",
+        "这些水果恨便宜。",
+        "达些水果很便宜。",
+        "这些水果很便宜。"
       ],
       "accepted": [
-        "Những loại hoa quả này rất rẻ."
+        "这些水果很便宜。"
       ],
       "explanation": "这些水果很便宜。 — Những loại hoa quả này rất rẻ. Câu dùng từ trong danh sách bài 1–5.",
       "difficulty": "medium",
@@ -2018,15 +2018,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–5",
-      "prompt": "Vận dụng: Câu “我要买两公斤香蕉。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi muốn mua hai kilôgam chuối.”.",
       "options": [
-        "Tôi muốn mua hai chiếc bánh bao.",
-        "Tôi muốn mua một quyển sách tiếng Hán.",
-        "Tôi muốn mua hai quyển sách tiếng Hán.",
-        "Tôi muốn mua hai kilôgam chuối."
+        "我要实两公斤香蕉。",
+        "我要买两公近香蕉。",
+        "我要买两公斤香蕉。",
+        "我要买而公斤香蕉。"
       ],
       "accepted": [
-        "Tôi muốn mua hai kilôgam chuối."
+        "我要买两公斤香蕉。"
       ],
       "explanation": "我要买两公斤香蕉。 — Tôi muốn mua hai kilôgam chuối. Câu dùng từ trong danh sách bài 1–5.",
       "difficulty": "medium",
@@ -2035,15 +2035,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–5",
-      "prompt": "Vận dụng: Câu “她想吃饺子。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Cô ấy muốn ăn sủi cảo.”.",
       "options": [
-        "Anh ấy rất no.",
-        "Cô ấy muốn ăn sủi cảo.",
-        "Tôi muốn một bát cơm.",
-        "Bạn muốn ăn gì?"
+        "她想吃饺子。",
+        "地想吃饺子。",
+        "她霜吃饺子。",
+        "她箱吃饺子。"
       ],
       "accepted": [
-        "Cô ấy muốn ăn sủi cảo."
+        "她想吃饺子。"
       ],
       "explanation": "她想吃饺子。 — Cô ấy muốn ăn sủi cảo. Câu dùng từ trong danh sách bài 1–5.",
       "difficulty": "medium",
@@ -2052,15 +2052,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–5",
-      "prompt": "Vận dụng: Câu “我要其他的蔬菜。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi muốn các loại rau củ khác.”.",
       "options": [
-        "Tôi muốn các loại rau củ khác.",
-        "Tôi muốn mua hai kilôgam chuối.",
-        "Tôi muốn uống một cốc trà.",
-        "Tôi muốn một bát cơm."
+        "我要其他的蔬菜。",
+        "我票其他的蔬菜。",
+        "我要其他勺蔬菜。",
+        "我要其地的蔬菜。"
       ],
       "accepted": [
-        "Tôi muốn các loại rau củ khác."
+        "我要其他的蔬菜。"
       ],
       "explanation": "我要其他的蔬菜。 — Tôi muốn các loại rau củ khác. Câu dùng từ trong danh sách bài 1–5.",
       "difficulty": "medium",
@@ -2069,15 +2069,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–5",
-      "prompt": "Vận dụng: Câu “我想买一本汉语书。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi muốn mua một quyển sách tiếng Hán.”.",
       "options": [
-        "Tôi muốn uống một cốc trà.",
-        "Tôi muốn mua một quyển sách tiếng Hán.",
-        "Tôi muốn một bát cơm.",
-        "Tôi muốn mua hai quyển sách tiếng Hán."
+        "找想买一本汉语书。",
+        "我想头一本汉语书。",
+        "戎想买一本汉语书。",
+        "我想买一本汉语书。"
       ],
       "accepted": [
-        "Tôi muốn mua một quyển sách tiếng Hán."
+        "我想买一本汉语书。"
       ],
       "explanation": "我想买一本汉语书。 — Tôi muốn mua một quyển sách tiếng Hán. Câu dùng từ trong danh sách bài 1–5.",
       "difficulty": "medium",
@@ -2086,15 +2086,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–5",
-      "prompt": "Vận dụng: Câu “这棵树很大。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Cái cây này rất to.”.",
       "options": [
-        "Những loại hoa quả này rất rẻ.",
-        "Cái cây này rất to.",
-        "Những quả táo này rất tươi.",
-        "Anh ấy rất no."
+        "这棵树很犬。",
+        "这棵树很大。",
+        "这棵树很太。",
+        "这棵权很大。"
       ],
       "accepted": [
-        "Cái cây này rất to."
+        "这棵树很大。"
       ],
       "explanation": "这棵树很大。 — Cái cây này rất to. Câu dùng từ trong danh sách bài 1–5.",
       "difficulty": "medium",
@@ -2103,15 +2103,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–5",
-      "prompt": "Vận dụng: Câu “我想买两本汉语书。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi muốn mua hai quyển sách tiếng Hán.”.",
       "options": [
-        "Tôi muốn mua một quyển sách tiếng Hán.",
-        "Tôi muốn mua hai chiếc bánh bao.",
-        "Tôi muốn mua hai quyển sách tiếng Hán.",
-        "Tôi muốn mua hai kilôgam chuối."
+        "我想买两末汉语书。",
+        "我想实两本汉语书。",
+        "我想买两本汉语书。",
+        "我想买两木汉语书。"
       ],
       "accepted": [
-        "Tôi muốn mua hai quyển sách tiếng Hán."
+        "我想买两本汉语书。"
       ],
       "explanation": "我想买两本汉语书。 — Tôi muốn mua hai quyển sách tiếng Hán. Câu dùng từ trong danh sách bài 1–5.",
       "difficulty": "medium",
@@ -2120,15 +2120,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–5",
-      "prompt": "Vận dụng: Câu “这是什么水果？” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Đây là loại hoa quả gì?”.",
       "options": [
-        "Những loại hoa quả này rất rẻ.",
-        "Bạn muốn ăn gì?",
-        "Những quả táo này rất tươi.",
-        "Đây là loại hoa quả gì?"
+        "这早什么水果？",
+        "这昰什么水果？",
+        "达是什么水果？",
+        "这是什么水果？"
       ],
       "accepted": [
-        "Đây là loại hoa quả gì?"
+        "这是什么水果？"
       ],
       "explanation": "这是什么水果？ — Đây là loại hoa quả gì? Câu dùng từ trong danh sách bài 1–5.",
       "difficulty": "medium",
@@ -2137,15 +2137,15 @@
     {
       "type": "choice",
       "title": "Vận dụng từ bài 1–5",
-      "prompt": "Vận dụng: Câu “我想喝一杯茶。” có nghĩa là gì?",
+      "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi muốn uống một cốc trà.”.",
       "options": [
-        "Tôi muốn một bát cơm.",
-        "Tôi muốn uống một cốc trà.",
-        "Tôi muốn uống một cốc trà sữa.",
-        "Tôi còn muốn thêm một chút cơm."
+        "我想喝一杯荼。",
+        "找想喝一杯茶。",
+        "我想喝一杯茶。",
+        "我湘喝一杯茶。"
       ],
       "accepted": [
-        "Tôi muốn uống một cốc trà."
+        "我想喝一杯茶。"
       ],
       "explanation": "我想喝一杯茶。 — Tôi muốn uống một cốc trà. Câu dùng từ trong danh sách bài 1–5.",
       "difficulty": "medium",

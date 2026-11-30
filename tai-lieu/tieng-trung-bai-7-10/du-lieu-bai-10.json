@@ -412,10 +412,10 @@
       "title": "Từ mới bài 10",
       "prompt": "Chọn Hán tự có phiên âm “bàba” và nghĩa “Bố”.",
       "options": [
-        "老爸",
-        "出来",
+        "爸爹",
         "爸爸",
-        "电影"
+        "爹爸",
+        "斧爸"
       ],
       "accepted": [
         "爸爸"
@@ -448,9 +448,9 @@
       "title": "Từ mới bài 10",
       "prompt": "Chọn Hán tự có phiên âm “dìdi” và nghĩa “Em trai”.",
       "options": [
-        "下课",
-        "阴天",
-        "公斤",
+        "弟剃",
+        "剃弟",
+        "第弟",
         "弟弟"
       ],
       "accepted": [
@@ -466,10 +466,10 @@
       "title": "Từ mới bài 10",
       "prompt": "Chọn Hán tự có phiên âm “mèimei” và nghĩa “Em gái”.",
       "options": [
-        "她们",
+        "妹昧",
+        "妹沫",
         "妹妹",
-        "容易",
-        "等等"
+        "昧妹"
       ],
       "accepted": [
         "妹妹"
@@ -484,10 +484,10 @@
       "title": "Từ mới bài 10",
       "prompt": "Chọn Hán tự có phiên âm “gēge” và nghĩa “Anh trai”.",
       "options": [
-        "橘子",
-        "走路",
-        "哥哥",
-        "帅哥"
+        "可哥",
+        "呵哥",
+        "哥歌",
+        "哥哥"
       ],
       "accepted": [
         "哥哥"
@@ -502,10 +502,10 @@
       "title": "Từ mới bài 10",
       "prompt": "Chọn Hán tự có phiên âm “jiějie” và nghĩa “Chị gái”.",
       "options": [
-        "邮局",
-        "小姐",
-        "蔬菜",
-        "姐姐"
+        "租姐",
+        "姐祖",
+        "姐姐",
+        "姐组"
       ],
       "accepted": [
         "姐姐"
@@ -772,10 +772,10 @@
       "title": "Từ mới bài 10",
       "prompt": "Chọn Hán tự có phiên âm “kě'ài” và nghĩa “Đáng yêu”.",
       "options": [
-        "可暖",
+        "河爱",
         "可受",
         "可爱",
-        "可爰"
+        "何爱"
       ],
       "accepted": [
         "可爱"
@@ -1060,10 +1060,10 @@
       "title": "Từ mới bài 10",
       "prompt": "Chọn Hán tự có phiên âm “lǎobà” và nghĩa “Bố (thân mật)”.",
       "options": [
-        "爸爸",
-        "老鼠",
-        "老爸",
-        "老师"
+        "老爹",
+        "老爷",
+        "老斧",
+        "老爸"
       ],
       "accepted": [
         "老爸"
@@ -1437,9 +1437,9 @@
       "title": "Vận dụng từ bài 1–10",
       "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Bố tôi là bác sĩ.”.",
       "options": [
-        "我爸爸旦医生。",
-        "戎爸爸是医生。",
-        "戒爸爸是医生。",
+        "俄爸爸是医生。",
+        "饿爸爸是医生。",
+        "我爹爸是医生。",
         "我爸爸是医生。"
       ],
       "accepted": [
@@ -1472,9 +1472,9 @@
       "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Năm nay em trai tôi mười tuổi.”.",
       "options": [
         "我弟弟今年十岁。",
-        "戒弟弟今年十岁。",
+        "我第弟今年十岁。",
         "我弟弟今午十岁。",
-        "我弟弟今生十岁。"
+        "我弟剃今年十岁。"
       ],
       "accepted": [
         "我弟弟今年十岁。"
@@ -1488,8 +1488,8 @@
       "title": "Vận dụng từ bài 1–10",
       "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Đây là ảnh của cả gia đình tôi.”.",
       "options": [
+        "这是鹅们全家的照片。",
         "这是我们全冢的照片。",
-        "这是找们全家的照片。",
         "这是我们全家的照片。",
         "这是我们全逐的照片。"
       ],
@@ -1505,9 +1505,9 @@
       "title": "Vận dụng từ bài 1–10",
       "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Nhà tôi có một con chó.”.",
       "options": [
+        "俄家有一只狗。",
         "我家有一只狗。",
         "我家有一叹狗。",
-        "我家有一织狗。",
         "我家有一只拘。"
       ],
       "accepted": [
@@ -1522,9 +1522,9 @@
       "title": "Vận dụng từ bài 1–10",
       "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Con mèo này rất đáng yêu.”.",
       "options": [
-        "这只猫很可暖。",
         "这只猫很可爱。",
         "这只猫恨可爱。",
+        "这只猫很呵爱。",
         "这只猫很可受。"
       ],
       "accepted": [
@@ -1539,9 +1539,9 @@
       "title": "Vận dụng từ bài 1–10",
       "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Anh trai đang giặt quần áo.”.",
       "options": [
-        "哥哥正圭洗衣服。",
+        "歌哥正在洗衣服。",
+        "哥可正在洗衣服。",
         "哥哥正在冼衣服。",
-        "哥哥正左洗衣服。",
         "哥哥正在洗衣服。"
       ],
       "accepted": [
@@ -1556,7 +1556,7 @@
       "title": "Vận dụng từ bài 1–10",
       "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Em gái đang hát.”.",
       "options": [
-        "妹妹正圭唱歌。",
+        "妹沫正在唱歌。",
         "妹妹止在唱歌。",
         "妹妹正在唱歌。",
         "妹妹正在晶歌。"
@@ -1625,8 +1625,8 @@
       "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi muốn đến bệnh viện khám bệnh.”.",
       "options": [
         "我想去医院看病。",
-        "找想去医院看病。",
-        "戎想去医院看病。",
+        "我想丢医院看病。",
+        "鹅想去医院看病。",
         "我想支医院看病。"
       ],
       "accepted": [
@@ -1643,8 +1643,8 @@
       "options": [
         "我每天七点起床。",
         "我海天七点起床。",
-        "我悔天七点起床。",
-        "我每天七店起床。"
+        "俄每天七点起床。",
+        "我悔天七点起床。"
       ],
       "accepted": [
         "我每天七点起床。"
@@ -1658,10 +1658,10 @@
       "title": "Vận dụng từ bài 1–10",
       "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Bây giờ bố đã ngủ rồi.”.",
       "options": [
+        "斧爸现在睡觉了。",
+        "爷爸现在睡觉了。",
         "爸爸现在睡觉了。",
-        "爸爸现在睡觉子。",
-        "爸爸现存睡觉了。",
-        "爸爸现圭睡觉了。"
+        "爸爸现在睡觉子。"
       ],
       "accepted": [
         "爸爸现在睡觉了。"
@@ -1675,10 +1675,10 @@
       "title": "Vận dụng từ bài 1–10",
       "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Chị gái đang rửa bát.”.",
       "options": [
+        "姐祖在洗碗。",
         "姐姐在洗豌。",
-        "姐姐在洗惋。",
         "姐姐在洗碗。",
-        "姐姐在先碗。"
+        "租姐在洗碗。"
       ],
       "accepted": [
         "姐姐在洗碗。"
@@ -1693,9 +1693,9 @@
       "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Người nhà của tôi đều rất khỏe.”.",
       "options": [
         "我的家人都很好。",
+        "饿的家人都很好。",
         "我灼家人都很好。",
-        "我的家入都很好。",
-        "我的逐人都很好。"
+        "我的家入都很好。"
       ],
       "accepted": [
         "我的家人都很好。"
@@ -1743,10 +1743,10 @@
       "title": "Vận dụng từ bài 1–10",
       "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Thỉnh thoảng tôi xem ti vi cùng gia đình.”.",
       "options": [
-        "我月时候跟家人一起看电视。",
         "我肴时候跟家人一起看电视。",
         "我有时候跟家人一起看电视。",
-        "我朋时候跟家人一起看电视。"
+        "我朋时候跟家人一起看电视。",
+        "鹅有时候跟家人一起看电视。"
       ],
       "accepted": [
         "我有时候跟家人一起看电视。"

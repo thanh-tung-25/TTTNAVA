@@ -54,7 +54,7 @@ Chữ Hán 	Pinyin 	Nghĩa tiếng Việt 	Nhóm
 客气 	kèqi 	Khách sáo, lịch sự 	Từ mở rộng
 [CAU HOI]
 Câu 1. Chọn Hán tự có phiên âm “xiǎojiě” và nghĩa “Cô, tiểu thư”.
-A. 尖姐
+A. 小祖
 B. 尘姐
 C. 小姐
 D. 少姐
@@ -326,18 +326,18 @@ D. 下午
 Lời giải: 姑娘 đọc là gūniang, nghĩa là Cô gái. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 182.
 Độ khó: Vừa
 Câu 35. Chọn Hán tự có phiên âm “mèimei” và nghĩa “Em gái”.
-A. 妹妹
-B. 半夜
-C. 下午
-D. 请坐
-Đáp án: A
+A. 妹昧
+B. 妹妹
+C. 味妹
+D. 昧妹
+Đáp án: B
 Lời giải: 妹妹 đọc là mèimei, nghĩa là Em gái. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 183.
 Độ khó: Vừa
 Câu 36. Chọn Hán tự có phiên âm “xiǎojiějie” và nghĩa “Cô gái trẻ (thân mật)”.
-A. 少姐姐
+A. 小姐租
 B. 小姐姐
-C. 尘姐姐
-D. 尖姐姐
+C. 尖姐姐
+D. 小姐祖
 Đáp án: B
 Lời giải: 小姐姐 đọc là xiǎojiějie, nghĩa là Cô gái trẻ (thân mật). Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 184.
 Độ khó: Vừa
@@ -351,16 +351,16 @@ Lời giải: 美女 đọc là měinǚ, nghĩa là Người đẹp. Nguồn: da
 Độ khó: Vừa
 Câu 38. Chọn Hán tự có phiên âm “xiǎogēge” và nghĩa “Chàng trai trẻ (thân mật)”.
 A. 小哥哥
-B. 少哥哥
-C. 尖哥哥
-D. 尘哥哥
+B. 尖哥哥
+C. 小呵哥
+D. 小可哥
 Đáp án: A
 Lời giải: 小哥哥 đọc là xiǎogēge, nghĩa là Chàng trai trẻ (thân mật). Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 186.
 Độ khó: Vừa
 Câu 39. Chọn Hán tự có phiên âm “shuàigē” và nghĩa “Anh đẹp trai”.
-A. 师哥
+A. 帅歌
 B. 帅哥
-C. 吊哥
+C. 帅呵
 D. 币哥
 Đáp án: B
 Lời giải: 帅哥 đọc là shuàigē, nghĩa là Anh đẹp trai. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 187.
@@ -486,19 +486,19 @@ D. 请问，超市禽学校远吗？
 Lời giải: 请问，超市离学校远吗？ — Xin hỏi, siêu thị có xa trường học không? Câu dùng từ trong danh sách bài 1–4.
 Độ khó: Vừa
 Câu 55. Vận dụng: Chọn câu Hán tự có nghĩa “Tôi biết rồi.”.
-A. 我知道予。
-B. 找知道了。
-C. 戒知道了。
-D. 我知道了。
-Đáp án: D
+A. 饿知道了。
+B. 我知道予。
+C. 我知道了。
+D. 鹅知道了。
+Đáp án: C
 Lời giải: 我知道了。 — Tôi biết rồi. Câu dùng từ trong danh sách bài 1–4.
 Độ khó: Vừa
 Câu 56. Vận dụng: Chọn câu Hán tự có nghĩa “Tôi hiểu rồi.”.
-A. 我明白孑。
-B. 我明白了。
-C. 找明白了。
+A. 饿明白了。
+B. 我明白孑。
+C. 我明白了。
 D. 我明白予。
-Đáp án: B
+Đáp án: C
 Lời giải: 我明白了。 — Tôi hiểu rồi. Câu dùng từ trong danh sách bài 1–4.
 Độ khó: Vừa
 Câu 57. Vận dụng: Chọn câu Hán tự có nghĩa “Bao nhiêu tiền?”.
@@ -550,11 +550,11 @@ D. 她上午去学校。
 Lời giải: 她上午去学校。 — Buổi sáng cô ấy đi đến trường. Câu dùng từ trong danh sách bài 1–4.
 Độ khó: Vừa
 Câu 63. Vận dụng: Chọn câu Hán tự có nghĩa “Buổi chiều tôi đi đến công ty.”.
-A. 我卡午去公司。
-B. 我下午云公司。
-C. 我下午去公司。
-D. 戒下午去公司。
-Đáp án: C
+A. 饿下午去公司。
+B. 我卡午去公司。
+C. 我下午云公司。
+D. 我下午去公司。
+Đáp án: D
 Lời giải: 我下午去公司。 — Buổi chiều tôi đi đến công ty. Câu dùng từ trong danh sách bài 1–4.
 Độ khó: Vừa
 Câu 64. Vận dụng: Chọn câu Hán tự có nghĩa “Buổi tối anh ấy đi đến rạp chiếu phim.”.
@@ -566,15 +566,15 @@ D. 他晚土去电影院。
 Lời giải: 他晚上去电影院。 — Buổi tối anh ấy đi đến rạp chiếu phim. Câu dùng từ trong danh sách bài 1–4.
 Độ khó: Vừa
 Câu 65. Vận dụng: Chọn câu Hán tự có nghĩa “Em gái đi đến ký túc xá.”.
-A. 妹妹支宿舍。
+A. 沫妹去宿舍。
 B. 妹妹云宿舍。
-C. 妹妹丢宿舍。
+C. 妹沫去宿舍。
 D. 妹妹去宿舍。
 Đáp án: D
 Lời giải: 妹妹去宿舍。 — Em gái đi đến ký túc xá. Câu dùng từ trong danh sách bài 1–4.
 Độ khó: Vừa
 Câu 66. Vận dụng: Chọn câu Hán tự có nghĩa “Tôi đi tìm thầy/cô.”.
-A. 戎去找老师。
+A. 饿去找老师。
 B. 我去戎老师。
 C. 我丢找老师。
 D. 我去找老师。
@@ -591,9 +591,9 @@ Lời giải: 你下午来吗？ — Buổi chiều bạn có đến không? Câ
 Độ khó: Vừa
 Câu 68. Vận dụng: Chọn câu Hán tự có nghĩa “Tôi có tiền.”.
 A. 我有钱。
-B. 戎有钱。
-C. 我朋钱。
-D. 戒有钱。
+B. 我朋钱。
+C. 我月钱。
+D. 俄有钱。
 Đáp án: A
 Lời giải: 我有钱。 — Tôi có tiền. Câu dùng từ trong danh sách bài 1–4.
 Độ khó: Vừa

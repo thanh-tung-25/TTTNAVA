@@ -336,11 +336,11 @@ D. 熊
 Lời giải: 能 đọc là néng, nghĩa là Có thể, có khả năng. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 319.
 Độ khó: Vừa
 Câu 34. Chọn Hán tự có phiên âm “kěyǐ” và nghĩa “Có thể, được phép”.
-A. 中午
-B. 好看
-C. 东西
-D. 可以
-Đáp án: D
+A. 何以
+B. 河以
+C. 可以
+D. 呵以
+Đáp án: C
 Lời giải: 可以 đọc là kěyǐ, nghĩa là Có thể, được phép. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 320.
 Độ khó: Vừa
 Câu 35. Chọn Hán tự có phiên âm “huì” và nghĩa “Biết, sẽ”.
@@ -616,10 +616,10 @@ D. 你在哪儿工作？
 Lời giải: 你在哪儿工作？ — Bạn làm việc ở đâu? Câu dùng từ trong danh sách bài 1–6.
 Độ khó: Vừa
 Câu 69. Vận dụng: Chọn câu Hán tự có nghĩa “Tôi làm việc ở công ty Apple.”.
-A. 我存苹果公司工作。
+A. 饿在苹果公司工作。
 B. 我在苹果公司工作。
-C. 我左苹果公司工作。
-D. 找在苹果公司工作。
+C. 鹅在苹果公司工作。
+D. 俄在苹果公司工作。
 Đáp án: B
 Lời giải: 我在苹果公司工作。 — Tôi làm việc ở công ty Apple. Câu dùng từ trong danh sách bài 1–6.
 Độ khó: Vừa
@@ -633,8 +633,8 @@ Lời giải: 她正在看电视。 — Cô ấy đang xem ti vi. Câu dùng t�
 Độ khó: Vừa
 Câu 71. Vận dụng: Chọn câu Hán tự có nghĩa “Bây giờ tôi đi học.”.
 A. 我现在去上课。
-B. 戒现在去上课。
-C. 找现在去上课。
+B. 俄现在去上课。
+C. 鹅现在去上课。
 D. 我现在支上课。
 Đáp án: A
 Lời giải: 我现在去上课。 — Bây giờ tôi đi học. Câu dùng từ trong danh sách bài 1–6.
@@ -656,19 +656,19 @@ D. 她是留学生。
 Lời giải: 他是留学生。 — Anh ấy là du học sinh. Câu dùng từ trong danh sách bài 1–6.
 Độ khó: Vừa
 Câu 74. Vận dụng: Chọn câu Hán tự có nghĩa “Tôi học tiếng Anh ở trường đại học.”.
-A. 我左大学学习英语。
-B. 我在大学学习英语。
-C. 找在大学学习英语。
-D. 戒在大学学习英语。
-Đáp án: B
+A. 我在大学字习英语。
+B. 我左大学学习英语。
+C. 我在大学学习英语。
+D. 我在大字学习英语。
+Đáp án: C
 Lời giải: 我在大学学习英语。 — Tôi học tiếng Anh ở trường đại học. Câu dùng từ trong danh sách bài 1–6.
 Độ khó: Vừa
 Câu 75. Vận dụng: Chọn câu Hán tự có nghĩa “Đây là điện thoại di động của tôi.”.
-A. 这是找的手机。
-B. 这是我的手机。
-C. 这旦我的手机。
-D. 这是我灼手机。
-Đáp án: B
+A. 这是我的手机。
+B. 这旦我的手机。
+C. 这是我灼手机。
+D. 这昰我的手机。
+Đáp án: A
 Lời giải: 这是我的手机。 — Đây là điện thoại di động của tôi. Câu dùng từ trong danh sách bài 1–6.
 Độ khó: Vừa
 Câu 76. Vận dụng: Chọn câu Hán tự có nghĩa “Máy tính của cô ấy hỏng rồi.”.
@@ -681,32 +681,32 @@ Lời giải: 她的电脑坏了。 — Máy tính của cô ấy hỏng rồi. 
 Độ khó: Vừa
 Câu 77. Vận dụng: Chọn câu Hán tự có nghĩa “Tôi biết nói tiếng Hán.”.
 A. 我会说汉语。
-B. 戎会说汉语。
+B. 俄会说汉语。
 C. 我会脱汉语。
 D. 我会悦汉语。
 Đáp án: A
 Lời giải: 我会说汉语。 — Tôi biết nói tiếng Hán. Câu dùng từ trong danh sách bài 1–6.
 Độ khó: Vừa
 Câu 78. Vận dụng: Chọn câu Hán tự có nghĩa “Bạn được phép đọc sách tiếng Hán.”.
-A. 你可以省汉语书。
-B. 你可以看汉语书。
-C. 他可以看汉语书。
-D. 您可以看汉语书。
-Đáp án: B
+A. 你河以看汉语书。
+B. 你可以省汉语书。
+C. 你可以看汉语书。
+D. 他可以看汉语书。
+Đáp án: C
 Lời giải: 你可以看汉语书。 — Bạn được phép đọc sách tiếng Hán. Câu dùng từ trong danh sách bài 1–6.
 Độ khó: Vừa
 Câu 79. Vận dụng: Chọn câu Hán tự có nghĩa “Tôi tan làm rồi.”.
 A. 我下班了。
-B. 我下班孑。
-C. 我下班予。
-D. 我个班了。
+B. 我下班予。
+C. 我个班了。
+D. 饿下班了。
 Đáp án: A
 Lời giải: 我下班了。 — Tôi tan làm rồi. Câu dùng từ trong danh sách bài 1–6.
 Độ khó: Vừa
 Câu 80. Vận dụng: Chọn câu Hán tự có nghĩa “Tôi đọc sách ở thư viện.”.
-A. 戒在图书馆看书。
-B. 我在图书馆者书。
-C. 找在图书馆看书。
+A. 我在图书馆者书。
+B. 鹅在图书馆看书。
+C. 饿在图书馆看书。
 D. 我在图书馆看书。
 Đáp án: D
 Lời giải: 我在图书馆看书。 — Tôi đọc sách ở thư viện. Câu dùng từ trong danh sách bài 1–6.

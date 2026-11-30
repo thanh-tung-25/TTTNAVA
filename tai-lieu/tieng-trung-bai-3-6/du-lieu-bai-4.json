@@ -374,7 +374,7 @@
       "title": "Từ mới bài 4",
       "prompt": "Chọn Hán tự có phiên âm “xiǎojiě” và nghĩa “Cô, tiểu thư”.",
       "options": [
-        "尖姐",
+        "小祖",
         "尘姐",
         "小姐",
         "少姐"
@@ -986,10 +986,10 @@
       "title": "Từ mới bài 4",
       "prompt": "Chọn Hán tự có phiên âm “mèimei” và nghĩa “Em gái”.",
       "options": [
+        "妹昧",
         "妹妹",
-        "半夜",
-        "下午",
-        "请坐"
+        "味妹",
+        "昧妹"
       ],
       "accepted": [
         "妹妹"
@@ -1004,10 +1004,10 @@
       "title": "Từ mới bài 4",
       "prompt": "Chọn Hán tự có phiên âm “xiǎojiějie” và nghĩa “Cô gái trẻ (thân mật)”.",
       "options": [
-        "少姐姐",
+        "小姐租",
         "小姐姐",
-        "尘姐姐",
-        "尖姐姐"
+        "尖姐姐",
+        "小姐祖"
       ],
       "accepted": [
         "小姐姐"
@@ -1041,9 +1041,9 @@
       "prompt": "Chọn Hán tự có phiên âm “xiǎogēge” và nghĩa “Chàng trai trẻ (thân mật)”.",
       "options": [
         "小哥哥",
-        "少哥哥",
         "尖哥哥",
-        "尘哥哥"
+        "小呵哥",
+        "小可哥"
       ],
       "accepted": [
         "小哥哥"
@@ -1058,9 +1058,9 @@
       "title": "Từ mới bài 4",
       "prompt": "Chọn Hán tự có phiên âm “shuàigē” và nghĩa “Anh đẹp trai”.",
       "options": [
-        "师哥",
+        "帅歌",
         "帅哥",
-        "吊哥",
+        "帅呵",
         "币哥"
       ],
       "accepted": [
@@ -1341,10 +1341,10 @@
       "title": "Vận dụng từ bài 1–4",
       "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi biết rồi.”.",
       "options": [
+        "饿知道了。",
         "我知道予。",
-        "找知道了。",
-        "戒知道了。",
-        "我知道了。"
+        "我知道了。",
+        "鹅知道了。"
       ],
       "accepted": [
         "我知道了。"
@@ -1358,9 +1358,9 @@
       "title": "Vận dụng từ bài 1–4",
       "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi hiểu rồi.”.",
       "options": [
+        "饿明白了。",
         "我明白孑。",
         "我明白了。",
-        "找明白了。",
         "我明白予。"
       ],
       "accepted": [
@@ -1477,10 +1477,10 @@
       "title": "Vận dụng từ bài 1–4",
       "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Buổi chiều tôi đi đến công ty.”.",
       "options": [
+        "饿下午去公司。",
         "我卡午去公司。",
         "我下午云公司。",
-        "我下午去公司。",
-        "戒下午去公司。"
+        "我下午去公司。"
       ],
       "accepted": [
         "我下午去公司。"
@@ -1511,9 +1511,9 @@
       "title": "Vận dụng từ bài 1–4",
       "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Em gái đi đến ký túc xá.”.",
       "options": [
-        "妹妹支宿舍。",
+        "沫妹去宿舍。",
         "妹妹云宿舍。",
-        "妹妹丢宿舍。",
+        "妹沫去宿舍。",
         "妹妹去宿舍。"
       ],
       "accepted": [
@@ -1528,7 +1528,7 @@
       "title": "Vận dụng từ bài 1–4",
       "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi đi tìm thầy/cô.”.",
       "options": [
-        "戎去找老师。",
+        "饿去找老师。",
         "我去戎老师。",
         "我丢找老师。",
         "我去找老师。"
@@ -1563,9 +1563,9 @@
       "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi có tiền.”.",
       "options": [
         "我有钱。",
-        "戎有钱。",
         "我朋钱。",
-        "戒有钱。"
+        "我月钱。",
+        "俄有钱。"
       ],
       "accepted": [
         "我有钱。"

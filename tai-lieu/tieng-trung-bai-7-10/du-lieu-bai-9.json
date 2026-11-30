@@ -466,10 +466,10 @@
       "title": "Từ mới bài 9",
       "prompt": "Chọn Hán tự có phiên âm “gōngjiāochē” và nghĩa “Xe buýt”.",
       "options": [
-        "出租车",
+        "公校车",
         "公交车",
-        "自行车",
-        "摩托车"
+        "公饺车",
+        "公较车"
       ],
       "accepted": [
         "公交车"
@@ -1132,10 +1132,10 @@
       "title": "Từ mới bài 9",
       "prompt": "Chọn Hán tự có phiên âm “zuò gōngjiāochē” và nghĩa “Đi xe buýt”.",
       "options": [
-        "挫公交车",
-        "做公交车",
+        "坐公饺车",
         "坐公交车",
-        "座公交车"
+        "座公交车",
+        "坐公较车"
       ],
       "accepted": [
         "坐公交车"
@@ -1470,7 +1470,7 @@
       "title": "Vận dụng từ bài 1–9",
       "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi muốn ra ngoài chơi.”.",
       "options": [
-        "戎想出去玩。",
+        "饿想出去玩。",
         "我想出去玩。",
         "我想出丢玩。",
         "我湘出去玩。"
@@ -1539,9 +1539,9 @@
       "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi không thích những ngày trời mưa.”.",
       "options": [
         "我不喜欢下雨天。",
-        "戎不喜欢下雨天。",
-        "戒不喜欢下雨天。",
-        "我不喜欢卡雨天。"
+        "饿不喜欢下雨天。",
+        "我不喜欢卡雨天。",
+        "俄不喜欢下雨天。"
       ],
       "accepted": [
         "我不喜欢下雨天。"
@@ -1624,8 +1624,8 @@
       "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi muốn chơi bóng cùng bạn.”.",
       "options": [
         "我想跟朋友二起打球。",
-        "我想跟朋友十起打球。",
         "我想跟朋友一起打救。",
+        "饿想跟朋友一起打球。",
         "我想跟朋友一起打球。"
       ],
       "accepted": [
@@ -1708,8 +1708,8 @@
       "title": "Vận dụng từ bài 1–9",
       "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi chạy bộ mỗi sáng sớm.”.",
       "options": [
+        "俄每天早上跑步。",
         "我悔天早上跑步。",
-        "戒每天早上跑步。",
         "我海天早上跑步。",
         "我每天早上跑步。"
       ],

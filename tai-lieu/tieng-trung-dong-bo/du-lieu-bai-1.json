@@ -254,10 +254,10 @@
       "title": "Từ mới bài 1",
       "prompt": "Chọn Hán tự có phiên âm “wǒ” và nghĩa “Tôi”.",
       "options": [
-        "戒",
+        "俄",
         "我",
-        "戎",
-        "找"
+        "鹅",
+        "饿"
       ],
       "accepted": [
         "我"
@@ -578,10 +578,10 @@
       "title": "Từ mới bài 1",
       "prompt": "Chọn Hán tự có phiên âm “wǒmen” và nghĩa “Chúng tôi, chúng ta”.",
       "options": [
-        "戎们",
-        "找们",
         "我问",
-        "我们"
+        "我们",
+        "我门",
+        "我闪"
       ],
       "accepted": [
         "我们"
@@ -807,9 +807,9 @@
       "title": "Vận dụng từ bài 1–1",
       "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi là giáo viên.”.",
       "options": [
-        "戎是老师。",
         "我是老师。",
-        "找是老师。",
+        "鹅是老师。",
+        "饿是老师。",
         "我旦老师。"
       ],
       "accepted": [
@@ -824,10 +824,10 @@
       "title": "Vận dụng từ bài 1–1",
       "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi là học sinh.”.",
       "options": [
-        "找是学生。",
         "我是学生。",
         "我是党生。",
-        "我早学生。"
+        "我早学生。",
+        "鹅是学生。"
       ],
       "accepted": [
         "我是学生。"
@@ -977,9 +977,9 @@
       "title": "Vận dụng từ bài 1–1",
       "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi là giám đốc.”.",
       "options": [
+        "我昰经理。",
+        "俄是经理。",
         "我旦经理。",
-        "戒是经理。",
-        "戎是经理。",
         "我是经理。"
       ],
       "accepted": [
@@ -1047,8 +1047,8 @@
       "options": [
         "我们是老师。",
         "我闪是老师。",
-        "戒们是老师。",
-        "我们旦老师。"
+        "我们旦老师。",
+        "饿们是老师。"
       ],
       "accepted": [
         "我们是老师。"

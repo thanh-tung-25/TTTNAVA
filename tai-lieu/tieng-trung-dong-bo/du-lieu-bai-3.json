@@ -1125,7 +1125,7 @@
         "这昰我的名片。",
         "这旦我的名片。",
         "这是我的名片。",
-        "这是戎的名片。"
+        "达是我的名片。"
       ],
       "accepted": [
         "这是我的名片。"
@@ -1156,10 +1156,10 @@
       "title": "Vận dụng từ bài 1–3",
       "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi có bạn bè.”.",
       "options": [
-        "戒有朋友。",
+        "饿有朋友。",
         "我肴朋友。",
         "我有朋友。",
-        "找有朋友。"
+        "我朋朋友。"
       ],
       "accepted": [
         "我有朋友。"
@@ -1173,10 +1173,10 @@
       "title": "Vận dụng từ bài 1–3",
       "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi không có danh thiếp.”.",
       "options": [
-        "戒没有名片。",
+        "鹅没有名片。",
         "我没朋名片。",
         "我没有名片。",
-        "找没有名片。"
+        "俄没有名片。"
       ],
       "accepted": [
         "我没有名片。"
@@ -1207,10 +1207,10 @@
       "title": "Vận dụng từ bài 1–3",
       "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Chúng tôi đều là học sinh.”.",
       "options": [
-        "戒们都是学生。",
         "我问都是学生。",
         "我们都是学生。",
-        "我们都是党生。"
+        "我们都是党生。",
+        "我们都昰学生。"
       ],
       "accepted": [
         "我们都是学生。"
@@ -1241,9 +1241,9 @@
       "title": "Vận dụng từ bài 1–3",
       "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi thấy vịt quay rất ngon.”.",
       "options": [
+        "饿觉得烤鸭很好吃。",
         "我觉得烤鸭很妈吃。",
-        "我觉得烤鸭很妇吃。",
-        "我觉得烤鸭根好吃。",
+        "鹅觉得烤鸭很好吃。",
         "我觉得烤鸭很好吃。"
       ],
       "accepted": [
@@ -1293,7 +1293,7 @@
       "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Anh ấy là bạn thân của tôi.”.",
       "options": [
         "她是我的好朋友。",
-        "他是找的好朋友。",
+        "他是我的如朋友。",
         "他是我约好朋友。",
         "他是我的好朋友。"
       ],
@@ -1309,7 +1309,7 @@
       "title": "Vận dụng từ bài 1–3",
       "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Cô ấy là bạn gái của tôi.”.",
       "options": [
-        "她是戒的女朋友。",
+        "地是我的女朋友。",
         "她是我灼女朋友。",
         "池是我的女朋友。",
         "她是我的女朋友。"
@@ -1360,7 +1360,7 @@
       "title": "Vận dụng từ bài 1–3",
       "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Sức khỏe của tôi rất tốt.”.",
       "options": [
-        "找的身体很好。",
+        "俄的身体很好。",
         "我的身体很好。",
         "我灼身体很好。",
         "我的身体很如。"
@@ -1377,10 +1377,10 @@
       "title": "Vận dụng từ bài 1–3",
       "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi quen ông Mã.”.",
       "options": [
+        "饿认识马先生。",
         "我认识马先生。",
         "我认识吗先生。",
-        "找认识马先生。",
-        "戒认识马先生。"
+        "鹅认识马先生。"
       ],
       "accepted": [
         "我认识马先生。"

@@ -1132,10 +1132,10 @@
       "title": "Từ mới bài 5",
       "prompt": "Chọn Hán tự có phiên âm “bāozi” và nghĩa “Bánh bao”.",
       "options": [
-        "橙子",
-        "杯子",
-        "橘子",
-        "包子"
+        "抱子",
+        "包子",
+        "泡子",
+        "跑子"
       ],
       "accepted": [
         "包子"
@@ -1867,9 +1867,9 @@
       "title": "Vận dụng từ bài 1–5",
       "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi muốn mua hai chiếc bánh bao.”.",
       "options": [
+        "我想买两大包子。",
         "我想头两个包子。",
         "我想买两个包子。",
-        "戎想买两个包子。",
         "我想买两人包子。"
       ],
       "accepted": [
@@ -1901,10 +1901,10 @@
       "title": "Vận dụng từ bài 1–5",
       "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi hơi đói.”.",
       "options": [
-        "戒有点儿饿。",
-        "戎有点儿饿。",
+        "我朋点儿饿。",
         "我有点儿饿。",
-        "我有占儿饿。"
+        "我有占儿饿。",
+        "俄有点儿饿。"
       ],
       "accepted": [
         "我有点儿饿。"
@@ -1935,10 +1935,10 @@
       "title": "Vận dụng từ bài 1–5",
       "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi muốn uống một cốc trà sữa.”.",
       "options": [
+        "饿想喝一杯奶茶。",
         "我想喝一杯奶茶。",
         "我想喝一环奶茶。",
-        "我箱喝一杯奶茶。",
-        "我湘喝一杯奶茶。"
+        "我箱喝一杯奶茶。"
       ],
       "accepted": [
         "我想喝一杯奶茶。"
@@ -1986,8 +1986,8 @@
       "title": "Vận dụng từ bài 1–5",
       "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi còn muốn thêm một chút cơm.”.",
       "options": [
-        "我还要十点儿米饭。",
         "我还要一点儿米饭。",
+        "饿还要一点儿米饭。",
         "我还要一占儿米饭。",
         "我还票一点儿米饭。"
       ],
@@ -2055,8 +2055,8 @@
       "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi muốn các loại rau củ khác.”.",
       "options": [
         "我要其他的蔬菜。",
-        "我票其他的蔬菜。",
         "我要其他勺蔬菜。",
+        "饿要其他的蔬菜。",
         "我要其地的蔬菜。"
       ],
       "accepted": [
@@ -2071,9 +2071,9 @@
       "title": "Vận dụng từ bài 1–5",
       "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi muốn mua một quyển sách tiếng Hán.”.",
       "options": [
-        "找想买一本汉语书。",
+        "饿想买一本汉语书。",
         "我想头一本汉语书。",
-        "戎想买一本汉语书。",
+        "俄想买一本汉语书。",
         "我想买一本汉语书。"
       ],
       "accepted": [
@@ -2105,9 +2105,9 @@
       "title": "Vận dụng từ bài 1–5",
       "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi muốn mua hai quyển sách tiếng Hán.”.",
       "options": [
-        "我想买两末汉语书。",
         "我想实两本汉语书。",
         "我想买两本汉语书。",
+        "鹅想买两本汉语书。",
         "我想买两木汉语书。"
       ],
       "accepted": [
@@ -2140,7 +2140,7 @@
       "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi muốn uống một cốc trà.”.",
       "options": [
         "我想喝一杯荼。",
-        "找想喝一杯茶。",
+        "我想喝一杯涂。",
         "我想喝一杯茶。",
         "我湘喝一杯茶。"
       ],

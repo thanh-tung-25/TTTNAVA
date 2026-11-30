@@ -1086,10 +1086,10 @@
       "title": "Từ mới bài 6",
       "prompt": "Chọn Hán tự có phiên âm “kěyǐ” và nghĩa “Có thể, được phép”.",
       "options": [
-        "中午",
-        "好看",
-        "东西",
-        "可以"
+        "何以",
+        "河以",
+        "可以",
+        "呵以"
       ],
       "accepted": [
         "可以"
@@ -1715,10 +1715,10 @@
       "title": "Vận dụng từ bài 1–6",
       "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi làm việc ở công ty Apple.”.",
       "options": [
-        "我存苹果公司工作。",
+        "饿在苹果公司工作。",
         "我在苹果公司工作。",
-        "我左苹果公司工作。",
-        "找在苹果公司工作。"
+        "鹅在苹果公司工作。",
+        "俄在苹果公司工作。"
       ],
       "accepted": [
         "我在苹果公司工作。"
@@ -1750,8 +1750,8 @@
       "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Bây giờ tôi đi học.”.",
       "options": [
         "我现在去上课。",
-        "戒现在去上课。",
-        "找现在去上课。",
+        "俄现在去上课。",
+        "鹅现在去上课。",
         "我现在支上课。"
       ],
       "accepted": [
@@ -1800,10 +1800,10 @@
       "title": "Vận dụng từ bài 1–6",
       "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi học tiếng Anh ở trường đại học.”.",
       "options": [
+        "我在大学字习英语。",
         "我左大学学习英语。",
         "我在大学学习英语。",
-        "找在大学学习英语。",
-        "戒在大学学习英语。"
+        "我在大字学习英语。"
       ],
       "accepted": [
         "我在大学学习英语。"
@@ -1817,10 +1817,10 @@
       "title": "Vận dụng từ bài 1–6",
       "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Đây là điện thoại di động của tôi.”.",
       "options": [
-        "这是找的手机。",
         "这是我的手机。",
         "这旦我的手机。",
-        "这是我灼手机。"
+        "这是我灼手机。",
+        "这昰我的手机。"
       ],
       "accepted": [
         "这是我的手机。"
@@ -1852,7 +1852,7 @@
       "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi biết nói tiếng Hán.”.",
       "options": [
         "我会说汉语。",
-        "戎会说汉语。",
+        "俄会说汉语。",
         "我会脱汉语。",
         "我会悦汉语。"
       ],
@@ -1868,10 +1868,10 @@
       "title": "Vận dụng từ bài 1–6",
       "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Bạn được phép đọc sách tiếng Hán.”.",
       "options": [
+        "你河以看汉语书。",
         "你可以省汉语书。",
         "你可以看汉语书。",
-        "他可以看汉语书。",
-        "您可以看汉语书。"
+        "他可以看汉语书。"
       ],
       "accepted": [
         "你可以看汉语书。"
@@ -1886,9 +1886,9 @@
       "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi tan làm rồi.”.",
       "options": [
         "我下班了。",
-        "我下班孑。",
         "我下班予。",
-        "我个班了。"
+        "我个班了。",
+        "饿下班了。"
       ],
       "accepted": [
         "我下班了。"
@@ -1902,9 +1902,9 @@
       "title": "Vận dụng từ bài 1–6",
       "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi đọc sách ở thư viện.”.",
       "options": [
-        "戒在图书馆看书。",
         "我在图书馆者书。",
-        "找在图书馆看书。",
+        "鹅在图书馆看书。",
+        "饿在图书馆看书。",
         "我在图书馆看书。"
       ],
       "accepted": [

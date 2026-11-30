@@ -61,11 +61,11 @@ Chữ Hán 	Pinyin 	Nghĩa tiếng Việt 	Nhóm
 一张照片 	yì zhāng zhàopiàn 	Một bức ảnh 	Từ mở rộng
 [CAU HOI]
 Câu 1. Chọn Hán tự có phiên âm “bàba” và nghĩa “Bố”.
-A. 老爸
-B. 出来
-C. 爸爸
-D. 电影
-Đáp án: C
+A. 爸爹
+B. 爸爸
+C. 爹爸
+D. 斧爸
+Đáp án: B
 Lời giải: 爸爸 đọc là bàba, nghĩa là Bố. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 611.
 Độ khó: Vừa
 Câu 2. Chọn Hán tự có phiên âm “māma” và nghĩa “Mẹ”.
@@ -77,35 +77,35 @@ D. 码妈
 Lời giải: 妈妈 đọc là māma, nghĩa là Mẹ. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 612.
 Độ khó: Vừa
 Câu 3. Chọn Hán tự có phiên âm “dìdi” và nghĩa “Em trai”.
-A. 下课
-B. 阴天
-C. 公斤
+A. 弟剃
+B. 剃弟
+C. 第弟
 D. 弟弟
 Đáp án: D
 Lời giải: 弟弟 đọc là dìdi, nghĩa là Em trai. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 613.
 Độ khó: Vừa
 Câu 4. Chọn Hán tự có phiên âm “mèimei” và nghĩa “Em gái”.
-A. 她们
-B. 妹妹
-C. 容易
-D. 等等
-Đáp án: B
+A. 妹昧
+B. 妹沫
+C. 妹妹
+D. 昧妹
+Đáp án: C
 Lời giải: 妹妹 đọc là mèimei, nghĩa là Em gái. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 614.
 Độ khó: Vừa
 Câu 5. Chọn Hán tự có phiên âm “gēge” và nghĩa “Anh trai”.
-A. 橘子
-B. 走路
-C. 哥哥
-D. 帅哥
-Đáp án: C
+A. 可哥
+B. 呵哥
+C. 哥歌
+D. 哥哥
+Đáp án: D
 Lời giải: 哥哥 đọc là gēge, nghĩa là Anh trai. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 615.
 Độ khó: Vừa
 Câu 6. Chọn Hán tự có phiên âm “jiějie” và nghĩa “Chị gái”.
-A. 邮局
-B. 小姐
-C. 蔬菜
-D. 姐姐
-Đáp án: D
+A. 租姐
+B. 姐祖
+C. 姐姐
+D. 姐组
+Đáp án: C
 Lời giải: 姐姐 đọc là jiějie, nghĩa là Chị gái. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 616.
 Độ khó: Vừa
 Câu 7. Chọn Hán tự có phiên âm “érzi” và nghĩa “Con trai”.
@@ -221,10 +221,10 @@ D. 描
 Lời giải: 猫 đọc là māo, nghĩa là Mèo. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 630.
 Độ khó: Vừa
 Câu 21. Chọn Hán tự có phiên âm “kě'ài” và nghĩa “Đáng yêu”.
-A. 可暖
+A. 河爱
 B. 可受
 C. 可爱
-D. 可爰
+D. 何爱
 Đáp án: C
 Lời giải: 可爱 đọc là kě'ài, nghĩa là Đáng yêu. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 631.
 Độ khó: Vừa
@@ -349,11 +349,11 @@ D. 回
 Lời giải: 口 đọc là kǒu, nghĩa là Miệng; lượng từ đếm người trong gia đình. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 649.
 Độ khó: Vừa
 Câu 37. Chọn Hán tự có phiên âm “lǎobà” và nghĩa “Bố (thân mật)”.
-A. 爸爸
-B. 老鼠
-C. 老爸
-D. 老师
-Đáp án: C
+A. 老爹
+B. 老爷
+C. 老斧
+D. 老爸
+Đáp án: D
 Lời giải: 老爸 đọc là lǎobà, nghĩa là Bố (thân mật). Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 650.
 Độ khó: Vừa
 Câu 38. Chọn Hán tự có phiên âm “fùqīn” và nghĩa “Cha (trang trọng)”.
@@ -517,9 +517,9 @@ D. 您家有几口人？
 Lời giải: 你家有几口人？ — Gia đình bạn có mấy người? Câu dùng từ trong danh sách bài 1–10.
 Độ khó: Vừa
 Câu 58. Vận dụng: Chọn câu Hán tự có nghĩa “Bố tôi là bác sĩ.”.
-A. 我爸爸旦医生。
-B. 戎爸爸是医生。
-C. 戒爸爸是医生。
+A. 俄爸爸是医生。
+B. 饿爸爸是医生。
+C. 我爹爸是医生。
 D. 我爸爸是医生。
 Đáp án: D
 Lời giải: 我爸爸是医生。 — Bố tôi là bác sĩ. Câu dùng từ trong danh sách bài 1–10.
@@ -534,46 +534,46 @@ Lời giải: 她妈妈是律师。 — Mẹ cô ấy là luật sư. Câu dùng
 Độ khó: Vừa
 Câu 60. Vận dụng: Chọn câu Hán tự có nghĩa “Năm nay em trai tôi mười tuổi.”.
 A. 我弟弟今年十岁。
-B. 戒弟弟今年十岁。
+B. 我第弟今年十岁。
 C. 我弟弟今午十岁。
-D. 我弟弟今生十岁。
+D. 我弟剃今年十岁。
 Đáp án: A
 Lời giải: 我弟弟今年十岁。 — Năm nay em trai tôi mười tuổi. Câu dùng từ trong danh sách bài 1–10.
 Độ khó: Vừa
 Câu 61. Vận dụng: Chọn câu Hán tự có nghĩa “Đây là ảnh của cả gia đình tôi.”.
-A. 这是我们全冢的照片。
-B. 这是找们全家的照片。
+A. 这是鹅们全家的照片。
+B. 这是我们全冢的照片。
 C. 这是我们全家的照片。
 D. 这是我们全逐的照片。
 Đáp án: C
 Lời giải: 这是我们全家的照片。 — Đây là ảnh của cả gia đình tôi. Câu dùng từ trong danh sách bài 1–10.
 Độ khó: Vừa
 Câu 62. Vận dụng: Chọn câu Hán tự có nghĩa “Nhà tôi có một con chó.”.
-A. 我家有一只狗。
-B. 我家有一叹狗。
-C. 我家有一织狗。
+A. 俄家有一只狗。
+B. 我家有一只狗。
+C. 我家有一叹狗。
 D. 我家有一只拘。
-Đáp án: A
+Đáp án: B
 Lời giải: 我家有一只狗。 — Nhà tôi có một con chó. Câu dùng từ trong danh sách bài 1–10.
 Độ khó: Vừa
 Câu 63. Vận dụng: Chọn câu Hán tự có nghĩa “Con mèo này rất đáng yêu.”.
-A. 这只猫很可暖。
-B. 这只猫很可爱。
-C. 这只猫恨可爱。
+A. 这只猫很可爱。
+B. 这只猫恨可爱。
+C. 这只猫很呵爱。
 D. 这只猫很可受。
-Đáp án: B
+Đáp án: A
 Lời giải: 这只猫很可爱。 — Con mèo này rất đáng yêu. Câu dùng từ trong danh sách bài 1–10.
 Độ khó: Vừa
 Câu 64. Vận dụng: Chọn câu Hán tự có nghĩa “Anh trai đang giặt quần áo.”.
-A. 哥哥正圭洗衣服。
-B. 哥哥正在冼衣服。
-C. 哥哥正左洗衣服。
+A. 歌哥正在洗衣服。
+B. 哥可正在洗衣服。
+C. 哥哥正在冼衣服。
 D. 哥哥正在洗衣服。
 Đáp án: D
 Lời giải: 哥哥正在洗衣服。 — Anh trai đang giặt quần áo. Câu dùng từ trong danh sách bài 1–10.
 Độ khó: Vừa
 Câu 65. Vận dụng: Chọn câu Hán tự có nghĩa “Em gái đang hát.”.
-A. 妹妹正圭唱歌。
+A. 妹沫正在唱歌。
 B. 妹妹止在唱歌。
 C. 妹妹正在唱歌。
 D. 妹妹正在晶歌。
@@ -606,8 +606,8 @@ Lời giải: 妈妈生气了。 — Mẹ giận rồi. Câu dùng từ trong da
 Độ khó: Vừa
 Câu 69. Vận dụng: Chọn câu Hán tự có nghĩa “Tôi muốn đến bệnh viện khám bệnh.”.
 A. 我想去医院看病。
-B. 找想去医院看病。
-C. 戎想去医院看病。
+B. 我想丢医院看病。
+C. 鹅想去医院看病。
 D. 我想支医院看病。
 Đáp án: A
 Lời giải: 我想去医院看病。 — Tôi muốn đến bệnh viện khám bệnh. Câu dùng từ trong danh sách bài 1–10.
@@ -615,32 +615,32 @@ Lời giải: 我想去医院看病。 — Tôi muốn đến bệnh viện khá
 Câu 70. Vận dụng: Chọn câu Hán tự có nghĩa “Tôi thức dậy lúc bảy giờ mỗi ngày.”.
 A. 我每天七点起床。
 B. 我海天七点起床。
-C. 我悔天七点起床。
-D. 我每天七店起床。
+C. 俄每天七点起床。
+D. 我悔天七点起床。
 Đáp án: A
 Lời giải: 我每天七点起床。 — Tôi thức dậy lúc bảy giờ mỗi ngày. Câu dùng từ trong danh sách bài 1–10.
 Độ khó: Vừa
 Câu 71. Vận dụng: Chọn câu Hán tự có nghĩa “Bây giờ bố đã ngủ rồi.”.
-A. 爸爸现在睡觉了。
-B. 爸爸现在睡觉子。
-C. 爸爸现存睡觉了。
-D. 爸爸现圭睡觉了。
-Đáp án: A
+A. 斧爸现在睡觉了。
+B. 爷爸现在睡觉了。
+C. 爸爸现在睡觉了。
+D. 爸爸现在睡觉子。
+Đáp án: C
 Lời giải: 爸爸现在睡觉了。 — Bây giờ bố đã ngủ rồi. Câu dùng từ trong danh sách bài 1–10.
 Độ khó: Vừa
 Câu 72. Vận dụng: Chọn câu Hán tự có nghĩa “Chị gái đang rửa bát.”.
-A. 姐姐在洗豌。
-B. 姐姐在洗惋。
+A. 姐祖在洗碗。
+B. 姐姐在洗豌。
 C. 姐姐在洗碗。
-D. 姐姐在先碗。
+D. 租姐在洗碗。
 Đáp án: C
 Lời giải: 姐姐在洗碗。 — Chị gái đang rửa bát. Câu dùng từ trong danh sách bài 1–10.
 Độ khó: Vừa
 Câu 73. Vận dụng: Chọn câu Hán tự có nghĩa “Người nhà của tôi đều rất khỏe.”.
 A. 我的家人都很好。
-B. 我灼家人都很好。
-C. 我的家入都很好。
-D. 我的逐人都很好。
+B. 饿的家人都很好。
+C. 我灼家人都很好。
+D. 我的家入都很好。
 Đáp án: A
 Lời giải: 我的家人都很好。 — Người nhà của tôi đều rất khỏe. Câu dùng từ trong danh sách bài 1–10.
 Độ khó: Vừa
@@ -661,11 +661,11 @@ D. 弟弟很小，但是他会写字。
 Lời giải: 弟弟很小，但是他会写字。 — Em trai còn nhỏ nhưng đã biết viết chữ. Câu dùng từ trong danh sách bài 1–10.
 Độ khó: Vừa
 Câu 76. Vận dụng: Chọn câu Hán tự có nghĩa “Thỉnh thoảng tôi xem ti vi cùng gia đình.”.
-A. 我月时候跟家人一起看电视。
-B. 我肴时候跟家人一起看电视。
-C. 我有时候跟家人一起看电视。
-D. 我朋时候跟家人一起看电视。
-Đáp án: C
+A. 我肴时候跟家人一起看电视。
+B. 我有时候跟家人一起看电视。
+C. 我朋时候跟家人一起看电视。
+D. 鹅有时候跟家人一起看电视。
+Đáp án: B
 Lời giải: 我有时候跟家人一起看电视。 — Thỉnh thoảng tôi xem ti vi cùng gia đình. Câu dùng từ trong danh sách bài 1–10.
 Độ khó: Vừa
 [NGU PHAP]

@@ -84,10 +84,10 @@ D. 高兴
 Lời giải: 地铁 đọc là dìtiě, nghĩa là Tàu điện ngầm. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 548.
 Độ khó: Vừa
 Câu 4. Chọn Hán tự có phiên âm “gōngjiāochē” và nghĩa “Xe buýt”.
-A. 出租车
+A. 公校车
 B. 公交车
-C. 自行车
-D. 摩托车
+C. 公饺车
+D. 公较车
 Đáp án: B
 Lời giải: 公交车 đọc là gōngjiāochē, nghĩa là Xe buýt. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 549.
 Độ khó: Vừa
@@ -380,11 +380,11 @@ D. 做地铁
 Lời giải: 坐地铁 đọc là zuò dìtiě, nghĩa là Đi tàu điện ngầm. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 588.
 Độ khó: Vừa
 Câu 41. Chọn Hán tự có phiên âm “zuò gōngjiāochē” và nghĩa “Đi xe buýt”.
-A. 挫公交车
-B. 做公交车
-C. 坐公交车
-D. 座公交车
-Đáp án: C
+A. 坐公饺车
+B. 坐公交车
+C. 座公交车
+D. 坐公较车
+Đáp án: B
 Lời giải: 坐公交车 đọc là zuò gōngjiāochē, nghĩa là Đi xe buýt. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 589.
 Độ khó: Vừa
 Câu 42. Chọn Hán tự có phiên âm “zuò chūzūchē” và nghĩa “Đi taxi”.
@@ -532,7 +532,7 @@ D. 我们走路丢银行吧。
 Lời giải: 我们走路去银行吧。 — Chúng ta đi bộ đến ngân hàng nhé. Câu dùng từ trong danh sách bài 1–9.
 Độ khó: Vừa
 Câu 60. Vận dụng: Chọn câu Hán tự có nghĩa “Tôi muốn ra ngoài chơi.”.
-A. 戎想出去玩。
+A. 饿想出去玩。
 B. 我想出去玩。
 C. 我想出丢玩。
 D. 我湘出去玩。
@@ -565,9 +565,9 @@ Lời giải: 今天是晴天。 — Hôm nay trời nắng. Câu dùng từ tro
 Độ khó: Vừa
 Câu 64. Vận dụng: Chọn câu Hán tự có nghĩa “Tôi không thích những ngày trời mưa.”.
 A. 我不喜欢下雨天。
-B. 戎不喜欢下雨天。
-C. 戒不喜欢下雨天。
-D. 我不喜欢卡雨天。
+B. 饿不喜欢下雨天。
+C. 我不喜欢卡雨天。
+D. 俄不喜欢下雨天。
 Đáp án: A
 Lời giải: 我不喜欢下雨天。 — Tôi không thích những ngày trời mưa. Câu dùng từ trong danh sách bài 1–9.
 Độ khó: Vừa
@@ -605,8 +605,8 @@ Lời giải: 他坐出租车去医院。 — Anh ấy đi taxi đến bệnh vi
 Độ khó: Vừa
 Câu 69. Vận dụng: Chọn câu Hán tự có nghĩa “Tôi muốn chơi bóng cùng bạn.”.
 A. 我想跟朋友二起打球。
-B. 我想跟朋友十起打球。
-C. 我想跟朋友一起打救。
+B. 我想跟朋友一起打救。
+C. 饿想跟朋友一起打球。
 D. 我想跟朋友一起打球。
 Đáp án: D
 Lời giải: 我想跟朋友一起打球。 — Tôi muốn chơi bóng cùng bạn. Câu dùng từ trong danh sách bài 1–9.
@@ -644,8 +644,8 @@ D. 我想去电影院省电影。
 Lời giải: 我想去电影院看电影。 — Tôi muốn đến rạp chiếu phim xem phim. Câu dùng từ trong danh sách bài 1–9.
 Độ khó: Vừa
 Câu 74. Vận dụng: Chọn câu Hán tự có nghĩa “Tôi chạy bộ mỗi sáng sớm.”.
-A. 我悔天早上跑步。
-B. 戒每天早上跑步。
+A. 俄每天早上跑步。
+B. 我悔天早上跑步。
 C. 我海天早上跑步。
 D. 我每天早上跑步。
 Đáp án: D

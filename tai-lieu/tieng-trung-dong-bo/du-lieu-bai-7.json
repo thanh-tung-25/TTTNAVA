@@ -1700,8 +1700,8 @@
       "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi đến bưu điện gửi chuyển phát nhanh.”.",
       "options": [
         "我去邮局倚快递。",
-        "我去邮局寄决递。",
         "我丢邮局寄快递。",
+        "饿去邮局寄快递。",
         "我去邮局寄快递。"
       ],
       "accepted": [
@@ -1801,10 +1801,10 @@
       "title": "Vận dụng từ bài 1–7",
       "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi sống ở gần trường học.”.",
       "options": [
+        "我住存学校附近。",
         "我住在党校附近。",
         "我住在字校附近。",
-        "我住在学校附近。",
-        "找住在学校附近。"
+        "我住在学校附近。"
       ],
       "accepted": [
         "我住在学校附近。"
@@ -1819,9 +1819,9 @@
       "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Chúng ta cùng đi chợ.”.",
       "options": [
         "我们一起去市场。",
-        "我们二起去市场。",
         "我们十起去市场。",
-        "我门一起去市场。"
+        "我门一起去市场。",
+        "鹅们一起去市场。"
       ],
       "accepted": [
         "我们一起去市场。"
@@ -1853,7 +1853,7 @@
       "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi mang hoa quả đến cho bạn.”.",
       "options": [
         "我绘你送水果。",
-        "找给你送水果。",
+        "俄给你送水果。",
         "我给你达水果。",
         "我给你送水果。"
       ],
@@ -1869,10 +1869,10 @@
       "title": "Vận dụng từ bài 1–7",
       "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi đi trung tâm thương mại cùng bạn.”.",
       "options": [
+        "我跟朋友丢商场。",
         "我跟朋友去商场。",
-        "找跟朋友去商场。",
-        "我恨朋友去商场。",
-        "戎跟朋友去商场。"
+        "俄跟朋友去商场。",
+        "我恨朋友去商场。"
       ],
       "accepted": [
         "我跟朋友去商场。"
@@ -1937,10 +1937,10 @@
       "title": "Vận dụng từ bài 1–7",
       "prompt": "Vận dụng: Chọn câu Hán tự có nghĩa “Tôi đón bạn ở cửa ra vào.”.",
       "options": [
+        "鹅在门口接你。",
         "我在门口挤你。",
         "我在门回接你。",
-        "我在门口接你。",
-        "我左门口接你。"
+        "我在门口接你。"
       ],
       "accepted": [
         "我在门口接你。"
@@ -2007,7 +2007,7 @@
       "options": [
         "我想去银行聚钱。",
         "我想去银行取钱。",
-        "戒想去银行取钱。",
+        "饿想去银行取钱。",
         "我霜去银行取钱。"
       ],
       "accepted": [

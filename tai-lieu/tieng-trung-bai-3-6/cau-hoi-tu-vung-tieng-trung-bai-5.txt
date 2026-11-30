@@ -349,11 +349,11 @@ D. 公斤
 Lời giải: 馒头 đọc là mántou, nghĩa là Bánh màn thầu. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 238.
 Độ khó: Vừa
 Câu 35. Chọn Hán tự có phiên âm “bāozi” và nghĩa “Bánh bao”.
-A. 橙子
-B. 杯子
-C. 橘子
-D. 包子
-Đáp án: D
+A. 抱子
+B. 包子
+C. 泡子
+D. 跑子
+Đáp án: B
 Lời giải: 包子 đọc là bāozi, nghĩa là Bánh bao. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 239.
 Độ khó: Vừa
 Câu 36. Chọn Hán tự có phiên âm “jiǎozi” và nghĩa “Sủi cảo”.
@@ -677,11 +677,11 @@ D. 你揭茶还是牛奶？
 Lời giải: 你喝茶还是牛奶？ — Bạn uống trà hay sữa bò? Câu dùng từ trong danh sách bài 1–5.
 Độ khó: Vừa
 Câu 76. Vận dụng: Chọn câu Hán tự có nghĩa “Tôi muốn mua hai chiếc bánh bao.”.
-A. 我想头两个包子。
-B. 我想买两个包子。
-C. 戎想买两个包子。
+A. 我想买两大包子。
+B. 我想头两个包子。
+C. 我想买两个包子。
 D. 我想买两人包子。
-Đáp án: B
+Đáp án: C
 Lời giải: 我想买两个包子。 — Tôi muốn mua hai chiếc bánh bao. Câu dùng từ trong danh sách bài 1–5.
 Độ khó: Vừa
 Câu 77. Vận dụng: Chọn câu Hán tự có nghĩa “Những quả táo này rất tươi.”.
@@ -693,11 +693,11 @@ D. 过些苹果很新鲜。
 Lời giải: 这些苹果很新鲜。 — Những quả táo này rất tươi. Câu dùng từ trong danh sách bài 1–5.
 Độ khó: Vừa
 Câu 78. Vận dụng: Chọn câu Hán tự có nghĩa “Tôi hơi đói.”.
-A. 戒有点儿饿。
-B. 戎有点儿饿。
-C. 我有点儿饿。
-D. 我有占儿饿。
-Đáp án: C
+A. 我朋点儿饿。
+B. 我有点儿饿。
+C. 我有占儿饿。
+D. 俄有点儿饿。
+Đáp án: B
 Lời giải: 我有点儿饿。 — Tôi hơi đói. Câu dùng từ trong danh sách bài 1–5.
 Độ khó: Vừa
 Câu 79. Vận dụng: Chọn câu Hán tự có nghĩa “Anh ấy rất no.”.
@@ -709,11 +709,11 @@ D. 她很饱。
 Lời giải: 他很饱。 — Anh ấy rất no. Câu dùng từ trong danh sách bài 1–5.
 Độ khó: Vừa
 Câu 80. Vận dụng: Chọn câu Hán tự có nghĩa “Tôi muốn uống một cốc trà sữa.”.
-A. 我想喝一杯奶茶。
-B. 我想喝一环奶茶。
-C. 我箱喝一杯奶茶。
-D. 我湘喝一杯奶茶。
-Đáp án: A
+A. 饿想喝一杯奶茶。
+B. 我想喝一杯奶茶。
+C. 我想喝一环奶茶。
+D. 我箱喝一杯奶茶。
+Đáp án: B
 Lời giải: 我想喝一杯奶茶。 — Tôi muốn uống một cốc trà sữa. Câu dùng từ trong danh sách bài 1–5.
 Độ khó: Vừa
 Câu 81. Vận dụng: Chọn câu Hán tự có nghĩa “Thịt bò bao nhiêu tiền một cân Trung Quốc?”.
@@ -733,11 +733,11 @@ D. 丨共五十块钱。
 Lời giải: 一共五十块钱。 — Tổng cộng năm mươi đồng. Câu dùng từ trong danh sách bài 1–5.
 Độ khó: Vừa
 Câu 83. Vận dụng: Chọn câu Hán tự có nghĩa “Tôi còn muốn thêm một chút cơm.”.
-A. 我还要十点儿米饭。
-B. 我还要一点儿米饭。
+A. 我还要一点儿米饭。
+B. 饿还要一点儿米饭。
 C. 我还要一占儿米饭。
 D. 我还票一点儿米饭。
-Đáp án: B
+Đáp án: A
 Lời giải: 我还要一点儿米饭。 — Tôi còn muốn thêm một chút cơm. Câu dùng từ trong danh sách bài 1–5.
 Độ khó: Vừa
 Câu 84. Vận dụng: Chọn câu Hán tự có nghĩa “Những loại hoa quả này rất rẻ.”.
@@ -766,16 +766,16 @@ Lời giải: 她想吃饺子。 — Cô ấy muốn ăn sủi cảo. Câu dùng
 Độ khó: Vừa
 Câu 87. Vận dụng: Chọn câu Hán tự có nghĩa “Tôi muốn các loại rau củ khác.”.
 A. 我要其他的蔬菜。
-B. 我票其他的蔬菜。
-C. 我要其他勺蔬菜。
+B. 我要其他勺蔬菜。
+C. 饿要其他的蔬菜。
 D. 我要其地的蔬菜。
 Đáp án: A
 Lời giải: 我要其他的蔬菜。 — Tôi muốn các loại rau củ khác. Câu dùng từ trong danh sách bài 1–5.
 Độ khó: Vừa
 Câu 88. Vận dụng: Chọn câu Hán tự có nghĩa “Tôi muốn mua một quyển sách tiếng Hán.”.
-A. 找想买一本汉语书。
+A. 饿想买一本汉语书。
 B. 我想头一本汉语书。
-C. 戎想买一本汉语书。
+C. 俄想买一本汉语书。
 D. 我想买一本汉语书。
 Đáp án: D
 Lời giải: 我想买一本汉语书。 — Tôi muốn mua một quyển sách tiếng Hán. Câu dùng từ trong danh sách bài 1–5.
@@ -789,11 +789,11 @@ D. 这棵权很大。
 Lời giải: 这棵树很大。 — Cái cây này rất to. Câu dùng từ trong danh sách bài 1–5.
 Độ khó: Vừa
 Câu 90. Vận dụng: Chọn câu Hán tự có nghĩa “Tôi muốn mua hai quyển sách tiếng Hán.”.
-A. 我想买两末汉语书。
-B. 我想实两本汉语书。
-C. 我想买两本汉语书。
+A. 我想实两本汉语书。
+B. 我想买两本汉语书。
+C. 鹅想买两本汉语书。
 D. 我想买两木汉语书。
-Đáp án: C
+Đáp án: B
 Lời giải: 我想买两本汉语书。 — Tôi muốn mua hai quyển sách tiếng Hán. Câu dùng từ trong danh sách bài 1–5.
 Độ khó: Vừa
 Câu 91. Vận dụng: Chọn câu Hán tự có nghĩa “Đây là loại hoa quả gì?”.
@@ -806,7 +806,7 @@ Lời giải: 这是什么水果？ — Đây là loại hoa quả gì? Câu dù
 Độ khó: Vừa
 Câu 92. Vận dụng: Chọn câu Hán tự có nghĩa “Tôi muốn uống một cốc trà.”.
 A. 我想喝一杯荼。
-B. 找想喝一杯茶。
+B. 我想喝一杯涂。
 C. 我想喝一杯茶。
 D. 我湘喝一杯茶。
 Đáp án: C

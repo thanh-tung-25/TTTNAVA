@@ -100,6 +100,14 @@ describe('Xác thực và phân quyền', () => {
     expect(response.body.error.code).toBe('CSRF_ORIGIN');
   });
 
+  test('allows writes from the tttnava Vercel domain', async () => {
+    const agent = await loginStudent(student);
+    const response = await agent
+      .post('/api/v1/auth/logout')
+      .set('Origin', 'https://tttnava.vercel.app');
+    expect(response.status).toBe(200);
+  });
+
   test('test_auth_protected_page_redirects_to_login', async () => {
     const response = await request(app).get('/pages/student/home/');
     expect(response.status).toBe(302);

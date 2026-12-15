@@ -10,7 +10,7 @@ import {createStudyProgressSaver} from './study-progress.js';
 
 export async function startStudyActivity(user,courseId,body){
  const input=studyStartSchema.parse(body);
- if(!['listening','application'].includes(input.activity)&&input.unit!=='all')throw badRequest('Phần học không hợp lệ.');
+ if(!['listening','application'].includes(input.activity)&&!(input.activity==='lab'&&input.unit==='boss')&&input.unit!=='all')throw badRequest('Phần học không hợp lệ.');
  if(input.activity==='application'&&input.unit==='mixed')input.unit='all';
  if(input.activity==='listening'&&/^\d+$/.test(input.unit))input.unit=String(Number(input.unit));
  if(input.activity==='lab')input.source_id=({math:'toan',language:'tieng-viet',english:'tieng-anh',science:'khoa-hoc'})[input.source_id]||input.source_id;

@@ -12,6 +12,7 @@ import {sessionStudyDeck,uniqueStudyWords} from '/assets/js/chinese-study-variet
 import {mountSpeaking} from '/assets/js/chinese-speaking.js';
 import {renderChineseAiChat} from '/assets/js/chinese-ai-chat.js';
 import {renderChineseStreet} from '/assets/js/chinese-street.js';
+import {renderChineseBossGame} from '/assets/js/chinese-boss-game.js';
 import {configureChinesePage} from '/assets/js/chinese-student-navigation.js';
 import {studyReward} from '/assets/js/study-reward.js';
 import {prepareAnswerSound,playAnswerSound} from '/assets/js/answer-sound.js';
@@ -50,7 +51,7 @@ async function boot(){
  const aiChat=params.get('view')==='ai-chat',street=params.get('view')==='street';
  document.body.classList.toggle('is-studying',!aiChat&&!street&&(params.has('set')||params.has('attempt')));
  document.body.classList.toggle('is-speaking',!aiChat&&!street&&params.get('mode')==='speak');
- const activeView={tests:'exam',notebook:'notebook',history:'history'}[params.get('view')]||'chinese';
+ const activeView={tests:'exam',notebook:'notebook',history:'history',game:'game'}[params.get('view')]||'chinese';
  const profile=await initPage('student',activeView);
  learner=profile;
  if(profile.course?.kind!=='chinese'){location.replace('/pages/student/courses/?program=chinese');return;}
@@ -58,6 +59,7 @@ async function boot(){
  configureChinesePage(profile,params);
  if(aiChat){notice('');return renderChineseAiChat(root(),{level:profile.course.level});}
  if(street){notice('');return renderChineseStreet(root(),{level:profile.course.level});}
+ if(params.get('view')==='game'){notice('');return renderChineseBossGame(root(),profile);}
  notice('');if(params.has('attempt'))return showAttempt(await request('/attempts/'+params.get('attempt')));
  if(params.get('view')==='tests')return tests();
  catalog=await request('/catalog');

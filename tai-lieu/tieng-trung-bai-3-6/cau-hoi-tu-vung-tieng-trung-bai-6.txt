@@ -71,7 +71,7 @@ Chữ Hán 	Pinyin 	Nghĩa tiếng Việt 	Nhóm
 苹果公司 	Píngguǒ Gōngsī 	Công ty Apple 	Từ mở rộng
 公司 	gōngsī 	Công ty 	Từ mở rộng
 [CAU HOI]
-Câu 1. Chọn Hán tự có phiên âm “zài” và nghĩa “Ở, tại, đang”.
+Câu 1. Chọn Hán tự có nghĩa “Ở, tại, đang”.
 A. 圭
 B. 存
 C. 在
@@ -79,7 +79,7 @@ D. 左
 Đáp án: C
 Lời giải: 在 đọc là zài, nghĩa là Ở, tại, đang. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 287.
 Độ khó: Vừa
-Câu 2. Chọn Hán tự có phiên âm “zhèngzài” và nghĩa “Đang”.
+Câu 2. Chọn Hán tự có nghĩa “Đang”.
 A. 正左
 B. 正存
 C. 正在
@@ -87,7 +87,7 @@ D. 正圭
 Đáp án: C
 Lời giải: 正在 đọc là zhèngzài, nghĩa là Đang. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 288.
 Độ khó: Vừa
-Câu 3. Chọn Hán tự có phiên âm “píngguǒ” và nghĩa “Táo”.
+Câu 3. Chọn Hán tự có nghĩa “Táo”.
 A. 水果
 B. 超市
 C. 苹果
@@ -95,7 +95,7 @@ D. 芒果
 Đáp án: C
 Lời giải: 苹果 đọc là píngguǒ, nghĩa là Táo. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 289.
 Độ khó: Vừa
-Câu 4. Chọn Hán tự có phiên âm “gōngzuò” và nghĩa “Làm việc, công việc”.
+Câu 4. Chọn Hán tự có nghĩa “Làm việc, công việc”.
 A. 别的
 B. 美国
 C. 他们
@@ -103,7 +103,7 @@ D. 工作
 Đáp án: D
 Lời giải: 工作 đọc là gōngzuò, nghĩa là Làm việc, công việc. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 290.
 Độ khó: Vừa
-Câu 5. Chọn Hán tự có phiên âm “kàn” và nghĩa “Nhìn, xem, đọc”.
+Câu 5. Chọn Hán tự có nghĩa “Nhìn, xem, đọc”.
 A. 者
 B. 着
 C. 省
@@ -111,7 +111,7 @@ D. 看
 Đáp án: D
 Lời giải: 看 đọc là kàn, nghĩa là Nhìn, xem, đọc. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 291.
 Độ khó: Vừa
-Câu 6. Chọn Hán tự có phiên âm “xiànzài” và nghĩa “Bây giờ”.
+Câu 6. Chọn Hán tự có nghĩa “Bây giờ”.
 A. 现圭
 B. 现在
 C. 现左
@@ -119,7 +119,7 @@ D. 现存
 Đáp án: B
 Lời giải: 现在 đọc là xiànzài, nghĩa là Bây giờ. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 292.
 Độ khó: Vừa
-Câu 7. Chọn Hán tự có phiên âm “zuò” và nghĩa “Làm”.
+Câu 7. Chọn Hán tự có nghĩa “Làm”.
 A. 昨
 B. 故
 C. 作
@@ -127,7 +127,7 @@ D. 做
 Đáp án: D
 Lời giải: 做 đọc là zuò, nghĩa là Làm. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 293.
 Độ khó: Vừa
-Câu 8. Chọn Hán tự có phiên âm “gàn” và nghĩa “Làm”.
+Câu 8. Chọn Hán tự có nghĩa “Làm”.
 A. 于
 B. 干
 C. 千
@@ -135,7 +135,7 @@ D. 土
 Đáp án: B
 Lời giải: 干 đọc là gàn, nghĩa là Làm. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 294.
 Độ khó: Vừa
-Câu 9. Chọn Hán tự có phiên âm “dāng” và nghĩa “Làm, đảm nhiệm”.
+Câu 9. Chọn Hán tự có nghĩa “Làm, đảm nhiệm”.
 A. 挡
 B. 当
 C. 尝
@@ -143,7 +143,7 @@ D. 党
 Đáp án: B
 Lời giải: 当 đọc là dāng, nghĩa là Làm, đảm nhiệm. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 295.
 Độ khó: Vừa
-Câu 10. Chọn Hán tự có phiên âm “bàn” và nghĩa “Làm, xử lý”.
+Câu 10. Chọn Hán tự có nghĩa “Làm, xử lý”.
 A. 为
 B. 劝
 C. 办
@@ -151,7 +151,7 @@ D. 力
 Đáp án: C
 Lời giải: 办 đọc là bàn, nghĩa là Làm, xử lý. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 296.
 Độ khó: Vừa
-Câu 11. Chọn Hán tự có phiên âm “nòng” và nghĩa “Làm, xử lý”.
+Câu 11. Chọn Hán tự có nghĩa “Làm, xử lý”.
 A. 井
 B. 并
 C. 开
@@ -159,7 +159,7 @@ D. 弄
 Đáp án: D
 Lời giải: 弄 đọc là nòng, nghĩa là Làm, xử lý. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 297.
 Độ khó: Vừa
-Câu 12. Chọn Hán tự có phiên âm “gǎo” và nghĩa “Làm, tiến hành”.
+Câu 12. Chọn Hán tự có nghĩa “Làm, tiến hành”.
 A. 敲
 B. 高
 C. 稿
@@ -167,7 +167,7 @@ D. 搞
 Đáp án: D
 Lời giải: 搞 đọc là gǎo, nghĩa là Làm, tiến hành. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 298.
 Độ khó: Vừa
-Câu 13. Chọn Hán tự có phiên âm “shǒujī” và nghĩa “Điện thoại di động”.
+Câu 13. Chọn Hán tự có nghĩa “Điện thoại di động”.
 A. 看机
 B. 毛机
 C. 掌机
@@ -175,7 +175,7 @@ D. 手机
 Đáp án: D
 Lời giải: 手机 đọc là shǒujī, nghĩa là Điện thoại di động. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 299.
 Độ khó: Vừa
-Câu 14. Chọn Hán tự có phiên âm “diànhuà” và nghĩa “Điện thoại”.
+Câu 14. Chọn Hán tự có nghĩa “Điện thoại”.
 A. 门口
 B. 电脑
 C. 电视
@@ -183,7 +183,7 @@ D. 电话
 Đáp án: D
 Lời giải: 电话 đọc là diànhuà, nghĩa là Điện thoại. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 300.
 Độ khó: Vừa
-Câu 15. Chọn Hán tự có phiên âm “diànnǎo” và nghĩa “Máy tính”.
+Câu 15. Chọn Hán tự có nghĩa “Máy tính”.
 A. 公司
 B. 电脑
 C. 电话
@@ -191,7 +191,7 @@ D. 电视
 Đáp án: B
 Lời giải: 电脑 đọc là diànnǎo, nghĩa là Máy tính. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 301.
 Độ khó: Vừa
-Câu 16. Chọn Hán tự có phiên âm “diànshì” và nghĩa “Ti vi”.
+Câu 16. Chọn Hán tự có nghĩa “Ti vi”.
 A. 电话
 B. 电视
 C. 杯子
@@ -199,7 +199,7 @@ D. 电脑
 Đáp án: B
 Lời giải: 电视 đọc là diànshì, nghĩa là Ti vi. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 302.
 Độ khó: Vừa
-Câu 17. Chọn Hán tự có phiên âm “liúxué” và nghĩa “Du học”.
+Câu 17. Chọn Hán tự có nghĩa “Du học”.
 A. 留党
 B. 留学
 C. 留觉
@@ -207,7 +207,7 @@ D. 留字
 Đáp án: B
 Lời giải: 留学 đọc là liúxué, nghĩa là Du học. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 303.
 Độ khó: Vừa
-Câu 18. Chọn Hán tự có phiên âm “liúxuéshēng” và nghĩa “Du học sinh”.
+Câu 18. Chọn Hán tự có nghĩa “Du học sinh”.
 A. 留字生
 B. 留党生
 C. 留学生
@@ -215,7 +215,7 @@ D. 留觉生
 Đáp án: C
 Lời giải: 留学生 đọc là liúxuéshēng, nghĩa là Du học sinh. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 304.
 Độ khó: Vừa
-Câu 19. Chọn Hán tự có phiên âm “xuéxí” và nghĩa “Học tập”.
+Câu 19. Chọn Hán tự có nghĩa “Học tập”.
 A. 党习
 B. 觉习
 C. 学习
@@ -223,7 +223,7 @@ D. 字习
 Đáp án: C
 Lời giải: 学习 đọc là xuéxí, nghĩa là Học tập. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 305.
 Độ khó: Vừa
-Câu 20. Chọn Hán tự có phiên âm “shàngkè” và nghĩa “Lên lớp, vào học”.
+Câu 20. Chọn Hán tự có nghĩa “Lên lớp, vào học”.
 A. 上课
 B. 正课
 C. 土课
@@ -231,7 +231,7 @@ D. 止课
 Đáp án: A
 Lời giải: 上课 đọc là shàngkè, nghĩa là Lên lớp, vào học. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 306.
 Độ khó: Vừa
-Câu 21. Chọn Hán tự có phiên âm “shàngbān” và nghĩa “Đi làm”.
+Câu 21. Chọn Hán tự có nghĩa “Đi làm”.
 A. 上班
 B. 止班
 C. 土班
@@ -239,7 +239,7 @@ D. 正班
 Đáp án: A
 Lời giải: 上班 đọc là shàngbān, nghĩa là Đi làm. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 307.
 Độ khó: Vừa
-Câu 22. Chọn Hán tự có phiên âm “tóngxué” và nghĩa “Bạn học”.
+Câu 22. Chọn Hán tự có nghĩa “Bạn học”.
 A. 同觉
 B. 同党
 C. 同学
@@ -247,7 +247,7 @@ D. 同字
 Đáp án: C
 Lời giải: 同学 đọc là tóngxué, nghĩa là Bạn học. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 308.
 Độ khó: Vừa
-Câu 23. Chọn Hán tự có phiên âm “tóngshì” và nghĩa “Đồng nghiệp”.
+Câu 23. Chọn Hán tự có nghĩa “Đồng nghiệp”.
 A. 同吏
 B. 同便
 C. 同使
@@ -255,7 +255,7 @@ D. 同事
 Đáp án: D
 Lời giải: 同事 đọc là tóngshì, nghĩa là Đồng nghiệp. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 309.
 Độ khó: Vừa
-Câu 24. Chọn Hán tự có phiên âm “huài” và nghĩa “Xấu, hỏng”.
+Câu 24. Chọn Hán tự có nghĩa “Xấu, hỏng”.
 A. 怀
 B. 块
 C. 坏
@@ -263,7 +263,7 @@ D. 杯
 Đáp án: C
 Lời giải: 坏 đọc là huài, nghĩa là Xấu, hỏng. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 310.
 Độ khó: Vừa
-Câu 25. Chọn Hán tự có phiên âm “duì” và nghĩa “Đúng”.
+Câu 25. Chọn Hán tự có nghĩa “Đúng”.
 A. 时
 B. 村
 C. 讨
@@ -271,7 +271,7 @@ D. 对
 Đáp án: D
 Lời giải: 对 đọc là duì, nghĩa là Đúng. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 311.
 Độ khó: Vừa
-Câu 26. Chọn Hán tự có phiên âm “túshūguǎn” và nghĩa “Thư viện”.
+Câu 26. Chọn Hán tự có nghĩa “Thư viện”.
 A. 电视机
 B. 没关系
 C. 图书馆
@@ -279,7 +279,7 @@ D. 打电话
 Đáp án: C
 Lời giải: 图书馆 đọc là túshūguǎn, nghĩa là Thư viện. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 312.
 Độ khó: Vừa
-Câu 27. Chọn Hán tự có phiên âm “jiàoxuélóu” và nghĩa “Tòa nhà dạy học”.
+Câu 27. Chọn Hán tự có nghĩa “Tòa nhà dạy học”.
 A. 者学楼
 B. 教觉楼
 C. 教学楼
@@ -287,7 +287,7 @@ D. 孝学楼
 Đáp án: C
 Lời giải: 教学楼 đọc là jiàoxuélóu, nghĩa là Tòa nhà dạy học. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 313.
 Độ khó: Vừa
-Câu 28. Chọn Hán tự có phiên âm “piàoliang” và nghĩa “Xinh đẹp”.
+Câu 28. Chọn Hán tự có nghĩa “Xinh đẹp”.
 A. 榴莲
 B. 漂亮
 C. 请坐
@@ -295,7 +295,7 @@ D. 宿舍
 Đáp án: B
 Lời giải: 漂亮 đọc là piàoliang, nghĩa là Xinh đẹp. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 314.
 Độ khó: Vừa
-Câu 29. Chọn Hán tự có phiên âm “hǎokàn” và nghĩa “Đẹp, ưa nhìn”.
+Câu 29. Chọn Hán tự có nghĩa “Đẹp, ưa nhìn”.
 A. 好看
 B. 好省
 C. 妇看
@@ -303,7 +303,7 @@ D. 好着
 Đáp án: A
 Lời giải: 好看 đọc là hǎokàn, nghĩa là Đẹp, ưa nhìn. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 315.
 Độ khó: Vừa
-Câu 30. Chọn Hán tự có phiên âm “dìfang” và nghĩa “Địa điểm, nơi chốn”.
+Câu 30. Chọn Hán tự có nghĩa “Địa điểm, nơi chốn”.
 A. 老师
 B. 牛奶
 C. 地方
@@ -311,7 +311,7 @@ D. 她们
 Đáp án: C
 Lời giải: 地方 đọc là dìfang, nghĩa là Địa điểm, nơi chốn. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 316.
 Độ khó: Vừa
-Câu 31. Chọn Hán tự có phiên âm “jiāo” và nghĩa “Dạy”.
+Câu 31. Chọn Hán tự có nghĩa “Dạy”.
 A. 教
 B. 考
 C. 孝
@@ -319,7 +319,7 @@ D. 者
 Đáp án: A
 Lời giải: 教 đọc là jiāo, nghĩa là Dạy. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 317.
 Độ khó: Vừa
-Câu 32. Chọn Hán tự có phiên âm “wàiyǔ” và nghĩa “Ngoại ngữ”.
+Câu 32. Chọn Hán tự có nghĩa “Ngoại ngữ”.
 A. 英语
 B. 汉语
 C. 外语
@@ -327,7 +327,7 @@ D. 下班
 Đáp án: C
 Lời giải: 外语 đọc là wàiyǔ, nghĩa là Ngoại ngữ. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 318.
 Độ khó: Vừa
-Câu 33. Chọn Hán tự có phiên âm “néng” và nghĩa “Có thể, có khả năng”.
+Câu 33. Chọn Hán tự có nghĩa “Có thể, có khả năng”.
 A. 弄
 B. 能
 C. 態
@@ -335,7 +335,7 @@ D. 熊
 Đáp án: B
 Lời giải: 能 đọc là néng, nghĩa là Có thể, có khả năng. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 319.
 Độ khó: Vừa
-Câu 34. Chọn Hán tự có phiên âm “kěyǐ” và nghĩa “Có thể, được phép”.
+Câu 34. Chọn Hán tự có nghĩa “Có thể, được phép”.
 A. 何以
 B. 河以
 C. 可以
@@ -343,7 +343,7 @@ D. 呵以
 Đáp án: C
 Lời giải: 可以 đọc là kěyǐ, nghĩa là Có thể, được phép. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 320.
 Độ khó: Vừa
-Câu 35. Chọn Hán tự có phiên âm “huì” và nghĩa “Biết, sẽ”.
+Câu 35. Chọn Hán tự có nghĩa “Biết, sẽ”.
 A. 会
 B. 云
 C. 全
@@ -351,7 +351,7 @@ D. 合
 Đáp án: A
 Lời giải: 会 đọc là huì, nghĩa là Biết, sẽ. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 321.
 Độ khó: Vừa
-Câu 36. Chọn Hán tự có phiên âm “zhèng” và nghĩa “Đang”.
+Câu 36. Chọn Hán tự có nghĩa “Đang”.
 A. 王
 B. 歪
 C. 止
@@ -359,7 +359,7 @@ D. 正
 Đáp án: D
 Lời giải: 正 đọc là zhèng, nghĩa là Đang. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 325.
 Độ khó: Vừa
-Câu 37. Chọn Hán tự có phiên âm “dōngxi” và nghĩa “Đồ vật”.
+Câu 37. Chọn Hán tự có nghĩa “Đồ vật”.
 A. 练西
 B. 冻西
 C. 东晒
@@ -367,7 +367,7 @@ D. 东西
 Đáp án: D
 Lời giải: 东西 đọc là dōngxi, nghĩa là Đồ vật. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 326.
 Độ khó: Vừa
-Câu 38. Chọn Hán tự có phiên âm “bàn” và nghĩa “Nửa”.
+Câu 38. Chọn Hán tự có nghĩa “Nửa”.
 A. 半
 B. 羊
 C. 拌
@@ -375,7 +375,7 @@ D. 伴
 Đáp án: A
 Lời giải: 半 đọc là bàn, nghĩa là Nửa. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 327.
 Độ khó: Vừa
-Câu 39. Chọn Hán tự có phiên âm “dǎ diànhuà” và nghĩa “Gọi điện thoại”.
+Câu 39. Chọn Hán tự có nghĩa “Gọi điện thoại”.
 A. 订电话
 B. 丁电话
 C. 灯电话
@@ -383,7 +383,7 @@ D. 打电话
 Đáp án: D
 Lời giải: 打电话 đọc là dǎ diànhuà, nghĩa là Gọi điện thoại. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 328.
 Độ khó: Vừa
-Câu 40. Chọn Hán tự có phiên âm “diànhuà hàomǎ” và nghĩa “Số điện thoại”.
+Câu 40. Chọn Hán tự có nghĩa “Số điện thoại”.
 A. 电话号吗
 B. 电话号码
 C. 电话叶码
@@ -391,7 +391,7 @@ D. 电话口码
 Đáp án: B
 Lời giải: 电话号码 đọc là diànhuà hàomǎ, nghĩa là Số điện thoại. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 329.
 Độ khó: Vừa
-Câu 41. Chọn Hán tự có phiên âm “bǐjìběn diànnǎo” và nghĩa “Máy tính xách tay”.
+Câu 41. Chọn Hán tự có nghĩa “Máy tính xách tay”.
 A. 笔记末电脑
 B. 笔记木电脑
 C. 笔记未电脑
@@ -399,7 +399,7 @@ D. 笔记本电脑
 Đáp án: D
 Lời giải: 笔记本电脑 đọc là bǐjìběn diànnǎo, nghĩa là Máy tính xách tay. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 330.
 Độ khó: Vừa
-Câu 42. Chọn Hán tự có phiên âm “shǒutí diànnǎo” và nghĩa “Máy tính xách tay”.
+Câu 42. Chọn Hán tự có nghĩa “Máy tính xách tay”.
 A. 看提电脑
 B. 毛提电脑
 C. 手提电脑
@@ -407,7 +407,7 @@ D. 掌提电脑
 Đáp án: C
 Lời giải: 手提电脑 đọc là shǒutí diànnǎo, nghĩa là Máy tính xách tay. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 331.
 Độ khó: Vừa
-Câu 43. Chọn Hán tự có phiên âm “diànshìjī” và nghĩa “Máy ti vi”.
+Câu 43. Chọn Hán tự có nghĩa “Máy ti vi”.
 A. 电影院
 B. 黄文丽
 C. 图书馆
@@ -415,7 +415,7 @@ D. 电视机
 Đáp án: D
 Lời giải: 电视机 đọc là diànshìjī, nghĩa là Máy ti vi. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 332.
 Độ khó: Vừa
-Câu 44. Chọn Hán tự có phiên âm “xué” và nghĩa “Học”.
+Câu 44. Chọn Hán tự có nghĩa “Học”.
 A. 觉
 B. 字
 C. 党
@@ -423,7 +423,7 @@ D. 学
 Đáp án: D
 Lời giải: 学 đọc là xué, nghĩa là Học. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 333.
 Độ khó: Vừa
-Câu 45. Chọn Hán tự có phiên âm “nán” và nghĩa “Khó”.
+Câu 45. Chọn Hán tự có nghĩa “Khó”.
 A. 堆
 B. 准
 C. 谁
@@ -431,7 +431,7 @@ D. 难
 Đáp án: D
 Lời giải: 难 đọc là nán, nghĩa là Khó. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 334.
 Độ khó: Vừa
-Câu 46. Chọn Hán tự có phiên âm “róngyì” và nghĩa “Dễ”.
+Câu 46. Chọn Hán tự có nghĩa “Dễ”.
 A. 请坐
 B. 一共
 C. 容易
@@ -439,7 +439,7 @@ D. 小姐
 Đáp án: C
 Lời giải: 容易 đọc là róngyì, nghĩa là Dễ. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 335.
 Độ khó: Vừa
-Câu 47. Chọn Hán tự có phiên âm “xiàkè” và nghĩa “Tan học”.
+Câu 47. Chọn Hán tự có nghĩa “Tan học”.
 A. 个课
 B. 下课
 C. 卡课
@@ -447,7 +447,7 @@ D. 不课
 Đáp án: B
 Lời giải: 下课 đọc là xiàkè, nghĩa là Tan học. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 336.
 Độ khó: Vừa
-Câu 48. Chọn Hán tự có phiên âm “xiàbān” và nghĩa “Tan làm”.
+Câu 48. Chọn Hán tự có nghĩa “Tan làm”.
 A. 卡班
 B. 不班
 C. 下班
@@ -455,7 +455,7 @@ D. 个班
 Đáp án: C
 Lời giải: 下班 đọc là xiàbān, nghĩa là Tan làm. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 337.
 Độ khó: Vừa
-Câu 49. Chọn Hán tự có phiên âm “yīfu” và nghĩa “Quần áo”.
+Câu 49. Chọn Hán tự có nghĩa “Quần áo”.
 A. 咖啡
 B. 饭馆
 C. 贵姓
@@ -463,7 +463,7 @@ D. 衣服
 Đáp án: D
 Lời giải: 衣服 đọc là yīfu, nghĩa là Quần áo. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 338.
 Độ khó: Vừa
-Câu 50. Chọn Hán tự có phiên âm “kàn shū” và nghĩa “Đọc sách”.
+Câu 50. Chọn Hán tự có nghĩa “Đọc sách”.
 A. 看书
 B. 省书
 C. 者书
@@ -471,7 +471,7 @@ D. 着书
 Đáp án: A
 Lời giải: 看书 đọc là kàn shū, nghĩa là Đọc sách. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 339.
 Độ khó: Vừa
-Câu 51. Chọn Hán tự có phiên âm “Hànyǔ” và nghĩa “Tiếng Hán”.
+Câu 51. Chọn Hán tự có nghĩa “Tiếng Hán”.
 A. 汉语
 B. 英语
 C. 外语
@@ -479,7 +479,7 @@ D. 老板
 Đáp án: A
 Lời giải: 汉语 đọc là Hànyǔ, nghĩa là Tiếng Hán. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 340.
 Độ khó: Vừa
-Câu 52. Chọn Hán tự có phiên âm “Yīngyǔ” và nghĩa “Tiếng Anh”.
+Câu 52. Chọn Hán tự có nghĩa “Tiếng Anh”.
 A. 汉语
 B. 外语
 C. 英语
@@ -487,7 +487,7 @@ D. 英国
 Đáp án: C
 Lời giải: 英语 đọc là Yīngyǔ, nghĩa là Tiếng Anh. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 341.
 Độ khó: Vừa
-Câu 53. Chọn Hán tự có phiên âm “tīng” và nghĩa “Nghe”.
+Câu 53. Chọn Hán tự có nghĩa “Nghe”.
 A. 近
 B. 折
 C. 听
@@ -495,7 +495,7 @@ D. 所
 Đáp án: C
 Lời giải: 听 đọc là tīng, nghĩa là Nghe. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 342.
 Độ khó: Vừa
-Câu 54. Chọn Hán tự có phiên âm “shuō” và nghĩa “Nói”.
+Câu 54. Chọn Hán tự có nghĩa “Nói”.
 A. 悦
 B. 阅
 C. 脱
@@ -503,7 +503,7 @@ D. 说
 Đáp án: D
 Lời giải: 说 đọc là shuō, nghĩa là Nói. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 343.
 Độ khó: Vừa
-Câu 55. Chọn Hán tự có phiên âm “dú” và nghĩa “Đọc; Học (ở cấp học nào đó), đọc”.
+Câu 55. Chọn Hán tự có nghĩa “Đọc; Học (ở cấp học nào đó), đọc”.
 A. 赎
 B. 续
 C. 读
@@ -511,7 +511,7 @@ D. 卖
 Đáp án: C
 Lời giải: 读 đọc là dú, nghĩa là Đọc; Học (ở cấp học nào đó), đọc. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 344.
 Độ khó: Vừa
-Câu 56. Chọn Hán tự có phiên âm “xiě” và nghĩa “Viết”.
+Câu 56. Chọn Hán tự có nghĩa “Viết”.
 A. 写
 B. 与
 C. 冖
@@ -519,7 +519,7 @@ D. 军
 Đáp án: A
 Lời giải: 写 đọc là xiě, nghĩa là Viết. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 345.
 Độ khó: Vừa
-Câu 57. Chọn Hán tự có phiên âm “xiǎoxué” và nghĩa “Tiểu học”.
+Câu 57. Chọn Hán tự có nghĩa “Tiểu học”.
 A. 小党
 B. 小学
 C. 尘学
@@ -527,7 +527,7 @@ D. 小觉
 Đáp án: B
 Lời giải: 小学 đọc là xiǎoxué, nghĩa là Tiểu học. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 349.
 Độ khó: Vừa
-Câu 58. Chọn Hán tự có phiên âm “zhōngxué” và nghĩa “Trung học”.
+Câu 58. Chọn Hán tự có nghĩa “Trung học”.
 A. 中学
 B. 中觉
 C. 中字
@@ -535,7 +535,7 @@ D. 中党
 Đáp án: A
 Lời giải: 中学 đọc là zhōngxué, nghĩa là Trung học. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 350.
 Độ khó: Vừa
-Câu 59. Chọn Hán tự có phiên âm “chūzhōng” và nghĩa “Trung học cơ sở”.
+Câu 59. Chọn Hán tự có nghĩa “Trung học cơ sở”.
 A. 初中
 B. 高中
 C. 石榴
@@ -543,7 +543,7 @@ D. 看书
 Đáp án: A
 Lời giải: 初中 đọc là chūzhōng, nghĩa là Trung học cơ sở. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 351.
 Độ khó: Vừa
-Câu 60. Chọn Hán tự có phiên âm “gāozhōng” và nghĩa “Trung học phổ thông”.
+Câu 60. Chọn Hán tự có nghĩa “Trung học phổ thông”.
 A. 高兴
 B. 这些
 C. 初中
@@ -551,7 +551,7 @@ D. 高中
 Đáp án: D
 Lời giải: 高中 đọc là gāozhōng, nghĩa là Trung học phổ thông. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 352.
 Độ khó: Vừa
-Câu 61. Chọn Hán tự có phiên âm “dàxué” và nghĩa “Đại học”.
+Câu 61. Chọn Hán tự có nghĩa “Đại học”.
 A. 太学
 B. 天学
 C. 大学
@@ -559,7 +559,7 @@ D. 大觉
 Đáp án: C
 Lời giải: 大学 đọc là dàxué, nghĩa là Đại học. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 353.
 Độ khó: Vừa
-Câu 62. Chọn Hán tự có phiên âm “Hǎilún” và nghĩa “Helen”.
+Câu 62. Chọn Hán tự có nghĩa “Helen”.
 A. 海伦
 B. 还是
 C. 再见
@@ -567,7 +567,7 @@ D. 飞机
 Đáp án: A
 Lời giải: 海伦 đọc là Hǎilún, nghĩa là Helen. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 358.
 Độ khó: Vừa
-Câu 63. Chọn Hán tự có phiên âm “Mǎwén” và nghĩa “Marvin”.
+Câu 63. Chọn Hán tự có nghĩa “Marvin”.
 A. 妈文
 B. 吗文
 C. 码文
@@ -575,7 +575,7 @@ D. 马文
 Đáp án: D
 Lời giải: 马文 đọc là Mǎwén, nghĩa là Marvin. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 359.
 Độ khó: Vừa
-Câu 64. Chọn Hán tự có phiên âm “Běijīng” và nghĩa “Bắc Kinh”.
+Câu 64. Chọn Hán tự có nghĩa “Bắc Kinh”.
 A. 此京
 B. 北京
 C. 兆京
@@ -583,7 +583,7 @@ D. 比京
 Đáp án: B
 Lời giải: 北京 đọc là Běijīng, nghĩa là Bắc Kinh. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 360.
 Độ khó: Vừa
-Câu 65. Chọn Hán tự có phiên âm “Shànghǎi” và nghĩa “Thượng Hải”.
+Câu 65. Chọn Hán tự có nghĩa “Thượng Hải”.
 A. 上海
 B. 正海
 C. 土海
@@ -591,7 +591,7 @@ D. 止海
 Đáp án: A
 Lời giải: 上海 đọc là Shànghǎi, nghĩa là Thượng Hải. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 361.
 Độ khó: Vừa
-Câu 66. Chọn Hán tự có phiên âm “Píngguǒ Gōngsī” và nghĩa “Công ty Apple”.
+Câu 66. Chọn Hán tự có nghĩa “Công ty Apple”.
 A. 苹果公司
 B. 电话号码
 C. 手提电脑
@@ -599,7 +599,7 @@ D. 人民广场
 Đáp án: A
 Lời giải: 苹果公司 đọc là Píngguǒ Gōngsī, nghĩa là Công ty Apple. Nguồn: danh sách đầy đủ người dùng gửi, bài 6, dòng 362.
 Độ khó: Vừa
-Câu 67. Chọn Hán tự có phiên âm “gōngsī” và nghĩa “Công ty”.
+Câu 67. Chọn Hán tự có nghĩa “Công ty”.
 A. 衣服
 B. 公司
 C. 老板

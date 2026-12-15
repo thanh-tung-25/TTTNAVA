@@ -12,6 +12,7 @@ function lessonSections(set,c,lesson,quiz){
  const exercises=[],characters=[],speaking=[];
  if(c.quiz>=20)exercises.push(action('Quiz 20 câu',()=>quiz(set.id)));
  else if(c.quiz)exercises.push(unavailable('Quiz 20 câu','Quiz cần ít nhất 20 câu. Nội dung đang được bổ sung.'));
+ if(c.words)exercises.push(link('Gõ nghĩa tiếng Việt',{set:set.id,mode:'write'}));
  if(c.words)exercises.push(link('Luyện nghe',{set:set.id,mode:'listen'}));
  if(c.apply)exercises.push(link('Luyện vận dụng',{set:set.id,mode:'apply'}));
  if(c.read)exercises.push(link('Bài đọc',{set:set.id,mode:'read'}));

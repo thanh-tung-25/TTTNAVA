@@ -490,7 +490,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 6",
-      "prompt": "Chọn Hán tự có phiên âm “zài” và nghĩa “Ở, tại, đang”.",
+      "prompt": "Chọn Hán tự có nghĩa “Ở, tại, đang”.",
       "options": [
         "圭",
         "存",
@@ -508,7 +508,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 6",
-      "prompt": "Chọn Hán tự có phiên âm “zhèngzài” và nghĩa “Đang”.",
+      "prompt": "Chọn Hán tự có nghĩa “Đang”.",
       "options": [
         "正左",
         "正存",
@@ -526,7 +526,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 6",
-      "prompt": "Chọn Hán tự có phiên âm “píngguǒ” và nghĩa “Táo”.",
+      "prompt": "Chọn Hán tự có nghĩa “Táo”.",
       "options": [
         "水果",
         "超市",
@@ -544,7 +544,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 6",
-      "prompt": "Chọn Hán tự có phiên âm “gōngzuò” và nghĩa “Làm việc, công việc”.",
+      "prompt": "Chọn Hán tự có nghĩa “Làm việc, công việc”.",
       "options": [
         "别的",
         "美国",
@@ -562,7 +562,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 6",
-      "prompt": "Chọn Hán tự có phiên âm “kàn” và nghĩa “Nhìn, xem, đọc”.",
+      "prompt": "Chọn Hán tự có nghĩa “Nhìn, xem, đọc”.",
       "options": [
         "者",
         "着",
@@ -580,7 +580,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 6",
-      "prompt": "Chọn Hán tự có phiên âm “xiànzài” và nghĩa “Bây giờ”.",
+      "prompt": "Chọn Hán tự có nghĩa “Bây giờ”.",
       "options": [
         "现圭",
         "现在",
@@ -598,7 +598,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 6",
-      "prompt": "Chọn Hán tự có phiên âm “zuò” và nghĩa “Làm”.",
+      "prompt": "Chọn Hán tự có nghĩa “Làm”.",
       "options": [
         "昨",
         "故",
@@ -616,7 +616,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 6",
-      "prompt": "Chọn Hán tự có phiên âm “gàn” và nghĩa “Làm”.",
+      "prompt": "Chọn Hán tự có nghĩa “Làm”.",
       "options": [
         "于",
         "干",
@@ -634,7 +634,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 6",
-      "prompt": "Chọn Hán tự có phiên âm “dāng” và nghĩa “Làm, đảm nhiệm”.",
+      "prompt": "Chọn Hán tự có nghĩa “Làm, đảm nhiệm”.",
       "options": [
         "挡",
         "当",
@@ -652,7 +652,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 6",
-      "prompt": "Chọn Hán tự có phiên âm “bàn” và nghĩa “Làm, xử lý”.",
+      "prompt": "Chọn Hán tự có nghĩa “Làm, xử lý”.",
       "options": [
         "为",
         "劝",
@@ -670,7 +670,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 6",
-      "prompt": "Chọn Hán tự có phiên âm “nòng” và nghĩa “Làm, xử lý”.",
+      "prompt": "Chọn Hán tự có nghĩa “Làm, xử lý”.",
       "options": [
         "井",
         "并",
@@ -688,7 +688,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 6",
-      "prompt": "Chọn Hán tự có phiên âm “gǎo” và nghĩa “Làm, tiến hành”.",
+      "prompt": "Chọn Hán tự có nghĩa “Làm, tiến hành”.",
       "options": [
         "敲",
         "高",
@@ -706,7 +706,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 6",
-      "prompt": "Chọn Hán tự có phiên âm “shǒujī” và nghĩa “Điện thoại di động”.",
+      "prompt": "Chọn Hán tự có nghĩa “Điện thoại di động”.",
       "options": [
         "看机",
         "毛机",
@@ -724,7 +724,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 6",
-      "prompt": "Chọn Hán tự có phiên âm “diànhuà” và nghĩa “Điện thoại”.",
+      "prompt": "Chọn Hán tự có nghĩa “Điện thoại”.",
       "options": [
         "门口",
         "电脑",
@@ -742,7 +742,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 6",
-      "prompt": "Chọn Hán tự có phiên âm “diànnǎo” và nghĩa “Máy tính”.",
+      "prompt": "Chọn Hán tự có nghĩa “Máy tính”.",
       "options": [
         "公司",
         "电脑",
@@ -760,7 +760,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 6",
-      "prompt": "Chọn Hán tự có phiên âm “diànshì” và nghĩa “Ti vi”.",
+      "prompt": "Chọn Hán tự có nghĩa “Ti vi”.",
       "options": [
         "电话",
         "电视",
@@ -778,7 +778,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 6",
-      "prompt": "Chọn Hán tự có phiên âm “liúxué” và nghĩa “Du học”.",
+      "prompt": "Chọn Hán tự có nghĩa “Du học”.",
       "options": [
         "留党",
         "留学",
@@ -796,7 +796,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 6",
-      "prompt": "Chọn Hán tự có phiên âm “liúxuéshēng” và nghĩa “Du học sinh”.",
+      "prompt": "Chọn Hán tự có nghĩa “Du học sinh”.",
       "options": [
         "留字生",
         "留党生",
@@ -814,7 +814,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 6",
-      "prompt": "Chọn Hán tự có phiên âm “xuéxí” và nghĩa “Học tập”.",
+      "prompt": "Chọn Hán tự có nghĩa “Học tập”.",
       "options": [
         "党习",
         "觉习",
@@ -832,7 +832,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 6",
-      "prompt": "Chọn Hán tự có phiên âm “shàngkè” và nghĩa “Lên lớp, vào học”.",
+      "prompt": "Chọn Hán tự có nghĩa “Lên lớp, vào học”.",
       "options": [
         "上课",
         "正课",
@@ -850,7 +850,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 6",
-      "prompt": "Chọn Hán tự có phiên âm “shàngbān” và nghĩa “Đi làm”.",
+      "prompt": "Chọn Hán tự có nghĩa “Đi làm”.",
       "options": [
         "上班",
         "止班",
@@ -868,7 +868,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 6",
-      "prompt": "Chọn Hán tự có phiên âm “tóngxué” và nghĩa “Bạn học”.",
+      "prompt": "Chọn Hán tự có nghĩa “Bạn học”.",
       "options": [
         "同觉",
         "同党",
@@ -886,7 +886,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 6",
-      "prompt": "Chọn Hán tự có phiên âm “tóngshì” và nghĩa “Đồng nghiệp”.",
+      "prompt": "Chọn Hán tự có nghĩa “Đồng nghiệp”.",
       "options": [
         "同吏",
         "同便",
@@ -904,7 +904,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 6",
-      "prompt": "Chọn Hán tự có phiên âm “huài” và nghĩa “Xấu, hỏng”.",
+      "prompt": "Chọn Hán tự có nghĩa “Xấu, hỏng”.",
       "options": [
         "怀",
         "块",
@@ -922,7 +922,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 6",
-      "prompt": "Chọn Hán tự có phiên âm “duì” và nghĩa “Đúng”.",
+      "prompt": "Chọn Hán tự có nghĩa “Đúng”.",
       "options": [
         "时",
         "村",
@@ -940,7 +940,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 6",
-      "prompt": "Chọn Hán tự có phiên âm “túshūguǎn” và nghĩa “Thư viện”.",
+      "prompt": "Chọn Hán tự có nghĩa “Thư viện”.",
       "options": [
         "电视机",
         "没关系",
@@ -958,7 +958,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 6",
-      "prompt": "Chọn Hán tự có phiên âm “jiàoxuélóu” và nghĩa “Tòa nhà dạy học”.",
+      "prompt": "Chọn Hán tự có nghĩa “Tòa nhà dạy học”.",
       "options": [
         "者学楼",
         "教觉楼",
@@ -976,7 +976,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 6",
-      "prompt": "Chọn Hán tự có phiên âm “piàoliang” và nghĩa “Xinh đẹp”.",
+      "prompt": "Chọn Hán tự có nghĩa “Xinh đẹp”.",
       "options": [
         "榴莲",
         "漂亮",
@@ -994,7 +994,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 6",
-      "prompt": "Chọn Hán tự có phiên âm “hǎokàn” và nghĩa “Đẹp, ưa nhìn”.",
+      "prompt": "Chọn Hán tự có nghĩa “Đẹp, ưa nhìn”.",
       "options": [
         "好看",
         "好省",
@@ -1012,7 +1012,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 6",
-      "prompt": "Chọn Hán tự có phiên âm “dìfang” và nghĩa “Địa điểm, nơi chốn”.",
+      "prompt": "Chọn Hán tự có nghĩa “Địa điểm, nơi chốn”.",
       "options": [
         "老师",
         "牛奶",
@@ -1030,7 +1030,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 6",
-      "prompt": "Chọn Hán tự có phiên âm “jiāo” và nghĩa “Dạy”.",
+      "prompt": "Chọn Hán tự có nghĩa “Dạy”.",
       "options": [
         "教",
         "考",
@@ -1048,7 +1048,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 6",
-      "prompt": "Chọn Hán tự có phiên âm “wàiyǔ” và nghĩa “Ngoại ngữ”.",
+      "prompt": "Chọn Hán tự có nghĩa “Ngoại ngữ”.",
       "options": [
         "英语",
         "汉语",
@@ -1066,7 +1066,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 6",
-      "prompt": "Chọn Hán tự có phiên âm “néng” và nghĩa “Có thể, có khả năng”.",
+      "prompt": "Chọn Hán tự có nghĩa “Có thể, có khả năng”.",
       "options": [
         "弄",
         "能",
@@ -1084,7 +1084,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 6",
-      "prompt": "Chọn Hán tự có phiên âm “kěyǐ” và nghĩa “Có thể, được phép”.",
+      "prompt": "Chọn Hán tự có nghĩa “Có thể, được phép”.",
       "options": [
         "何以",
         "河以",
@@ -1102,7 +1102,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 6",
-      "prompt": "Chọn Hán tự có phiên âm “huì” và nghĩa “Biết, sẽ”.",
+      "prompt": "Chọn Hán tự có nghĩa “Biết, sẽ”.",
       "options": [
         "会",
         "云",
@@ -1120,7 +1120,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 6",
-      "prompt": "Chọn Hán tự có phiên âm “zhèng” và nghĩa “Đang”.",
+      "prompt": "Chọn Hán tự có nghĩa “Đang”.",
       "options": [
         "王",
         "歪",
@@ -1138,7 +1138,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 6",
-      "prompt": "Chọn Hán tự có phiên âm “dōngxi” và nghĩa “Đồ vật”.",
+      "prompt": "Chọn Hán tự có nghĩa “Đồ vật”.",
       "options": [
         "练西",
         "冻西",
@@ -1156,7 +1156,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 6",
-      "prompt": "Chọn Hán tự có phiên âm “bàn” và nghĩa “Nửa”.",
+      "prompt": "Chọn Hán tự có nghĩa “Nửa”.",
       "options": [
         "半",
         "羊",
@@ -1174,7 +1174,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 6",
-      "prompt": "Chọn Hán tự có phiên âm “dǎ diànhuà” và nghĩa “Gọi điện thoại”.",
+      "prompt": "Chọn Hán tự có nghĩa “Gọi điện thoại”.",
       "options": [
         "订电话",
         "丁电话",
@@ -1192,7 +1192,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 6",
-      "prompt": "Chọn Hán tự có phiên âm “diànhuà hàomǎ” và nghĩa “Số điện thoại”.",
+      "prompt": "Chọn Hán tự có nghĩa “Số điện thoại”.",
       "options": [
         "电话号吗",
         "电话号码",
@@ -1210,7 +1210,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 6",
-      "prompt": "Chọn Hán tự có phiên âm “bǐjìběn diànnǎo” và nghĩa “Máy tính xách tay”.",
+      "prompt": "Chọn Hán tự có nghĩa “Máy tính xách tay”.",
       "options": [
         "笔记末电脑",
         "笔记木电脑",
@@ -1228,7 +1228,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 6",
-      "prompt": "Chọn Hán tự có phiên âm “shǒutí diànnǎo” và nghĩa “Máy tính xách tay”.",
+      "prompt": "Chọn Hán tự có nghĩa “Máy tính xách tay”.",
       "options": [
         "看提电脑",
         "毛提电脑",
@@ -1246,7 +1246,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 6",
-      "prompt": "Chọn Hán tự có phiên âm “diànshìjī” và nghĩa “Máy ti vi”.",
+      "prompt": "Chọn Hán tự có nghĩa “Máy ti vi”.",
       "options": [
         "电影院",
         "黄文丽",
@@ -1264,7 +1264,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 6",
-      "prompt": "Chọn Hán tự có phiên âm “xué” và nghĩa “Học”.",
+      "prompt": "Chọn Hán tự có nghĩa “Học”.",
       "options": [
         "觉",
         "字",
@@ -1282,7 +1282,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 6",
-      "prompt": "Chọn Hán tự có phiên âm “nán” và nghĩa “Khó”.",
+      "prompt": "Chọn Hán tự có nghĩa “Khó”.",
       "options": [
         "堆",
         "准",
@@ -1300,7 +1300,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 6",
-      "prompt": "Chọn Hán tự có phiên âm “róngyì” và nghĩa “Dễ”.",
+      "prompt": "Chọn Hán tự có nghĩa “Dễ”.",
       "options": [
         "请坐",
         "一共",
@@ -1318,7 +1318,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 6",
-      "prompt": "Chọn Hán tự có phiên âm “xiàkè” và nghĩa “Tan học”.",
+      "prompt": "Chọn Hán tự có nghĩa “Tan học”.",
       "options": [
         "个课",
         "下课",
@@ -1336,7 +1336,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 6",
-      "prompt": "Chọn Hán tự có phiên âm “xiàbān” và nghĩa “Tan làm”.",
+      "prompt": "Chọn Hán tự có nghĩa “Tan làm”.",
       "options": [
         "卡班",
         "不班",
@@ -1354,7 +1354,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 6",
-      "prompt": "Chọn Hán tự có phiên âm “yīfu” và nghĩa “Quần áo”.",
+      "prompt": "Chọn Hán tự có nghĩa “Quần áo”.",
       "options": [
         "咖啡",
         "饭馆",
@@ -1372,7 +1372,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 6",
-      "prompt": "Chọn Hán tự có phiên âm “kàn shū” và nghĩa “Đọc sách”.",
+      "prompt": "Chọn Hán tự có nghĩa “Đọc sách”.",
       "options": [
         "看书",
         "省书",
@@ -1390,7 +1390,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 6",
-      "prompt": "Chọn Hán tự có phiên âm “Hànyǔ” và nghĩa “Tiếng Hán”.",
+      "prompt": "Chọn Hán tự có nghĩa “Tiếng Hán”.",
       "options": [
         "汉语",
         "英语",
@@ -1408,7 +1408,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 6",
-      "prompt": "Chọn Hán tự có phiên âm “Yīngyǔ” và nghĩa “Tiếng Anh”.",
+      "prompt": "Chọn Hán tự có nghĩa “Tiếng Anh”.",
       "options": [
         "汉语",
         "外语",
@@ -1426,7 +1426,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 6",
-      "prompt": "Chọn Hán tự có phiên âm “tīng” và nghĩa “Nghe”.",
+      "prompt": "Chọn Hán tự có nghĩa “Nghe”.",
       "options": [
         "近",
         "折",
@@ -1444,7 +1444,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 6",
-      "prompt": "Chọn Hán tự có phiên âm “shuō” và nghĩa “Nói”.",
+      "prompt": "Chọn Hán tự có nghĩa “Nói”.",
       "options": [
         "悦",
         "阅",
@@ -1462,7 +1462,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 6",
-      "prompt": "Chọn Hán tự có phiên âm “dú” và nghĩa “Đọc; Học (ở cấp học nào đó), đọc”.",
+      "prompt": "Chọn Hán tự có nghĩa “Đọc; Học (ở cấp học nào đó), đọc”.",
       "options": [
         "赎",
         "续",
@@ -1480,7 +1480,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 6",
-      "prompt": "Chọn Hán tự có phiên âm “xiě” và nghĩa “Viết”.",
+      "prompt": "Chọn Hán tự có nghĩa “Viết”.",
       "options": [
         "写",
         "与",
@@ -1498,7 +1498,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 6",
-      "prompt": "Chọn Hán tự có phiên âm “xiǎoxué” và nghĩa “Tiểu học”.",
+      "prompt": "Chọn Hán tự có nghĩa “Tiểu học”.",
       "options": [
         "小党",
         "小学",
@@ -1516,7 +1516,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 6",
-      "prompt": "Chọn Hán tự có phiên âm “zhōngxué” và nghĩa “Trung học”.",
+      "prompt": "Chọn Hán tự có nghĩa “Trung học”.",
       "options": [
         "中学",
         "中觉",
@@ -1534,7 +1534,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 6",
-      "prompt": "Chọn Hán tự có phiên âm “chūzhōng” và nghĩa “Trung học cơ sở”.",
+      "prompt": "Chọn Hán tự có nghĩa “Trung học cơ sở”.",
       "options": [
         "初中",
         "高中",
@@ -1552,7 +1552,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 6",
-      "prompt": "Chọn Hán tự có phiên âm “gāozhōng” và nghĩa “Trung học phổ thông”.",
+      "prompt": "Chọn Hán tự có nghĩa “Trung học phổ thông”.",
       "options": [
         "高兴",
         "这些",
@@ -1570,7 +1570,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 6",
-      "prompt": "Chọn Hán tự có phiên âm “dàxué” và nghĩa “Đại học”.",
+      "prompt": "Chọn Hán tự có nghĩa “Đại học”.",
       "options": [
         "太学",
         "天学",
@@ -1588,7 +1588,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 6",
-      "prompt": "Chọn Hán tự có phiên âm “Hǎilún” và nghĩa “Helen”.",
+      "prompt": "Chọn Hán tự có nghĩa “Helen”.",
       "options": [
         "海伦",
         "还是",
@@ -1606,7 +1606,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 6",
-      "prompt": "Chọn Hán tự có phiên âm “Mǎwén” và nghĩa “Marvin”.",
+      "prompt": "Chọn Hán tự có nghĩa “Marvin”.",
       "options": [
         "妈文",
         "吗文",
@@ -1624,7 +1624,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 6",
-      "prompt": "Chọn Hán tự có phiên âm “Běijīng” và nghĩa “Bắc Kinh”.",
+      "prompt": "Chọn Hán tự có nghĩa “Bắc Kinh”.",
       "options": [
         "此京",
         "北京",
@@ -1642,7 +1642,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 6",
-      "prompt": "Chọn Hán tự có phiên âm “Shànghǎi” và nghĩa “Thượng Hải”.",
+      "prompt": "Chọn Hán tự có nghĩa “Thượng Hải”.",
       "options": [
         "上海",
         "正海",
@@ -1660,7 +1660,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 6",
-      "prompt": "Chọn Hán tự có phiên âm “Píngguǒ Gōngsī” và nghĩa “Công ty Apple”.",
+      "prompt": "Chọn Hán tự có nghĩa “Công ty Apple”.",
       "options": [
         "苹果公司",
         "电话号码",
@@ -1678,7 +1678,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 6",
-      "prompt": "Chọn Hán tự có phiên âm “gōngsī” và nghĩa “Công ty”.",
+      "prompt": "Chọn Hán tự có nghĩa “Công ty”.",
       "options": [
         "衣服",
         "公司",

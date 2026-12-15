@@ -46,7 +46,7 @@ Chữ Hán 	Pinyin 	Nghĩa tiếng Việt 	Nhóm
 马先生 	Mǎ xiānsheng 	Ông Mã 	Từ mở rộng
 王女士 	Wáng nǚshì 	Bà/cô Vương 	Từ mở rộng
 [CAU HOI]
-Câu 1. Chọn Hán tự có phiên âm “qǐngwèn” và nghĩa “Xin hỏi”.
+Câu 1. Chọn Hán tự có nghĩa “Xin hỏi”.
 A. 请闪
 B. 情问
 C. 晴问
@@ -54,7 +54,7 @@ D. 请问
 Đáp án: D
 Lời giải: 请问 đọc là qǐngwèn, nghĩa là Xin hỏi. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 97.
 Độ khó: Vừa
-Câu 2. Chọn Hán tự có phiên âm “juéde” và nghĩa “Cảm thấy, cho rằng”.
+Câu 2. Chọn Hán tự có nghĩa “Cảm thấy, cho rằng”.
 A. 中国
 B. 贵姓
 C. 觉得
@@ -62,7 +62,7 @@ D. 请坐
 Đáp án: C
 Lời giải: 觉得 đọc là juéde, nghĩa là Cảm thấy, cho rằng. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 98.
 Độ khó: Vừa
-Câu 3. Chọn Hán tự có phiên âm “zhè” và nghĩa “Đây, này”.
+Câu 3. Chọn Hán tự có nghĩa “Đây, này”.
 A. 达
 B. 过
 C. 女
@@ -70,7 +70,7 @@ D. 这
 Đáp án: D
 Lời giải: 这 đọc là zhè, nghĩa là Đây, này. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 99.
 Độ khó: Vừa
-Câu 4. Chọn Hán tự có phiên âm “nà” và nghĩa “Kia, đó”.
+Câu 4. Chọn Hán tự có nghĩa “Kia, đó”.
 A. 邦
 B. 哪
 C. 那
@@ -78,7 +78,7 @@ D. 邢
 Đáp án: C
 Lời giải: 那 đọc là nà, nghĩa là Kia, đó. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 100.
 Độ khó: Vừa
-Câu 5. Chọn Hán tự có phiên âm “de” và nghĩa “Của”.
+Câu 5. Chọn Hán tự có nghĩa “Của”.
 A. 约
 B. 灼
 C. 勺
@@ -86,7 +86,7 @@ D. 的
 Đáp án: D
 Lời giải: 的 đọc là de, nghĩa là Của. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 101.
 Độ khó: Vừa
-Câu 6. Chọn Hán tự có phiên âm “míngpiàn” và nghĩa “Danh thiếp”.
+Câu 6. Chọn Hán tự có nghĩa “Danh thiếp”.
 A. 你好
 B. 名片
 C. 名字
@@ -94,7 +94,7 @@ D. 非常
 Đáp án: B
 Lời giải: 名片 đọc là míngpiàn, nghĩa là Danh thiếp. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 102.
 Độ khó: Vừa
-Câu 7. Chọn Hán tự có phiên âm “shēntǐ” và nghĩa “Cơ thể, sức khỏe”.
+Câu 7. Chọn Hán tự có nghĩa “Cơ thể, sức khỏe”.
 A. 日本
 B. 咖啡
 C. 身体
@@ -102,7 +102,7 @@ D. 我们
 Đáp án: C
 Lời giải: 身体 đọc là shēntǐ, nghĩa là Cơ thể, sức khỏe. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 103.
 Độ khó: Vừa
-Câu 8. Chọn Hán tự có phiên âm “duìbuqǐ” và nghĩa “Xin lỗi”.
+Câu 8. Chọn Hán tự có nghĩa “Xin lỗi”.
 A. 村不起
 B. 讨不起
 C. 对不起
@@ -110,7 +110,7 @@ D. 对个起
 Đáp án: C
 Lời giải: 对不起 đọc là duìbuqǐ, nghĩa là Xin lỗi. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 104.
 Độ khó: Vừa
-Câu 9. Chọn Hán tự có phiên âm “méi guānxi” và nghĩa “Không sao”.
+Câu 9. Chọn Hán tự có nghĩa “Không sao”.
 A. 中国人
 B. 哪国人
 C. 马先生
@@ -118,7 +118,7 @@ D. 没关系
 Đáp án: D
 Lời giải: 没关系 đọc là méi guānxi, nghĩa là Không sao. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 105.
 Độ khó: Vừa
-Câu 10. Chọn Hán tự có phiên âm “yǒu” và nghĩa “Có”.
+Câu 10. Chọn Hán tự có nghĩa “Có”.
 A. 朋
 B. 有
 C. 月
@@ -126,7 +126,7 @@ D. 肴
 Đáp án: B
 Lời giải: 有 đọc là yǒu, nghĩa là Có. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 106.
 Độ khó: Vừa
-Câu 11. Chọn Hán tự có phiên âm “méiyǒu” và nghĩa “Không có”.
+Câu 11. Chọn Hán tự có nghĩa “Không có”.
 A. 没朋
 B. 没肴
 C. 没月
@@ -134,7 +134,7 @@ D. 没有
 Đáp án: D
 Lời giải: 没有 đọc là méiyǒu, nghĩa là Không có. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 107.
 Độ khó: Vừa
-Câu 12. Chọn Hán tự có phiên âm “péngyou” và nghĩa “Bạn bè”.
+Câu 12. Chọn Hán tự có nghĩa “Bạn bè”.
 A. 认识
 B. 特别
 C. 名字
@@ -142,7 +142,7 @@ D. 朋友
 Đáp án: D
 Lời giải: 朋友 đọc là péngyou, nghĩa là Bạn bè. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 108.
 Độ khó: Vừa
-Câu 13. Chọn Hán tự có phiên âm “gāoxìng” và nghĩa “Vui vẻ”.
+Câu 13. Chọn Hán tự có nghĩa “Vui vẻ”.
 A. 名字
 B. 高兴
 C. 请进
@@ -150,7 +150,7 @@ D. 经理
 Đáp án: B
 Lời giải: 高兴 đọc là gāoxìng, nghĩa là Vui vẻ. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 109.
 Độ khó: Vừa
-Câu 14. Chọn Hán tự có phiên âm “rènshi” và nghĩa “Quen, biết”.
+Câu 14. Chọn Hán tự có nghĩa “Quen, biết”.
 A. 贵姓
 B. 名片
 C. 好吃
@@ -158,7 +158,7 @@ D. 认识
 Đáp án: D
 Lời giải: 认识 đọc là rènshi, nghĩa là Quen, biết. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 110.
 Độ khó: Vừa
-Câu 15. Chọn Hán tự có phiên âm “xiānsheng” và nghĩa “Ông, ngài”.
+Câu 15. Chọn Hán tự có nghĩa “Ông, ngài”.
 A. 学生
 B. 请问
 C. 先生
@@ -166,7 +166,7 @@ D. 名字
 Đáp án: C
 Lời giải: 先生 đọc là xiānsheng, nghĩa là Ông, ngài. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 111.
 Độ khó: Vừa
-Câu 16. Chọn Hán tự có phiên âm “nǚshì” và nghĩa “Quý cô, quý bà”.
+Câu 16. Chọn Hán tự có nghĩa “Quý cô, quý bà”.
 A. 如士
 B. 女士
 C. 好士
@@ -174,7 +174,7 @@ D. 妈士
 Đáp án: B
 Lời giải: 女士 đọc là nǚshì, nghĩa là Quý cô, quý bà. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 112.
 Độ khó: Vừa
-Câu 17. Chọn Hán tự có phiên âm “mǎ” và nghĩa “Ngựa; họ Mã”.
+Câu 17. Chọn Hán tự có nghĩa “Ngựa; họ Mã”.
 A. 马
 B. 码
 C. 妈
@@ -182,7 +182,7 @@ D. 吗
 Đáp án: A
 Lời giải: 马 đọc là mǎ, nghĩa là Ngựa; họ Mã. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 113.
 Độ khó: Vừa
-Câu 18. Chọn Hán tự có phiên âm “Huáng Wénlì” và nghĩa “Hoàng Văn Lệ (tên riêng)”.
+Câu 18. Chọn Hán tự có nghĩa “Hoàng Văn Lệ (tên riêng)”.
 A. 中国人
 B. 好朋友
 C. 黄文丽
@@ -190,7 +190,7 @@ D. 马先生
 Đáp án: C
 Lời giải: 黄文丽 đọc là Huáng Wénlì, nghĩa là Hoàng Văn Lệ (tên riêng). Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 114.
 Độ khó: Vừa
-Câu 19. Chọn Hán tự có phiên âm “yě” và nghĩa “Cũng”.
+Câu 19. Chọn Hán tự có nghĩa “Cũng”.
 A. 她
 B. 他
 C. 也
@@ -198,7 +198,7 @@ D. 地
 Đáp án: C
 Lời giải: 也 đọc là yě, nghĩa là Cũng. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 115.
 Độ khó: Vừa
-Câu 20. Chọn Hán tự có phiên âm “xiǎo” và nghĩa “Nhỏ”.
+Câu 20. Chọn Hán tự có nghĩa “Nhỏ”.
 A. 小
 B. 少
 C. 尘
@@ -206,7 +206,7 @@ D. 尖
 Đáp án: A
 Lời giải: 小 đọc là xiǎo, nghĩa là Nhỏ. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 116.
 Độ khó: Vừa
-Câu 21. Chọn Hán tự có phiên âm “dōu” và nghĩa “Đều”.
+Câu 21. Chọn Hán tự có nghĩa “Đều”.
 A. 猪
 B. 诸
 C. 都
@@ -214,7 +214,7 @@ D. 者
 Đáp án: C
 Lời giải: 都 đọc là dōu, nghĩa là Đều. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 117.
 Độ khó: Vừa
-Câu 22. Chọn Hán tự có phiên âm “máng” và nghĩa “Bận”.
+Câu 22. Chọn Hán tự có nghĩa “Bận”.
 A. 忘
 B. 忌
 C. 快
@@ -222,7 +222,7 @@ D. 忙
 Đáp án: D
 Lời giải: 忙 đọc là máng, nghĩa là Bận. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 118.
 Độ khó: Vừa
-Câu 23. Chọn Hán tự có phiên âm “qǐng” và nghĩa “Xin, mời”.
+Câu 23. Chọn Hán tự có nghĩa “Xin, mời”.
 A. 情
 B. 晴
 C. 请
@@ -230,7 +230,7 @@ D. 清
 Đáp án: C
 Lời giải: 请 đọc là qǐng, nghĩa là Xin, mời. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 122.
 Độ khó: Vừa
-Câu 24. Chọn Hán tự có phiên âm “wèn” và nghĩa “Hỏi”.
+Câu 24. Chọn Hán tự có nghĩa “Hỏi”.
 A. 问
 B. 闻
 C. 间
@@ -238,7 +238,7 @@ D. 闪
 Đáp án: A
 Lời giải: 问 đọc là wèn, nghĩa là Hỏi. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 123.
 Độ khó: Vừa
-Câu 25. Chọn Hán tự có phiên âm “jìn” và nghĩa “Vào”.
+Câu 25. Chọn Hán tự có nghĩa “Vào”.
 A. 并
 B. 进
 C. 井
@@ -246,7 +246,7 @@ D. 讲
 Đáp án: B
 Lời giải: 进 đọc là jìn, nghĩa là Vào. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 124.
 Độ khó: Vừa
-Câu 26. Chọn Hán tự có phiên âm “qǐng jìn” và nghĩa “Mời vào”.
+Câu 26. Chọn Hán tự có nghĩa “Mời vào”.
 A. 请进
 B. 情进
 C. 请并
@@ -254,7 +254,7 @@ D. 晴进
 Đáp án: A
 Lời giải: 请进 đọc là qǐng jìn, nghĩa là Mời vào. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 125.
 Độ khó: Vừa
-Câu 27. Chọn Hán tự có phiên âm “zuò” và nghĩa “Ngồi”.
+Câu 27. Chọn Hán tự có nghĩa “Ngồi”.
 A. 挫
 B. 做
 C. 座
@@ -262,7 +262,7 @@ D. 坐
 Đáp án: D
 Lời giải: 坐 đọc là zuò, nghĩa là Ngồi. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 126.
 Độ khó: Vừa
-Câu 28. Chọn Hán tự có phiên âm “qǐng zuò” và nghĩa “Mời ngồi”.
+Câu 28. Chọn Hán tự có nghĩa “Mời ngồi”.
 A. 请坐
 B. 清坐
 C. 请做
@@ -270,7 +270,7 @@ D. 晴坐
 Đáp án: A
 Lời giải: 请坐 đọc là qǐng zuò, nghĩa là Mời ngồi. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 127.
 Độ khó: Vừa
-Câu 29. Chọn Hán tự có phiên âm “qǐngjià” và nghĩa “Xin nghỉ phép”.
+Câu 29. Chọn Hán tự có nghĩa “Xin nghỉ phép”.
 A. 清假
 B. 请假
 C. 晴假
@@ -278,7 +278,7 @@ D. 情假
 Đáp án: B
 Lời giải: 请假 đọc là qǐngjià, nghĩa là Xin nghỉ phép. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 128.
 Độ khó: Vừa
-Câu 30. Chọn Hán tự có phiên âm “hái” và nghĩa “Vẫn, còn”.
+Câu 30. Chọn Hán tự có nghĩa “Vẫn, còn”.
 A. 环
 B. 还
 C. 坏
@@ -286,7 +286,7 @@ D. 怀
 Đáp án: B
 Lời giải: 还 đọc là hái, nghĩa là Vẫn, còn. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 129.
 Độ khó: Vừa
-Câu 31. Chọn Hán tự có phiên âm “hǎochī” và nghĩa “Ngon”.
+Câu 31. Chọn Hán tự có nghĩa “Ngon”.
 A. 好乞
 B. 好吃
 C. 如吃
@@ -294,7 +294,7 @@ D. 好叱
 Đáp án: B
 Lời giải: 好吃 đọc là hǎochī, nghĩa là Ngon. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 130.
 Độ khó: Vừa
-Câu 32. Chọn Hán tự có phiên âm “zhèxiē” và nghĩa “Những cái này”.
+Câu 32. Chọn Hán tự có nghĩa “Những cái này”.
 A. 过些
 B. 这些
 C. 达些
@@ -302,7 +302,7 @@ D. 那些
 Đáp án: B
 Lời giải: 这些 đọc là zhèxiē, nghĩa là Những cái này. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 131.
 Độ khó: Vừa
-Câu 33. Chọn Hán tự có phiên âm “nàxiē” và nghĩa “Những cái kia”.
+Câu 33. Chọn Hán tự có nghĩa “Những cái kia”.
 A. 哪些
 B. 邦些
 C. 那些
@@ -310,7 +310,7 @@ D. 邢些
 Đáp án: C
 Lời giải: 那些 đọc là nàxiē, nghĩa là Những cái kia. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 132.
 Độ khó: Vừa
-Câu 34. Chọn Hán tự có phiên âm “méishì” và nghĩa “Không sao”.
+Câu 34. Chọn Hán tự có nghĩa “Không sao”.
 A. 没吏
 B. 没事
 C. 没便
@@ -318,7 +318,7 @@ D. 没使
 Đáp án: B
 Lời giải: 没事 đọc là méishì, nghĩa là Không sao. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 133.
 Độ khó: Vừa
-Câu 35. Chọn Hán tự có phiên âm “Hànyǔ shū” và nghĩa “Sách tiếng Hán”.
+Câu 35. Chọn Hán tự có nghĩa “Sách tiếng Hán”.
 A. 王女士
 B. 英语书
 C. 汉语书
@@ -326,7 +326,7 @@ D. 越南人
 Đáp án: C
 Lời giải: 汉语书 đọc là Hànyǔ shū, nghĩa là Sách tiếng Hán. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 134.
 Độ khó: Vừa
-Câu 36. Chọn Hán tự có phiên âm “Yīngyǔ shū” và nghĩa “Sách tiếng Anh”.
+Câu 36. Chọn Hán tự có nghĩa “Sách tiếng Anh”.
 A. 英语书
 B. 英国人
 C. 汉语书
@@ -334,7 +334,7 @@ D. 大家好
 Đáp án: A
 Lời giải: 英语书 đọc là Yīngyǔ shū, nghĩa là Sách tiếng Anh. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 135.
 Độ khó: Vừa
-Câu 37. Chọn Hán tự có phiên âm “nán péngyou” và nghĩa “Bạn trai”.
+Câu 37. Chọn Hán tự có nghĩa “Bạn trai”.
 A. 男朋友
 B. 勇朋友
 C. 界朋友
@@ -342,7 +342,7 @@ D. 甥朋友
 Đáp án: A
 Lời giải: 男朋友 đọc là nán péngyou, nghĩa là Bạn trai. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 136.
 Độ khó: Vừa
-Câu 38. Chọn Hán tự có phiên âm “nǚ péngyou” và nghĩa “Bạn gái”.
+Câu 38. Chọn Hán tự có nghĩa “Bạn gái”.
 A. 妈朋友
 B. 如朋友
 C. 好朋友
@@ -350,7 +350,7 @@ D. 女朋友
 Đáp án: D
 Lời giải: 女朋友 đọc là nǚ péngyou, nghĩa là Bạn gái. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 137.
 Độ khó: Vừa
-Câu 39. Chọn Hán tự có phiên âm “hǎo péngyou” và nghĩa “Bạn tốt, bạn thân”.
+Câu 39. Chọn Hán tự có nghĩa “Bạn tốt, bạn thân”.
 A. 好朋友
 B. 妈朋友
 C. 妇朋友
@@ -358,7 +358,7 @@ D. 如朋友
 Đáp án: A
 Lời giải: 好朋友 đọc là hǎo péngyou, nghĩa là Bạn tốt, bạn thân. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 138.
 Độ khó: Vừa
-Câu 40. Chọn Hán tự có phiên âm “dà” và nghĩa “To, lớn”.
+Câu 40. Chọn Hán tự có nghĩa “To, lớn”.
 A. 大
 B. 犬
 C. 天
@@ -366,7 +366,7 @@ D. 太
 Đáp án: A
 Lời giải: 大 đọc là dà, nghĩa là To, lớn. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 139.
 Độ khó: Vừa
-Câu 41. Chọn Hán tự có phiên âm “Mǎ xiānsheng” và nghĩa “Ông Mã”.
+Câu 41. Chọn Hán tự có nghĩa “Ông Mã”.
 A. 码先生
 B. 吗先生
 C. 马先生
@@ -374,7 +374,7 @@ D. 妈先生
 Đáp án: C
 Lời giải: 马先生 đọc là Mǎ xiānsheng, nghĩa là Ông Mã. Nguồn: danh sách đầy đủ người dùng gửi, bài 3, dòng 140.
 Độ khó: Vừa
-Câu 42. Chọn Hán tự có phiên âm “Wáng nǚshì” và nghĩa “Bà/cô Vương”.
+Câu 42. Chọn Hán tự có nghĩa “Bà/cô Vương”.
 A. 王女士
 B. 王好士
 C. 丰女士

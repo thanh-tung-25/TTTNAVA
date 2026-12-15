@@ -410,7 +410,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 10",
-      "prompt": "Chọn Hán tự có phiên âm “bàba” và nghĩa “Bố”.",
+      "prompt": "Chọn Hán tự có nghĩa “Bố”.",
       "options": [
         "爸爹",
         "爸爸",
@@ -428,7 +428,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 10",
-      "prompt": "Chọn Hán tự có phiên âm “māma” và nghĩa “Mẹ”.",
+      "prompt": "Chọn Hán tự có nghĩa “Mẹ”.",
       "options": [
         "妈骂",
         "妈吗",
@@ -446,7 +446,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 10",
-      "prompt": "Chọn Hán tự có phiên âm “dìdi” và nghĩa “Em trai”.",
+      "prompt": "Chọn Hán tự có nghĩa “Em trai”.",
       "options": [
         "弟剃",
         "剃弟",
@@ -464,7 +464,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 10",
-      "prompt": "Chọn Hán tự có phiên âm “mèimei” và nghĩa “Em gái”.",
+      "prompt": "Chọn Hán tự có nghĩa “Em gái”.",
       "options": [
         "妹昧",
         "妹沫",
@@ -482,7 +482,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 10",
-      "prompt": "Chọn Hán tự có phiên âm “gēge” và nghĩa “Anh trai”.",
+      "prompt": "Chọn Hán tự có nghĩa “Anh trai”.",
       "options": [
         "可哥",
         "呵哥",
@@ -500,7 +500,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 10",
-      "prompt": "Chọn Hán tự có phiên âm “jiějie” và nghĩa “Chị gái”.",
+      "prompt": "Chọn Hán tự có nghĩa “Chị gái”.",
       "options": [
         "租姐",
         "姐祖",
@@ -518,7 +518,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 10",
-      "prompt": "Chọn Hán tự có phiên âm “érzi” và nghĩa “Con trai”.",
+      "prompt": "Chọn Hán tự có nghĩa “Con trai”.",
       "options": [
         "包子",
         "猴子",
@@ -536,7 +536,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 10",
-      "prompt": "Chọn Hán tự có phiên âm “nǚ'ér” và nghĩa “Con gái”.",
+      "prompt": "Chọn Hán tự có nghĩa “Con gái”.",
       "options": [
         "妈儿",
         "如儿",
@@ -554,7 +554,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 10",
-      "prompt": "Chọn Hán tự có phiên âm “zhàopiàn” và nghĩa “Ảnh, bức ảnh”.",
+      "prompt": "Chọn Hán tự có nghĩa “Ảnh, bức ảnh”.",
       "options": [
         "老板",
         "名片",
@@ -572,7 +572,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 10",
-      "prompt": "Chọn Hán tự có phiên âm “xǐ” và nghĩa “Rửa, giặt, gội”.",
+      "prompt": "Chọn Hán tự có nghĩa “Rửa, giặt, gội”.",
       "options": [
         "先",
         "洗",
@@ -590,7 +590,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 10",
-      "prompt": "Chọn Hán tự có phiên âm “xǐshǒujiān” và nghĩa “Nhà vệ sinh”.",
+      "prompt": "Chọn Hán tự có nghĩa “Nhà vệ sinh”.",
       "options": [
         "洗毛间",
         "冼手间",
@@ -608,7 +608,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 10",
-      "prompt": "Chọn Hán tự có phiên âm “hé” và nghĩa “Và, với”.",
+      "prompt": "Chọn Hán tự có nghĩa “Và, với”.",
       "options": [
         "利",
         "知",
@@ -626,7 +626,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 10",
-      "prompt": "Chọn Hán tự có phiên âm “lǜshī” và nghĩa “Luật sư”.",
+      "prompt": "Chọn Hán tự có nghĩa “Luật sư”.",
       "options": [
         "老师",
         "海伦",
@@ -644,7 +644,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 10",
-      "prompt": "Chọn Hán tự có phiên âm “yīshēng” và nghĩa “Bác sĩ”.",
+      "prompt": "Chọn Hán tự có nghĩa “Bác sĩ”.",
       "options": [
         "先生",
         "出生",
@@ -662,7 +662,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 10",
-      "prompt": "Chọn Hán tự có phiên âm “gōngrén” và nghĩa “Công nhân”.",
+      "prompt": "Chọn Hán tự có nghĩa “Công nhân”.",
       "options": [
         "工人",
         "工入",
@@ -680,7 +680,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 10",
-      "prompt": "Chọn Hán tự có phiên âm “jiārén” và nghĩa “Người nhà”.",
+      "prompt": "Chọn Hán tự có nghĩa “Người nhà”.",
       "options": [
         "家入",
         "家大",
@@ -698,7 +698,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 10",
-      "prompt": "Chọn Hán tự có phiên âm “háizi” và nghĩa “Con, đứa trẻ”.",
+      "prompt": "Chọn Hán tự có nghĩa “Con, đứa trẻ”.",
       "options": [
         "兔子",
         "儿子",
@@ -716,7 +716,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 10",
-      "prompt": "Chọn Hán tự có phiên âm “biérén” và nghĩa “Người khác”.",
+      "prompt": "Chọn Hán tự có nghĩa “Người khác”.",
       "options": [
         "别八",
         "别入",
@@ -734,7 +734,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 10",
-      "prompt": "Chọn Hán tự có phiên âm “gǒu” và nghĩa “Chó”.",
+      "prompt": "Chọn Hán tự có nghĩa “Chó”.",
       "options": [
         "句",
         "够",
@@ -752,7 +752,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 10",
-      "prompt": "Chọn Hán tự có phiên âm “māo” và nghĩa “Mèo”.",
+      "prompt": "Chọn Hán tự có nghĩa “Mèo”.",
       "options": [
         "苗",
         "猫",
@@ -770,7 +770,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 10",
-      "prompt": "Chọn Hán tự có phiên âm “kě'ài” và nghĩa “Đáng yêu”.",
+      "prompt": "Chọn Hán tự có nghĩa “Đáng yêu”.",
       "options": [
         "河爱",
         "可受",
@@ -788,7 +788,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 10",
-      "prompt": "Chọn Hán tự có phiên âm “chàng” và nghĩa “Hát”.",
+      "prompt": "Chọn Hán tự có nghĩa “Hát”.",
       "options": [
         "昌",
         "晶",
@@ -806,7 +806,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 10",
-      "prompt": "Chọn Hán tự có phiên âm “gē” và nghĩa “Bài hát”.",
+      "prompt": "Chọn Hán tự có nghĩa “Bài hát”.",
       "options": [
         "可",
         "歌",
@@ -824,7 +824,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 10",
-      "prompt": "Chọn Hán tự có phiên âm “cháng” và nghĩa “Thường, thường xuyên”.",
+      "prompt": "Chọn Hán tự có nghĩa “Thường, thường xuyên”.",
       "options": [
         "掌",
         "尝",
@@ -842,7 +842,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 10",
-      "prompt": "Chọn Hán tự có phiên âm “kāi wánxiào” và nghĩa “Nói đùa, đùa giỡn”.",
+      "prompt": "Chọn Hán tự có nghĩa “Nói đùa, đùa giỡn”.",
       "options": [
         "开玩笑",
         "井玩笑",
@@ -860,7 +860,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 10",
-      "prompt": "Chọn Hán tự có phiên âm “kàn bìng” và nghĩa “Khám bệnh”.",
+      "prompt": "Chọn Hán tự có nghĩa “Khám bệnh”.",
       "options": [
         "者病",
         "省病",
@@ -878,7 +878,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 10",
-      "prompt": "Chọn Hán tự có phiên âm “shēngqì” và nghĩa “Tức giận”.",
+      "prompt": "Chọn Hán tự có nghĩa “Tức giận”.",
       "options": [
         "生日",
         "生病",
@@ -896,7 +896,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 10",
-      "prompt": "Chọn Hán tự có phiên âm “shíhou” và nghĩa “Lúc, khi”.",
+      "prompt": "Chọn Hán tự có nghĩa “Lúc, khi”.",
       "options": [
         "时喉",
         "时候",
@@ -914,7 +914,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 10",
-      "prompt": "Chọn Hán tự có phiên âm “shíjiān” và nghĩa “Thời gian”.",
+      "prompt": "Chọn Hán tự có nghĩa “Thời gian”.",
       "options": [
         "房间",
         "时间",
@@ -932,7 +932,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 10",
-      "prompt": "Chọn Hán tự có phiên âm “dànshì” và nghĩa “Nhưng, nhưng mà”.",
+      "prompt": "Chọn Hán tự có nghĩa “Nhưng, nhưng mà”.",
       "options": [
         "但是",
         "但昰",
@@ -950,7 +950,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 10",
-      "prompt": "Chọn Hán tự có phiên âm “suì” và nghĩa “Tuổi”.",
+      "prompt": "Chọn Hán tự có nghĩa “Tuổi”.",
       "options": [
         "多",
         "名",
@@ -968,7 +968,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 10",
-      "prompt": "Chọn Hán tự có phiên âm “zhī” và nghĩa “Lượng từ cho động vật”.",
+      "prompt": "Chọn Hán tự có nghĩa “Lượng từ cho động vật”.",
       "options": [
         "织",
         "只",
@@ -986,7 +986,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 10",
-      "prompt": "Chọn Hán tự có phiên âm “tiáo” và nghĩa “Lượng từ cho vật dài”.",
+      "prompt": "Chọn Hán tự có nghĩa “Lượng từ cho vật dài”.",
       "options": [
         "杂",
         "条",
@@ -1004,7 +1004,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 10",
-      "prompt": "Chọn Hán tự có phiên âm “shuìjiào” và nghĩa “Ngủ”.",
+      "prompt": "Chọn Hán tự có nghĩa “Ngủ”.",
       "options": [
         "睡觉",
         "右边",
@@ -1022,7 +1022,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 10",
-      "prompt": "Chọn Hán tự có phiên âm “qǐchuáng” và nghĩa “Thức dậy, ra khỏi giường”.",
+      "prompt": "Chọn Hán tự có nghĩa “Thức dậy, ra khỏi giường”.",
       "options": [
         "猴子",
         "有名",
@@ -1040,7 +1040,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 10",
-      "prompt": "Chọn Hán tự có phiên âm “kǒu” và nghĩa “Miệng; lượng từ đếm người trong gia đình”.",
+      "prompt": "Chọn Hán tự có nghĩa “Miệng; lượng từ đếm người trong gia đình”.",
       "options": [
         "曰",
         "口",
@@ -1058,7 +1058,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 10",
-      "prompt": "Chọn Hán tự có phiên âm “lǎobà” và nghĩa “Bố (thân mật)”.",
+      "prompt": "Chọn Hán tự có nghĩa “Bố (thân mật)”.",
       "options": [
         "老爹",
         "老爷",
@@ -1076,7 +1076,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 10",
-      "prompt": "Chọn Hán tự có phiên âm “fùqīn” và nghĩa “Cha (trang trọng)”.",
+      "prompt": "Chọn Hán tự có nghĩa “Cha (trang trọng)”.",
       "options": [
         "电话",
         "母亲",
@@ -1094,7 +1094,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 10",
-      "prompt": "Chọn Hán tự có phiên âm “lǎomā” và nghĩa “Mẹ (thân mật)”.",
+      "prompt": "Chọn Hán tự có nghĩa “Mẹ (thân mật)”.",
       "options": [
         "老妈",
         "老吗",
@@ -1112,7 +1112,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 10",
-      "prompt": "Chọn Hán tự có phiên âm “mǔqīn” và nghĩa “Mẹ (trang trọng)”.",
+      "prompt": "Chọn Hán tự có nghĩa “Mẹ (trang trọng)”.",
       "options": [
         "母亲",
         "爱好",
@@ -1130,7 +1130,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 10",
-      "prompt": "Chọn Hán tự có phiên âm “quánjiā” và nghĩa “Cả gia đình”.",
+      "prompt": "Chọn Hán tự có nghĩa “Cả gia đình”.",
       "options": [
         "全冢",
         "全家",
@@ -1148,7 +1148,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 10",
-      "prompt": "Chọn Hán tự có phiên âm “yì jiā rén” và nghĩa “Một gia đình”.",
+      "prompt": "Chọn Hán tự có nghĩa “Một gia đình”.",
       "options": [
         "十家人",
         "丨家人",
@@ -1166,7 +1166,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 10",
-      "prompt": "Chọn Hán tự có phiên âm “duō dà” và nghĩa “Bao nhiêu tuổi”.",
+      "prompt": "Chọn Hán tự có nghĩa “Bao nhiêu tuổi”.",
       "options": [
         "多天",
         "夕大",
@@ -1184,7 +1184,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 10",
-      "prompt": "Chọn Hán tự có phiên âm “shéi / shuí” và nghĩa “Ai”.",
+      "prompt": "Chọn Hán tự có nghĩa “Ai”.",
       "options": [
         "准",
         "难",
@@ -1202,7 +1202,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 10",
-      "prompt": "Chọn Hán tự có phiên âm “pāizhào” và nghĩa “Chụp ảnh”.",
+      "prompt": "Chọn Hán tự có nghĩa “Chụp ảnh”.",
       "options": [
         "猴子",
         "名片",
@@ -1220,7 +1220,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 10",
-      "prompt": "Chọn Hán tự có phiên âm “xǐ yīfu” và nghĩa “Giặt quần áo”.",
+      "prompt": "Chọn Hán tự có nghĩa “Giặt quần áo”.",
       "options": [
         "选衣服",
         "冼衣服",
@@ -1238,7 +1238,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 10",
-      "prompt": "Chọn Hán tự có phiên âm “xǐ wǎn” và nghĩa “Rửa bát”.",
+      "prompt": "Chọn Hán tự có nghĩa “Rửa bát”.",
       "options": [
         "选碗",
         "洗碗",
@@ -1256,7 +1256,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 10",
-      "prompt": "Chọn Hán tự có phiên âm “gānjìng” và nghĩa “Sạch sẽ”.",
+      "prompt": "Chọn Hán tự có nghĩa “Sạch sẽ”.",
       "options": [
         "千净",
         "干净",
@@ -1274,7 +1274,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 10",
-      "prompt": "Chọn Hán tự có phiên âm “chàng gē” và nghĩa “Hát”.",
+      "prompt": "Chọn Hán tự có nghĩa “Hát”.",
       "options": [
         "唱哥",
         "倡歌",
@@ -1292,7 +1292,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 10",
-      "prompt": "Chọn Hán tự có phiên âm “jiù” và nghĩa “Cứu”.",
+      "prompt": "Chọn Hán tự có nghĩa “Cứu”.",
       "options": [
         "求",
         "教",
@@ -1310,7 +1310,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 10",
-      "prompt": "Chọn Hán tự có phiên âm “dǎsuàn” và nghĩa “Dự định”.",
+      "prompt": "Chọn Hán tự có nghĩa “Dự định”.",
       "options": [
         "灯算",
         "订算",
@@ -1328,7 +1328,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 10",
-      "prompt": "Chọn Hán tự có phiên âm “shēngbìng” và nghĩa “Bị bệnh, ốm”.",
+      "prompt": "Chọn Hán tự có nghĩa “Bị bệnh, ốm”.",
       "options": [
         "生气",
         "生病",
@@ -1346,7 +1346,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 10",
-      "prompt": "Chọn Hán tự có phiên âm “cái” và nghĩa “Mới, mãi mới”.",
+      "prompt": "Chọn Hán tự có nghĩa “Mới, mãi mới”.",
       "options": [
         "才",
         "寸",
@@ -1364,7 +1364,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 10",
-      "prompt": "Chọn Hán tự có phiên âm “shénme shíhou” và nghĩa “Khi nào, lúc nào”.",
+      "prompt": "Chọn Hán tự có nghĩa “Khi nào, lúc nào”.",
       "options": [
         "什么时候",
         "什么时喉",
@@ -1382,7 +1382,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 10",
-      "prompt": "Chọn Hán tự có phiên âm “yǒu shíhou” và nghĩa “Có lúc, thỉnh thoảng”.",
+      "prompt": "Chọn Hán tự có nghĩa “Có lúc, thỉnh thoảng”.",
       "options": [
         "有时侯",
         "肴时候",
@@ -1400,7 +1400,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 10",
-      "prompt": "Chọn Hán tự có phiên âm “yì zhāng zhàopiàn” và nghĩa “Một bức ảnh”.",
+      "prompt": "Chọn Hán tự có nghĩa “Một bức ảnh”.",
       "options": [
         "一涨照片",
         "一张照片",

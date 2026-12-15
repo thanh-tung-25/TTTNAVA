@@ -518,7 +518,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “yào” và nghĩa “Muốn, cần, phải”.",
+      "prompt": "Chọn Hán tự có nghĩa “Muốn, cần, phải”.",
       "options": [
         "腰",
         "耍",
@@ -536,7 +536,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “xiǎng” và nghĩa “Muốn, nhớ, nghĩ”.",
+      "prompt": "Chọn Hán tự có nghĩa “Muốn, nhớ, nghĩ”.",
       "options": [
         "霜",
         "箱",
@@ -554,7 +554,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “chī” và nghĩa “Ăn”.",
+      "prompt": "Chọn Hán tự có nghĩa “Ăn”.",
       "options": [
         "乞",
         "气",
@@ -572,7 +572,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “chá” và nghĩa “Trà”.",
+      "prompt": "Chọn Hán tự có nghĩa “Trà”.",
       "options": [
         "余",
         "荼",
@@ -590,7 +590,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “niúnǎi” và nghĩa “Sữa bò”.",
+      "prompt": "Chọn Hán tự có nghĩa “Sữa bò”.",
       "options": [
         "生奶",
         "年奶",
@@ -608,7 +608,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “hē” và nghĩa “Uống”.",
+      "prompt": "Chọn Hán tự có nghĩa “Uống”.",
       "options": [
         "竭",
         "喝",
@@ -626,7 +626,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “bēi” và nghĩa “Ly, cốc”.",
+      "prompt": "Chọn Hán tự có nghĩa “Ly, cốc”.",
       "options": [
         "杯",
         "坏",
@@ -644,7 +644,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “bēizi” và nghĩa “Cái cốc”.",
+      "prompt": "Chọn Hán tự có nghĩa “Cái cốc”.",
       "options": [
         "怀子",
         "环子",
@@ -662,7 +662,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “yìdiǎnr” và nghĩa “Một chút”.",
+      "prompt": "Chọn Hán tự có nghĩa “Một chút”.",
       "options": [
         "一店儿",
         "一点儿",
@@ -680,7 +680,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “mǎi” và nghĩa “Mua”.",
+      "prompt": "Chọn Hán tự có nghĩa “Mua”.",
       "options": [
         "买",
         "头",
@@ -698,7 +698,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “mài” và nghĩa “Bán”.",
+      "prompt": "Chọn Hán tự có nghĩa “Bán”.",
       "options": [
         "续",
         "卖",
@@ -716,7 +716,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “gè” và nghĩa “Lượng từ chung”.",
+      "prompt": "Chọn Hán tự có nghĩa “Lượng từ chung”.",
       "options": [
         "介",
         "人",
@@ -734,7 +734,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “mǐfàn” và nghĩa “Cơm trắng”.",
+      "prompt": "Chọn Hán tự có nghĩa “Cơm trắng”.",
       "options": [
         "来饭",
         "米饭",
@@ -752,7 +752,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “jīn” và nghĩa “Cân Trung Quốc (500 g)”.",
+      "prompt": "Chọn Hán tự có nghĩa “Cân Trung Quốc (500 g)”.",
       "options": [
         "斥",
         "斤",
@@ -770,7 +770,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “háishi” và nghĩa “Hay là”.",
+      "prompt": "Chọn Hán tự có nghĩa “Hay là”.",
       "options": [
         "怀是",
         "还旦",
@@ -788,7 +788,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “wǎn” và nghĩa “Bát”.",
+      "prompt": "Chọn Hán tự có nghĩa “Bát”.",
       "options": [
         "惋",
         "豌",
@@ -806,7 +806,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “yígòng” và nghĩa “Tổng cộng”.",
+      "prompt": "Chọn Hán tự có nghĩa “Tổng cộng”.",
       "options": [
         "二共",
         "丨共",
@@ -824,7 +824,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “è” và nghĩa “Đói”.",
+      "prompt": "Chọn Hán tự có nghĩa “Đói”.",
       "options": [
         "峨",
         "俄",
@@ -842,7 +842,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “kuài” và nghĩa “Nhanh”.",
+      "prompt": "Chọn Hán tự có nghĩa “Nhanh”.",
       "options": [
         "快",
         "诀",
@@ -860,7 +860,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “háizi” và nghĩa “Đứa trẻ”.",
+      "prompt": "Chọn Hán tự có nghĩa “Đứa trẻ”.",
       "options": [
         "包子",
         "椰子",
@@ -878,7 +878,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “jǐ” và nghĩa “Mấy”.",
+      "prompt": "Chọn Hán tự có nghĩa “Mấy”.",
       "options": [
         "九",
         "儿",
@@ -896,7 +896,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “dì” và nghĩa “Tiền tố chỉ thứ tự”.",
+      "prompt": "Chọn Hán tự có nghĩa “Tiền tố chỉ thứ tự”.",
       "options": [
         "第",
         "笛",
@@ -914,7 +914,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “biéde” và nghĩa “Khác”.",
+      "prompt": "Chọn Hán tự có nghĩa “Khác”.",
       "options": [
         "别的",
         "别勺",
@@ -932,7 +932,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “qítā” và nghĩa “Khác, những cái khác”.",
+      "prompt": "Chọn Hán tự có nghĩa “Khác, những cái khác”.",
       "options": [
         "其他",
         "其她",
@@ -950,7 +950,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “shuǐguǒ” và nghĩa “Hoa quả, trái cây”.",
+      "prompt": "Chọn Hán tự có nghĩa “Hoa quả, trái cây”.",
       "options": [
         "榴莲",
         "芒果",
@@ -968,7 +968,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “zhǒng” và nghĩa “Loại”.",
+      "prompt": "Chọn Hán tự có nghĩa “Loại”.",
       "options": [
         "和",
         "冲",
@@ -986,7 +986,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “shù” và nghĩa “Cây”.",
+      "prompt": "Chọn Hán tự có nghĩa “Cây”.",
       "options": [
         "村",
         "树",
@@ -1004,7 +1004,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “jìde” và nghĩa “Nhớ”.",
+      "prompt": "Chọn Hán tự có nghĩa “Nhớ”.",
       "options": [
         "记得",
         "朋友",
@@ -1022,7 +1022,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “cài” và nghĩa “Món ăn, rau”.",
+      "prompt": "Chọn Hán tự có nghĩa “Món ăn, rau”.",
       "options": [
         "是",
         "菜",
@@ -1040,7 +1040,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “niúròu” và nghĩa “Thịt bò”.",
+      "prompt": "Chọn Hán tự có nghĩa “Thịt bò”.",
       "options": [
         "午肉",
         "牛肉",
@@ -1058,7 +1058,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “qīngcài” và nghĩa “Rau xanh”.",
+      "prompt": "Chọn Hán tự có nghĩa “Rau xanh”.",
       "options": [
         "青菜",
         "蔬菜",
@@ -1076,7 +1076,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “shūcài” và nghĩa “Rau củ”.",
+      "prompt": "Chọn Hán tự có nghĩa “Rau củ”.",
       "options": [
         "蔬采",
         "蔬菜",
@@ -1094,7 +1094,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “xīnxiān” và nghĩa “Tươi”.",
+      "prompt": "Chọn Hán tự có nghĩa “Tươi”.",
       "options": [
         "亲鲜",
         "新鲜",
@@ -1112,7 +1112,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “mántou” và nghĩa “Bánh màn thầu”.",
+      "prompt": "Chọn Hán tự có nghĩa “Bánh màn thầu”.",
       "options": [
         "认识",
         "馒头",
@@ -1130,7 +1130,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “bāozi” và nghĩa “Bánh bao”.",
+      "prompt": "Chọn Hán tự có nghĩa “Bánh bao”.",
       "options": [
         "抱子",
         "包子",
@@ -1148,7 +1148,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “jiǎozi” và nghĩa “Sủi cảo”.",
+      "prompt": "Chọn Hán tự có nghĩa “Sủi cảo”.",
       "options": [
         "孩子",
         "包子",
@@ -1166,7 +1166,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “nǎichá” và nghĩa “Trà sữa”.",
+      "prompt": "Chọn Hán tự có nghĩa “Trà sữa”.",
       "options": [
         "奶涂",
         "奶荼",
@@ -1184,7 +1184,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “pào chá” và nghĩa “Pha trà”.",
+      "prompt": "Chọn Hán tự có nghĩa “Pha trà”.",
       "options": [
         "泡涂",
         "泡荼",
@@ -1202,7 +1202,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “fàn” và nghĩa “Cơm, bữa ăn”.",
+      "prompt": "Chọn Hán tự có nghĩa “Cơm, bữa ăn”.",
       "options": [
         "饮",
         "饭",
@@ -1220,7 +1220,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “fànguǎn” và nghĩa “Quán cơm, quán ăn”.",
+      "prompt": "Chọn Hán tự có nghĩa “Quán cơm, quán ăn”.",
       "options": [
         "饮馆",
         "板馆",
@@ -1238,7 +1238,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “fàndiàn” và nghĩa “Nhà hàng”.",
+      "prompt": "Chọn Hán tự có nghĩa “Nhà hàng”.",
       "options": [
         "饭站",
         "饭点",
@@ -1256,7 +1256,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “gōngjīn” và nghĩa “Kilôgam”.",
+      "prompt": "Chọn Hán tự có nghĩa “Kilôgam”.",
       "options": [
         "公近",
         "公所",
@@ -1274,7 +1274,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “bǎo” và nghĩa “No”.",
+      "prompt": "Chọn Hán tự có nghĩa “No”.",
       "options": [
         "抱",
         "泡",
@@ -1292,7 +1292,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “màn” và nghĩa “Chậm”.",
+      "prompt": "Chọn Hán tự có nghĩa “Chậm”.",
       "options": [
         "馒",
         "曼",
@@ -1310,7 +1310,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “yǒudiǎnr” và nghĩa “Hơi, có một chút”.",
+      "prompt": "Chọn Hán tự có nghĩa “Hơi, có một chút”.",
       "options": [
         "有店儿",
         "月点儿",
@@ -1328,7 +1328,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “liǎng” và nghĩa “Hai (dùng khi đếm số lượng)”.",
+      "prompt": "Chọn Hán tự có nghĩa “Hai (dùng khi đếm số lượng)”.",
       "options": [
         "雨",
         "再",
@@ -1346,7 +1346,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “yì wǎn mǐfàn” và nghĩa “Một bát cơm”.",
+      "prompt": "Chọn Hán tự có nghĩa “Một bát cơm”.",
       "options": [
         "一碗米饭",
         "一碗米饱",
@@ -1364,7 +1364,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “yì bēi chá” và nghĩa “Một cốc trà”.",
+      "prompt": "Chọn Hán tự có nghĩa “Một cốc trà”.",
       "options": [
         "丨杯茶",
         "一杯茶",
@@ -1382,7 +1382,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “yì bēi nǎichá” và nghĩa “Một cốc trà sữa”.",
+      "prompt": "Chọn Hán tự có nghĩa “Một cốc trà sữa”.",
       "options": [
         "丨杯奶茶",
         "一怀奶茶",
@@ -1400,7 +1400,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “píngguǒ” và nghĩa “Táo”.",
+      "prompt": "Chọn Hán tự có nghĩa “Táo”.",
       "options": [
         "馒头",
         "苹果",
@@ -1418,7 +1418,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “mángguǒ” và nghĩa “Xoài”.",
+      "prompt": "Chọn Hán tự có nghĩa “Xoài”.",
       "options": [
         "水果",
         "芒果",
@@ -1436,7 +1436,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “xiāngjiāo” và nghĩa “Chuối”.",
+      "prompt": "Chọn Hán tự có nghĩa “Chuối”.",
       "options": [
         "门口",
         "香蕉",
@@ -1454,7 +1454,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “yēzi” và nghĩa “Dừa”.",
+      "prompt": "Chọn Hán tự có nghĩa “Dừa”.",
       "options": [
         "椰子",
         "孩子",
@@ -1472,7 +1472,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “fānshíliu” và nghĩa “Ổi”.",
+      "prompt": "Chọn Hán tự có nghĩa “Ổi”.",
       "options": [
         "番石榴",
         "男朋友",
@@ -1490,7 +1490,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “shíliu” và nghĩa “Lựu”.",
+      "prompt": "Chọn Hán tự có nghĩa “Lựu”.",
       "options": [
         "石榴",
         "您好",
@@ -1508,7 +1508,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “liúlián” và nghĩa “Sầu riêng”.",
+      "prompt": "Chọn Hán tự có nghĩa “Sầu riêng”.",
       "options": [
         "觉得",
         "榴莲",
@@ -1526,7 +1526,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “bōluómì” và nghĩa “Mít”.",
+      "prompt": "Chọn Hán tự có nghĩa “Mít”.",
       "options": [
         "有点儿",
         "越南人",
@@ -1544,7 +1544,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “bōluó” và nghĩa “Dứa”.",
+      "prompt": "Chọn Hán tự có nghĩa “Dứa”.",
       "options": [
         "菠萝",
         "什么",
@@ -1562,7 +1562,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “xīguā” và nghĩa “Dưa hấu”.",
+      "prompt": "Chọn Hán tự có nghĩa “Dưa hấu”.",
       "options": [
         "洒瓜",
         "四瓜",
@@ -1580,7 +1580,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “chéngzi” và nghĩa “Cam”.",
+      "prompt": "Chọn Hán tự có nghĩa “Cam”.",
       "options": [
         "包子",
         "孩子",
@@ -1598,7 +1598,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “júzi” và nghĩa “Quýt”.",
+      "prompt": "Chọn Hán tự có nghĩa “Quýt”.",
       "options": [
         "椰子",
         "饺子",
@@ -1616,7 +1616,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “huángguā” và nghĩa “Dưa chuột”.",
+      "prompt": "Chọn Hán tự có nghĩa “Dưa chuột”.",
       "options": [
         "黄瓜",
         "西瓜",
@@ -1634,7 +1634,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “húluóbo” và nghĩa “Cà rốt”.",
+      "prompt": "Chọn Hán tự có nghĩa “Cà rốt”.",
       "options": [
         "中国人",
         "胡萝卜",
@@ -1652,7 +1652,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “zhāng” và nghĩa “Lượng từ cho tờ, vật phẳng”.",
+      "prompt": "Chọn Hán tự có nghĩa “Lượng từ cho tờ, vật phẳng”.",
       "options": [
         "账",
         "帐",
@@ -1670,7 +1670,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “kē” và nghĩa “Lượng từ cho cây”.",
+      "prompt": "Chọn Hán tự có nghĩa “Lượng từ cho cây”.",
       "options": [
         "果",
         "颗",
@@ -1688,7 +1688,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “duǒ” và nghĩa “Lượng từ cho bông hoa”.",
+      "prompt": "Chọn Hán tự có nghĩa “Lượng từ cho bông hoa”.",
       "options": [
         "设",
         "机",
@@ -1706,7 +1706,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “tiáo” và nghĩa “Lượng từ cho vật dài”.",
+      "prompt": "Chọn Hán tự có nghĩa “Lượng từ cho vật dài”.",
       "options": [
         "杂",
         "休",
@@ -1724,7 +1724,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “zhī” và nghĩa “Lượng từ cho động vật”.",
+      "prompt": "Chọn Hán tự có nghĩa “Lượng từ cho động vật”.",
       "options": [
         "叽",
         "只",
@@ -1742,7 +1742,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “fú” và nghĩa “Lượng từ cho tranh”.",
+      "prompt": "Chọn Hán tự có nghĩa “Lượng từ cho tranh”.",
       "options": [
         "幅",
         "福",
@@ -1760,7 +1760,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “miàn” và nghĩa “Lượng từ cho gương, cờ và một số vật có mặt phẳng”.",
+      "prompt": "Chọn Hán tự có nghĩa “Lượng từ cho gương, cờ và một số vật có mặt phẳng”.",
       "options": [
         "百",
         "而",
@@ -1778,7 +1778,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “běn” và nghĩa “Lượng từ cho sách”.",
+      "prompt": "Chọn Hán tự có nghĩa “Lượng từ cho sách”.",
       "options": [
         "末",
         "本",
@@ -1796,7 +1796,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 5",
-      "prompt": "Chọn Hán tự có phiên âm “kuài” và nghĩa “Lượng từ cho miếng, khối”.",
+      "prompt": "Chọn Hán tự có nghĩa “Lượng từ cho miếng, khối”.",
       "options": [
         "快",
         "决",

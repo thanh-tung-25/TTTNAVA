@@ -60,7 +60,7 @@ Chữ Hán 	Pinyin 	Nghĩa tiếng Việt 	Nhóm
 有时候 	yǒu shíhou 	Có lúc, thỉnh thoảng 	Từ mở rộng
 一张照片 	yì zhāng zhàopiàn 	Một bức ảnh 	Từ mở rộng
 [CAU HOI]
-Câu 1. Chọn Hán tự có phiên âm “bàba” và nghĩa “Bố”.
+Câu 1. Chọn Hán tự có nghĩa “Bố”.
 A. 爸爹
 B. 爸爸
 C. 爹爸
@@ -68,7 +68,7 @@ D. 斧爸
 Đáp án: B
 Lời giải: 爸爸 đọc là bàba, nghĩa là Bố. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 611.
 Độ khó: Vừa
-Câu 2. Chọn Hán tự có phiên âm “māma” và nghĩa “Mẹ”.
+Câu 2. Chọn Hán tự có nghĩa “Mẹ”.
 A. 妈骂
 B. 妈吗
 C. 妈妈
@@ -76,7 +76,7 @@ D. 码妈
 Đáp án: C
 Lời giải: 妈妈 đọc là māma, nghĩa là Mẹ. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 612.
 Độ khó: Vừa
-Câu 3. Chọn Hán tự có phiên âm “dìdi” và nghĩa “Em trai”.
+Câu 3. Chọn Hán tự có nghĩa “Em trai”.
 A. 弟剃
 B. 剃弟
 C. 第弟
@@ -84,7 +84,7 @@ D. 弟弟
 Đáp án: D
 Lời giải: 弟弟 đọc là dìdi, nghĩa là Em trai. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 613.
 Độ khó: Vừa
-Câu 4. Chọn Hán tự có phiên âm “mèimei” và nghĩa “Em gái”.
+Câu 4. Chọn Hán tự có nghĩa “Em gái”.
 A. 妹昧
 B. 妹沫
 C. 妹妹
@@ -92,7 +92,7 @@ D. 昧妹
 Đáp án: C
 Lời giải: 妹妹 đọc là mèimei, nghĩa là Em gái. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 614.
 Độ khó: Vừa
-Câu 5. Chọn Hán tự có phiên âm “gēge” và nghĩa “Anh trai”.
+Câu 5. Chọn Hán tự có nghĩa “Anh trai”.
 A. 可哥
 B. 呵哥
 C. 哥歌
@@ -100,7 +100,7 @@ D. 哥哥
 Đáp án: D
 Lời giải: 哥哥 đọc là gēge, nghĩa là Anh trai. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 615.
 Độ khó: Vừa
-Câu 6. Chọn Hán tự có phiên âm “jiějie” và nghĩa “Chị gái”.
+Câu 6. Chọn Hán tự có nghĩa “Chị gái”.
 A. 租姐
 B. 姐祖
 C. 姐姐
@@ -108,7 +108,7 @@ D. 姐组
 Đáp án: C
 Lời giải: 姐姐 đọc là jiějie, nghĩa là Chị gái. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 616.
 Độ khó: Vừa
-Câu 7. Chọn Hán tự có phiên âm “érzi” và nghĩa “Con trai”.
+Câu 7. Chọn Hán tự có nghĩa “Con trai”.
 A. 包子
 B. 猴子
 C. 房子
@@ -116,7 +116,7 @@ D. 儿子
 Đáp án: D
 Lời giải: 儿子 đọc là érzi, nghĩa là Con trai. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 617.
 Độ khó: Vừa
-Câu 8. Chọn Hán tự có phiên âm “nǚ'ér” và nghĩa “Con gái”.
+Câu 8. Chọn Hán tự có nghĩa “Con gái”.
 A. 妈儿
 B. 如儿
 C. 好儿
@@ -124,7 +124,7 @@ D. 女儿
 Đáp án: D
 Lời giải: 女儿 đọc là nǚ'ér, nghĩa là Con gái. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 618.
 Độ khó: Vừa
-Câu 9. Chọn Hán tự có phiên âm “zhàopiàn” và nghĩa “Ảnh, bức ảnh”.
+Câu 9. Chọn Hán tự có nghĩa “Ảnh, bức ảnh”.
 A. 老板
 B. 名片
 C. 地方
@@ -132,7 +132,7 @@ D. 照片
 Đáp án: D
 Lời giải: 照片 đọc là zhàopiàn, nghĩa là Ảnh, bức ảnh. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 619.
 Độ khó: Vừa
-Câu 10. Chọn Hán tự có phiên âm “xǐ” và nghĩa “Rửa, giặt, gội”.
+Câu 10. Chọn Hán tự có nghĩa “Rửa, giặt, gội”.
 A. 先
 B. 洗
 C. 选
@@ -140,7 +140,7 @@ D. 冼
 Đáp án: B
 Lời giải: 洗 đọc là xǐ, nghĩa là Rửa, giặt, gội. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 620.
 Độ khó: Vừa
-Câu 11. Chọn Hán tự có phiên âm “xǐshǒujiān” và nghĩa “Nhà vệ sinh”.
+Câu 11. Chọn Hán tự có nghĩa “Nhà vệ sinh”.
 A. 洗毛间
 B. 冼手间
 C. 洗手间
@@ -148,7 +148,7 @@ D. 洗掌间
 Đáp án: C
 Lời giải: 洗手间 đọc là xǐshǒujiān, nghĩa là Nhà vệ sinh. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 621.
 Độ khó: Vừa
-Câu 12. Chọn Hán tự có phiên âm “hé” và nghĩa “Và, với”.
+Câu 12. Chọn Hán tự có nghĩa “Và, với”.
 A. 利
 B. 知
 C. 和
@@ -156,7 +156,7 @@ D. 种
 Đáp án: C
 Lời giải: 和 đọc là hé, nghĩa là Và, với. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 622.
 Độ khó: Vừa
-Câu 13. Chọn Hán tự có phiên âm “lǜshī” và nghĩa “Luật sư”.
+Câu 13. Chọn Hán tự có nghĩa “Luật sư”.
 A. 老师
 B. 海伦
 C. 英语
@@ -164,7 +164,7 @@ D. 律师
 Đáp án: D
 Lời giải: 律师 đọc là lǜshī, nghĩa là Luật sư. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 623.
 Độ khó: Vừa
-Câu 14. Chọn Hán tự có phiên âm “yīshēng” và nghĩa “Bác sĩ”.
+Câu 14. Chọn Hán tự có nghĩa “Bác sĩ”.
 A. 先生
 B. 出生
 C. 医生
@@ -172,7 +172,7 @@ D. 学生
 Đáp án: C
 Lời giải: 医生 đọc là yīshēng, nghĩa là Bác sĩ. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 624.
 Độ khó: Vừa
-Câu 15. Chọn Hán tự có phiên âm “gōngrén” và nghĩa “Công nhân”.
+Câu 15. Chọn Hán tự có nghĩa “Công nhân”.
 A. 工人
 B. 工入
 C. 工八
@@ -180,7 +180,7 @@ D. 工大
 Đáp án: A
 Lời giải: 工人 đọc là gōngrén, nghĩa là Công nhân. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 625.
 Độ khó: Vừa
-Câu 16. Chọn Hán tự có phiên âm “jiārén” và nghĩa “Người nhà”.
+Câu 16. Chọn Hán tự có nghĩa “Người nhà”.
 A. 家入
 B. 家大
 C. 家人
@@ -188,7 +188,7 @@ D. 逐人
 Đáp án: C
 Lời giải: 家人 đọc là jiārén, nghĩa là Người nhà. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 626.
 Độ khó: Vừa
-Câu 17. Chọn Hán tự có phiên âm “háizi” và nghĩa “Con, đứa trẻ”.
+Câu 17. Chọn Hán tự có nghĩa “Con, đứa trẻ”.
 A. 兔子
 B. 儿子
 C. 橘子
@@ -196,7 +196,7 @@ D. 孩子
 Đáp án: D
 Lời giải: 孩子 đọc là háizi, nghĩa là Con, đứa trẻ. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 627.
 Độ khó: Vừa
-Câu 18. Chọn Hán tự có phiên âm “biérén” và nghĩa “Người khác”.
+Câu 18. Chọn Hán tự có nghĩa “Người khác”.
 A. 别八
 B. 别入
 C. 别人
@@ -204,7 +204,7 @@ D. 列人
 Đáp án: C
 Lời giải: 别人 đọc là biérén, nghĩa là Người khác. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 628.
 Độ khó: Vừa
-Câu 19. Chọn Hán tự có phiên âm “gǒu” và nghĩa “Chó”.
+Câu 19. Chọn Hán tự có nghĩa “Chó”.
 A. 句
 B. 够
 C. 拘
@@ -212,7 +212,7 @@ D. 狗
 Đáp án: D
 Lời giải: 狗 đọc là gǒu, nghĩa là Chó. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 629.
 Độ khó: Vừa
-Câu 20. Chọn Hán tự có phiên âm “māo” và nghĩa “Mèo”.
+Câu 20. Chọn Hán tự có nghĩa “Mèo”.
 A. 苗
 B. 猫
 C. 锚
@@ -220,7 +220,7 @@ D. 描
 Đáp án: B
 Lời giải: 猫 đọc là māo, nghĩa là Mèo. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 630.
 Độ khó: Vừa
-Câu 21. Chọn Hán tự có phiên âm “kě'ài” và nghĩa “Đáng yêu”.
+Câu 21. Chọn Hán tự có nghĩa “Đáng yêu”.
 A. 河爱
 B. 可受
 C. 可爱
@@ -228,7 +228,7 @@ D. 何爱
 Đáp án: C
 Lời giải: 可爱 đọc là kě'ài, nghĩa là Đáng yêu. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 631.
 Độ khó: Vừa
-Câu 22. Chọn Hán tự có phiên âm “chàng” và nghĩa “Hát”.
+Câu 22. Chọn Hán tự có nghĩa “Hát”.
 A. 昌
 B. 晶
 C. 倡
@@ -236,7 +236,7 @@ D. 唱
 Đáp án: D
 Lời giải: 唱 đọc là chàng, nghĩa là Hát. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 632.
 Độ khó: Vừa
-Câu 23. Chọn Hán tự có phiên âm “gē” và nghĩa “Bài hát”.
+Câu 23. Chọn Hán tự có nghĩa “Bài hát”.
 A. 可
 B. 歌
 C. 哥
@@ -244,7 +244,7 @@ D. 欠
 Đáp án: B
 Lời giải: 歌 đọc là gē, nghĩa là Bài hát. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 633.
 Độ khó: Vừa
-Câu 24. Chọn Hán tự có phiên âm “cháng” và nghĩa “Thường, thường xuyên”.
+Câu 24. Chọn Hán tự có nghĩa “Thường, thường xuyên”.
 A. 掌
 B. 尝
 C. 常
@@ -252,7 +252,7 @@ D. 党
 Đáp án: C
 Lời giải: 常 đọc là cháng, nghĩa là Thường, thường xuyên. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 634.
 Độ khó: Vừa
-Câu 25. Chọn Hán tự có phiên âm “kāi wánxiào” và nghĩa “Nói đùa, đùa giỡn”.
+Câu 25. Chọn Hán tự có nghĩa “Nói đùa, đùa giỡn”.
 A. 开玩笑
 B. 井玩笑
 C. 开完笑
@@ -260,7 +260,7 @@ D. 刑玩笑
 Đáp án: A
 Lời giải: 开玩笑 đọc là kāi wánxiào, nghĩa là Nói đùa, đùa giỡn. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 635.
 Độ khó: Vừa
-Câu 26. Chọn Hán tự có phiên âm “kàn bìng” và nghĩa “Khám bệnh”.
+Câu 26. Chọn Hán tự có nghĩa “Khám bệnh”.
 A. 者病
 B. 省病
 C. 着病
@@ -268,7 +268,7 @@ D. 看病
 Đáp án: D
 Lời giải: 看病 đọc là kàn bìng, nghĩa là Khám bệnh. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 636.
 Độ khó: Vừa
-Câu 27. Chọn Hán tự có phiên âm “shēngqì” và nghĩa “Tức giận”.
+Câu 27. Chọn Hán tự có nghĩa “Tức giận”.
 A. 生日
 B. 生病
 C. 生气
@@ -276,7 +276,7 @@ D. 天气
 Đáp án: C
 Lời giải: 生气 đọc là shēngqì, nghĩa là Tức giận. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 637.
 Độ khó: Vừa
-Câu 28. Chọn Hán tự có phiên âm “shíhou” và nghĩa “Lúc, khi”.
+Câu 28. Chọn Hán tự có nghĩa “Lúc, khi”.
 A. 时喉
 B. 时候
 C. 时侯
@@ -284,7 +284,7 @@ D. 时厚
 Đáp án: B
 Lời giải: 时候 đọc là shíhou, nghĩa là Lúc, khi. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 638.
 Độ khó: Vừa
-Câu 29. Chọn Hán tự có phiên âm “shíjiān” và nghĩa “Thời gian”.
+Câu 29. Chọn Hán tự có nghĩa “Thời gian”.
 A. 房间
 B. 时间
 C. 电视
@@ -292,7 +292,7 @@ D. 时候
 Đáp án: B
 Lời giải: 时间 đọc là shíjiān, nghĩa là Thời gian. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 639.
 Độ khó: Vừa
-Câu 30. Chọn Hán tự có phiên âm “dànshì” và nghĩa “Nhưng, nhưng mà”.
+Câu 30. Chọn Hán tự có nghĩa “Nhưng, nhưng mà”.
 A. 但是
 B. 但昰
 C. 但旦
@@ -300,7 +300,7 @@ D. 但早
 Đáp án: A
 Lời giải: 但是 đọc là dànshì, nghĩa là Nhưng, nhưng mà. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 640.
 Độ khó: Vừa
-Câu 31. Chọn Hán tự có phiên âm “suì” và nghĩa “Tuổi”.
+Câu 31. Chọn Hán tự có nghĩa “Tuổi”.
 A. 多
 B. 名
 C. 夕
@@ -308,7 +308,7 @@ D. 岁
 Đáp án: D
 Lời giải: 岁 đọc là suì, nghĩa là Tuổi. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 641.
 Độ khó: Vừa
-Câu 32. Chọn Hán tự có phiên âm “zhī” và nghĩa “Lượng từ cho động vật”.
+Câu 32. Chọn Hán tự có nghĩa “Lượng từ cho động vật”.
 A. 织
 B. 只
 C. 叽
@@ -316,7 +316,7 @@ D. 叹
 Đáp án: B
 Lời giải: 只 đọc là zhī, nghĩa là Lượng từ cho động vật. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 642.
 Độ khó: Vừa
-Câu 33. Chọn Hán tự có phiên âm “tiáo” và nghĩa “Lượng từ cho vật dài”.
+Câu 33. Chọn Hán tự có nghĩa “Lượng từ cho vật dài”.
 A. 杂
 B. 条
 C. 亲
@@ -324,7 +324,7 @@ D. 休
 Đáp án: B
 Lời giải: 条 đọc là tiáo, nghĩa là Lượng từ cho vật dài. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 643.
 Độ khó: Vừa
-Câu 34. Chọn Hán tự có phiên âm “shuìjiào” và nghĩa “Ngủ”.
+Câu 34. Chọn Hán tự có nghĩa “Ngủ”.
 A. 睡觉
 B. 右边
 C. 哥哥
@@ -332,7 +332,7 @@ D. 然后
 Đáp án: A
 Lời giải: 睡觉 đọc là shuìjiào, nghĩa là Ngủ. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 644.
 Độ khó: Vừa
-Câu 35. Chọn Hán tự có phiên âm “qǐchuáng” và nghĩa “Thức dậy, ra khỏi giường”.
+Câu 35. Chọn Hán tự có nghĩa “Thức dậy, ra khỏi giường”.
 A. 猴子
 B. 有名
 C. 明白
@@ -340,7 +340,7 @@ D. 起床
 Đáp án: D
 Lời giải: 起床 đọc là qǐchuáng, nghĩa là Thức dậy, ra khỏi giường. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 645.
 Độ khó: Vừa
-Câu 36. Chọn Hán tự có phiên âm “kǒu” và nghĩa “Miệng; lượng từ đếm người trong gia đình”.
+Câu 36. Chọn Hán tự có nghĩa “Miệng; lượng từ đếm người trong gia đình”.
 A. 曰
 B. 口
 C. 日
@@ -348,7 +348,7 @@ D. 回
 Đáp án: B
 Lời giải: 口 đọc là kǒu, nghĩa là Miệng; lượng từ đếm người trong gia đình. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 649.
 Độ khó: Vừa
-Câu 37. Chọn Hán tự có phiên âm “lǎobà” và nghĩa “Bố (thân mật)”.
+Câu 37. Chọn Hán tự có nghĩa “Bố (thân mật)”.
 A. 老爹
 B. 老爷
 C. 老斧
@@ -356,7 +356,7 @@ D. 老爸
 Đáp án: D
 Lời giải: 老爸 đọc là lǎobà, nghĩa là Bố (thân mật). Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 650.
 Độ khó: Vừa
-Câu 38. Chọn Hán tự có phiên âm “fùqīn” và nghĩa “Cha (trang trọng)”.
+Câu 38. Chọn Hán tự có nghĩa “Cha (trang trọng)”.
 A. 电话
 B. 母亲
 C. 父亲
@@ -364,7 +364,7 @@ D. 天气
 Đáp án: C
 Lời giải: 父亲 đọc là fùqīn, nghĩa là Cha (trang trọng). Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 651.
 Độ khó: Vừa
-Câu 39. Chọn Hán tự có phiên âm “lǎomā” và nghĩa “Mẹ (thân mật)”.
+Câu 39. Chọn Hán tự có nghĩa “Mẹ (thân mật)”.
 A. 老妈
 B. 老吗
 C. 老骂
@@ -372,7 +372,7 @@ D. 老码
 Đáp án: A
 Lời giải: 老妈 đọc là lǎomā, nghĩa là Mẹ (thân mật). Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 652.
 Độ khó: Vừa
-Câu 40. Chọn Hán tự có phiên âm “mǔqīn” và nghĩa “Mẹ (trang trọng)”.
+Câu 40. Chọn Hán tự có nghĩa “Mẹ (trang trọng)”.
 A. 母亲
 B. 爱好
 C. 父亲
@@ -380,7 +380,7 @@ D. 同事
 Đáp án: A
 Lời giải: 母亲 đọc là mǔqīn, nghĩa là Mẹ (trang trọng). Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 653.
 Độ khó: Vừa
-Câu 41. Chọn Hán tự có phiên âm “quánjiā” và nghĩa “Cả gia đình”.
+Câu 41. Chọn Hán tự có nghĩa “Cả gia đình”.
 A. 全冢
 B. 全家
 C. 大家
@@ -388,7 +388,7 @@ D. 全逐
 Đáp án: B
 Lời giải: 全家 đọc là quánjiā, nghĩa là Cả gia đình. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 654.
 Độ khó: Vừa
-Câu 42. Chọn Hán tự có phiên âm “yì jiā rén” và nghĩa “Một gia đình”.
+Câu 42. Chọn Hán tự có nghĩa “Một gia đình”.
 A. 十家人
 B. 丨家人
 C. 一冢人
@@ -396,7 +396,7 @@ D. 一家人
 Đáp án: D
 Lời giải: 一家人 đọc là yì jiā rén, nghĩa là Một gia đình. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 655.
 Độ khó: Vừa
-Câu 43. Chọn Hán tự có phiên âm “duō dà” và nghĩa “Bao nhiêu tuổi”.
+Câu 43. Chọn Hán tự có nghĩa “Bao nhiêu tuổi”.
 A. 多天
 B. 夕大
 C. 多大
@@ -404,7 +404,7 @@ D. 外大
 Đáp án: C
 Lời giải: 多大 đọc là duō dà, nghĩa là Bao nhiêu tuổi. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 656.
 Độ khó: Vừa
-Câu 44. Chọn Hán tự có phiên âm “shéi / shuí” và nghĩa “Ai”.
+Câu 44. Chọn Hán tự có nghĩa “Ai”.
 A. 准
 B. 难
 C. 堆
@@ -412,7 +412,7 @@ D. 谁
 Đáp án: D
 Lời giải: 谁 đọc là shéi / shuí, nghĩa là Ai. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 657.
 Độ khó: Vừa
-Câu 45. Chọn Hán tự có phiên âm “pāizhào” và nghĩa “Chụp ảnh”.
+Câu 45. Chọn Hán tự có nghĩa “Chụp ảnh”.
 A. 猴子
 B. 名片
 C. 后天
@@ -420,7 +420,7 @@ D. 拍照
 Đáp án: D
 Lời giải: 拍照 đọc là pāizhào, nghĩa là Chụp ảnh. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 661.
 Độ khó: Vừa
-Câu 46. Chọn Hán tự có phiên âm “xǐ yīfu” và nghĩa “Giặt quần áo”.
+Câu 46. Chọn Hán tự có nghĩa “Giặt quần áo”.
 A. 选衣服
 B. 冼衣服
 C. 洗衣服
@@ -428,7 +428,7 @@ D. 先衣服
 Đáp án: C
 Lời giải: 洗衣服 đọc là xǐ yīfu, nghĩa là Giặt quần áo. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 662.
 Độ khó: Vừa
-Câu 47. Chọn Hán tự có phiên âm “xǐ wǎn” và nghĩa “Rửa bát”.
+Câu 47. Chọn Hán tự có nghĩa “Rửa bát”.
 A. 选碗
 B. 洗碗
 C. 先碗
@@ -436,7 +436,7 @@ D. 洗惋
 Đáp án: B
 Lời giải: 洗碗 đọc là xǐ wǎn, nghĩa là Rửa bát. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 663.
 Độ khó: Vừa
-Câu 48. Chọn Hán tự có phiên âm “gānjìng” và nghĩa “Sạch sẽ”.
+Câu 48. Chọn Hán tự có nghĩa “Sạch sẽ”.
 A. 千净
 B. 干净
 C. 于净
@@ -444,7 +444,7 @@ D. 土净
 Đáp án: B
 Lời giải: 干净 đọc là gānjìng, nghĩa là Sạch sẽ. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 664.
 Độ khó: Vừa
-Câu 49. Chọn Hán tự có phiên âm “chàng gē” và nghĩa “Hát”.
+Câu 49. Chọn Hán tự có nghĩa “Hát”.
 A. 唱哥
 B. 倡歌
 C. 唱歌
@@ -452,7 +452,7 @@ D. 唱可
 Đáp án: C
 Lời giải: 唱歌 đọc là chàng gē, nghĩa là Hát. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 665.
 Độ khó: Vừa
-Câu 50. Chọn Hán tự có phiên âm “jiù” và nghĩa “Cứu”.
+Câu 50. Chọn Hán tự có nghĩa “Cứu”.
 A. 求
 B. 教
 C. 球
@@ -460,7 +460,7 @@ D. 救
 Đáp án: D
 Lời giải: 救 đọc là jiù, nghĩa là Cứu. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 666.
 Độ khó: Vừa
-Câu 51. Chọn Hán tự có phiên âm “dǎsuàn” và nghĩa “Dự định”.
+Câu 51. Chọn Hán tự có nghĩa “Dự định”.
 A. 灯算
 B. 订算
 C. 打算
@@ -468,7 +468,7 @@ D. 丁算
 Đáp án: C
 Lời giải: 打算 đọc là dǎsuàn, nghĩa là Dự định. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 667.
 Độ khó: Vừa
-Câu 52. Chọn Hán tự có phiên âm “shēngbìng” và nghĩa “Bị bệnh, ốm”.
+Câu 52. Chọn Hán tự có nghĩa “Bị bệnh, ốm”.
 A. 生气
 B. 生病
 C. 生日
@@ -476,7 +476,7 @@ D. 看病
 Đáp án: B
 Lời giải: 生病 đọc là shēngbìng, nghĩa là Bị bệnh, ốm. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 668.
 Độ khó: Vừa
-Câu 53. Chọn Hán tự có phiên âm “cái” và nghĩa “Mới, mãi mới”.
+Câu 53. Chọn Hán tự có nghĩa “Mới, mãi mới”.
 A. 才
 B. 寸
 C. 于
@@ -484,7 +484,7 @@ D. 千
 Đáp án: A
 Lời giải: 才 đọc là cái, nghĩa là Mới, mãi mới. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 669.
 Độ khó: Vừa
-Câu 54. Chọn Hán tự có phiên âm “shénme shíhou” và nghĩa “Khi nào, lúc nào”.
+Câu 54. Chọn Hán tự có nghĩa “Khi nào, lúc nào”.
 A. 什么时候
 B. 什么时喉
 C. 什么时侯
@@ -492,7 +492,7 @@ D. 什么时厚
 Đáp án: A
 Lời giải: 什么时候 đọc là shénme shíhou, nghĩa là Khi nào, lúc nào. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 670.
 Độ khó: Vừa
-Câu 55. Chọn Hán tự có phiên âm “yǒu shíhou” và nghĩa “Có lúc, thỉnh thoảng”.
+Câu 55. Chọn Hán tự có nghĩa “Có lúc, thỉnh thoảng”.
 A. 有时侯
 B. 肴时候
 C. 有时候
@@ -500,7 +500,7 @@ D. 有时厚
 Đáp án: C
 Lời giải: 有时候 đọc là yǒu shíhou, nghĩa là Có lúc, thỉnh thoảng. Nguồn: danh sách đầy đủ người dùng gửi, bài 10, dòng 671.
 Độ khó: Vừa
-Câu 56. Chọn Hán tự có phiên âm “yì zhāng zhàopiàn” và nghĩa “Một bức ảnh”.
+Câu 56. Chọn Hán tự có nghĩa “Một bức ảnh”.
 A. 一涨照片
 B. 一张照片
 C. 二张照片

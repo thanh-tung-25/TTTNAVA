@@ -473,7 +473,7 @@ def make_questions(lesson, rows):
         explanation=f'{h} đọc là {p}, nghĩa là {m}. Tham chiếu: PDF bài {lesson}, trang {row["page"]}.'
         for field,prompt,correct in [
             ('meaning',f'Trong bài học, “{h}” có nghĩa là gì?',m),
-            ('hanzi',f'Chọn Hán tự có phiên âm “{p}” và nghĩa “{m}”.',h),
+            ('hanzi',f'Chọn Hán tự có nghĩa “{m}”.',h),
             ('pinyin',f'Chọn phiên âm đúng của “{h}” với nghĩa “{m}”.',p)]:
             candidates=list(dict.fromkeys(r[field] for r in pool if r[field]!=correct))
             add(prompt,correct,rng.sample(candidates,3),explanation)

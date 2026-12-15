@@ -84,6 +84,7 @@ async function learn(id){
  if(mode==='speak'){mountSpeaking(root(),{set,activities:applied,items,profile:learner});return;}
  if(mode==='words'){wordTable(root(),words,id,catalog.lesson_progress?.find(row=>row.lessonId===set.lesson_id)?.studiedWordIds||[]);return;}
  if(mode==='listen'){listeningPractice(root(),words,id);return;}
+ if(mode==='write'){const attempt=await request('/attempts','POST',{set_id:id,selection:'write'});location.replace('?attempt='+encodeURIComponent(attempt.id));return;}
  if(mode==='review'){root().append(action('Ôn 20 câu đã học',()=>quiz(id,true),true));await quiz(id,true);return;}
  if(mode==='apply'){
   if(applied)mountPractice(root(),applied,id);

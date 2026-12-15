@@ -410,7 +410,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 9",
-      "prompt": "Chọn Hán tự có phiên âm “xǐhuan” và nghĩa “Thích”.",
+      "prompt": "Chọn Hán tự có nghĩa “Thích”.",
       "options": [
         "然后",
         "正在",
@@ -428,7 +428,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 9",
-      "prompt": "Chọn Hán tự có phiên âm “ài” và nghĩa “Yêu”.",
+      "prompt": "Chọn Hán tự có nghĩa “Yêu”.",
       "options": [
         "爱",
         "受",
@@ -446,7 +446,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 9",
-      "prompt": "Chọn Hán tự có phiên âm “dìtiě” và nghĩa “Tàu điện ngầm”.",
+      "prompt": "Chọn Hán tự có nghĩa “Tàu điện ngầm”.",
       "options": [
         "其他",
         "地铁",
@@ -464,7 +464,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 9",
-      "prompt": "Chọn Hán tự có phiên âm “gōngjiāochē” và nghĩa “Xe buýt”.",
+      "prompt": "Chọn Hán tự có nghĩa “Xe buýt”.",
       "options": [
         "公校车",
         "公交车",
@@ -482,7 +482,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 9",
-      "prompt": "Chọn Hán tự có phiên âm “chūzūchē” và nghĩa “Xe taxi”.",
+      "prompt": "Chọn Hán tự có nghĩa “Xe taxi”.",
       "options": [
         "出租车",
         "摩托车",
@@ -500,7 +500,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 9",
-      "prompt": "Chọn Hán tự có phiên âm “zìxíngchē” và nghĩa “Xe đạp”.",
+      "prompt": "Chọn Hán tự có nghĩa “Xe đạp”.",
       "options": [
         "公交车",
         "自行车",
@@ -518,7 +518,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 9",
-      "prompt": "Chọn Hán tự có phiên âm “mótuōchē” và nghĩa “Xe máy”.",
+      "prompt": "Chọn Hán tự có nghĩa “Xe máy”.",
       "options": [
         "摩托车",
         "出租车",
@@ -536,7 +536,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 9",
-      "prompt": "Chọn Hán tự có phiên âm “zǒulù” và nghĩa “Đi bộ”.",
+      "prompt": "Chọn Hán tự có nghĩa “Đi bộ”.",
       "options": [
         "起路",
         "走路",
@@ -554,7 +554,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 9",
-      "prompt": "Chọn Hán tự có phiên âm “zuò” và nghĩa “Ngồi, đi bằng phương tiện”.",
+      "prompt": "Chọn Hán tự có nghĩa “Ngồi, đi bằng phương tiện”.",
       "options": [
         "挫",
         "座",
@@ -572,7 +572,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 9",
-      "prompt": "Chọn Hán tự có phiên âm “chūqù” và nghĩa “Đi ra ngoài”.",
+      "prompt": "Chọn Hán tự có nghĩa “Đi ra ngoài”.",
       "options": [
         "出支",
         "出去",
@@ -590,7 +590,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 9",
-      "prompt": "Chọn Hán tự có phiên âm “chūlái” và nghĩa “Đi ra đây”.",
+      "prompt": "Chọn Hán tự có nghĩa “Đi ra đây”.",
       "options": [
         "出米",
         "出来",
@@ -608,7 +608,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 9",
-      "prompt": "Chọn Hán tự có phiên âm “wán” và nghĩa “Chơi”.",
+      "prompt": "Chọn Hán tự có nghĩa “Chơi”.",
       "options": [
         "环",
         "远",
@@ -626,7 +626,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 9",
-      "prompt": "Chọn Hán tự có phiên âm “chuān” và nghĩa “Mặc”.",
+      "prompt": "Chọn Hán tự có nghĩa “Mặc”.",
       "options": [
         "空",
         "突",
@@ -644,7 +644,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 9",
-      "prompt": "Chọn Hán tự có phiên âm “yīfu” và nghĩa “Quần áo”.",
+      "prompt": "Chọn Hán tự có nghĩa “Quần áo”.",
       "options": [
         "东边",
         "衣服",
@@ -662,7 +662,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 9",
-      "prompt": "Chọn Hán tự có phiên âm “zěnme” và nghĩa “Như thế nào”.",
+      "prompt": "Chọn Hán tự có nghĩa “Như thế nào”.",
       "options": [
         "同学",
         "怎么",
@@ -680,7 +680,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 9",
-      "prompt": "Chọn Hán tự có phiên âm “zěnmeyàng” và nghĩa “Thế nào”.",
+      "prompt": "Chọn Hán tự có nghĩa “Thế nào”.",
       "options": [
         "怎么样",
         "小哥哥",
@@ -698,7 +698,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 9",
-      "prompt": "Chọn Hán tự có phiên âm “tiānqì” và nghĩa “Thời tiết”.",
+      "prompt": "Chọn Hán tự có nghĩa “Thời tiết”.",
       "options": [
         "天气",
         "夫气",
@@ -716,7 +716,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 9",
-      "prompt": "Chọn Hán tự có phiên âm “qíngtiān” và nghĩa “Trời nắng”.",
+      "prompt": "Chọn Hán tự có nghĩa “Trời nắng”.",
       "options": [
         "晴天",
         "晴夫",
@@ -734,7 +734,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 9",
-      "prompt": "Chọn Hán tự có phiên âm “yīntiān” và nghĩa “Trời âm u”.",
+      "prompt": "Chọn Hán tự có nghĩa “Trời âm u”.",
       "options": [
         "阴天",
         "阴太",
@@ -752,7 +752,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 9",
-      "prompt": "Chọn Hán tự có phiên âm “xià yǔ tiān” và nghĩa “Ngày trời mưa”.",
+      "prompt": "Chọn Hán tự có nghĩa “Ngày trời mưa”.",
       "options": [
         "卡雨天",
         "下雨天",
@@ -770,7 +770,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 9",
-      "prompt": "Chọn Hán tự có phiên âm “rè” và nghĩa “Nóng”.",
+      "prompt": "Chọn Hán tự có nghĩa “Nóng”.",
       "options": [
         "熟",
         "热",
@@ -788,7 +788,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 9",
-      "prompt": "Chọn Hán tự có phiên âm “bīng” và nghĩa “Băng, đá”.",
+      "prompt": "Chọn Hán tự có nghĩa “Băng, đá”.",
       "options": [
         "水",
         "冰",
@@ -806,7 +806,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 9",
-      "prompt": "Chọn Hán tự có phiên âm “yòu…yòu…” và nghĩa “Vừa… vừa…”.",
+      "prompt": "Chọn Hán tự có nghĩa “Vừa… vừa…”.",
       "options": [
         "又……又……",
         "太……了",
@@ -824,7 +824,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 9",
-      "prompt": "Chọn Hán tự có phiên âm “ba” và nghĩa “Trợ từ đề nghị, suy đoán”.",
+      "prompt": "Chọn Hán tự có nghĩa “Trợ từ đề nghị, suy đoán”.",
       "options": [
         "吧",
         "肥",
@@ -842,7 +842,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 9",
-      "prompt": "Chọn Hán tự có phiên âm “dǎ” và nghĩa “Đánh, gọi điện”.",
+      "prompt": "Chọn Hán tự có nghĩa “Đánh, gọi điện”.",
       "options": [
         "订",
         "打",
@@ -860,7 +860,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 9",
-      "prompt": "Chọn Hán tự có phiên âm “qiú” và nghĩa “Quả bóng, môn bóng”.",
+      "prompt": "Chọn Hán tự có nghĩa “Quả bóng, môn bóng”.",
       "options": [
         "球",
         "珠",
@@ -878,7 +878,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 9",
-      "prompt": "Chọn Hán tự có phiên âm “yǒumíng” và nghĩa “Nổi tiếng”.",
+      "prompt": "Chọn Hán tự có nghĩa “Nổi tiếng”.",
       "options": [
         "月名",
         "肴名",
@@ -896,7 +896,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 9",
-      "prompt": "Chọn Hán tự có phiên âm “hǎochī” và nghĩa “Ngon (đồ ăn)”.",
+      "prompt": "Chọn Hán tự có nghĩa “Ngon (đồ ăn)”.",
       "options": [
         "如吃",
         "好气",
@@ -914,7 +914,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 9",
-      "prompt": "Chọn Hán tự có phiên âm “hǎohē” và nghĩa “Ngon (đồ uống)”.",
+      "prompt": "Chọn Hán tự có nghĩa “Ngon (đồ uống)”.",
       "options": [
         "如喝",
         "好竭",
@@ -932,7 +932,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 9",
-      "prompt": "Chọn Hán tự có phiên âm “hǎotīng” và nghĩa “Hay (âm thanh)”.",
+      "prompt": "Chọn Hán tự có nghĩa “Hay (âm thanh)”.",
       "options": [
         "好听",
         "好折",
@@ -950,7 +950,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 9",
-      "prompt": "Chọn Hán tự có phiên âm “děng” và nghĩa “Đợi, chờ”.",
+      "prompt": "Chọn Hán tự có nghĩa “Đợi, chờ”.",
       "options": [
         "等",
         "诗",
@@ -968,7 +968,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 9",
-      "prompt": "Chọn Hán tự có phiên âm “diànyǐngyuàn” và nghĩa “Rạp chiếu phim”.",
+      "prompt": "Chọn Hán tự có nghĩa “Rạp chiếu phim”.",
       "options": [
         "电视机",
         "电影院",
@@ -986,7 +986,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 9",
-      "prompt": "Chọn Hán tự có phiên âm “diànyǐng” và nghĩa “Phim”.",
+      "prompt": "Chọn Hán tự có nghĩa “Phim”.",
       "options": [
         "电脑",
         "电话",
@@ -1004,7 +1004,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 9",
-      "prompt": "Chọn Hán tự có phiên âm “kāi” và nghĩa “Mở, lái”.",
+      "prompt": "Chọn Hán tự có nghĩa “Mở, lái”.",
       "options": [
         "开",
         "并",
@@ -1022,7 +1022,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 9",
-      "prompt": "Chọn Hán tự có phiên âm “qí” và nghĩa “Cưỡi, đi xe”.",
+      "prompt": "Chọn Hán tự có nghĩa “Cưỡi, đi xe”.",
       "options": [
         "奇",
         "椅",
@@ -1040,7 +1040,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 9",
-      "prompt": "Chọn Hán tự có phiên âm “qí chē” và nghĩa “Đi xe, đạp xe”.",
+      "prompt": "Chọn Hán tự có nghĩa “Đi xe, đạp xe”.",
       "options": [
         "奇车",
         "崎车",
@@ -1058,7 +1058,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 9",
-      "prompt": "Chọn Hán tự có phiên âm “qí mǎ” và nghĩa “Cưỡi ngựa”.",
+      "prompt": "Chọn Hán tự có nghĩa “Cưỡi ngựa”.",
       "options": [
         "崎马",
         "骑马",
@@ -1076,7 +1076,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 9",
-      "prompt": "Chọn Hán tự có phiên âm “kāi chē” và nghĩa “Lái xe”.",
+      "prompt": "Chọn Hán tự có nghĩa “Lái xe”.",
       "options": [
         "并车",
         "开车",
@@ -1094,7 +1094,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 9",
-      "prompt": "Chọn Hán tự có phiên âm “pǎobù” và nghĩa “Chạy bộ”.",
+      "prompt": "Chọn Hán tự có nghĩa “Chạy bộ”.",
       "options": [
         "英国",
         "一共",
@@ -1112,7 +1112,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 9",
-      "prompt": "Chọn Hán tự có phiên âm “zuò dìtiě” và nghĩa “Đi tàu điện ngầm”.",
+      "prompt": "Chọn Hán tự có nghĩa “Đi tàu điện ngầm”.",
       "options": [
         "坐地铁",
         "挫地铁",
@@ -1130,7 +1130,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 9",
-      "prompt": "Chọn Hán tự có phiên âm “zuò gōngjiāochē” và nghĩa “Đi xe buýt”.",
+      "prompt": "Chọn Hán tự có nghĩa “Đi xe buýt”.",
       "options": [
         "坐公饺车",
         "坐公交车",
@@ -1148,7 +1148,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 9",
-      "prompt": "Chọn Hán tự có phiên âm “zuò chūzūchē” và nghĩa “Đi taxi”.",
+      "prompt": "Chọn Hán tự có nghĩa “Đi taxi”.",
       "options": [
         "做出租车",
         "座出租车",
@@ -1166,7 +1166,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 9",
-      "prompt": "Chọn Hán tự có phiên âm “dǎ qiú” và nghĩa “Chơi bóng”.",
+      "prompt": "Chọn Hán tự có nghĩa “Chơi bóng”.",
       "options": [
         "打求",
         "订球",
@@ -1184,7 +1184,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 9",
-      "prompt": "Chọn Hán tự có phiên âm “dǎkāi” và nghĩa “Mở ra”.",
+      "prompt": "Chọn Hán tự có nghĩa “Mở ra”.",
       "options": [
         "丁开",
         "订开",
@@ -1202,7 +1202,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 9",
-      "prompt": "Chọn Hán tự có phiên âm “děngděng” và nghĩa “Đợi một chút; vân vân”.",
+      "prompt": "Chọn Hán tự có nghĩa “Đợi một chút; vân vân”.",
       "options": [
         "诗等",
         "等待",
@@ -1220,7 +1220,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 9",
-      "prompt": "Chọn Hán tự có phiên âm “àihào” và nghĩa “Sở thích”.",
+      "prompt": "Chọn Hán tự có nghĩa “Sở thích”.",
       "options": [
         "爱妇",
         "暖好",
@@ -1238,7 +1238,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 9",
-      "prompt": "Chọn Hán tự có phiên âm “fēicháng” và nghĩa “Rất, vô cùng”.",
+      "prompt": "Chọn Hán tự có nghĩa “Rất, vô cùng”.",
       "options": [
         "非党",
         "非常",
@@ -1256,7 +1256,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 9",
-      "prompt": "Chọn Hán tự có phiên âm “piányi” và nghĩa “Rẻ”.",
+      "prompt": "Chọn Hán tự có nghĩa “Rẻ”.",
       "options": [
         "便宜",
         "电脑",
@@ -1274,7 +1274,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 9",
-      "prompt": "Chọn Hán tự có phiên âm “cài” và nghĩa “Rau, món ăn”.",
+      "prompt": "Chọn Hán tự có nghĩa “Rau, món ăn”.",
       "options": [
         "彩",
         "菜",
@@ -1292,7 +1292,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 9",
-      "prompt": "Chọn Hán tự có phiên âm “lěng” và nghĩa “Lạnh”.",
+      "prompt": "Chọn Hán tự có nghĩa “Lạnh”.",
       "options": [
         "冷",
         "令",
@@ -1310,7 +1310,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 9",
-      "prompt": "Chọn Hán tự có phiên âm “míngxīng” và nghĩa “Ngôi sao, người nổi tiếng”.",
+      "prompt": "Chọn Hán tự có nghĩa “Ngôi sao, người nổi tiếng”.",
       "options": [
         "明白",
         "明天",
@@ -1328,7 +1328,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 9",
-      "prompt": "Chọn Hán tự có phiên âm “Hánguó” và nghĩa “Hàn Quốc”.",
+      "prompt": "Chọn Hán tự có nghĩa “Hàn Quốc”.",
       "options": [
         "韩园",
         "韩囯",
@@ -1346,7 +1346,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 9",
-      "prompt": "Chọn Hán tự có phiên âm “Zhōngguó diànyǐng” và nghĩa “Phim Trung Quốc”.",
+      "prompt": "Chọn Hán tự có nghĩa “Phim Trung Quốc”.",
       "options": [
         "中困电影",
         "中园电影",
@@ -1364,7 +1364,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 9",
-      "prompt": "Chọn Hán tự có phiên âm “Měiguó diànyǐng” và nghĩa “Phim Mỹ”.",
+      "prompt": "Chọn Hán tự có nghĩa “Phim Mỹ”.",
       "options": [
         "美囯电影",
         "羔国电影",
@@ -1382,7 +1382,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 9",
-      "prompt": "Chọn Hán tự có phiên âm “Hánguó diànyǐng” và nghĩa “Phim Hàn Quốc”.",
+      "prompt": "Chọn Hán tự có nghĩa “Phim Hàn Quốc”.",
       "options": [
         "韩囯电影",
         "韩困电影",

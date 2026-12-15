@@ -366,7 +366,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 2",
-      "prompt": "Chọn Hán tự có phiên âm “jiào” và nghĩa “Gọi, tên là”.",
+      "prompt": "Chọn Hán tự có nghĩa “Gọi, tên là”.",
       "options": [
         "叶",
         "叫",
@@ -384,7 +384,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 2",
-      "prompt": "Chọn Hán tự có phiên âm “bù” và nghĩa “Không”.",
+      "prompt": "Chọn Hán tự có nghĩa “Không”.",
       "options": [
         "个",
         "下",
@@ -402,7 +402,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 2",
-      "prompt": "Chọn Hán tự có phiên âm “shénme” và nghĩa “Cái gì”.",
+      "prompt": "Chọn Hán tự có nghĩa “Cái gì”.",
       "options": [
         "我们",
         "泰国",
@@ -420,7 +420,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 2",
-      "prompt": "Chọn Hán tự có phiên âm “shéi / shuí” và nghĩa “Ai”.",
+      "prompt": "Chọn Hán tự có nghĩa “Ai”.",
       "options": [
         "堆",
         "准",
@@ -438,7 +438,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 2",
-      "prompt": "Chọn Hán tự có phiên âm “míngzi” và nghĩa “Tên”.",
+      "prompt": "Chọn Hán tự có nghĩa “Tên”.",
       "options": [
         "名字",
         "名孚",
@@ -456,7 +456,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 2",
-      "prompt": "Chọn Hán tự có phiên âm “guìxìng” và nghĩa “Quý danh, quý tính”.",
+      "prompt": "Chọn Hán tự có nghĩa “Quý danh, quý tính”.",
       "options": [
         "贵姓",
         "贵牲",
@@ -474,7 +474,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 2",
-      "prompt": "Chọn Hán tự có phiên âm “ne” và nghĩa “Trợ từ nghi vấn”.",
+      "prompt": "Chọn Hán tự có nghĩa “Trợ từ nghi vấn”.",
       "options": [
         "呢",
         "吗",
@@ -492,7 +492,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 2",
-      "prompt": "Chọn Hán tự có phiên âm “nǎ” và nghĩa “Nào”.",
+      "prompt": "Chọn Hán tự có nghĩa “Nào”.",
       "options": [
         "啊",
         "哪",
@@ -510,7 +510,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 2",
-      "prompt": "Chọn Hán tự có phiên âm “guó” và nghĩa “Quốc gia”.",
+      "prompt": "Chọn Hán tự có nghĩa “Quốc gia”.",
       "options": [
         "园",
         "囯",
@@ -528,7 +528,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 2",
-      "prompt": "Chọn Hán tự có phiên âm “rén” và nghĩa “Người”.",
+      "prompt": "Chọn Hán tự có nghĩa “Người”.",
       "options": [
         "大",
         "八",
@@ -546,7 +546,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 2",
-      "prompt": "Chọn Hán tự có phiên âm “měi” và nghĩa “Đẹp, Mỹ”.",
+      "prompt": "Chọn Hán tự có nghĩa “Đẹp, Mỹ”.",
       "options": [
         "姜",
         "羔",
@@ -564,7 +564,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 2",
-      "prompt": "Chọn Hán tự có phiên âm “shuài” và nghĩa “Đẹp trai”.",
+      "prompt": "Chọn Hán tự có nghĩa “Đẹp trai”.",
       "options": [
         "师",
         "帅",
@@ -582,7 +582,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 2",
-      "prompt": "Chọn Hán tự có phiên âm “ma” và nghĩa “Trợ từ nghi vấn có/không”.",
+      "prompt": "Chọn Hán tự có nghĩa “Trợ từ nghi vấn có/không”.",
       "options": [
         "码",
         "吗",
@@ -600,7 +600,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 2",
-      "prompt": "Chọn Hán tự có phiên âm “hěn” và nghĩa “Rất”.",
+      "prompt": "Chọn Hán tự có nghĩa “Rất”.",
       "options": [
         "跟",
         "恨",
@@ -618,7 +618,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 2",
-      "prompt": "Chọn Hán tự có phiên âm “kāfēi” và nghĩa “Cà phê”.",
+      "prompt": "Chọn Hán tự có nghĩa “Cà phê”.",
       "options": [
         "咖啡",
         "便宜",
@@ -636,7 +636,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 2",
-      "prompt": "Chọn Hán tự có phiên âm “kǎoyā” và nghĩa “Vịt quay”.",
+      "prompt": "Chọn Hán tự có nghĩa “Vịt quay”.",
       "options": [
         "门口",
         "飞机",
@@ -654,7 +654,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 2",
-      "prompt": "Chọn Hán tự có phiên âm “máobǐ” và nghĩa “Bút lông”.",
+      "prompt": "Chọn Hán tự có nghĩa “Bút lông”.",
       "options": [
         "泰国",
         "毛笔",
@@ -672,7 +672,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 2",
-      "prompt": "Chọn Hán tự có phiên âm “fēijī” và nghĩa “Máy bay”.",
+      "prompt": "Chọn Hán tự có nghĩa “Máy bay”.",
       "options": [
         "经理",
         "飞机",
@@ -690,7 +690,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 2",
-      "prompt": "Chọn Hán tự có phiên âm “zì” và nghĩa “Chữ”.",
+      "prompt": "Chọn Hán tự có nghĩa “Chữ”.",
       "options": [
         "季",
         "孚",
@@ -708,7 +708,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 2",
-      "prompt": "Chọn Hán tự có phiên âm “guì” và nghĩa “Đắt, quý”.",
+      "prompt": "Chọn Hán tự có nghĩa “Đắt, quý”.",
       "options": [
         "遗",
         "贵",
@@ -726,7 +726,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 2",
-      "prompt": "Chọn Hán tự có phiên âm “piányi” và nghĩa “Rẻ”.",
+      "prompt": "Chọn Hán tự có nghĩa “Rẻ”.",
       "options": [
         "您好",
         "便宜",
@@ -744,7 +744,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 2",
-      "prompt": "Chọn Hán tự có phiên âm “xìng” và nghĩa “Họ”.",
+      "prompt": "Chọn Hán tự có nghĩa “Họ”.",
       "options": [
         "牲",
         "姓",
@@ -762,7 +762,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 2",
-      "prompt": "Chọn Hán tự có phiên âm “fēicháng” và nghĩa “Vô cùng, rất”.",
+      "prompt": "Chọn Hán tự có nghĩa “Vô cùng, rất”.",
       "options": [
         "非常",
         "非掌",
@@ -780,7 +780,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 2",
-      "prompt": "Chọn Hán tự có phiên âm “tèbié” và nghĩa “Đặc biệt, cực kỳ”.",
+      "prompt": "Chọn Hán tự có nghĩa “Đặc biệt, cực kỳ”.",
       "options": [
         "恃别",
         "特列",
@@ -798,7 +798,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 2",
-      "prompt": "Chọn Hán tự có phiên âm “Yuènán” và nghĩa “Việt Nam”.",
+      "prompt": "Chọn Hán tự có nghĩa “Việt Nam”.",
       "options": [
         "越楠",
         "越喃",
@@ -816,7 +816,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 2",
-      "prompt": "Chọn Hán tự có phiên âm “Zhōngguó” và nghĩa “Trung Quốc”.",
+      "prompt": "Chọn Hán tự có nghĩa “Trung Quốc”.",
       "options": [
         "中困",
         "中囯",
@@ -834,7 +834,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 2",
-      "prompt": "Chọn Hán tự có phiên âm “Rìběn” và nghĩa “Nhật Bản”.",
+      "prompt": "Chọn Hán tự có nghĩa “Nhật Bản”.",
       "options": [
         "白本",
         "日未",
@@ -852,7 +852,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 2",
-      "prompt": "Chọn Hán tự có phiên âm “Měiguó” và nghĩa “Mỹ”.",
+      "prompt": "Chọn Hán tự có nghĩa “Mỹ”.",
       "options": [
         "美困",
         "美国",
@@ -870,7 +870,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 2",
-      "prompt": "Chọn Hán tự có phiên âm “Tàiguó” và nghĩa “Thái Lan”.",
+      "prompt": "Chọn Hán tự có nghĩa “Thái Lan”.",
       "options": [
         "泰园",
         "泰囯",
@@ -888,7 +888,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 2",
-      "prompt": "Chọn Hán tự có phiên âm “Yīngguó” và nghĩa “Anh”.",
+      "prompt": "Chọn Hán tự có nghĩa “Anh”.",
       "options": [
         "英园",
         "英困",
@@ -906,7 +906,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 2",
-      "prompt": "Chọn Hán tự có phiên âm “Yuènán rén” và nghĩa “Người Việt Nam”.",
+      "prompt": "Chọn Hán tự có nghĩa “Người Việt Nam”.",
       "options": [
         "越喃人",
         "越献人",
@@ -924,7 +924,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 2",
-      "prompt": "Chọn Hán tự có phiên âm “Zhōngguó rén” và nghĩa “Người Trung Quốc”.",
+      "prompt": "Chọn Hán tự có nghĩa “Người Trung Quốc”.",
       "options": [
         "中国八",
         "中国入",
@@ -942,7 +942,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 2",
-      "prompt": "Chọn Hán tự có phiên âm “Rìběn rén” và nghĩa “Người Nhật”.",
+      "prompt": "Chọn Hán tự có nghĩa “Người Nhật”.",
       "options": [
         "日木人",
         "曰本人",
@@ -960,7 +960,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 2",
-      "prompt": "Chọn Hán tự có phiên âm “Měiguó rén” và nghĩa “Người Mỹ”.",
+      "prompt": "Chọn Hán tự có nghĩa “Người Mỹ”.",
       "options": [
         "美囯人",
         "美国八",
@@ -978,7 +978,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 2",
-      "prompt": "Chọn Hán tự có phiên âm “Tàiguó rén” và nghĩa “Người Thái Lan”.",
+      "prompt": "Chọn Hán tự có nghĩa “Người Thái Lan”.",
       "options": [
         "泰困人",
         "泰国人",
@@ -996,7 +996,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 2",
-      "prompt": "Chọn Hán tự có phiên âm “Yīngguó rén” và nghĩa “Người Anh”.",
+      "prompt": "Chọn Hán tự có nghĩa “Người Anh”.",
       "options": [
         "英国大",
         "英国入",
@@ -1014,7 +1014,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 2",
-      "prompt": "Chọn Hán tự có phiên âm “nǎ guó rén” và nghĩa “Người nước nào”.",
+      "prompt": "Chọn Hán tự có nghĩa “Người nước nào”.",
       "options": [
         "那国人",
         "哪国人",
@@ -1032,7 +1032,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 2",
-      "prompt": "Chọn Hán tự có phiên âm “líng” và nghĩa “0”.",
+      "prompt": "Chọn Hán tự có nghĩa “0”.",
       "options": [
         "需",
         "零",
@@ -1050,7 +1050,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 2",
-      "prompt": "Chọn Hán tự có phiên âm “yī” và nghĩa “1”.",
+      "prompt": "Chọn Hán tự có nghĩa “1”.",
       "options": [
         "二",
         "丨",
@@ -1068,7 +1068,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 2",
-      "prompt": "Chọn Hán tự có phiên âm “èr” và nghĩa “2”.",
+      "prompt": "Chọn Hán tự có nghĩa “2”.",
       "options": [
         "二",
         "土",
@@ -1086,7 +1086,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 2",
-      "prompt": "Chọn Hán tự có phiên âm “sān” và nghĩa “3”.",
+      "prompt": "Chọn Hán tự có nghĩa “3”.",
       "options": [
         "三",
         "王",
@@ -1104,7 +1104,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 2",
-      "prompt": "Chọn Hán tự có phiên âm “sì” và nghĩa “4”.",
+      "prompt": "Chọn Hán tự có nghĩa “4”.",
       "options": [
         "囚",
         "四",
@@ -1122,7 +1122,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 2",
-      "prompt": "Chọn Hán tự có phiên âm “wǔ” và nghĩa “5”.",
+      "prompt": "Chọn Hán tự có nghĩa “5”.",
       "options": [
         "互",
         "玉",
@@ -1140,7 +1140,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 2",
-      "prompt": "Chọn Hán tự có phiên âm “liù” và nghĩa “6”.",
+      "prompt": "Chọn Hán tự có nghĩa “6”.",
       "options": [
         "立",
         "交",
@@ -1158,7 +1158,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 2",
-      "prompt": "Chọn Hán tự có phiên âm “qī” và nghĩa “7”.",
+      "prompt": "Chọn Hán tự có nghĩa “7”.",
       "options": [
         "七",
         "切",
@@ -1176,7 +1176,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 2",
-      "prompt": "Chọn Hán tự có phiên âm “bā” và nghĩa “8”.",
+      "prompt": "Chọn Hán tự có nghĩa “8”.",
       "options": [
         "人",
         "入",
@@ -1194,7 +1194,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 2",
-      "prompt": "Chọn Hán tự có phiên âm “jiǔ” và nghĩa “9”.",
+      "prompt": "Chọn Hán tự có nghĩa “9”.",
       "options": [
         "九",
         "凡",
@@ -1212,7 +1212,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 2",
-      "prompt": "Chọn Hán tự có phiên âm “shí” và nghĩa “10”.",
+      "prompt": "Chọn Hán tự có nghĩa “10”.",
       "options": [
         "十",
         "土",

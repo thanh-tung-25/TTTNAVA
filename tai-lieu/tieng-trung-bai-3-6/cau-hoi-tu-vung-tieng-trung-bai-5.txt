@@ -76,7 +76,7 @@ Chữ Hán 	Pinyin 	Nghĩa tiếng Việt 	Nhóm
 本 	běn 	Lượng từ cho sách 	Từ mở rộng
 块 	kuài 	Lượng từ cho miếng, khối 	Từ mở rộng
 [CAU HOI]
-Câu 1. Chọn Hán tự có phiên âm “yào” và nghĩa “Muốn, cần, phải”.
+Câu 1. Chọn Hán tự có nghĩa “Muốn, cần, phải”.
 A. 腰
 B. 耍
 C. 票
@@ -84,7 +84,7 @@ D. 要
 Đáp án: D
 Lời giải: 要 đọc là yào, nghĩa là Muốn, cần, phải. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 202.
 Độ khó: Vừa
-Câu 2. Chọn Hán tự có phiên âm “xiǎng” và nghĩa “Muốn, nhớ, nghĩ”.
+Câu 2. Chọn Hán tự có nghĩa “Muốn, nhớ, nghĩ”.
 A. 霜
 B. 箱
 C. 湘
@@ -92,7 +92,7 @@ D. 想
 Đáp án: D
 Lời giải: 想 đọc là xiǎng, nghĩa là Muốn, nhớ, nghĩ. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 203.
 Độ khó: Vừa
-Câu 3. Chọn Hán tự có phiên âm “chī” và nghĩa “Ăn”.
+Câu 3. Chọn Hán tự có nghĩa “Ăn”.
 A. 乞
 B. 气
 C. 吃
@@ -100,7 +100,7 @@ D. 叱
 Đáp án: C
 Lời giải: 吃 đọc là chī, nghĩa là Ăn. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 204.
 Độ khó: Vừa
-Câu 4. Chọn Hán tự có phiên âm “chá” và nghĩa “Trà”.
+Câu 4. Chọn Hán tự có nghĩa “Trà”.
 A. 余
 B. 荼
 C. 涂
@@ -108,7 +108,7 @@ D. 茶
 Đáp án: D
 Lời giải: 茶 đọc là chá, nghĩa là Trà. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 205.
 Độ khó: Vừa
-Câu 5. Chọn Hán tự có phiên âm “niúnǎi” và nghĩa “Sữa bò”.
+Câu 5. Chọn Hán tự có nghĩa “Sữa bò”.
 A. 生奶
 B. 年奶
 C. 牛奶
@@ -116,7 +116,7 @@ D. 午奶
 Đáp án: C
 Lời giải: 牛奶 đọc là niúnǎi, nghĩa là Sữa bò. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 206.
 Độ khó: Vừa
-Câu 6. Chọn Hán tự có phiên âm “hē” và nghĩa “Uống”.
+Câu 6. Chọn Hán tự có nghĩa “Uống”.
 A. 竭
 B. 喝
 C. 揭
@@ -124,7 +124,7 @@ D. 渴
 Đáp án: B
 Lời giải: 喝 đọc là hē, nghĩa là Uống. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 207.
 Độ khó: Vừa
-Câu 7. Chọn Hán tự có phiên âm “bēi” và nghĩa “Ly, cốc”.
+Câu 7. Chọn Hán tự có nghĩa “Ly, cốc”.
 A. 杯
 B. 坏
 C. 怀
@@ -132,7 +132,7 @@ D. 环
 Đáp án: A
 Lời giải: 杯 đọc là bēi, nghĩa là Ly, cốc. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 208.
 Độ khó: Vừa
-Câu 8. Chọn Hán tự có phiên âm “bēizi” và nghĩa “Cái cốc”.
+Câu 8. Chọn Hán tự có nghĩa “Cái cốc”.
 A. 怀子
 B. 环子
 C. 杯子
@@ -140,7 +140,7 @@ D. 坏子
 Đáp án: C
 Lời giải: 杯子 đọc là bēizi, nghĩa là Cái cốc. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 209.
 Độ khó: Vừa
-Câu 9. Chọn Hán tự có phiên âm “yìdiǎnr” và nghĩa “Một chút”.
+Câu 9. Chọn Hán tự có nghĩa “Một chút”.
 A. 一店儿
 B. 一点儿
 C. 一占儿
@@ -148,7 +148,7 @@ D. 一站儿
 Đáp án: B
 Lời giải: 一点儿 đọc là yìdiǎnr, nghĩa là Một chút. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 210.
 Độ khó: Vừa
-Câu 10. Chọn Hán tự có phiên âm “mǎi” và nghĩa “Mua”.
+Câu 10. Chọn Hán tự có nghĩa “Mua”.
 A. 买
 B. 头
 C. 卖
@@ -156,7 +156,7 @@ D. 实
 Đáp án: A
 Lời giải: 买 đọc là mǎi, nghĩa là Mua. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 211.
 Độ khó: Vừa
-Câu 11. Chọn Hán tự có phiên âm “mài” và nghĩa “Bán”.
+Câu 11. Chọn Hán tự có nghĩa “Bán”.
 A. 续
 B. 卖
 C. 读
@@ -164,7 +164,7 @@ D. 买
 Đáp án: B
 Lời giải: 卖 đọc là mài, nghĩa là Bán. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 212.
 Độ khó: Vừa
-Câu 12. Chọn Hán tự có phiên âm “gè” và nghĩa “Lượng từ chung”.
+Câu 12. Chọn Hán tự có nghĩa “Lượng từ chung”.
 A. 介
 B. 人
 C. 个
@@ -172,7 +172,7 @@ D. 大
 Đáp án: C
 Lời giải: 个 đọc là gè, nghĩa là Lượng từ chung. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 213.
 Độ khó: Vừa
-Câu 13. Chọn Hán tự có phiên âm “mǐfàn” và nghĩa “Cơm trắng”.
+Câu 13. Chọn Hán tự có nghĩa “Cơm trắng”.
 A. 来饭
 B. 米饭
 C. 米饮
@@ -180,7 +180,7 @@ D. 米饱
 Đáp án: B
 Lời giải: 米饭 đọc là mǐfàn, nghĩa là Cơm trắng. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 214.
 Độ khó: Vừa
-Câu 14. Chọn Hán tự có phiên âm “jīn” và nghĩa “Cân Trung Quốc (500 g)”.
+Câu 14. Chọn Hán tự có nghĩa “Cân Trung Quốc (500 g)”.
 A. 斥
 B. 斤
 C. 近
@@ -188,7 +188,7 @@ D. 所
 Đáp án: B
 Lời giải: 斤 đọc là jīn, nghĩa là Cân Trung Quốc (500 g). Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 215.
 Độ khó: Vừa
-Câu 15. Chọn Hán tự có phiên âm “háishi” và nghĩa “Hay là”.
+Câu 15. Chọn Hán tự có nghĩa “Hay là”.
 A. 怀是
 B. 还旦
 C. 还是
@@ -196,7 +196,7 @@ D. 还昰
 Đáp án: C
 Lời giải: 还是 đọc là háishi, nghĩa là Hay là. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 216.
 Độ khó: Vừa
-Câu 16. Chọn Hán tự có phiên âm “wǎn” và nghĩa “Bát”.
+Câu 16. Chọn Hán tự có nghĩa “Bát”.
 A. 惋
 B. 豌
 C. 腕
@@ -204,7 +204,7 @@ D. 碗
 Đáp án: D
 Lời giải: 碗 đọc là wǎn, nghĩa là Bát. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 217.
 Độ khó: Vừa
-Câu 17. Chọn Hán tự có phiên âm “yígòng” và nghĩa “Tổng cộng”.
+Câu 17. Chọn Hán tự có nghĩa “Tổng cộng”.
 A. 二共
 B. 丨共
 C. 十共
@@ -212,7 +212,7 @@ D. 一共
 Đáp án: D
 Lời giải: 一共 đọc là yígòng, nghĩa là Tổng cộng. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 218.
 Độ khó: Vừa
-Câu 18. Chọn Hán tự có phiên âm “è” và nghĩa “Đói”.
+Câu 18. Chọn Hán tự có nghĩa “Đói”.
 A. 峨
 B. 俄
 C. 鹅
@@ -220,7 +220,7 @@ D. 饿
 Đáp án: D
 Lời giải: 饿 đọc là è, nghĩa là Đói. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 219.
 Độ khó: Vừa
-Câu 19. Chọn Hán tự có phiên âm “kuài” và nghĩa “Nhanh”.
+Câu 19. Chọn Hán tự có nghĩa “Nhanh”.
 A. 快
 B. 诀
 C. 块
@@ -228,7 +228,7 @@ D. 决
 Đáp án: A
 Lời giải: 快 đọc là kuài, nghĩa là Nhanh. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 220.
 Độ khó: Vừa
-Câu 20. Chọn Hán tự có phiên âm “háizi” và nghĩa “Đứa trẻ”.
+Câu 20. Chọn Hán tự có nghĩa “Đứa trẻ”.
 A. 包子
 B. 椰子
 C. 饺子
@@ -236,7 +236,7 @@ D. 孩子
 Đáp án: D
 Lời giải: 孩子 đọc là háizi, nghĩa là Đứa trẻ. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 221.
 Độ khó: Vừa
-Câu 21. Chọn Hán tự có phiên âm “jǐ” và nghĩa “Mấy”.
+Câu 21. Chọn Hán tự có nghĩa “Mấy”.
 A. 九
 B. 儿
 C. 凡
@@ -244,7 +244,7 @@ D. 几
 Đáp án: D
 Lời giải: 几 đọc là jǐ, nghĩa là Mấy. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 222.
 Độ khó: Vừa
-Câu 22. Chọn Hán tự có phiên âm “dì” và nghĩa “Tiền tố chỉ thứ tự”.
+Câu 22. Chọn Hán tự có nghĩa “Tiền tố chỉ thứ tự”.
 A. 第
 B. 笛
 C. 弟
@@ -252,7 +252,7 @@ D. 梯
 Đáp án: A
 Lời giải: 第 đọc là dì, nghĩa là Tiền tố chỉ thứ tự. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 223.
 Độ khó: Vừa
-Câu 23. Chọn Hán tự có phiên âm “biéde” và nghĩa “Khác”.
+Câu 23. Chọn Hán tự có nghĩa “Khác”.
 A. 别的
 B. 别勺
 C. 利的
@@ -260,7 +260,7 @@ D. 到的
 Đáp án: A
 Lời giải: 别的 đọc là biéde, nghĩa là Khác. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 224.
 Độ khó: Vừa
-Câu 24. Chọn Hán tự có phiên âm “qítā” và nghĩa “Khác, những cái khác”.
+Câu 24. Chọn Hán tự có nghĩa “Khác, những cái khác”.
 A. 其他
 B. 其她
 C. 其池
@@ -268,7 +268,7 @@ D. 其地
 Đáp án: A
 Lời giải: 其他 đọc là qítā, nghĩa là Khác, những cái khác. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 225.
 Độ khó: Vừa
-Câu 25. Chọn Hán tự có phiên âm “shuǐguǒ” và nghĩa “Hoa quả, trái cây”.
+Câu 25. Chọn Hán tự có nghĩa “Hoa quả, trái cây”.
 A. 榴莲
 B. 芒果
 C. 苹果
@@ -276,7 +276,7 @@ D. 水果
 Đáp án: D
 Lời giải: 水果 đọc là shuǐguǒ, nghĩa là Hoa quả, trái cây. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 226.
 Độ khó: Vừa
-Câu 26. Chọn Hán tự có phiên âm “zhǒng” và nghĩa “Loại”.
+Câu 26. Chọn Hán tự có nghĩa “Loại”.
 A. 和
 B. 冲
 C. 钟
@@ -284,7 +284,7 @@ D. 种
 Đáp án: D
 Lời giải: 种 đọc là zhǒng, nghĩa là Loại. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 227.
 Độ khó: Vừa
-Câu 27. Chọn Hán tự có phiên âm “shù” và nghĩa “Cây”.
+Câu 27. Chọn Hán tự có nghĩa “Cây”.
 A. 村
 B. 树
 C. 对
@@ -292,7 +292,7 @@ D. 权
 Đáp án: B
 Lời giải: 树 đọc là shù, nghĩa là Cây. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 228.
 Độ khó: Vừa
-Câu 28. Chọn Hán tự có phiên âm “jìde” và nghĩa “Nhớ”.
+Câu 28. Chọn Hán tự có nghĩa “Nhớ”.
 A. 记得
 B. 朋友
 C. 请问
@@ -300,7 +300,7 @@ D. 觉得
 Đáp án: A
 Lời giải: 记得 đọc là jìde, nghĩa là Nhớ. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 232.
 Độ khó: Vừa
-Câu 29. Chọn Hán tự có phiên âm “cài” và nghĩa “Món ăn, rau”.
+Câu 29. Chọn Hán tự có nghĩa “Món ăn, rau”.
 A. 是
 B. 菜
 C. 采
@@ -308,7 +308,7 @@ D. 彩
 Đáp án: B
 Lời giải: 菜 đọc là cài, nghĩa là Món ăn, rau. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 233.
 Độ khó: Vừa
-Câu 30. Chọn Hán tự có phiên âm “niúròu” và nghĩa “Thịt bò”.
+Câu 30. Chọn Hán tự có nghĩa “Thịt bò”.
 A. 午肉
 B. 牛肉
 C. 生肉
@@ -316,7 +316,7 @@ D. 年肉
 Đáp án: B
 Lời giải: 牛肉 đọc là niúròu, nghĩa là Thịt bò. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 234.
 Độ khó: Vừa
-Câu 31. Chọn Hán tự có phiên âm “qīngcài” và nghĩa “Rau xanh”.
+Câu 31. Chọn Hán tự có nghĩa “Rau xanh”.
 A. 青菜
 B. 蔬菜
 C. 青采
@@ -324,7 +324,7 @@ D. 青彩
 Đáp án: A
 Lời giải: 青菜 đọc là qīngcài, nghĩa là Rau xanh. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 235.
 Độ khó: Vừa
-Câu 32. Chọn Hán tự có phiên âm “shūcài” và nghĩa “Rau củ”.
+Câu 32. Chọn Hán tự có nghĩa “Rau củ”.
 A. 蔬采
 B. 蔬菜
 C. 青菜
@@ -332,7 +332,7 @@ D. 蔬彩
 Đáp án: B
 Lời giải: 蔬菜 đọc là shūcài, nghĩa là Rau củ. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 236.
 Độ khó: Vừa
-Câu 33. Chọn Hán tự có phiên âm “xīnxiān” và nghĩa “Tươi”.
+Câu 33. Chọn Hán tự có nghĩa “Tươi”.
 A. 亲鲜
 B. 新鲜
 C. 斩鲜
@@ -340,7 +340,7 @@ D. 薪鲜
 Đáp án: B
 Lời giải: 新鲜 đọc là xīnxiān, nghĩa là Tươi. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 237.
 Độ khó: Vừa
-Câu 34. Chọn Hán tự có phiên âm “mántou” và nghĩa “Bánh màn thầu”.
+Câu 34. Chọn Hán tự có nghĩa “Bánh màn thầu”.
 A. 认识
 B. 馒头
 C. 其他
@@ -348,7 +348,7 @@ D. 公斤
 Đáp án: B
 Lời giải: 馒头 đọc là mántou, nghĩa là Bánh màn thầu. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 238.
 Độ khó: Vừa
-Câu 35. Chọn Hán tự có phiên âm “bāozi” và nghĩa “Bánh bao”.
+Câu 35. Chọn Hán tự có nghĩa “Bánh bao”.
 A. 抱子
 B. 包子
 C. 泡子
@@ -356,7 +356,7 @@ D. 跑子
 Đáp án: B
 Lời giải: 包子 đọc là bāozi, nghĩa là Bánh bao. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 239.
 Độ khó: Vừa
-Câu 36. Chọn Hán tự có phiên âm “jiǎozi” và nghĩa “Sủi cảo”.
+Câu 36. Chọn Hán tự có nghĩa “Sủi cảo”.
 A. 孩子
 B. 包子
 C. 饺子
@@ -364,7 +364,7 @@ D. 杯子
 Đáp án: C
 Lời giải: 饺子 đọc là jiǎozi, nghĩa là Sủi cảo. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 240.
 Độ khó: Vừa
-Câu 37. Chọn Hán tự có phiên âm “nǎichá” và nghĩa “Trà sữa”.
+Câu 37. Chọn Hán tự có nghĩa “Trà sữa”.
 A. 奶涂
 B. 奶荼
 C. 奶茶
@@ -372,7 +372,7 @@ D. 奶余
 Đáp án: C
 Lời giải: 奶茶 đọc là nǎichá, nghĩa là Trà sữa. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 241.
 Độ khó: Vừa
-Câu 38. Chọn Hán tự có phiên âm “pào chá” và nghĩa “Pha trà”.
+Câu 38. Chọn Hán tự có nghĩa “Pha trà”.
 A. 泡涂
 B. 泡荼
 C. 泡余
@@ -380,7 +380,7 @@ D. 泡茶
 Đáp án: D
 Lời giải: 泡茶 đọc là pào chá, nghĩa là Pha trà. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 242.
 Độ khó: Vừa
-Câu 39. Chọn Hán tự có phiên âm “fàn” và nghĩa “Cơm, bữa ăn”.
+Câu 39. Chọn Hán tự có nghĩa “Cơm, bữa ăn”.
 A. 饮
 B. 饭
 C. 板
@@ -388,7 +388,7 @@ D. 饱
 Đáp án: B
 Lời giải: 饭 đọc là fàn, nghĩa là Cơm, bữa ăn. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 243.
 Độ khó: Vừa
-Câu 40. Chọn Hán tự có phiên âm “fànguǎn” và nghĩa “Quán cơm, quán ăn”.
+Câu 40. Chọn Hán tự có nghĩa “Quán cơm, quán ăn”.
 A. 饮馆
 B. 板馆
 C. 饭馆
@@ -396,7 +396,7 @@ D. 饱馆
 Đáp án: C
 Lời giải: 饭馆 đọc là fànguǎn, nghĩa là Quán cơm, quán ăn. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 244.
 Độ khó: Vừa
-Câu 41. Chọn Hán tự có phiên âm “fàndiàn” và nghĩa “Nhà hàng”.
+Câu 41. Chọn Hán tự có nghĩa “Nhà hàng”.
 A. 饭站
 B. 饭点
 C. 饭占
@@ -404,7 +404,7 @@ D. 饭店
 Đáp án: D
 Lời giải: 饭店 đọc là fàndiàn, nghĩa là Nhà hàng. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 245.
 Độ khó: Vừa
-Câu 42. Chọn Hán tự có phiên âm “gōngjīn” và nghĩa “Kilôgam”.
+Câu 42. Chọn Hán tự có nghĩa “Kilôgam”.
 A. 公近
 B. 公所
 C. 公斤
@@ -412,7 +412,7 @@ D. 公斥
 Đáp án: C
 Lời giải: 公斤 đọc là gōngjīn, nghĩa là Kilôgam. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 246.
 Độ khó: Vừa
-Câu 43. Chọn Hán tự có phiên âm “bǎo” và nghĩa “No”.
+Câu 43. Chọn Hán tự có nghĩa “No”.
 A. 抱
 B. 泡
 C. 饱
@@ -420,7 +420,7 @@ D. 跑
 Đáp án: C
 Lời giải: 饱 đọc là bǎo, nghĩa là No. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 247.
 Độ khó: Vừa
-Câu 44. Chọn Hán tự có phiên âm “màn” và nghĩa “Chậm”.
+Câu 44. Chọn Hán tự có nghĩa “Chậm”.
 A. 馒
 B. 曼
 C. 慢
@@ -428,7 +428,7 @@ D. 漫
 Đáp án: C
 Lời giải: 慢 đọc là màn, nghĩa là Chậm. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 248.
 Độ khó: Vừa
-Câu 45. Chọn Hán tự có phiên âm “yǒudiǎnr” và nghĩa “Hơi, có một chút”.
+Câu 45. Chọn Hán tự có nghĩa “Hơi, có một chút”.
 A. 有店儿
 B. 月点儿
 C. 有站儿
@@ -436,7 +436,7 @@ D. 有点儿
 Đáp án: D
 Lời giải: 有点儿 đọc là yǒudiǎnr, nghĩa là Hơi, có một chút. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 249.
 Độ khó: Vừa
-Câu 46. Chọn Hán tự có phiên âm “liǎng” và nghĩa “Hai (dùng khi đếm số lượng)”.
+Câu 46. Chọn Hán tự có nghĩa “Hai (dùng khi đếm số lượng)”.
 A. 雨
 B. 再
 C. 而
@@ -444,7 +444,7 @@ D. 两
 Đáp án: D
 Lời giải: 两 đọc là liǎng, nghĩa là Hai (dùng khi đếm số lượng). Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 250.
 Độ khó: Vừa
-Câu 47. Chọn Hán tự có phiên âm “yì wǎn mǐfàn” và nghĩa “Một bát cơm”.
+Câu 47. Chọn Hán tự có nghĩa “Một bát cơm”.
 A. 一碗米饭
 B. 一碗米饱
 C. 一碗来饭
@@ -452,7 +452,7 @@ D. 一碗米板
 Đáp án: A
 Lời giải: 一碗米饭 đọc là yì wǎn mǐfàn, nghĩa là Một bát cơm. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 251.
 Độ khó: Vừa
-Câu 48. Chọn Hán tự có phiên âm “yì bēi chá” và nghĩa “Một cốc trà”.
+Câu 48. Chọn Hán tự có nghĩa “Một cốc trà”.
 A. 丨杯茶
 B. 一杯茶
 C. 一怀茶
@@ -460,7 +460,7 @@ D. 十杯茶
 Đáp án: B
 Lời giải: 一杯茶 đọc là yì bēi chá, nghĩa là Một cốc trà. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 252.
 Độ khó: Vừa
-Câu 49. Chọn Hán tự có phiên âm “yì bēi nǎichá” và nghĩa “Một cốc trà sữa”.
+Câu 49. Chọn Hán tự có nghĩa “Một cốc trà sữa”.
 A. 丨杯奶茶
 B. 一怀奶茶
 C. 一杯奶余
@@ -468,7 +468,7 @@ D. 一杯奶茶
 Đáp án: D
 Lời giải: 一杯奶茶 đọc là yì bēi nǎichá, nghĩa là Một cốc trà sữa. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 253.
 Độ khó: Vừa
-Câu 50. Chọn Hán tự có phiên âm “píngguǒ” và nghĩa “Táo”.
+Câu 50. Chọn Hán tự có nghĩa “Táo”.
 A. 馒头
 B. 苹果
 C. 水果
@@ -476,7 +476,7 @@ D. 芒果
 Đáp án: B
 Lời giải: 苹果 đọc là píngguǒ, nghĩa là Táo. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 257.
 Độ khó: Vừa
-Câu 51. Chọn Hán tự có phiên âm “mángguǒ” và nghĩa “Xoài”.
+Câu 51. Chọn Hán tự có nghĩa “Xoài”.
 A. 水果
 B. 芒果
 C. 苹果
@@ -484,7 +484,7 @@ D. 一共
 Đáp án: B
 Lời giải: 芒果 đọc là mángguǒ, nghĩa là Xoài. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 258.
 Độ khó: Vừa
-Câu 52. Chọn Hán tự có phiên âm “xiāngjiāo” và nghĩa “Chuối”.
+Câu 52. Chọn Hán tự có nghĩa “Chuối”.
 A. 门口
 B. 香蕉
 C. 姑娘
@@ -492,7 +492,7 @@ D. 帅哥
 Đáp án: B
 Lời giải: 香蕉 đọc là xiāngjiāo, nghĩa là Chuối. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 259.
 Độ khó: Vừa
-Câu 53. Chọn Hán tự có phiên âm “yēzi” và nghĩa “Dừa”.
+Câu 53. Chọn Hán tự có nghĩa “Dừa”.
 A. 椰子
 B. 孩子
 C. 橙子
@@ -500,7 +500,7 @@ D. 包子
 Đáp án: A
 Lời giải: 椰子 đọc là yēzi, nghĩa là Dừa. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 260.
 Độ khó: Vừa
-Câu 54. Chọn Hán tự có phiên âm “fānshíliu” và nghĩa “Ổi”.
+Câu 54. Chọn Hán tự có nghĩa “Ổi”.
 A. 番石榴
 B. 男朋友
 C. 对不起
@@ -508,7 +508,7 @@ D. 英国人
 Đáp án: A
 Lời giải: 番石榴 đọc là fānshíliu, nghĩa là Ổi. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 261.
 Độ khó: Vừa
-Câu 55. Chọn Hán tự có phiên âm “shíliu” và nghĩa “Lựu”.
+Câu 55. Chọn Hán tự có nghĩa “Lựu”.
 A. 石榴
 B. 您好
 C. 帅哥
@@ -516,7 +516,7 @@ D. 你们
 Đáp án: A
 Lời giải: 石榴 đọc là shíliu, nghĩa là Lựu. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 262.
 Độ khó: Vừa
-Câu 56. Chọn Hán tự có phiên âm “liúlián” và nghĩa “Sầu riêng”.
+Câu 56. Chọn Hán tự có nghĩa “Sầu riêng”.
 A. 觉得
 B. 榴莲
 C. 美国
@@ -524,7 +524,7 @@ D. 什么
 Đáp án: B
 Lời giải: 榴莲 đọc là liúlián, nghĩa là Sầu riêng. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 263.
 Độ khó: Vừa
-Câu 57. Chọn Hán tự có phiên âm “bōluómì” và nghĩa “Mít”.
+Câu 57. Chọn Hán tự có nghĩa “Mít”.
 A. 有点儿
 B. 越南人
 C. 菠萝蜜
@@ -532,7 +532,7 @@ D. 胡萝卜
 Đáp án: C
 Lời giải: 菠萝蜜 đọc là bōluómì, nghĩa là Mít. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 264.
 Độ khó: Vừa
-Câu 58. Chọn Hán tự có phiên âm “bōluó” và nghĩa “Dứa”.
+Câu 58. Chọn Hán tự có nghĩa “Dứa”.
 A. 菠萝
 B. 什么
 C. 广场
@@ -540,7 +540,7 @@ D. 这些
 Đáp án: A
 Lời giải: 菠萝 đọc là bōluó, nghĩa là Dứa. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 265.
 Độ khó: Vừa
-Câu 59. Chọn Hán tự có phiên âm “xīguā” và nghĩa “Dưa hấu”.
+Câu 59. Chọn Hán tự có nghĩa “Dưa hấu”.
 A. 洒瓜
 B. 四瓜
 C. 西瓜
@@ -548,7 +548,7 @@ D. 晒瓜
 Đáp án: C
 Lời giải: 西瓜 đọc là xīguā, nghĩa là Dưa hấu. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 266.
 Độ khó: Vừa
-Câu 60. Chọn Hán tự có phiên âm “chéngzi” và nghĩa “Cam”.
+Câu 60. Chọn Hán tự có nghĩa “Cam”.
 A. 包子
 B. 孩子
 C. 橙子
@@ -556,7 +556,7 @@ D. 饺子
 Đáp án: C
 Lời giải: 橙子 đọc là chéngzi, nghĩa là Cam. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 267.
 Độ khó: Vừa
-Câu 61. Chọn Hán tự có phiên âm “júzi” và nghĩa “Quýt”.
+Câu 61. Chọn Hán tự có nghĩa “Quýt”.
 A. 椰子
 B. 饺子
 C. 橘子
@@ -564,7 +564,7 @@ D. 孩子
 Đáp án: C
 Lời giải: 橘子 đọc là júzi, nghĩa là Quýt. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 268.
 Độ khó: Vừa
-Câu 62. Chọn Hán tự có phiên âm “huángguā” và nghĩa “Dưa chuột”.
+Câu 62. Chọn Hán tự có nghĩa “Dưa chuột”.
 A. 黄瓜
 B. 西瓜
 C. 司机
@@ -572,7 +572,7 @@ D. 下午
 Đáp án: A
 Lời giải: 黄瓜 đọc là huángguā, nghĩa là Dưa chuột. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 269.
 Độ khó: Vừa
-Câu 63. Chọn Hán tự có phiên âm “húluóbo” và nghĩa “Cà rốt”.
+Câu 63. Chọn Hán tự có nghĩa “Cà rốt”.
 A. 中国人
 B. 胡萝卜
 C. 菠萝蜜
@@ -580,7 +580,7 @@ D. 对不起
 Đáp án: B
 Lời giải: 胡萝卜 đọc là húluóbo, nghĩa là Cà rốt. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 270.
 Độ khó: Vừa
-Câu 64. Chọn Hán tự có phiên âm “zhāng” và nghĩa “Lượng từ cho tờ, vật phẳng”.
+Câu 64. Chọn Hán tự có nghĩa “Lượng từ cho tờ, vật phẳng”.
 A. 账
 B. 帐
 C. 涨
@@ -588,7 +588,7 @@ D. 张
 Đáp án: D
 Lời giải: 张 đọc là zhāng, nghĩa là Lượng từ cho tờ, vật phẳng. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 274.
 Độ khó: Vừa
-Câu 65. Chọn Hán tự có phiên âm “kē” và nghĩa “Lượng từ cho cây”.
+Câu 65. Chọn Hán tự có nghĩa “Lượng từ cho cây”.
 A. 果
 B. 颗
 C. 课
@@ -596,7 +596,7 @@ D. 棵
 Đáp án: D
 Lời giải: 棵 đọc là kē, nghĩa là Lượng từ cho cây. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 275.
 Độ khó: Vừa
-Câu 66. Chọn Hán tự có phiên âm “duǒ” và nghĩa “Lượng từ cho bông hoa”.
+Câu 66. Chọn Hán tự có nghĩa “Lượng từ cho bông hoa”.
 A. 设
 B. 机
 C. 朵
@@ -604,7 +604,7 @@ D. 没
 Đáp án: C
 Lời giải: 朵 đọc là duǒ, nghĩa là Lượng từ cho bông hoa. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 276.
 Độ khó: Vừa
-Câu 67. Chọn Hán tự có phiên âm “tiáo” và nghĩa “Lượng từ cho vật dài”.
+Câu 67. Chọn Hán tự có nghĩa “Lượng từ cho vật dài”.
 A. 杂
 B. 休
 C. 条
@@ -612,7 +612,7 @@ D. 亲
 Đáp án: C
 Lời giải: 条 đọc là tiáo, nghĩa là Lượng từ cho vật dài. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 277.
 Độ khó: Vừa
-Câu 68. Chọn Hán tự có phiên âm “zhī” và nghĩa “Lượng từ cho động vật”.
+Câu 68. Chọn Hán tự có nghĩa “Lượng từ cho động vật”.
 A. 叽
 B. 只
 C. 织
@@ -620,7 +620,7 @@ D. 叹
 Đáp án: B
 Lời giải: 只 đọc là zhī, nghĩa là Lượng từ cho động vật. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 278.
 Độ khó: Vừa
-Câu 69. Chọn Hán tự có phiên âm “fú” và nghĩa “Lượng từ cho tranh”.
+Câu 69. Chọn Hán tự có nghĩa “Lượng từ cho tranh”.
 A. 幅
 B. 福
 C. 蝠
@@ -628,7 +628,7 @@ D. 富
 Đáp án: A
 Lời giải: 幅 đọc là fú, nghĩa là Lượng từ cho tranh. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 279.
 Độ khó: Vừa
-Câu 70. Chọn Hán tự có phiên âm “miàn” và nghĩa “Lượng từ cho gương, cờ và một số vật có mặt phẳng”.
+Câu 70. Chọn Hán tự có nghĩa “Lượng từ cho gương, cờ và một số vật có mặt phẳng”.
 A. 百
 B. 而
 C. 西
@@ -636,7 +636,7 @@ D. 面
 Đáp án: D
 Lời giải: 面 đọc là miàn, nghĩa là Lượng từ cho gương, cờ và một số vật có mặt phẳng. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 280.
 Độ khó: Vừa
-Câu 71. Chọn Hán tự có phiên âm “běn” và nghĩa “Lượng từ cho sách”.
+Câu 71. Chọn Hán tự có nghĩa “Lượng từ cho sách”.
 A. 末
 B. 本
 C. 木
@@ -644,7 +644,7 @@ D. 未
 Đáp án: B
 Lời giải: 本 đọc là běn, nghĩa là Lượng từ cho sách. Nguồn: danh sách đầy đủ người dùng gửi, bài 5, dòng 281.
 Độ khó: Vừa
-Câu 72. Chọn Hán tự có phiên âm “kuài” và nghĩa “Lượng từ cho miếng, khối”.
+Câu 72. Chọn Hán tự có nghĩa “Lượng từ cho miếng, khối”.
 A. 快
 B. 决
 C. 诀

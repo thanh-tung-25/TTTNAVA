@@ -168,8 +168,9 @@ export async function tests(admin) {
  return rows.filter(row=>row.set_ids.every(id=>available.has(id)));
 }
 export async function start(user,body) {
- const d=parse(z.object({test_id:z.string().uuid().optional(),set_id:z.string().uuid().optional(),count:z.number().int().min(1).max(20).optional(),selection:z.enum(['mixed','sequential','review']).default('mixed'),block:z.number().int().min(0).max(100).default(0)}),body);
+ const d=parse(z.object({test_id:z.string().uuid().optional(),set_id:z.string().uuid().optional(),count:z.number().int().min(1).max(20).optional(),selection:z.enum(['mixed','sequential','review','write']).default('mixed'),block:z.number().int().min(0).max(100).default(0)}),body);
  if(Boolean(d.test_id)===Boolean(d.set_id)) throw badRequest('Chọn bài kiểm tra hoặc bộ luyện tập');
+ if(d.selection==='write'&&(d.test_id||d.count))throw badRequest('Bài gõ nghĩa cần chọn một bài học riêng.');
  if(d.test_id&&d.count)throw badRequest('Không thay đổi số câu của bài kiểm tra');
  if(d.test_id&&d.selection!=='mixed')throw badRequest('Không thay đổi nguồn của bài kiểm tra.');
  if(d.count&&d.count!==20)throw badRequest('Mỗi quiz phải có đúng 20 câu');
@@ -177,6 +178,15 @@ export async function start(user,body) {
  if(d.test_id) { const t=await one("SELECT * FROM chinese_tests WHERE id=? AND status='published'",[d.test_id]); sources=json(t.set_ids);duration=t.duration_seconds;title=t.title;pass=t.pass_percent;questionCount=t.question_count?Number(t.question_count):null;rewardPolicy=t.reward_policy||null; } else sources=[d.set_id];
  const course_ids=[];
  let items=[]; for(const s of sources) {const set=await getSet(s);course_ids.push('hsk-'+set.level_id);items.push(...(await getItems(s)).filter(i=>i.kind==='question'&&i.data.approved));}
+ if(d.selection==='write'){
+  const words=(await getItems(d.set_id)).filter(i=>i.kind==='vocabulary'&&i.data.hanzi&&i.data.meaning);
+  items=words.map((word,index)=>{
+   const meaning=String(word.data.meaning).trim(),variants=[meaning,...meaning.split(/[,;，；\/]/u).map(value=>value.replace(/\([^)]*\)/gu,'').trim())].filter(Boolean);
+   return {id:randomUUID(),set_id:d.set_id,kind:'question',position:index+1,data:{type:'text',approved:true,prompt:`Chữ Hán “${word.data.hanzi}” có nghĩa tiếng Việt là gì?`,accepted:[...new Set(variants)],explanation:`${word.data.hanzi}${word.data.pinyin?' đọc là '+word.data.pinyin:''}, nghĩa là ${meaning}.`,vocabulary_id:word.id}};
+  });
+  if(!items.length)throw badRequest('Bài này chưa có từ vựng để luyện gõ nghĩa.');
+  items=mixStudy(items,{random:()=>randomInt(0x1000000)/0x1000000});title=`Gõ nghĩa tiếng Việt · ${items.length} từ`;
+ }
  const sourceItems=[...items];
  if(questionCount){items=uniqueHsk1Questions(items.filter(hsk1ChoiceQuestion));if(items.length<questionCount)throw badRequest(`Ngân hàng cần ít nhất ${questionCount} câu trắc nghiệm hợp lệ.`);}
  if(!items.length||(!questionCount&&items.length>1000)||issues(items).length) throw badRequest('Chưa đủ câu hỏi hợp lệ');
@@ -203,7 +213,7 @@ export async function start(user,body) {
   const open=await run(`SELECT * FROM chinese_attempts WHERE student_id=? AND finished_at IS NULL AND abandoned_at IS NULL AND ${d.test_id?'test_id=?':'set_id=? AND test_id IS NULL'} ORDER BY started_at DESC,id DESC`,[user,d.test_id||d.set_id]);
   for(const a of open){
    if(a.ends_at&&new Date(a.ends_at)<=new Date())await finalize(a,run);
-   else if(!d.count){existingId=a.id;break;}
+   else if(!d.count){if((json(a.snapshot).selection||'mixed')===d.selection){existingId=a.id;break;}}
    else{
     const snapshot=json(a.snapshot),compatible=snapshot.items.length===20&&compatibleQuiz(snapshot,sourceItems)&&(snapshot.selection!=='sequential'||blocks[snapshot.block]?.unlocked);
     if(!compatible){await run('UPDATE chinese_attempts SET abandoned_at=CURRENT_TIMESTAMP(3) WHERE id=?',[a.id]);continue;}
@@ -261,7 +271,7 @@ export async function attempt(user,id,action=null,body={}) {
   let a=await one('SELECT * FROM chinese_attempts WHERE id=? AND student_id=? FOR UPDATE',[id,user],run);
   if(a.abandoned_at)throw new AppError(409,'ATTEMPT_CLOSED','Lượt cũ đã được đóng. Con mở Quiz 20 câu từ bài học để bắt đầu.');
   const saved=json(a.snapshot);
-  if(!a.finished_at&&!a.test_id&&a.set_id&&saved.items.length===20){
+  if(!a.finished_at&&!a.test_id&&a.set_id&&saved.items.length===20&&saved.selection!=='write'){
    const current=(await getItems(a.set_id,run)).filter(item=>item.kind==='question'&&item.data.approved),history=await run('SELECT snapshot,answers,score,finished_at FROM chinese_attempts WHERE student_id=? AND set_id=? AND abandoned_at IS NULL AND finished_at IS NOT NULL ORDER BY started_at DESC LIMIT 1000',[user,a.set_id]);
    const blocks=journeyProgress(current,history),valid=compatibleQuiz(saved,current)&&(saved.selection!=='sequential'||blocks[saved.block]?.unlocked);
    if(!valid){if(action)throw new AppError(409,'QUIZ_SOURCE_UPDATED','Bộ câu hỏi đã đổi. Con mở chặng hiện tại để học nhé.',{set_id:a.set_id});return {...state(a),items:[],source_updated:true};}

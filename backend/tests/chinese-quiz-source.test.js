@@ -38,6 +38,7 @@ it('teaches every listed word in order before complete application stages, for a
   expect(vocabulary.filter(q=>q.form==='meaning').map(q=>q.source_word)).toEqual(source.words.map(w=>w.hanzi));
   const pools={meaning:new Set(source.words.map(w=>w.meaning)),hanzi:new Set(source.words.map(w=>w.hanzi)),pinyin:new Set(source.words.map(w=>w.pinyin))};
   for(const q of vocabulary){expect(q.data.options.every(v=>pools[q.form].has(v))).toBe(true);expect(q.data.explanation).toContain('dòng '+q.source_line);}
+  for(const q of vocabulary.filter(q=>q.form==='hanzi')){expect(q.data.prompt).toContain('có nghĩa');expect(q.data.prompt).not.toContain(source.words.find(w=>w.hanzi===q.source_word).pinyin);expect(q.data.prompt).not.toContain('phiên âm');}
   for(const q of application){expect(q.cumulative_through).toBe(source.number);if(q.form==='translation')for(const option of q.data.options)expect(()=>segmentLearnedChinese(option,source.number)).not.toThrow();}
   for(let block=0;block<plan.report.stages;block++){const chosen=sequentialQuestions(plan.questions,block);expect(chosen).toHaveLength(20);expect(new Set(chosen.map(q=>q.phase)).size).toBe(1);}
   expect(plan.hidden.some(q=>q.data.explanation.startsWith('课文 đọc là'))).toBe(true);expect(items).toEqual(before);

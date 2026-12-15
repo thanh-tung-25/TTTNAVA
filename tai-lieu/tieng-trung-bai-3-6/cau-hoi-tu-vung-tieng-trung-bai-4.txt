@@ -53,7 +53,7 @@ Chữ Hán 	Pinyin 	Nghĩa tiếng Việt 	Nhóm
 不用谢 	bú yòng xiè 	Không cần cảm ơn 	Từ mở rộng
 客气 	kèqi 	Khách sáo, lịch sự 	Từ mở rộng
 [CAU HOI]
-Câu 1. Chọn Hán tự có phiên âm “xiǎojiě” và nghĩa “Cô, tiểu thư”.
+Câu 1. Chọn Hán tự có nghĩa “Cô, tiểu thư”.
 A. 小祖
 B. 尘姐
 C. 小姐
@@ -61,7 +61,7 @@ D. 少姐
 Đáp án: C
 Lời giải: 小姐 đọc là xiǎojiě, nghĩa là Cô, tiểu thư. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 146.
 Độ khó: Vừa
-Câu 2. Chọn Hán tự có phiên âm “shīfu” và nghĩa “Bác tài, thầy”.
+Câu 2. Chọn Hán tự có nghĩa “Bác tài, thầy”.
 A. 日本
 B. 师傅
 C. 他们
@@ -69,7 +69,7 @@ D. 没有
 Đáp án: B
 Lời giải: 师傅 đọc là shīfu, nghĩa là Bác tài, thầy. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 147.
 Độ khó: Vừa
-Câu 3. Chọn Hán tự có phiên âm “qù” và nghĩa “Đi”.
+Câu 3. Chọn Hán tự có nghĩa “Đi”.
 A. 支
 B. 云
 C. 丢
@@ -77,7 +77,7 @@ D. 去
 Đáp án: D
 Lời giải: 去 đọc là qù, nghĩa là Đi. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 148.
 Độ khó: Vừa
-Câu 4. Chọn Hán tự có phiên âm “nǎr” và nghĩa “Đâu, ở đâu”.
+Câu 4. Chọn Hán tự có nghĩa “Đâu, ở đâu”.
 A. 哪儿
 B. 阿儿
 C. 啊儿
@@ -85,7 +85,7 @@ D. 那儿
 Đáp án: A
 Lời giải: 哪儿 đọc là nǎr, nghĩa là Đâu, ở đâu. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 149.
 Độ khó: Vừa
-Câu 5. Chọn Hán tự có phiên âm “nǎlǐ” và nghĩa “Đâu, ở đâu”.
+Câu 5. Chọn Hán tự có nghĩa “Đâu, ở đâu”.
 A. 哪里
 B. 阿里
 C. 那里
@@ -93,7 +93,7 @@ D. 啊里
 Đáp án: A
 Lời giải: 哪里 đọc là nǎlǐ, nghĩa là Đâu, ở đâu. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 150.
 Độ khó: Vừa
-Câu 6. Chọn Hán tự có phiên âm “rénmín” và nghĩa “Nhân dân”.
+Câu 6. Chọn Hán tự có nghĩa “Nhân dân”.
 A. 八民
 B. 入民
 C. 人民
@@ -101,7 +101,7 @@ D. 大民
 Đáp án: C
 Lời giải: 人民 đọc là rénmín, nghĩa là Nhân dân. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 151.
 Độ khó: Vừa
-Câu 7. Chọn Hán tự có phiên âm “guǎngchǎng” và nghĩa “Quảng trường”.
+Câu 7. Chọn Hán tự có nghĩa “Quảng trường”.
 A. 下午
 B. 知道
 C. 觉得
@@ -109,7 +109,7 @@ D. 广场
 Đáp án: D
 Lời giải: 广场 đọc là guǎngchǎng, nghĩa là Quảng trường. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 152.
 Độ khó: Vừa
-Câu 8. Chọn Hán tự có phiên âm “zhīdào” và nghĩa “Biết”.
+Câu 8. Chọn Hán tự có nghĩa “Biết”.
 A. 知道
 B. 帅哥
 C. 妹妹
@@ -117,7 +117,7 @@ D. 早上
 Đáp án: A
 Lời giải: 知道 đọc là zhīdào, nghĩa là Biết. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 153.
 Độ khó: Vừa
-Câu 9. Chọn Hán tự có phiên âm “míngbai” và nghĩa “Hiểu, hiểu rõ”.
+Câu 9. Chọn Hán tự có nghĩa “Hiểu, hiểu rõ”.
 A. 姑娘
 B. 超市
 C. 宿舍
@@ -125,7 +125,7 @@ D. 明白
 Đáp án: D
 Lời giải: 明白 đọc là míngbai, nghĩa là Hiểu, hiểu rõ. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 154.
 Độ khó: Vừa
-Câu 10. Chọn Hán tự có phiên âm “le” và nghĩa “Trợ từ chỉ sự hoàn thành hoặc thay đổi”.
+Câu 10. Chọn Hán tự có nghĩa “Trợ từ chỉ sự hoàn thành hoặc thay đổi”.
 A. 了
 B. 孑
 C. 子
@@ -133,7 +133,7 @@ D. 予
 Đáp án: A
 Lời giải: 了 đọc là le, nghĩa là Trợ từ chỉ sự hoàn thành hoặc thay đổi. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 155.
 Độ khó: Vừa
-Câu 11. Chọn Hán tự có phiên âm “yuǎn” và nghĩa “Xa”.
+Câu 11. Chọn Hán tự có nghĩa “Xa”.
 A. 远
 B. 运
 C. 园
@@ -141,7 +141,7 @@ D. 达
 Đáp án: A
 Lời giải: 远 đọc là yuǎn, nghĩa là Xa. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 156.
 Độ khó: Vừa
-Câu 12. Chọn Hán tự có phiên âm “jìn” và nghĩa “Gần”.
+Câu 12. Chọn Hán tự có nghĩa “Gần”.
 A. 斤
 B. 所
 C. 听
@@ -149,7 +149,7 @@ D. 近
 Đáp án: D
 Lời giải: 近 đọc là jìn, nghĩa là Gần. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 157.
 Độ khó: Vừa
-Câu 13. Chọn Hán tự có phiên âm “lí” và nghĩa “Cách, cách xa”.
+Câu 13. Chọn Hán tự có nghĩa “Cách, cách xa”.
 A. 漓
 B. 离
 C. 璃
@@ -157,7 +157,7 @@ D. 禽
 Đáp án: B
 Lời giải: 离 đọc là lí, nghĩa là Cách, cách xa. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 158.
 Độ khó: Vừa
-Câu 14. Chọn Hán tự có phiên âm “zhǎo” và nghĩa “Tìm, trả lại tiền thừa”.
+Câu 14. Chọn Hán tự có nghĩa “Tìm, trả lại tiền thừa”.
 A. 我
 B. 戎
 C. 戒
@@ -165,7 +165,7 @@ D. 找
 Đáp án: D
 Lời giải: 找 đọc là zhǎo, nghĩa là Tìm, trả lại tiền thừa. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 159.
 Độ khó: Vừa
-Câu 15. Chọn Hán tự có phiên âm “duōshao” và nghĩa “Bao nhiêu”.
+Câu 15. Chọn Hán tự có nghĩa “Bao nhiêu”.
 A. 多少
 B. 夕少
 C. 多小
@@ -173,7 +173,7 @@ D. 多沙
 Đáp án: A
 Lời giải: 多少 đọc là duōshao, nghĩa là Bao nhiêu. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 160.
 Độ khó: Vừa
-Câu 16. Chọn Hán tự có phiên âm “qián” và nghĩa “Tiền”.
+Câu 16. Chọn Hán tự có nghĩa “Tiền”.
 A. 浅
 B. 残
 C. 钱
@@ -181,7 +181,7 @@ D. 线
 Đáp án: C
 Lời giải: 钱 đọc là qián, nghĩa là Tiền. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 161.
 Độ khó: Vừa
-Câu 17. Chọn Hán tự có phiên âm “kuài” và nghĩa “Đồng, tệ”.
+Câu 17. Chọn Hán tự có nghĩa “Đồng, tệ”.
 A. 快
 B. 决
 C. 块
@@ -189,7 +189,7 @@ D. 诀
 Đáp án: C
 Lời giải: 块 đọc là kuài, nghĩa là Đồng, tệ. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 162.
 Độ khó: Vừa
-Câu 18. Chọn Hán tự có phiên âm “duō” và nghĩa “Nhiều”.
+Câu 18. Chọn Hán tự có nghĩa “Nhiều”.
 A. 多
 B. 外
 C. 名
@@ -197,7 +197,7 @@ D. 夕
 Đáp án: A
 Lời giải: 多 đọc là duō, nghĩa là Nhiều. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 163.
 Độ khó: Vừa
-Câu 19. Chọn Hán tự có phiên âm “shǎo” và nghĩa “Ít”.
+Câu 19. Chọn Hán tự có nghĩa “Ít”.
 A. 炒
 B. 沙
 C. 小
@@ -205,7 +205,7 @@ D. 少
 Đáp án: D
 Lời giải: 少 đọc là shǎo, nghĩa là Ít. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 164.
 Độ khó: Vừa
-Câu 20. Chọn Hán tự có phiên âm “zài” và nghĩa “Lại, thêm lần nữa”.
+Câu 20. Chọn Hán tự có nghĩa “Lại, thêm lần nữa”.
 A. 再
 B. 两
 C. 冉
@@ -213,7 +213,7 @@ D. 在
 Đáp án: A
 Lời giải: 再 đọc là zài, nghĩa là Lại, thêm lần nữa. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 165.
 Độ khó: Vừa
-Câu 21. Chọn Hán tự có phiên âm “zàijiàn” và nghĩa “Tạm biệt”.
+Câu 21. Chọn Hán tự có nghĩa “Tạm biệt”.
 A. 再现
 B. 冉见
 C. 再贝
@@ -221,7 +221,7 @@ D. 再见
 Đáp án: D
 Lời giải: 再见 đọc là zàijiàn, nghĩa là Tạm biệt. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 166.
 Độ khó: Vừa
-Câu 22. Chọn Hán tự có phiên âm “xièxie” và nghĩa “Cảm ơn”.
+Câu 22. Chọn Hán tự có nghĩa “Cảm ơn”.
 A. 谢谢
 B. 特别
 C. 感谢
@@ -229,7 +229,7 @@ D. 哪儿
 Đáp án: A
 Lời giải: 谢谢 đọc là xièxie, nghĩa là Cảm ơn. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 167.
 Độ khó: Vừa
-Câu 23. Chọn Hán tự có phiên âm “bú kèqi” và nghĩa “Không có gì”.
+Câu 23. Chọn Hán tự có nghĩa “Không có gì”.
 A. 木客气
 B. 个客气
 C. 下客气
@@ -237,7 +237,7 @@ D. 不客气
 Đáp án: D
 Lời giải: 不客气 đọc là bú kèqi, nghĩa là Không có gì. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 168.
 Độ khó: Vừa
-Câu 24. Chọn Hán tự có phiên âm “zǎoshang” và nghĩa “Sáng sớm”.
+Câu 24. Chọn Hán tự có nghĩa “Sáng sớm”.
 A. 早上
 B. 早正
 C. 早土
@@ -245,7 +245,7 @@ D. 早止
 Đáp án: A
 Lời giải: 早上 đọc là zǎoshang, nghĩa là Sáng sớm. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 172.
 Độ khó: Vừa
-Câu 25. Chọn Hán tự có phiên âm “shàngwǔ” và nghĩa “Buổi sáng”.
+Câu 25. Chọn Hán tự có nghĩa “Buổi sáng”.
 A. 正午
 B. 上午
 C. 土午
@@ -253,7 +253,7 @@ D. 止午
 Đáp án: B
 Lời giải: 上午 đọc là shàngwǔ, nghĩa là Buổi sáng. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 173.
 Độ khó: Vừa
-Câu 26. Chọn Hán tự có phiên âm “zhōngwǔ” và nghĩa “Buổi trưa”.
+Câu 26. Chọn Hán tự có nghĩa “Buổi trưa”.
 A. 上午
 B. 中国
 C. 下午
@@ -261,7 +261,7 @@ D. 中午
 Đáp án: D
 Lời giải: 中午 đọc là zhōngwǔ, nghĩa là Buổi trưa. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 174.
 Độ khó: Vừa
-Câu 27. Chọn Hán tự có phiên âm “xiàwǔ” và nghĩa “Buổi chiều”.
+Câu 27. Chọn Hán tự có nghĩa “Buổi chiều”.
 A. 不午
 B. 卡午
 C. 下午
@@ -269,7 +269,7 @@ D. 个午
 Đáp án: C
 Lời giải: 下午 đọc là xiàwǔ, nghĩa là Buổi chiều. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 175.
 Độ khó: Vừa
-Câu 28. Chọn Hán tự có phiên âm “wǎnshang” và nghĩa “Buổi tối”.
+Câu 28. Chọn Hán tự có nghĩa “Buổi tối”.
 A. 晚土
 B. 晚正
 C. 晚上
@@ -277,7 +277,7 @@ D. 晚止
 Đáp án: C
 Lời giải: 晚上 đọc là wǎnshang, nghĩa là Buổi tối. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 176.
 Độ khó: Vừa
-Câu 29. Chọn Hán tự có phiên âm “bànyè” và nghĩa “Nửa đêm”.
+Câu 29. Chọn Hán tự có nghĩa “Nửa đêm”.
 A. 拌夜
 B. 半夜
 C. 羊夜
@@ -285,7 +285,7 @@ D. 伴夜
 Đáp án: B
 Lời giải: 半夜 đọc là bànyè, nghĩa là Nửa đêm. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 177.
 Độ khó: Vừa
-Câu 30. Chọn Hán tự có phiên âm “lái” và nghĩa “Đến”.
+Câu 30. Chọn Hán tự có nghĩa “Đến”.
 A. 来
 B. 米
 C. 未
@@ -293,7 +293,7 @@ D. 末
 Đáp án: A
 Lời giải: 来 đọc là lái, nghĩa là Đến. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 178.
 Độ khó: Vừa
-Câu 31. Chọn Hán tự có phiên âm “dào” và nghĩa “Đến, tới”.
+Câu 31. Chọn Hán tự có nghĩa “Đến, tới”.
 A. 至
 B. 倒
 C. 致
@@ -301,7 +301,7 @@ D. 到
 Đáp án: D
 Lời giải: 到 đọc là dào, nghĩa là Đến, tới. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 179.
 Độ khó: Vừa
-Câu 32. Chọn Hán tự có phiên âm “sījī” và nghĩa “Tài xế”.
+Câu 32. Chọn Hán tự có nghĩa “Tài xế”.
 A. 司机
 B. 晚上
 C. 你好
@@ -309,7 +309,7 @@ D. 飞机
 Đáp án: A
 Lời giải: 司机 đọc là sījī, nghĩa là Tài xế. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 180.
 Độ khó: Vừa
-Câu 33. Chọn Hán tự có phiên âm “nǚshì” và nghĩa “Quý cô, quý bà”.
+Câu 33. Chọn Hán tự có nghĩa “Quý cô, quý bà”.
 A. 好士
 B. 女士
 C. 如士
@@ -317,7 +317,7 @@ D. 妈士
 Đáp án: B
 Lời giải: 女士 đọc là nǚshì, nghĩa là Quý cô, quý bà. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 181.
 Độ khó: Vừa
-Câu 34. Chọn Hán tự có phiên âm “gūniang” và nghĩa “Cô gái”.
+Câu 34. Chọn Hán tự có nghĩa “Cô gái”.
 A. 你好
 B. 学生
 C. 姑娘
@@ -325,7 +325,7 @@ D. 下午
 Đáp án: C
 Lời giải: 姑娘 đọc là gūniang, nghĩa là Cô gái. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 182.
 Độ khó: Vừa
-Câu 35. Chọn Hán tự có phiên âm “mèimei” và nghĩa “Em gái”.
+Câu 35. Chọn Hán tự có nghĩa “Em gái”.
 A. 妹昧
 B. 妹妹
 C. 味妹
@@ -333,7 +333,7 @@ D. 昧妹
 Đáp án: B
 Lời giải: 妹妹 đọc là mèimei, nghĩa là Em gái. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 183.
 Độ khó: Vừa
-Câu 36. Chọn Hán tự có phiên âm “xiǎojiějie” và nghĩa “Cô gái trẻ (thân mật)”.
+Câu 36. Chọn Hán tự có nghĩa “Cô gái trẻ (thân mật)”.
 A. 小姐租
 B. 小姐姐
 C. 尖姐姐
@@ -341,7 +341,7 @@ D. 小姐祖
 Đáp án: B
 Lời giải: 小姐姐 đọc là xiǎojiějie, nghĩa là Cô gái trẻ (thân mật). Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 184.
 Độ khó: Vừa
-Câu 37. Chọn Hán tự có phiên âm “měinǚ” và nghĩa “Người đẹp”.
+Câu 37. Chọn Hán tự có nghĩa “Người đẹp”.
 A. 美妈
 B. 羊女
 C. 羔女
@@ -349,7 +349,7 @@ D. 美女
 Đáp án: D
 Lời giải: 美女 đọc là měinǚ, nghĩa là Người đẹp. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 185.
 Độ khó: Vừa
-Câu 38. Chọn Hán tự có phiên âm “xiǎogēge” và nghĩa “Chàng trai trẻ (thân mật)”.
+Câu 38. Chọn Hán tự có nghĩa “Chàng trai trẻ (thân mật)”.
 A. 小哥哥
 B. 尖哥哥
 C. 小呵哥
@@ -357,7 +357,7 @@ D. 小可哥
 Đáp án: A
 Lời giải: 小哥哥 đọc là xiǎogēge, nghĩa là Chàng trai trẻ (thân mật). Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 186.
 Độ khó: Vừa
-Câu 39. Chọn Hán tự có phiên âm “shuàigē” và nghĩa “Anh đẹp trai”.
+Câu 39. Chọn Hán tự có nghĩa “Anh đẹp trai”.
 A. 帅歌
 B. 帅哥
 C. 帅呵
@@ -365,7 +365,7 @@ D. 币哥
 Đáp án: B
 Lời giải: 帅哥 đọc là shuàigē, nghĩa là Anh đẹp trai. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 187.
 Độ khó: Vừa
-Câu 40. Chọn Hán tự có phiên âm “Rénmín Guǎngchǎng” và nghĩa “Quảng trường Nhân dân”.
+Câu 40. Chọn Hán tự có nghĩa “Quảng trường Nhân dân”.
 A. 入民广场
 B. 人民广场
 C. 八民广场
@@ -373,7 +373,7 @@ D. 大民广场
 Đáp án: B
 Lời giải: 人民广场 đọc là Rénmín Guǎngchǎng, nghĩa là Quảng trường Nhân dân. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 188.
 Độ khó: Vừa
-Câu 41. Chọn Hán tự có phiên âm “xuéxiào” và nghĩa “Trường học”.
+Câu 41. Chọn Hán tự có nghĩa “Trường học”.
 A. 觉校
 B. 学校
 C. 党校
@@ -381,7 +381,7 @@ D. 字校
 Đáp án: B
 Lời giải: 学校 đọc là xuéxiào, nghĩa là Trường học. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 189.
 Độ khó: Vừa
-Câu 42. Chọn Hán tự có phiên âm “gōngsī” và nghĩa “Công ty”.
+Câu 42. Chọn Hán tự có nghĩa “Công ty”.
 A. 再见
 B. 公司
 C. 小姐
@@ -389,7 +389,7 @@ D. 高兴
 Đáp án: B
 Lời giải: 公司 đọc là gōngsī, nghĩa là Công ty. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 190.
 Độ khó: Vừa
-Câu 43. Chọn Hán tự có phiên âm “yīyuàn” và nghĩa “Bệnh viện”.
+Câu 43. Chọn Hán tự có nghĩa “Bệnh viện”.
 A. 知道
 B. 医院
 C. 客气
@@ -397,7 +397,7 @@ D. 妹妹
 Đáp án: B
 Lời giải: 医院 đọc là yīyuàn, nghĩa là Bệnh viện. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 191.
 Độ khó: Vừa
-Câu 44. Chọn Hán tự có phiên âm “chāoshì” và nghĩa “Siêu thị”.
+Câu 44. Chọn Hán tự có nghĩa “Siêu thị”.
 A. 英国
 B. 哪儿
 C. 上午
@@ -405,7 +405,7 @@ D. 超市
 Đáp án: D
 Lời giải: 超市 đọc là chāoshì, nghĩa là Siêu thị. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 192.
 Độ khó: Vừa
-Câu 45. Chọn Hán tự có phiên âm “sùshè” và nghĩa “Ký túc xá”.
+Câu 45. Chọn Hán tự có nghĩa “Ký túc xá”.
 A. 谢谢
 B. 经理
 C. 你们
@@ -413,7 +413,7 @@ D. 宿舍
 Đáp án: D
 Lời giải: 宿舍 đọc là sùshè, nghĩa là Ký túc xá. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 193.
 Độ khó: Vừa
-Câu 46. Chọn Hán tự có phiên âm “diànyǐngyuàn” và nghĩa “Rạp chiếu phim”.
+Câu 46. Chọn Hán tự có nghĩa “Rạp chiếu phim”.
 A. 电影院
 B. 马先生
 C. 黄文丽
@@ -421,7 +421,7 @@ D. 泰国人
 Đáp án: A
 Lời giải: 电影院 đọc là diànyǐngyuàn, nghĩa là Rạp chiếu phim. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 194.
 Độ khó: Vừa
-Câu 47. Chọn Hán tự có phiên âm “gǎnxiè” và nghĩa “Cảm ơn, biết ơn”.
+Câu 47. Chọn Hán tự có nghĩa “Cảm ơn, biết ơn”.
 A. 感谢
 B. 那些
 C. 日本
@@ -429,7 +429,7 @@ D. 谢谢
 Đáp án: A
 Lời giải: 感谢 đọc là gǎnxiè, nghĩa là Cảm ơn, biết ơn. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 195.
 Độ khó: Vừa
-Câu 48. Chọn Hán tự có phiên âm “bú yòng xiè” và nghĩa “Không cần cảm ơn”.
+Câu 48. Chọn Hán tự có nghĩa “Không cần cảm ơn”.
 A. 下用谢
 B. 木用谢
 C. 个用谢
@@ -437,7 +437,7 @@ D. 不用谢
 Đáp án: D
 Lời giải: 不用谢 đọc là bú yòng xiè, nghĩa là Không cần cảm ơn. Nguồn: danh sách đầy đủ người dùng gửi, bài 4, dòng 196.
 Độ khó: Vừa
-Câu 49. Chọn Hán tự có phiên âm “kèqi” và nghĩa “Khách sáo, lịch sự”.
+Câu 49. Chọn Hán tự có nghĩa “Khách sáo, lịch sự”.
 A. 请问
 B. 贵姓
 C. 客气

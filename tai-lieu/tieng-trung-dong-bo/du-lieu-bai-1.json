@@ -216,7 +216,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 1",
-      "prompt": "Chọn Hán tự có phiên âm “nǐ” và nghĩa “Bạn”.",
+      "prompt": "Chọn Hán tự có nghĩa “Bạn”.",
       "options": [
         "他",
         "你",
@@ -234,7 +234,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 1",
-      "prompt": "Chọn Hán tự có phiên âm “nín” và nghĩa “Ngài, bạn (kính trọng)”.",
+      "prompt": "Chọn Hán tự có nghĩa “Ngài, bạn (kính trọng)”.",
       "options": [
         "女",
         "您",
@@ -252,7 +252,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 1",
-      "prompt": "Chọn Hán tự có phiên âm “wǒ” và nghĩa “Tôi”.",
+      "prompt": "Chọn Hán tự có nghĩa “Tôi”.",
       "options": [
         "俄",
         "我",
@@ -270,7 +270,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 1",
-      "prompt": "Chọn Hán tự có phiên âm “hǎo” và nghĩa “Tốt, khỏe”.",
+      "prompt": "Chọn Hán tự có nghĩa “Tốt, khỏe”.",
       "options": [
         "妇",
         "好",
@@ -288,7 +288,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 1",
-      "prompt": "Chọn Hán tự có phiên âm “men” và nghĩa “Hậu tố chỉ số nhiều”.",
+      "prompt": "Chọn Hán tự có nghĩa “Hậu tố chỉ số nhiều”.",
       "options": [
         "们",
         "门",
@@ -306,7 +306,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 1",
-      "prompt": "Chọn Hán tự có phiên âm “lǎoshī” và nghĩa “Giáo viên”.",
+      "prompt": "Chọn Hán tự có nghĩa “Giáo viên”.",
       "options": [
         "门口",
         "学生",
@@ -324,7 +324,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 1",
-      "prompt": "Chọn Hán tự có phiên âm “xuésheng” và nghĩa “Học sinh, sinh viên”.",
+      "prompt": "Chọn Hán tự có nghĩa “Học sinh, sinh viên”.",
       "options": [
         "字生",
         "党生",
@@ -342,7 +342,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 1",
-      "prompt": "Chọn Hán tự có phiên âm “shì” và nghĩa “Là”.",
+      "prompt": "Chọn Hán tự có nghĩa “Là”.",
       "options": [
         "早",
         "是",
@@ -360,7 +360,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 1",
-      "prompt": "Chọn Hán tự có phiên âm “dàjiā” và nghĩa “Mọi người”.",
+      "prompt": "Chọn Hán tự có nghĩa “Mọi người”.",
       "options": [
         "大家",
         "太家",
@@ -378,7 +378,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 1",
-      "prompt": "Chọn Hán tự có phiên âm “tā” và nghĩa “Anh ấy”.",
+      "prompt": "Chọn Hán tự có nghĩa “Anh ấy”.",
       "options": [
         "她",
         "他",
@@ -396,7 +396,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 1",
-      "prompt": "Chọn Hán tự có phiên âm “tā” và nghĩa “Cô ấy”.",
+      "prompt": "Chọn Hán tự có nghĩa “Cô ấy”.",
       "options": [
         "她",
         "池",
@@ -414,7 +414,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 1",
-      "prompt": "Chọn Hán tự có phiên âm “tā” và nghĩa “Nó”.",
+      "prompt": "Chọn Hán tự có nghĩa “Nó”.",
       "options": [
         "它",
         "宅",
@@ -432,7 +432,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 1",
-      "prompt": "Chọn Hán tự có phiên âm “nǚ” và nghĩa “Nữ”.",
+      "prompt": "Chọn Hán tự có nghĩa “Nữ”.",
       "options": [
         "女",
         "好",
@@ -450,7 +450,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 1",
-      "prompt": "Chọn Hán tự có phiên âm “nán” và nghĩa “Nam”.",
+      "prompt": "Chọn Hán tự có nghĩa “Nam”.",
       "options": [
         "甥",
         "男",
@@ -468,7 +468,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 1",
-      "prompt": "Chọn Hán tự có phiên âm “nán” và nghĩa “Khó”.",
+      "prompt": "Chọn Hán tự có nghĩa “Khó”.",
       "options": [
         "堆",
         "谁",
@@ -486,7 +486,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 1",
-      "prompt": "Chọn Hán tự có phiên âm “xīn” và nghĩa “Mới”.",
+      "prompt": "Chọn Hán tự có nghĩa “Mới”.",
       "options": [
         "斩",
         "亲",
@@ -504,7 +504,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 1",
-      "prompt": "Chọn Hán tự có phiên âm “jiù” và nghĩa “Cũ”.",
+      "prompt": "Chọn Hán tự có nghĩa “Cũ”.",
       "options": [
         "目",
         "旧",
@@ -522,7 +522,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 1",
-      "prompt": "Chọn Hán tự có phiên âm “mén” và nghĩa “Cửa”.",
+      "prompt": "Chọn Hán tự có nghĩa “Cửa”.",
       "options": [
         "门",
         "闪",
@@ -540,7 +540,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 1",
-      "prompt": "Chọn Hán tự có phiên âm “ménkǒu” và nghĩa “Cửa ra vào”.",
+      "prompt": "Chọn Hán tự có nghĩa “Cửa ra vào”.",
       "options": [
         "闪口",
         "们口",
@@ -558,7 +558,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 1",
-      "prompt": "Chọn Hán tự có phiên âm “nǐmen” và nghĩa “Các bạn”.",
+      "prompt": "Chọn Hán tự có nghĩa “Các bạn”.",
       "options": [
         "伱们",
         "你们",
@@ -576,7 +576,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 1",
-      "prompt": "Chọn Hán tự có phiên âm “wǒmen” và nghĩa “Chúng tôi, chúng ta”.",
+      "prompt": "Chọn Hán tự có nghĩa “Chúng tôi, chúng ta”.",
       "options": [
         "我问",
         "我们",
@@ -594,7 +594,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 1",
-      "prompt": "Chọn Hán tự có phiên âm “tāmen” và nghĩa “Họ”.",
+      "prompt": "Chọn Hán tự có nghĩa “Họ”.",
       "options": [
         "他们",
         "他问",
@@ -612,7 +612,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 1",
-      "prompt": "Chọn Hán tự có phiên âm “tāmen” và nghĩa “Họ (nữ)”.",
+      "prompt": "Chọn Hán tự có nghĩa “Họ (nữ)”.",
       "options": [
         "她们",
         "她问",
@@ -630,7 +630,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 1",
-      "prompt": "Chọn Hán tự có phiên âm “nǐ hǎo” và nghĩa “Xin chào”.",
+      "prompt": "Chọn Hán tự có nghĩa “Xin chào”.",
       "options": [
         "伱好",
         "你妇",
@@ -648,7 +648,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 1",
-      "prompt": "Chọn Hán tự có phiên âm “nín hǎo” và nghĩa “Xin chào (lịch sự)”.",
+      "prompt": "Chọn Hán tự có nghĩa “Xin chào (lịch sự)”.",
       "options": [
         "您妈",
         "您妇",
@@ -666,7 +666,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 1",
-      "prompt": "Chọn Hán tự có phiên âm “dàjiā hǎo” và nghĩa “Chào mọi người”.",
+      "prompt": "Chọn Hán tự có nghĩa “Chào mọi người”.",
       "options": [
         "大冢好",
         "太家好",
@@ -684,7 +684,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 1",
-      "prompt": "Chọn Hán tự có phiên âm “lǎobǎn” và nghĩa “Ông chủ”.",
+      "prompt": "Chọn Hán tự có nghĩa “Ông chủ”.",
       "options": [
         "老板",
         "老师",
@@ -702,7 +702,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 1",
-      "prompt": "Chọn Hán tự có phiên âm “jīnglǐ” và nghĩa “Giám đốc, người quản lý”.",
+      "prompt": "Chọn Hán tự có nghĩa “Giám đốc, người quản lý”.",
       "options": [
         "学生",
         "经理",

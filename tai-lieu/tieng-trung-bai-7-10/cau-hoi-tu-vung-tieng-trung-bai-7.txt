@@ -70,7 +70,7 @@ Chữ Hán 	Pinyin 	Nghĩa tiếng Việt 	Nhóm
 四川饭店 	Sìchuān Fàndiàn 	Nhà hàng Tứ Xuyên 	Từ mở rộng
 全家超市 	Quánjiā Chāoshì 	Siêu thị FamilyMart 	Từ mở rộng
 [CAU HOI]
-Câu 1. Chọn Hán tự có phiên âm “fùjìn” và nghĩa “Gần đây, lân cận”.
+Câu 1. Chọn Hán tự có nghĩa “Gần đây, lân cận”.
 A. 附听
 B. 附斤
 C. 附所
@@ -78,7 +78,7 @@ D. 附近
 Đáp án: D
 Lời giải: 附近 đọc là fùjìn, nghĩa là Gần đây, lân cận. Nguồn: danh sách đầy đủ người dùng gửi, bài 7, dòng 368.
 Độ khó: Vừa
-Câu 2. Chọn Hán tự có phiên âm “yínháng” và nghĩa “Ngân hàng”.
+Câu 2. Chọn Hán tự có nghĩa “Ngân hàng”.
 A. 地方
 B. 小姐
 C. 苹果
@@ -86,7 +86,7 @@ D. 银行
 Đáp án: D
 Lời giải: 银行 đọc là yínháng, nghĩa là Ngân hàng. Nguồn: danh sách đầy đủ người dùng gửi, bài 7, dòng 369.
 Độ khó: Vừa
-Câu 3. Chọn Hán tự có phiên âm “jì” và nghĩa “Gửi”.
+Câu 3. Chọn Hán tự có nghĩa “Gửi”.
 A. 倚
 B. 寄
 C. 奇
@@ -94,7 +94,7 @@ D. 骑
 Đáp án: B
 Lời giải: 寄 đọc là jì, nghĩa là Gửi. Nguồn: danh sách đầy đủ người dùng gửi, bài 7, dòng 370.
 Độ khó: Vừa
-Câu 4. Chọn Hán tự có phiên âm “kuàidì” và nghĩa “Chuyển phát nhanh”.
+Câu 4. Chọn Hán tự có nghĩa “Chuyển phát nhanh”.
 A. 诀递
 B. 快递
 C. 块递
@@ -102,7 +102,7 @@ D. 决递
 Đáp án: B
 Lời giải: 快递 đọc là kuàidì, nghĩa là Chuyển phát nhanh. Nguồn: danh sách đầy đủ người dùng gửi, bài 7, dòng 371.
 Độ khó: Vừa
-Câu 5. Chọn Hán tự có phiên âm “shōu” và nghĩa “Nhận, thu”.
+Câu 5. Chọn Hán tự có nghĩa “Nhận, thu”.
 A. 放
 B. 改
 C. 攻
@@ -110,7 +110,7 @@ D. 收
 Đáp án: D
 Lời giải: 收 đọc là shōu, nghĩa là Nhận, thu. Nguồn: danh sách đầy đủ người dùng gửi, bài 7, dòng 372.
 Độ khó: Vừa
-Câu 6. Chọn Hán tự có phiên âm “qǔ” và nghĩa “Lấy, rút”.
+Câu 6. Chọn Hán tự có nghĩa “Lấy, rút”.
 A. 聚
 B. 敢
 C. 最
@@ -118,7 +118,7 @@ D. 取
 Đáp án: D
 Lời giải: 取 đọc là qǔ, nghĩa là Lấy, rút. Nguồn: danh sách đầy đủ người dùng gửi, bài 7, dòng 373.
 Độ khó: Vừa
-Câu 7. Chọn Hán tự có phiên âm “jiā” và nghĩa “Nhà; lượng từ cho cửa hàng, công ty”.
+Câu 7. Chọn Hán tự có nghĩa “Nhà; lượng từ cho cửa hàng, công ty”.
 A. 往
 B. 冢
 C. 逐
@@ -126,7 +126,7 @@ D. 家
 Đáp án: D
 Lời giải: 家 đọc là jiā, nghĩa là Nhà; lượng từ cho cửa hàng, công ty. Nguồn: danh sách đầy đủ người dùng gửi, bài 7, dòng 374.
 Độ khó: Vừa
-Câu 8. Chọn Hán tự có phiên âm “fángzi” và nghĩa “Ngôi nhà”.
+Câu 8. Chọn Hán tự có nghĩa “Ngôi nhà”.
 A. 房子
 B. 橙子
 C. 杯子
@@ -134,7 +134,7 @@ D. 椰子
 Đáp án: A
 Lời giải: 房子 đọc là fángzi, nghĩa là Ngôi nhà. Nguồn: danh sách đầy đủ người dùng gửi, bài 7, dòng 375.
 Độ khó: Vừa
-Câu 9. Chọn Hán tự có phiên âm “fángjiān” và nghĩa “Căn phòng”.
+Câu 9. Chọn Hán tự có nghĩa “Căn phòng”.
 A. 朋友
 B. 房子
 C. 房间
@@ -142,7 +142,7 @@ D. 孩子
 Đáp án: C
 Lời giải: 房间 đọc là fángjiān, nghĩa là Căn phòng. Nguồn: danh sách đầy đủ người dùng gửi, bài 7, dòng 376.
 Độ khó: Vừa
-Câu 10. Chọn Hán tự có phiên âm “chāoshì” và nghĩa “Siêu thị”.
+Câu 10. Chọn Hán tự có nghĩa “Siêu thị”.
 A. 正在
 B. 女士
 C. 市场
@@ -150,7 +150,7 @@ D. 超市
 Đáp án: D
 Lời giải: 超市 đọc là chāoshì, nghĩa là Siêu thị. Nguồn: danh sách đầy đủ người dùng gửi, bài 7, dòng 377.
 Độ khó: Vừa
-Câu 11. Chọn Hán tự có phiên âm “shìchǎng” và nghĩa “Chợ”.
+Câu 11. Chọn Hán tự có nghĩa “Chợ”.
 A. 商场
 B. 最近
 C. 市场
@@ -158,7 +158,7 @@ D. 广场
 Đáp án: C
 Lời giải: 市场 đọc là shìchǎng, nghĩa là Chợ. Nguồn: danh sách đầy đủ người dùng gửi, bài 7, dòng 378.
 Độ khó: Vừa
-Câu 12. Chọn Hán tự có phiên âm “shūdiàn” và nghĩa “Hiệu sách”.
+Câu 12. Chọn Hán tự có nghĩa “Hiệu sách”.
 A. 书站
 B. 书店
 C. 书点
@@ -166,7 +166,7 @@ D. 书占
 Đáp án: B
 Lời giải: 书店 đọc là shūdiàn, nghĩa là Hiệu sách. Nguồn: danh sách đầy đủ người dùng gửi, bài 7, dòng 379.
 Độ khó: Vừa
-Câu 13. Chọn Hán tự có phiên âm “diàn” và nghĩa “Cửa hàng, tiệm”.
+Câu 13. Chọn Hán tự có nghĩa “Cửa hàng, tiệm”.
 A. 站
 B. 店
 C. 点
@@ -174,7 +174,7 @@ D. 占
 Đáp án: B
 Lời giải: 店 đọc là diàn, nghĩa là Cửa hàng, tiệm. Nguồn: danh sách đầy đủ người dùng gửi, bài 7, dòng 380.
 Độ khó: Vừa
-Câu 14. Chọn Hán tự có phiên âm “shāngdiàn” và nghĩa “Cửa hàng”.
+Câu 14. Chọn Hán tự có nghĩa “Cửa hàng”.
 A. 商点
 B. 商站
 C. 商店
@@ -182,7 +182,7 @@ D. 商占
 Đáp án: C
 Lời giải: 商店 đọc là shāngdiàn, nghĩa là Cửa hàng. Nguồn: danh sách đầy đủ người dùng gửi, bài 7, dòng 381.
 Độ khó: Vừa
-Câu 15. Chọn Hán tự có phiên âm “shāngchǎng” và nghĩa “Trung tâm thương mại”.
+Câu 15. Chọn Hán tự có nghĩa “Trung tâm thương mại”.
 A. 商场
 B. 商店
 C. 市场
@@ -190,7 +190,7 @@ D. 广场
 Đáp án: A
 Lời giải: 商场 đọc là shāngchǎng, nghĩa là Trung tâm thương mại. Nguồn: danh sách đầy đủ người dùng gửi, bài 7, dòng 382.
 Độ khó: Vừa
-Câu 16. Chọn Hán tự có phiên âm “jiù” và nghĩa “Chính là, ngay, liền”.
+Câu 16. Chọn Hán tự có nghĩa “Chính là, ngay, liền”.
 A. 京
 B. 凉
 C. 就
@@ -198,7 +198,7 @@ D. 惊
 Đáp án: C
 Lời giải: 就 đọc là jiù, nghĩa là Chính là, ngay, liền. Nguồn: danh sách đầy đủ người dùng gửi, bài 7, dòng 383.
 Độ khó: Vừa
-Câu 17. Chọn Hán tự có phiên âm “sòng” và nghĩa “Tặng, đưa, tiễn”.
+Câu 17. Chọn Hán tự có nghĩa “Tặng, đưa, tiễn”.
 A. 达
 B. 关
 C. 送
@@ -206,7 +206,7 @@ D. 美
 Đáp án: C
 Lời giải: 送 đọc là sòng, nghĩa là Tặng, đưa, tiễn. Nguồn: danh sách đầy đủ người dùng gửi, bài 7, dòng 384.
 Độ khó: Vừa
-Câu 18. Chọn Hán tự có phiên âm “gěi” và nghĩa “Cho”.
+Câu 18. Chọn Hán tự có nghĩa “Cho”.
 A. 绘
 B. 结
 C. 给
@@ -214,7 +214,7 @@ D. 级
 Đáp án: C
 Lời giải: 给 đọc là gěi, nghĩa là Cho. Nguồn: danh sách đầy đủ người dùng gửi, bài 7, dòng 385.
 Độ khó: Vừa
-Câu 19. Chọn Hán tự có phiên âm “jiē” và nghĩa “Đón, nhận”.
+Câu 19. Chọn Hán tự có nghĩa “Đón, nhận”.
 A. 捷
 B. 接
 C. 授
@@ -222,7 +222,7 @@ D. 挤
 Đáp án: B
 Lời giải: 接 đọc là jiē, nghĩa là Đón, nhận. Nguồn: danh sách đầy đủ người dùng gửi, bài 7, dòng 386.
 Độ khó: Vừa
-Câu 20. Chọn Hán tự có phiên âm “zhù” và nghĩa “Sống, ở”.
+Câu 20. Chọn Hán tự có nghĩa “Sống, ở”.
 A. 往
 B. 注
 C. 住
@@ -230,7 +230,7 @@ D. 柱
 Đáp án: C
 Lời giải: 住 đọc là zhù, nghĩa là Sống, ở. Nguồn: danh sách đầy đủ người dùng gửi, bài 7, dòng 387.
 Độ khó: Vừa
-Câu 21. Chọn Hán tự có phiên âm “gēn” và nghĩa “Với, cùng”.
+Câu 21. Chọn Hán tự có nghĩa “Với, cùng”.
 A. 恨
 B. 跟
 C. 根
@@ -238,7 +238,7 @@ D. 很
 Đáp án: B
 Lời giải: 跟 đọc là gēn, nghĩa là Với, cùng. Nguồn: danh sách đầy đủ người dùng gửi, bài 7, dòng 388.
 Độ khó: Vừa
-Câu 22. Chọn Hán tự có phiên âm “yìqǐ” và nghĩa “Cùng nhau”.
+Câu 22. Chọn Hán tự có nghĩa “Cùng nhau”.
 A. 十起
 B. 二起
 C. 一起
@@ -246,7 +246,7 @@ D. 丨起
 Đáp án: C
 Lời giải: 一起 đọc là yìqǐ, nghĩa là Cùng nhau. Nguồn: danh sách đầy đủ người dùng gửi, bài 7, dòng 389.
 Độ khó: Vừa
-Câu 23. Chọn Hán tự có phiên âm “cóng” và nghĩa “Từ”.
+Câu 23. Chọn Hán tự có nghĩa “Từ”.
 A. 众
 B. 丛
 C. 纵
@@ -254,7 +254,7 @@ D. 从
 Đáp án: D
 Lời giải: 从 đọc là cóng, nghĩa là Từ. Nguồn: danh sách đầy đủ người dùng gửi, bài 7, dòng 390.
 Độ khó: Vừa
-Câu 24. Chọn Hán tự có phiên âm “wǎng” và nghĩa “Hướng về, đi về phía”.
+Câu 24. Chọn Hán tự có nghĩa “Hướng về, đi về phía”.
 A. 住
 B. 注
 C. 往
@@ -262,7 +262,7 @@ D. 柱
 Đáp án: C
 Lời giải: 往 đọc là wǎng, nghĩa là Hướng về, đi về phía. Nguồn: danh sách đầy đủ người dùng gửi, bài 7, dòng 391.
 Độ khó: Vừa
-Câu 25. Chọn Hán tự có phiên âm “qián” và nghĩa “Trước”.
+Câu 25. Chọn Hán tự có nghĩa “Trước”.
 A. 煎
 B. 箭
 C. 剪
@@ -270,7 +270,7 @@ D. 前
 Đáp án: D
 Lời giải: 前 đọc là qián, nghĩa là Trước. Nguồn: danh sách đầy đủ người dùng gửi, bài 7, dòng 392.
 Độ khó: Vừa
-Câu 26. Chọn Hán tự có phiên âm “hòu” và nghĩa “Sau”.
+Câu 26. Chọn Hán tự có nghĩa “Sau”.
 A. 石
 B. 司
 C. 右
@@ -278,7 +278,7 @@ D. 后
 Đáp án: D
 Lời giải: 后 đọc là hòu, nghĩa là Sau. Nguồn: danh sách đầy đủ người dùng gửi, bài 7, dòng 393.
 Độ khó: Vừa
-Câu 27. Chọn Hán tự có phiên âm “guǎi” và nghĩa “Rẽ”.
+Câu 27. Chọn Hán tự có nghĩa “Rẽ”.
 A. 另
 B. 拐
 C. 别
@@ -286,7 +286,7 @@ D. 叧
 Đáp án: B
 Lời giải: 拐 đọc là guǎi, nghĩa là Rẽ. Nguồn: danh sách đầy đủ người dùng gửi, bài 7, dòng 394.
 Độ khó: Vừa
-Câu 28. Chọn Hán tự có phiên âm “duìmiàn” và nghĩa “Đối diện”.
+Câu 28. Chọn Hán tự có nghĩa “Đối diện”.
 A. 对面
 B. 对百
 C. 对而
@@ -294,7 +294,7 @@ D. 村面
 Đáp án: A
 Lời giải: 对面 đọc là duìmiàn, nghĩa là Đối diện. Nguồn: danh sách đầy đủ người dùng gửi, bài 7, dòng 395.
 Độ khó: Vừa
-Câu 29. Chọn Hán tự có phiên âm “pángbiān” và nghĩa “Bên cạnh”.
+Câu 29. Chọn Hán tự có nghĩa “Bên cạnh”.
 A. 旁功
 B. 旁劝
 C. 旁力
@@ -302,7 +302,7 @@ D. 旁边
 Đáp án: D
 Lời giải: 旁边 đọc là pángbiān, nghĩa là Bên cạnh. Nguồn: danh sách đầy đủ người dùng gửi, bài 7, dòng 396.
 Độ khó: Vừa
-Câu 30. Chọn Hán tự có phiên âm “wàimiàn” và nghĩa “Bên ngoài”.
+Câu 30. Chọn Hán tự có nghĩa “Bên ngoài”.
 A. 外西
 B. 外百
 C. 外面
@@ -310,7 +310,7 @@ D. 外而
 Đáp án: C
 Lời giải: 外面 đọc là wàimiàn, nghĩa là Bên ngoài. Nguồn: danh sách đầy đủ người dùng gửi, bài 7, dòng 397.
 Độ khó: Vừa
-Câu 31. Chọn Hán tự có phiên âm “lǐmiàn” và nghĩa “Bên trong”.
+Câu 31. Chọn Hán tự có nghĩa “Bên trong”.
 A. 里百
 B. 里面
 C. 里西
@@ -318,7 +318,7 @@ D. 里而
 Đáp án: B
 Lời giải: 里面 đọc là lǐmiàn, nghĩa là Bên trong. Nguồn: danh sách đầy đủ người dùng gửi, bài 7, dòng 398.
 Độ khó: Vừa
-Câu 32. Chọn Hán tự có phiên âm “mǐ” và nghĩa “Mét”.
+Câu 32. Chọn Hán tự có nghĩa “Mét”.
 A. 米
 B. 木
 C. 来
@@ -326,7 +326,7 @@ D. 未
 Đáp án: A
 Lời giải: 米 đọc là mǐ, nghĩa là Mét. Nguồn: danh sách đầy đủ người dùng gửi, bài 7, dòng 399.
 Độ khó: Vừa
-Câu 33. Chọn Hán tự có phiên âm “zuǒbian” và nghĩa “Bên trái”.
+Câu 33. Chọn Hán tự có nghĩa “Bên trái”.
 A. 左边
 B. 在边
 C. 左功
@@ -334,7 +334,7 @@ D. 存边
 Đáp án: A
 Lời giải: 左边 đọc là zuǒbian, nghĩa là Bên trái. Nguồn: danh sách đầy đủ người dùng gửi, bài 7, dòng 400.
 Độ khó: Vừa
-Câu 34. Chọn Hán tự có phiên âm “yòubian” và nghĩa “Bên phải”.
+Câu 34. Chọn Hán tự có nghĩa “Bên phải”.
 A. 右力
 B. 右功
 C. 后边
@@ -342,7 +342,7 @@ D. 右边
 Đáp án: D
 Lời giải: 右边 đọc là yòubian, nghĩa là Bên phải. Nguồn: danh sách đầy đủ người dùng gửi, bài 7, dòng 401.
 Độ khó: Vừa
-Câu 35. Chọn Hán tự có phiên âm “dōng” và nghĩa “Đông”.
+Câu 35. Chọn Hán tự có nghĩa “Đông”.
 A. 练
 B. 冻
 C. 陈
@@ -350,7 +350,7 @@ D. 东
 Đáp án: D
 Lời giải: 东 đọc là dōng, nghĩa là Đông. Nguồn: danh sách đầy đủ người dùng gửi, bài 7, dòng 402.
 Độ khó: Vừa
-Câu 36. Chọn Hán tự có phiên âm “xī” và nghĩa “Tây”.
+Câu 36. Chọn Hán tự có nghĩa “Tây”.
 A. 洒
 B. 西
 C. 晒
@@ -358,7 +358,7 @@ D. 四
 Đáp án: B
 Lời giải: 西 đọc là xī, nghĩa là Tây. Nguồn: danh sách đầy đủ người dùng gửi, bài 7, dòng 403.
 Độ khó: Vừa
-Câu 37. Chọn Hán tự có phiên âm “nán” và nghĩa “Nam”.
+Câu 37. Chọn Hán tự có nghĩa “Nam”.
 A. 南
 B. 楠
 C. 献
@@ -366,7 +366,7 @@ D. 喃
 Đáp án: A
 Lời giải: 南 đọc là nán, nghĩa là Nam. Nguồn: danh sách đầy đủ người dùng gửi, bài 7, dòng 404.
 Độ khó: Vừa
-Câu 38. Chọn Hán tự có phiên âm “běi” và nghĩa “Bắc”.
+Câu 38. Chọn Hán tự có nghĩa “Bắc”.
 A. 此
 B. 北
 C. 兆
@@ -374,7 +374,7 @@ D. 比
 Đáp án: B
 Lời giải: 北 đọc là běi, nghĩa là Bắc. Nguồn: danh sách đầy đủ người dùng gửi, bài 7, dòng 405.
 Độ khó: Vừa
-Câu 39. Chọn Hán tự có phiên âm “biān” và nghĩa “Bên, phía”.
+Câu 39. Chọn Hán tự có nghĩa “Bên, phía”.
 A. 功
 B. 边
 C. 劝
@@ -382,7 +382,7 @@ D. 力
 Đáp án: B
 Lời giải: 边 đọc là biān, nghĩa là Bên, phía. Nguồn: danh sách đầy đủ người dùng gửi, bài 7, dòng 406.
 Độ khó: Vừa
-Câu 40. Chọn Hán tự có phiên âm “ránhòu” và nghĩa “Sau đó”.
+Câu 40. Chọn Hán tự có nghĩa “Sau đó”.
 A. 然后
 B. 然司
 C. 然右
@@ -390,7 +390,7 @@ D. 然石
 Đáp án: A
 Lời giải: 然后 đọc là ránhòu, nghĩa là Sau đó. Nguồn: danh sách đầy đủ người dùng gửi, bài 7, dòng 407.
 Độ khó: Vừa
-Câu 41. Chọn Hán tự có phiên âm “zuìjìn” và nghĩa “Gần đây, dạo này”.
+Câu 41. Chọn Hán tự có nghĩa “Gần đây, dạo này”.
 A. 最听
 B. 最斤
 C. 敢近
@@ -398,7 +398,7 @@ D. 最近
 Đáp án: D
 Lời giải: 最近 đọc là zuìjìn, nghĩa là Gần đây, dạo này. Nguồn: danh sách đầy đủ người dùng gửi, bài 7, dòng 411.
 Độ khó: Vừa
-Câu 42. Chọn Hán tự có phiên âm “yóujú” và nghĩa “Bưu điện”.
+Câu 42. Chọn Hán tự có nghĩa “Bưu điện”.
 A. 那些
 B. 邮局
 C. 宿舍
@@ -406,7 +406,7 @@ D. 我们
 Đáp án: B
 Lời giải: 邮局 đọc là yóujú, nghĩa là Bưu điện. Nguồn: danh sách đầy đủ người dùng gửi, bài 7, dòng 412.
 Độ khó: Vừa
-Câu 43. Chọn Hán tự có phiên âm “jiǔdiàn” và nghĩa “Khách sạn”.
+Câu 43. Chọn Hán tự có nghĩa “Khách sạn”.
 A. 酒点
 B. 酒占
 C. 酒店
@@ -414,7 +414,7 @@ D. 酒站
 Đáp án: C
 Lời giải: 酒店 đọc là jiǔdiàn, nghĩa là Khách sạn. Nguồn: danh sách đầy đủ người dùng gửi, bài 7, dòng 413.
 Độ khó: Vừa
-Câu 44. Chọn Hán tự có phiên âm “fàndiàn” và nghĩa “Nhà hàng”.
+Câu 44. Chọn Hán tự có nghĩa “Nhà hàng”.
 A. 饭站
 B. 饮店
 C. 板店
@@ -422,7 +422,7 @@ D. 饭店
 Đáp án: D
 Lời giải: 饭店 đọc là fàndiàn, nghĩa là Nhà hàng. Nguồn: danh sách đầy đủ người dùng gửi, bài 7, dòng 414.
 Độ khó: Vừa
-Câu 45. Chọn Hán tự có phiên âm “gōngsī” và nghĩa “Công ty”.
+Câu 45. Chọn Hán tự có nghĩa “Công ty”.
 A. 公斤
 B. 公司
 C. 公里
@@ -430,7 +430,7 @@ D. 我们
 Đáp án: B
 Lời giải: 公司 đọc là gōngsī, nghĩa là Công ty. Nguồn: danh sách đầy đủ người dùng gửi, bài 7, dòng 415.
 Độ khó: Vừa
-Câu 46. Chọn Hán tự có phiên âm “yì jiā gōngsī” và nghĩa “Một công ty”.
+Câu 46. Chọn Hán tự có nghĩa “Một công ty”.
 A. 一家公司
 B. 二家公司
 C. 丨家公司
@@ -438,7 +438,7 @@ D. 一冢公司
 Đáp án: A
 Lời giải: 一家公司 đọc là yì jiā gōngsī, nghĩa là Một công ty. Nguồn: danh sách đầy đủ người dùng gửi, bài 7, dòng 416.
 Độ khó: Vừa
-Câu 47. Chọn Hán tự có phiên âm “shàng” và nghĩa “Trên, lên”.
+Câu 47. Chọn Hán tự có nghĩa “Trên, lên”.
 A. 土
 B. 上
 C. 正
@@ -446,7 +446,7 @@ D. 止
 Đáp án: B
 Lời giải: 上 đọc là shàng, nghĩa là Trên, lên. Nguồn: danh sách đầy đủ người dùng gửi, bài 7, dòng 417.
 Độ khó: Vừa
-Câu 48. Chọn Hán tự có phiên âm “xià” và nghĩa “Dưới, xuống”.
+Câu 48. Chọn Hán tự có nghĩa “Dưới, xuống”.
 A. 下
 B. 卡
 C. 不
@@ -454,7 +454,7 @@ D. 个
 Đáp án: A
 Lời giải: 下 đọc là xià, nghĩa là Dưới, xuống. Nguồn: danh sách đầy đủ người dùng gửi, bài 7, dòng 418.
 Độ khó: Vừa
-Câu 49. Chọn Hán tự có phiên âm “shǒu” và nghĩa “Tay”.
+Câu 49. Chọn Hán tự có nghĩa “Tay”.
 A. 手
 B. 掌
 C. 看
@@ -462,7 +462,7 @@ D. 毛
 Đáp án: A
 Lời giải: 手 đọc là shǒu, nghĩa là Tay. Nguồn: danh sách đầy đủ người dùng gửi, bài 7, dòng 419.
 Độ khó: Vừa
-Câu 50. Chọn Hán tự có phiên âm “gōnglǐ” và nghĩa “Kilômét”.
+Câu 50. Chọn Hán tự có nghĩa “Kilômét”.
 A. 公司
 B. 公斤
 C. 公里
@@ -470,7 +470,7 @@ D. 哪里
 Đáp án: C
 Lời giải: 公里 đọc là gōnglǐ, nghĩa là Kilômét. Nguồn: danh sách đầy đủ người dùng gửi, bài 7, dòng 420.
 Độ khó: Vừa
-Câu 51. Chọn Hán tự có phiên âm “zǒu” và nghĩa “Đi”.
+Câu 51. Chọn Hán tự có nghĩa “Đi”.
 A. 赶
 B. 起
 C. 超
@@ -478,7 +478,7 @@ D. 走
 Đáp án: D
 Lời giải: 走 đọc là zǒu, nghĩa là Đi. Nguồn: danh sách đầy đủ người dùng gửi, bài 7, dòng 421.
 Độ khó: Vừa
-Câu 52. Chọn Hán tự có phiên âm “zuǒ” và nghĩa “Trái”.
+Câu 52. Chọn Hán tự có nghĩa “Trái”.
 A. 左
 B. 圭
 C. 在
@@ -486,7 +486,7 @@ D. 存
 Đáp án: A
 Lời giải: 左 đọc là zuǒ, nghĩa là Trái. Nguồn: danh sách đầy đủ người dùng gửi, bài 7, dòng 422.
 Độ khó: Vừa
-Câu 53. Chọn Hán tự có phiên âm “yòu” và nghĩa “Phải”.
+Câu 53. Chọn Hán tự có nghĩa “Phải”.
 A. 古
 B. 石
 C. 后
@@ -494,7 +494,7 @@ D. 右
 Đáp án: D
 Lời giải: 右 đọc là yòu, nghĩa là Phải. Nguồn: danh sách đầy đủ người dùng gửi, bài 7, dòng 423.
 Độ khó: Vừa
-Câu 54. Chọn Hán tự có phiên âm “dōngbian” và nghĩa “Phía đông”.
+Câu 54. Chọn Hán tự có nghĩa “Phía đông”.
 A. 陈边
 B. 东边
 C. 东功
@@ -502,7 +502,7 @@ D. 东劝
 Đáp án: B
 Lời giải: 东边 đọc là dōngbian, nghĩa là Phía đông. Nguồn: danh sách đầy đủ người dùng gửi, bài 7, dòng 424.
 Độ khó: Vừa
-Câu 55. Chọn Hán tự có phiên âm “xībian” và nghĩa “Phía tây”.
+Câu 55. Chọn Hán tự có nghĩa “Phía tây”.
 A. 晒边
 B. 西力
 C. 西边
@@ -510,7 +510,7 @@ D. 西功
 Đáp án: C
 Lời giải: 西边 đọc là xībian, nghĩa là Phía tây. Nguồn: danh sách đầy đủ người dùng gửi, bài 7, dòng 425.
 Độ khó: Vừa
-Câu 56. Chọn Hán tự có phiên âm “nánbian” và nghĩa “Phía nam”.
+Câu 56. Chọn Hán tự có nghĩa “Phía nam”.
 A. 南劝
 B. 献边
 C. 南功
@@ -518,7 +518,7 @@ D. 南边
 Đáp án: D
 Lời giải: 南边 đọc là nánbian, nghĩa là Phía nam. Nguồn: danh sách đầy đủ người dùng gửi, bài 7, dòng 426.
 Độ khó: Vừa
-Câu 57. Chọn Hán tự có phiên âm “běibian” và nghĩa “Phía bắc”.
+Câu 57. Chọn Hán tự có nghĩa “Phía bắc”.
 A. 北功
 B. 北边
 C. 此边
@@ -526,7 +526,7 @@ D. 比边
 Đáp án: B
 Lời giải: 北边 đọc là běibian, nghĩa là Phía bắc. Nguồn: danh sách đầy đủ người dùng gửi, bài 7, dòng 427.
 Độ khó: Vừa
-Câu 58. Chọn Hán tự có phiên âm “wǎng qián zǒu” và nghĩa “Đi về phía trước”.
+Câu 58. Chọn Hán tự có nghĩa “Đi về phía trước”.
 A. 住前走
 B. 柱前走
 C. 往前走
@@ -534,7 +534,7 @@ D. 往前赶
 Đáp án: C
 Lời giải: 往前走 đọc là wǎng qián zǒu, nghĩa là Đi về phía trước. Nguồn: danh sách đầy đủ người dùng gửi, bài 7, dòng 428.
 Độ khó: Vừa
-Câu 59. Chọn Hán tự có phiên âm “wǎng zuǒ zǒu” và nghĩa “Đi về bên trái”.
+Câu 59. Chọn Hán tự có nghĩa “Đi về bên trái”.
 A. 住左走
 B. 往存走
 C. 往圭走
@@ -542,7 +542,7 @@ D. 往左走
 Đáp án: D
 Lời giải: 往左走 đọc là wǎng zuǒ zǒu, nghĩa là Đi về bên trái. Nguồn: danh sách đầy đủ người dùng gửi, bài 7, dòng 429.
 Độ khó: Vừa
-Câu 60. Chọn Hán tự có phiên âm “wǎng yòu zǒu” và nghĩa “Đi về bên phải”.
+Câu 60. Chọn Hán tự có nghĩa “Đi về bên phải”.
 A. 住右走
 B. 往后走
 C. 往古走
@@ -550,7 +550,7 @@ D. 往右走
 Đáp án: D
 Lời giải: 往右走 đọc là wǎng yòu zǒu, nghĩa là Đi về bên phải. Nguồn: danh sách đầy đủ người dùng gửi, bài 7, dòng 430.
 Độ khó: Vừa
-Câu 61. Chọn Hán tự có phiên âm “zuǒ guǎi” và nghĩa “Rẽ trái”.
+Câu 61. Chọn Hán tự có nghĩa “Rẽ trái”.
 A. 左拐
 B. 左别
 C. 左另
@@ -558,7 +558,7 @@ D. 存拐
 Đáp án: A
 Lời giải: 左拐 đọc là zuǒ guǎi, nghĩa là Rẽ trái. Nguồn: danh sách đầy đủ người dùng gửi, bài 7, dòng 431.
 Độ khó: Vừa
-Câu 62. Chọn Hán tự có phiên âm “yòu guǎi” và nghĩa “Rẽ phải”.
+Câu 62. Chọn Hán tự có nghĩa “Rẽ phải”.
 A. 右另
 B. 右拐
 C. 石拐
@@ -566,7 +566,7 @@ D. 后拐
 Đáp án: B
 Lời giải: 右拐 đọc là yòu guǎi, nghĩa là Rẽ phải. Nguồn: danh sách đầy đủ người dùng gửi, bài 7, dòng 432.
 Độ khó: Vừa
-Câu 63. Chọn Hán tự có phiên âm “Zhōngguó Yínháng” và nghĩa “Ngân hàng Trung Quốc”.
+Câu 63. Chọn Hán tự có nghĩa “Ngân hàng Trung Quốc”.
 A. 中困银行
 B. 中国银行
 C. 中园银行
@@ -574,7 +574,7 @@ D. 中囯银行
 Đáp án: B
 Lời giải: 中国银行 đọc là Zhōngguó Yínháng, nghĩa là Ngân hàng Trung Quốc. Nguồn: danh sách đầy đủ người dùng gửi, bài 7, dòng 436.
 Độ khó: Vừa
-Câu 64. Chọn Hán tự có phiên âm “Běijīng Yínháng” và nghĩa “Ngân hàng Bắc Kinh”.
+Câu 64. Chọn Hán tự có nghĩa “Ngân hàng Bắc Kinh”.
 A. 兆京银行
 B. 比京银行
 C. 此京银行
@@ -582,7 +582,7 @@ D. 北京银行
 Đáp án: D
 Lời giải: 北京银行 đọc là Běijīng Yínháng, nghĩa là Ngân hàng Bắc Kinh. Nguồn: danh sách đầy đủ người dùng gửi, bài 7, dòng 437.
 Độ khó: Vừa
-Câu 65. Chọn Hán tự có phiên âm “Sìchuān Fàndiàn” và nghĩa “Nhà hàng Tứ Xuyên”.
+Câu 65. Chọn Hán tự có nghĩa “Nhà hàng Tứ Xuyên”.
 A. 回川饭店
 B. 四川饭店
 C. 四川饭站
@@ -590,7 +590,7 @@ D. 四川饭点
 Đáp án: B
 Lời giải: 四川饭店 đọc là Sìchuān Fàndiàn, nghĩa là Nhà hàng Tứ Xuyên. Nguồn: danh sách đầy đủ người dùng gửi, bài 7, dòng 438.
 Độ khó: Vừa
-Câu 66. Chọn Hán tự có phiên âm “Quánjiā Chāoshì” và nghĩa “Siêu thị FamilyMart”.
+Câu 66. Chọn Hán tự có nghĩa “Siêu thị FamilyMart”.
 A. 全冢超市
 B. 全逐超市
 C. 全家超市

@@ -59,7 +59,7 @@ Chữ Hán 	Pinyin 	Nghĩa tiếng Việt 	Nhóm
 美国电影 	Měiguó diànyǐng 	Phim Mỹ 	Từ mở rộng
 韩国电影 	Hánguó diànyǐng 	Phim Hàn Quốc 	Từ mở rộng
 [CAU HOI]
-Câu 1. Chọn Hán tự có phiên âm “xǐhuan” và nghĩa “Thích”.
+Câu 1. Chọn Hán tự có nghĩa “Thích”.
 A. 然后
 B. 正在
 C. 喜欢
@@ -67,7 +67,7 @@ D. 学生
 Đáp án: C
 Lời giải: 喜欢 đọc là xǐhuan, nghĩa là Thích. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 546.
 Độ khó: Vừa
-Câu 2. Chọn Hán tự có phiên âm “ài” và nghĩa “Yêu”.
+Câu 2. Chọn Hán tự có nghĩa “Yêu”.
 A. 爱
 B. 受
 C. 暖
@@ -75,7 +75,7 @@ D. 爰
 Đáp án: A
 Lời giải: 爱 đọc là ài, nghĩa là Yêu. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 547.
 Độ khó: Vừa
-Câu 3. Chọn Hán tự có phiên âm “dìtiě” và nghĩa “Tàu điện ngầm”.
+Câu 3. Chọn Hán tự có nghĩa “Tàu điện ngầm”.
 A. 其他
 B. 地铁
 C. 地方
@@ -83,7 +83,7 @@ D. 高兴
 Đáp án: B
 Lời giải: 地铁 đọc là dìtiě, nghĩa là Tàu điện ngầm. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 548.
 Độ khó: Vừa
-Câu 4. Chọn Hán tự có phiên âm “gōngjiāochē” và nghĩa “Xe buýt”.
+Câu 4. Chọn Hán tự có nghĩa “Xe buýt”.
 A. 公校车
 B. 公交车
 C. 公饺车
@@ -91,7 +91,7 @@ D. 公较车
 Đáp án: B
 Lời giải: 公交车 đọc là gōngjiāochē, nghĩa là Xe buýt. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 549.
 Độ khó: Vừa
-Câu 5. Chọn Hán tự có phiên âm “chūzūchē” và nghĩa “Xe taxi”.
+Câu 5. Chọn Hán tự có nghĩa “Xe taxi”.
 A. 出租车
 B. 摩托车
 C. 自行车
@@ -99,7 +99,7 @@ D. 公交车
 Đáp án: A
 Lời giải: 出租车 đọc là chūzūchē, nghĩa là Xe taxi. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 550.
 Độ khó: Vừa
-Câu 6. Chọn Hán tự có phiên âm “zìxíngchē” và nghĩa “Xe đạp”.
+Câu 6. Chọn Hán tự có nghĩa “Xe đạp”.
 A. 公交车
 B. 自行车
 C. 出租车
@@ -107,7 +107,7 @@ D. 摩托车
 Đáp án: B
 Lời giải: 自行车 đọc là zìxíngchē, nghĩa là Xe đạp. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 551.
 Độ khó: Vừa
-Câu 7. Chọn Hán tự có phiên âm “mótuōchē” và nghĩa “Xe máy”.
+Câu 7. Chọn Hán tự có nghĩa “Xe máy”.
 A. 摩托车
 B. 出租车
 C. 自行车
@@ -115,7 +115,7 @@ D. 公交车
 Đáp án: A
 Lời giải: 摩托车 đọc là mótuōchē, nghĩa là Xe máy. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 552.
 Độ khó: Vừa
-Câu 8. Chọn Hán tự có phiên âm “zǒulù” và nghĩa “Đi bộ”.
+Câu 8. Chọn Hán tự có nghĩa “Đi bộ”.
 A. 起路
 B. 走路
 C. 赶路
@@ -123,7 +123,7 @@ D. 超路
 Đáp án: B
 Lời giải: 走路 đọc là zǒulù, nghĩa là Đi bộ. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 553.
 Độ khó: Vừa
-Câu 9. Chọn Hán tự có phiên âm “zuò” và nghĩa “Ngồi, đi bằng phương tiện”.
+Câu 9. Chọn Hán tự có nghĩa “Ngồi, đi bằng phương tiện”.
 A. 挫
 B. 座
 C. 坐
@@ -131,7 +131,7 @@ D. 做
 Đáp án: C
 Lời giải: 坐 đọc là zuò, nghĩa là Ngồi, đi bằng phương tiện. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 554.
 Độ khó: Vừa
-Câu 10. Chọn Hán tự có phiên âm “chūqù” và nghĩa “Đi ra ngoài”.
+Câu 10. Chọn Hán tự có nghĩa “Đi ra ngoài”.
 A. 出支
 B. 出去
 C. 出云
@@ -139,7 +139,7 @@ D. 出丢
 Đáp án: B
 Lời giải: 出去 đọc là chūqù, nghĩa là Đi ra ngoài. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 555.
 Độ khó: Vừa
-Câu 11. Chọn Hán tự có phiên âm “chūlái” và nghĩa “Đi ra đây”.
+Câu 11. Chọn Hán tự có nghĩa “Đi ra đây”.
 A. 出米
 B. 出来
 C. 出末
@@ -147,7 +147,7 @@ D. 出未
 Đáp án: B
 Lời giải: 出来 đọc là chūlái, nghĩa là Đi ra đây. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 556.
 Độ khó: Vừa
-Câu 12. Chọn Hán tự có phiên âm “wán” và nghĩa “Chơi”.
+Câu 12. Chọn Hán tự có nghĩa “Chơi”.
 A. 环
 B. 远
 C. 玩
@@ -155,7 +155,7 @@ D. 完
 Đáp án: C
 Lời giải: 玩 đọc là wán, nghĩa là Chơi. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 557.
 Độ khó: Vừa
-Câu 13. Chọn Hán tự có phiên âm “chuān” và nghĩa “Mặc”.
+Câu 13. Chọn Hán tự có nghĩa “Mặc”.
 A. 空
 B. 突
 C. 窜
@@ -163,7 +163,7 @@ D. 穿
 Đáp án: D
 Lời giải: 穿 đọc là chuān, nghĩa là Mặc. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 558.
 Độ khó: Vừa
-Câu 14. Chọn Hán tự có phiên âm “yīfu” và nghĩa “Quần áo”.
+Câu 14. Chọn Hán tự có nghĩa “Quần áo”.
 A. 东边
 B. 衣服
 C. 饭店
@@ -171,7 +171,7 @@ D. 小学
 Đáp án: B
 Lời giải: 衣服 đọc là yīfu, nghĩa là Quần áo. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 559.
 Độ khó: Vừa
-Câu 15. Chọn Hán tự có phiên âm “zěnme” và nghĩa “Như thế nào”.
+Câu 15. Chọn Hán tự có nghĩa “Như thế nào”.
 A. 同学
 B. 怎么
 C. 礼拜
@@ -179,7 +179,7 @@ D. 什么
 Đáp án: B
 Lời giải: 怎么 đọc là zěnme, nghĩa là Như thế nào. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 560.
 Độ khó: Vừa
-Câu 16. Chọn Hán tự có phiên âm “zěnmeyàng” và nghĩa “Thế nào”.
+Câu 16. Chọn Hán tự có nghĩa “Thế nào”.
 A. 怎么样
 B. 小哥哥
 C. 下雨天
@@ -187,7 +187,7 @@ D. 日本人
 Đáp án: A
 Lời giải: 怎么样 đọc là zěnmeyàng, nghĩa là Thế nào. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 561.
 Độ khó: Vừa
-Câu 17. Chọn Hán tự có phiên âm “tiānqì” và nghĩa “Thời tiết”.
+Câu 17. Chọn Hán tự có nghĩa “Thời tiết”.
 A. 天气
 B. 夫气
 C. 大气
@@ -195,7 +195,7 @@ D. 太气
 Đáp án: A
 Lời giải: 天气 đọc là tiānqì, nghĩa là Thời tiết. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 562.
 Độ khó: Vừa
-Câu 18. Chọn Hán tự có phiên âm “qíngtiān” và nghĩa “Trời nắng”.
+Câu 18. Chọn Hán tự có nghĩa “Trời nắng”.
 A. 晴天
 B. 晴夫
 C. 清天
@@ -203,7 +203,7 @@ D. 晴太
 Đáp án: A
 Lời giải: 晴天 đọc là qíngtiān, nghĩa là Trời nắng. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 563.
 Độ khó: Vừa
-Câu 19. Chọn Hán tự có phiên âm “yīntiān” và nghĩa “Trời âm u”.
+Câu 19. Chọn Hán tự có nghĩa “Trời âm u”.
 A. 阴天
 B. 阴太
 C. 阴夫
@@ -211,7 +211,7 @@ D. 阴大
 Đáp án: A
 Lời giải: 阴天 đọc là yīntiān, nghĩa là Trời âm u. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 564.
 Độ khó: Vừa
-Câu 20. Chọn Hán tự có phiên âm “xià yǔ tiān” và nghĩa “Ngày trời mưa”.
+Câu 20. Chọn Hán tự có nghĩa “Ngày trời mưa”.
 A. 卡雨天
 B. 下雨天
 C. 下雨大
@@ -219,7 +219,7 @@ D. 下雨太
 Đáp án: B
 Lời giải: 下雨天 đọc là xià yǔ tiān, nghĩa là Ngày trời mưa. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 565.
 Độ khó: Vừa
-Câu 21. Chọn Hán tự có phiên âm “rè” và nghĩa “Nóng”.
+Câu 21. Chọn Hán tự có nghĩa “Nóng”.
 A. 熟
 B. 热
 C. 执
@@ -227,7 +227,7 @@ D. 势
 Đáp án: B
 Lời giải: 热 đọc là rè, nghĩa là Nóng. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 566.
 Độ khó: Vừa
-Câu 22. Chọn Hán tự có phiên âm “bīng” và nghĩa “Băng, đá”.
+Câu 22. Chọn Hán tự có nghĩa “Băng, đá”.
 A. 水
 B. 冰
 C. 决
@@ -235,7 +235,7 @@ D. 永
 Đáp án: B
 Lời giải: 冰 đọc là bīng, nghĩa là Băng, đá. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 567.
 Độ khó: Vừa
-Câu 23. Chọn Hán tự có phiên âm “yòu…yòu…” và nghĩa “Vừa… vừa…”.
+Câu 23. Chọn Hán tự có nghĩa “Vừa… vừa…”.
 A. 又……又……
 B. 太……了
 C. 全家超市
@@ -243,7 +243,7 @@ D. 笔记本电脑
 Đáp án: A
 Lời giải: 又……又…… đọc là yòu…yòu…, nghĩa là Vừa… vừa…. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 568.
 Độ khó: Vừa
-Câu 24. Chọn Hán tự có phiên âm “ba” và nghĩa “Trợ từ đề nghị, suy đoán”.
+Câu 24. Chọn Hán tự có nghĩa “Trợ từ đề nghị, suy đoán”.
 A. 吧
 B. 肥
 C. 把
@@ -251,7 +251,7 @@ D. 吗
 Đáp án: A
 Lời giải: 吧 đọc là ba, nghĩa là Trợ từ đề nghị, suy đoán. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 569.
 Độ khó: Vừa
-Câu 25. Chọn Hán tự có phiên âm “dǎ” và nghĩa “Đánh, gọi điện”.
+Câu 25. Chọn Hán tự có nghĩa “Đánh, gọi điện”.
 A. 订
 B. 打
 C. 丁
@@ -259,7 +259,7 @@ D. 灯
 Đáp án: B
 Lời giải: 打 đọc là dǎ, nghĩa là Đánh, gọi điện. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 570.
 Độ khó: Vừa
-Câu 26. Chọn Hán tự có phiên âm “qiú” và nghĩa “Quả bóng, môn bóng”.
+Câu 26. Chọn Hán tự có nghĩa “Quả bóng, môn bóng”.
 A. 球
 B. 珠
 C. 求
@@ -267,7 +267,7 @@ D. 救
 Đáp án: A
 Lời giải: 球 đọc là qiú, nghĩa là Quả bóng, môn bóng. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 571.
 Độ khó: Vừa
-Câu 27. Chọn Hán tự có phiên âm “yǒumíng” và nghĩa “Nổi tiếng”.
+Câu 27. Chọn Hán tự có nghĩa “Nổi tiếng”.
 A. 月名
 B. 肴名
 C. 朋名
@@ -275,7 +275,7 @@ D. 有名
 Đáp án: D
 Lời giải: 有名 đọc là yǒumíng, nghĩa là Nổi tiếng. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 572.
 Độ khó: Vừa
-Câu 28. Chọn Hán tự có phiên âm “hǎochī” và nghĩa “Ngon (đồ ăn)”.
+Câu 28. Chọn Hán tự có nghĩa “Ngon (đồ ăn)”.
 A. 如吃
 B. 好气
 C. 妈吃
@@ -283,7 +283,7 @@ D. 好吃
 Đáp án: D
 Lời giải: 好吃 đọc là hǎochī, nghĩa là Ngon (đồ ăn). Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 573.
 Độ khó: Vừa
-Câu 29. Chọn Hán tự có phiên âm “hǎohē” và nghĩa “Ngon (đồ uống)”.
+Câu 29. Chọn Hán tự có nghĩa “Ngon (đồ uống)”.
 A. 如喝
 B. 好竭
 C. 好喝
@@ -291,7 +291,7 @@ D. 好渴
 Đáp án: C
 Lời giải: 好喝 đọc là hǎohē, nghĩa là Ngon (đồ uống). Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 574.
 Độ khó: Vừa
-Câu 30. Chọn Hán tự có phiên âm “hǎotīng” và nghĩa “Hay (âm thanh)”.
+Câu 30. Chọn Hán tự có nghĩa “Hay (âm thanh)”.
 A. 好听
 B. 好折
 C. 如听
@@ -299,7 +299,7 @@ D. 妇听
 Đáp án: A
 Lời giải: 好听 đọc là hǎotīng, nghĩa là Hay (âm thanh). Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 575.
 Độ khó: Vừa
-Câu 31. Chọn Hán tự có phiên âm “děng” và nghĩa “Đợi, chờ”.
+Câu 31. Chọn Hán tự có nghĩa “Đợi, chờ”.
 A. 等
 B. 诗
 C. 待
@@ -307,7 +307,7 @@ D. 寺
 Đáp án: A
 Lời giải: 等 đọc là děng, nghĩa là Đợi, chờ. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 576.
 Độ khó: Vừa
-Câu 32. Chọn Hán tự có phiên âm “diànyǐngyuàn” và nghĩa “Rạp chiếu phim”.
+Câu 32. Chọn Hán tự có nghĩa “Rạp chiếu phim”.
 A. 电视机
 B. 电影院
 C. 电视剧
@@ -315,7 +315,7 @@ D. 大家好
 Đáp án: B
 Lời giải: 电影院 đọc là diànyǐngyuàn, nghĩa là Rạp chiếu phim. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 580.
 Độ khó: Vừa
-Câu 33. Chọn Hán tự có phiên âm “diànyǐng” và nghĩa “Phim”.
+Câu 33. Chọn Hán tự có nghĩa “Phim”.
 A. 电脑
 B. 电话
 C. 电视
@@ -323,7 +323,7 @@ D. 电影
 Đáp án: D
 Lời giải: 电影 đọc là diànyǐng, nghĩa là Phim. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 581.
 Độ khó: Vừa
-Câu 34. Chọn Hán tự có phiên âm “kāi” và nghĩa “Mở, lái”.
+Câu 34. Chọn Hán tự có nghĩa “Mở, lái”.
 A. 开
 B. 并
 C. 刑
@@ -331,7 +331,7 @@ D. 井
 Đáp án: A
 Lời giải: 开 đọc là kāi, nghĩa là Mở, lái. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 582.
 Độ khó: Vừa
-Câu 35. Chọn Hán tự có phiên âm “qí” và nghĩa “Cưỡi, đi xe”.
+Câu 35. Chọn Hán tự có nghĩa “Cưỡi, đi xe”.
 A. 奇
 B. 椅
 C. 崎
@@ -339,7 +339,7 @@ D. 骑
 Đáp án: D
 Lời giải: 骑 đọc là qí, nghĩa là Cưỡi, đi xe. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 583.
 Độ khó: Vừa
-Câu 36. Chọn Hán tự có phiên âm “qí chē” và nghĩa “Đi xe, đạp xe”.
+Câu 36. Chọn Hán tự có nghĩa “Đi xe, đạp xe”.
 A. 奇车
 B. 崎车
 C. 骑车
@@ -347,7 +347,7 @@ D. 椅车
 Đáp án: C
 Lời giải: 骑车 đọc là qí chē, nghĩa là Đi xe, đạp xe. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 584.
 Độ khó: Vừa
-Câu 37. Chọn Hán tự có phiên âm “qí mǎ” và nghĩa “Cưỡi ngựa”.
+Câu 37. Chọn Hán tự có nghĩa “Cưỡi ngựa”.
 A. 崎马
 B. 骑马
 C. 骑码
@@ -355,7 +355,7 @@ D. 椅马
 Đáp án: B
 Lời giải: 骑马 đọc là qí mǎ, nghĩa là Cưỡi ngựa. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 585.
 Độ khó: Vừa
-Câu 38. Chọn Hán tự có phiên âm “kāi chē” và nghĩa “Lái xe”.
+Câu 38. Chọn Hán tự có nghĩa “Lái xe”.
 A. 并车
 B. 开车
 C. 刑车
@@ -363,7 +363,7 @@ D. 井车
 Đáp án: B
 Lời giải: 开车 đọc là kāi chē, nghĩa là Lái xe. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 586.
 Độ khó: Vừa
-Câu 39. Chọn Hán tự có phiên âm “pǎobù” và nghĩa “Chạy bộ”.
+Câu 39. Chọn Hán tự có nghĩa “Chạy bộ”.
 A. 英国
 B. 一共
 C. 感谢
@@ -371,7 +371,7 @@ D. 跑步
 Đáp án: D
 Lời giải: 跑步 đọc là pǎobù, nghĩa là Chạy bộ. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 587.
 Độ khó: Vừa
-Câu 40. Chọn Hán tự có phiên âm “zuò dìtiě” và nghĩa “Đi tàu điện ngầm”.
+Câu 40. Chọn Hán tự có nghĩa “Đi tàu điện ngầm”.
 A. 坐地铁
 B. 挫地铁
 C. 座地铁
@@ -379,7 +379,7 @@ D. 做地铁
 Đáp án: A
 Lời giải: 坐地铁 đọc là zuò dìtiě, nghĩa là Đi tàu điện ngầm. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 588.
 Độ khó: Vừa
-Câu 41. Chọn Hán tự có phiên âm “zuò gōngjiāochē” và nghĩa “Đi xe buýt”.
+Câu 41. Chọn Hán tự có nghĩa “Đi xe buýt”.
 A. 坐公饺车
 B. 坐公交车
 C. 座公交车
@@ -387,7 +387,7 @@ D. 坐公较车
 Đáp án: B
 Lời giải: 坐公交车 đọc là zuò gōngjiāochē, nghĩa là Đi xe buýt. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 589.
 Độ khó: Vừa
-Câu 42. Chọn Hán tự có phiên âm “zuò chūzūchē” và nghĩa “Đi taxi”.
+Câu 42. Chọn Hán tự có nghĩa “Đi taxi”.
 A. 做出租车
 B. 座出租车
 C. 挫出租车
@@ -395,7 +395,7 @@ D. 坐出租车
 Đáp án: D
 Lời giải: 坐出租车 đọc là zuò chūzūchē, nghĩa là Đi taxi. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 590.
 Độ khó: Vừa
-Câu 43. Chọn Hán tự có phiên âm “dǎ qiú” và nghĩa “Chơi bóng”.
+Câu 43. Chọn Hán tự có nghĩa “Chơi bóng”.
 A. 打求
 B. 订球
 C. 灯球
@@ -403,7 +403,7 @@ D. 打球
 Đáp án: D
 Lời giải: 打球 đọc là dǎ qiú, nghĩa là Chơi bóng. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 591.
 Độ khó: Vừa
-Câu 44. Chọn Hán tự có phiên âm “dǎkāi” và nghĩa “Mở ra”.
+Câu 44. Chọn Hán tự có nghĩa “Mở ra”.
 A. 丁开
 B. 订开
 C. 打开
@@ -411,7 +411,7 @@ D. 打并
 Đáp án: C
 Lời giải: 打开 đọc là dǎkāi, nghĩa là Mở ra. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 592.
 Độ khó: Vừa
-Câu 45. Chọn Hán tự có phiên âm “děngděng” và nghĩa “Đợi một chút; vân vân”.
+Câu 45. Chọn Hán tự có nghĩa “Đợi một chút; vân vân”.
 A. 诗等
 B. 等待
 C. 等等
@@ -419,7 +419,7 @@ D. 待等
 Đáp án: C
 Lời giải: 等等 đọc là děngděng, nghĩa là Đợi một chút; vân vân. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 593.
 Độ khó: Vừa
-Câu 46. Chọn Hán tự có phiên âm “àihào” và nghĩa “Sở thích”.
+Câu 46. Chọn Hán tự có nghĩa “Sở thích”.
 A. 爱妇
 B. 暖好
 C. 爱好
@@ -427,7 +427,7 @@ D. 爱妈
 Đáp án: C
 Lời giải: 爱好 đọc là àihào, nghĩa là Sở thích. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 597.
 Độ khó: Vừa
-Câu 47. Chọn Hán tự có phiên âm “fēicháng” và nghĩa “Rất, vô cùng”.
+Câu 47. Chọn Hán tự có nghĩa “Rất, vô cùng”.
 A. 非党
 B. 非常
 C. 非掌
@@ -435,7 +435,7 @@ D. 非尝
 Đáp án: B
 Lời giải: 非常 đọc là fēicháng, nghĩa là Rất, vô cùng. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 598.
 Độ khó: Vừa
-Câu 48. Chọn Hán tự có phiên âm “piányi” và nghĩa “Rẻ”.
+Câu 48. Chọn Hán tự có nghĩa “Rẻ”.
 A. 便宜
 B. 电脑
 C. 上班
@@ -443,7 +443,7 @@ D. 别的
 Đáp án: A
 Lời giải: 便宜 đọc là piányi, nghĩa là Rẻ. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 599.
 Độ khó: Vừa
-Câu 49. Chọn Hán tự có phiên âm “cài” và nghĩa “Rau, món ăn”.
+Câu 49. Chọn Hán tự có nghĩa “Rau, món ăn”.
 A. 彩
 B. 菜
 C. 采
@@ -451,7 +451,7 @@ D. 左
 Đáp án: B
 Lời giải: 菜 đọc là cài, nghĩa là Rau, món ăn. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 600.
 Độ khó: Vừa
-Câu 50. Chọn Hán tự có phiên âm “lěng” và nghĩa “Lạnh”.
+Câu 50. Chọn Hán tự có nghĩa “Lạnh”.
 A. 冷
 B. 令
 C. 铃
@@ -459,7 +459,7 @@ D. 邻
 Đáp án: A
 Lời giải: 冷 đọc là lěng, nghĩa là Lạnh. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 601.
 Độ khó: Vừa
-Câu 51. Chọn Hán tự có phiên âm “míngxīng” và nghĩa “Ngôi sao, người nổi tiếng”.
+Câu 51. Chọn Hán tự có nghĩa “Ngôi sao, người nổi tiếng”.
 A. 明白
 B. 明天
 C. 明年
@@ -467,7 +467,7 @@ D. 明星
 Đáp án: D
 Lời giải: 明星 đọc là míngxīng, nghĩa là Ngôi sao, người nổi tiếng. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 602.
 Độ khó: Vừa
-Câu 52. Chọn Hán tự có phiên âm “Hánguó” và nghĩa “Hàn Quốc”.
+Câu 52. Chọn Hán tự có nghĩa “Hàn Quốc”.
 A. 韩园
 B. 韩囯
 C. 韩困
@@ -475,7 +475,7 @@ D. 韩国
 Đáp án: D
 Lời giải: 韩国 đọc là Hánguó, nghĩa là Hàn Quốc. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 603.
 Độ khó: Vừa
-Câu 53. Chọn Hán tự có phiên âm “Zhōngguó diànyǐng” và nghĩa “Phim Trung Quốc”.
+Câu 53. Chọn Hán tự có nghĩa “Phim Trung Quốc”.
 A. 中困电影
 B. 中园电影
 C. 中国电影
@@ -483,7 +483,7 @@ D. 中囯电影
 Đáp án: C
 Lời giải: 中国电影 đọc là Zhōngguó diànyǐng, nghĩa là Phim Trung Quốc. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 604.
 Độ khó: Vừa
-Câu 54. Chọn Hán tự có phiên âm “Měiguó diànyǐng” và nghĩa “Phim Mỹ”.
+Câu 54. Chọn Hán tự có nghĩa “Phim Mỹ”.
 A. 美囯电影
 B. 羔国电影
 C. 美困电影
@@ -491,7 +491,7 @@ D. 美国电影
 Đáp án: D
 Lời giải: 美国电影 đọc là Měiguó diànyǐng, nghĩa là Phim Mỹ. Nguồn: danh sách đầy đủ người dùng gửi, bài 9, dòng 605.
 Độ khó: Vừa
-Câu 55. Chọn Hán tự có phiên âm “Hánguó diànyǐng” và nghĩa “Phim Hàn Quốc”.
+Câu 55. Chọn Hán tự có nghĩa “Phim Hàn Quốc”.
 A. 韩囯电影
 B. 韩困电影
 C. 韩国电影

@@ -13,7 +13,7 @@ export function basicVocabularyQuestion(item,words){
  const meaning=prompt.match(/^Trong bài học, [“"]([^”"]+)[”"] có nghĩa là gì\?$/u),pinyin=prompt.match(/^Chọn phiên âm đúng của [“"]([^”"]+)[”"](?: trong bài học| với nghĩa [“"].+[”"])?\.$/u);
  if(meaning){form='meaning';hanzi=meaning[1];}
  else if(pinyin){form='pinyin';hanzi=pinyin[1];}
- else if(/^Chọn (?:Hán tự có phiên âm [“"].+[”"] và nghĩa|chữ Hán có nghĩa) [“"].+[”"]\.$/u.test(prompt)&&d.accepted?.length===1){form='hanzi';hanzi=d.accepted[0];}
+ else if(/^Chọn (?:Hán tự có phiên âm [“"].+[”"] và nghĩa|Hán tự có nghĩa|chữ Hán có nghĩa) [“"].+[”"]\.$/u.test(prompt)&&d.accepted?.length===1){form='hanzi';hanzi=d.accepted[0];}
  const word=words.find(w=>studyText(w.data.hanzi)===hanzi);
  if(!word||!studyText(d.explanation).startsWith(hanzi+' đọc là '))return null;
  return {word,form};

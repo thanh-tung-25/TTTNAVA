@@ -103,7 +103,7 @@ export function planSourceQuiz({number,setId,items}){
   const previous=candidates.find(q=>enabled(q)&&recognized.get(q.id).form===form)||candidates.find(q=>recognized.get(q.id).form===form);
   const id=previous?.id||stableId(`${setId}:user-vocabulary-v2:${word.hanzi}:${form}`),target=word.data[form];
   const pool=form==='hanzi'?q1QuizVocabulary.filter(lesson=>lesson.number<=number).flatMap(lesson=>lesson.words.map(other=>other.hanzi).filter(value=>value!==word.hanzi)):words.filter(other=>other.hanzi!==word.hanzi&&other.data.meaning!==word.data.meaning).map(other=>other.data[form]);
-  const prompt=form==='meaning'?`Trong bài học, “${word.hanzi}” có nghĩa là gì?`:form==='hanzi'?`Chọn Hán tự có phiên âm “${word.pinyin}” và nghĩa “${word.meaning}”.`:`Chọn phiên âm đúng của “${word.hanzi}” với nghĩa “${word.meaning}”.`;
+  const prompt=form==='meaning'?`Trong bài học, “${word.hanzi}” có nghĩa là gì?`:form==='hanzi'?`Chọn Hán tự có nghĩa “${word.meaning}”.`:`Chọn phiên âm đúng của “${word.hanzi}” với nghĩa “${word.meaning}”.`;
   add(id,{type:'choice',title:`Từ mới bài ${number}`,prompt,options:form==='hanzi'?similarHanziOptions(target,pool,id):optionsFor(target,pool,id),accepted:[target],explanation:`${word.hanzi} đọc là ${word.pinyin}, nghĩa là ${word.meaning}. Nguồn: danh sách đầy đủ người dùng gửi, bài ${number}, dòng ${word.source_line}.`,difficulty:'medium',approved:true,...(word.id?{vocabulary_id:word.id}:{})},{phase:'vocabulary',source_word:word.hanzi,source_line:word.source_line,form});
  }
  // Ask each vocabulary item once. The former meaning + Hanzi pair tested the

@@ -372,7 +372,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 4",
-      "prompt": "Chọn Hán tự có phiên âm “xiǎojiě” và nghĩa “Cô, tiểu thư”.",
+      "prompt": "Chọn Hán tự có nghĩa “Cô, tiểu thư”.",
       "options": [
         "小祖",
         "尘姐",
@@ -390,7 +390,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 4",
-      "prompt": "Chọn Hán tự có phiên âm “shīfu” và nghĩa “Bác tài, thầy”.",
+      "prompt": "Chọn Hán tự có nghĩa “Bác tài, thầy”.",
       "options": [
         "日本",
         "师傅",
@@ -408,7 +408,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 4",
-      "prompt": "Chọn Hán tự có phiên âm “qù” và nghĩa “Đi”.",
+      "prompt": "Chọn Hán tự có nghĩa “Đi”.",
       "options": [
         "支",
         "云",
@@ -426,7 +426,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 4",
-      "prompt": "Chọn Hán tự có phiên âm “nǎr” và nghĩa “Đâu, ở đâu”.",
+      "prompt": "Chọn Hán tự có nghĩa “Đâu, ở đâu”.",
       "options": [
         "哪儿",
         "阿儿",
@@ -444,7 +444,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 4",
-      "prompt": "Chọn Hán tự có phiên âm “nǎlǐ” và nghĩa “Đâu, ở đâu”.",
+      "prompt": "Chọn Hán tự có nghĩa “Đâu, ở đâu”.",
       "options": [
         "哪里",
         "阿里",
@@ -462,7 +462,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 4",
-      "prompt": "Chọn Hán tự có phiên âm “rénmín” và nghĩa “Nhân dân”.",
+      "prompt": "Chọn Hán tự có nghĩa “Nhân dân”.",
       "options": [
         "八民",
         "入民",
@@ -480,7 +480,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 4",
-      "prompt": "Chọn Hán tự có phiên âm “guǎngchǎng” và nghĩa “Quảng trường”.",
+      "prompt": "Chọn Hán tự có nghĩa “Quảng trường”.",
       "options": [
         "下午",
         "知道",
@@ -498,7 +498,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 4",
-      "prompt": "Chọn Hán tự có phiên âm “zhīdào” và nghĩa “Biết”.",
+      "prompt": "Chọn Hán tự có nghĩa “Biết”.",
       "options": [
         "知道",
         "帅哥",
@@ -516,7 +516,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 4",
-      "prompt": "Chọn Hán tự có phiên âm “míngbai” và nghĩa “Hiểu, hiểu rõ”.",
+      "prompt": "Chọn Hán tự có nghĩa “Hiểu, hiểu rõ”.",
       "options": [
         "姑娘",
         "超市",
@@ -534,7 +534,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 4",
-      "prompt": "Chọn Hán tự có phiên âm “le” và nghĩa “Trợ từ chỉ sự hoàn thành hoặc thay đổi”.",
+      "prompt": "Chọn Hán tự có nghĩa “Trợ từ chỉ sự hoàn thành hoặc thay đổi”.",
       "options": [
         "了",
         "孑",
@@ -552,7 +552,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 4",
-      "prompt": "Chọn Hán tự có phiên âm “yuǎn” và nghĩa “Xa”.",
+      "prompt": "Chọn Hán tự có nghĩa “Xa”.",
       "options": [
         "远",
         "运",
@@ -570,7 +570,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 4",
-      "prompt": "Chọn Hán tự có phiên âm “jìn” và nghĩa “Gần”.",
+      "prompt": "Chọn Hán tự có nghĩa “Gần”.",
       "options": [
         "斤",
         "所",
@@ -588,7 +588,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 4",
-      "prompt": "Chọn Hán tự có phiên âm “lí” và nghĩa “Cách, cách xa”.",
+      "prompt": "Chọn Hán tự có nghĩa “Cách, cách xa”.",
       "options": [
         "漓",
         "离",
@@ -606,7 +606,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 4",
-      "prompt": "Chọn Hán tự có phiên âm “zhǎo” và nghĩa “Tìm, trả lại tiền thừa”.",
+      "prompt": "Chọn Hán tự có nghĩa “Tìm, trả lại tiền thừa”.",
       "options": [
         "我",
         "戎",
@@ -624,7 +624,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 4",
-      "prompt": "Chọn Hán tự có phiên âm “duōshao” và nghĩa “Bao nhiêu”.",
+      "prompt": "Chọn Hán tự có nghĩa “Bao nhiêu”.",
       "options": [
         "多少",
         "夕少",
@@ -642,7 +642,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 4",
-      "prompt": "Chọn Hán tự có phiên âm “qián” và nghĩa “Tiền”.",
+      "prompt": "Chọn Hán tự có nghĩa “Tiền”.",
       "options": [
         "浅",
         "残",
@@ -660,7 +660,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 4",
-      "prompt": "Chọn Hán tự có phiên âm “kuài” và nghĩa “Đồng, tệ”.",
+      "prompt": "Chọn Hán tự có nghĩa “Đồng, tệ”.",
       "options": [
         "快",
         "决",
@@ -678,7 +678,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 4",
-      "prompt": "Chọn Hán tự có phiên âm “duō” và nghĩa “Nhiều”.",
+      "prompt": "Chọn Hán tự có nghĩa “Nhiều”.",
       "options": [
         "多",
         "外",
@@ -696,7 +696,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 4",
-      "prompt": "Chọn Hán tự có phiên âm “shǎo” và nghĩa “Ít”.",
+      "prompt": "Chọn Hán tự có nghĩa “Ít”.",
       "options": [
         "炒",
         "沙",
@@ -714,7 +714,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 4",
-      "prompt": "Chọn Hán tự có phiên âm “zài” và nghĩa “Lại, thêm lần nữa”.",
+      "prompt": "Chọn Hán tự có nghĩa “Lại, thêm lần nữa”.",
       "options": [
         "再",
         "两",
@@ -732,7 +732,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 4",
-      "prompt": "Chọn Hán tự có phiên âm “zàijiàn” và nghĩa “Tạm biệt”.",
+      "prompt": "Chọn Hán tự có nghĩa “Tạm biệt”.",
       "options": [
         "再现",
         "冉见",
@@ -750,7 +750,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 4",
-      "prompt": "Chọn Hán tự có phiên âm “xièxie” và nghĩa “Cảm ơn”.",
+      "prompt": "Chọn Hán tự có nghĩa “Cảm ơn”.",
       "options": [
         "谢谢",
         "特别",
@@ -768,7 +768,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 4",
-      "prompt": "Chọn Hán tự có phiên âm “bú kèqi” và nghĩa “Không có gì”.",
+      "prompt": "Chọn Hán tự có nghĩa “Không có gì”.",
       "options": [
         "木客气",
         "个客气",
@@ -786,7 +786,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 4",
-      "prompt": "Chọn Hán tự có phiên âm “zǎoshang” và nghĩa “Sáng sớm”.",
+      "prompt": "Chọn Hán tự có nghĩa “Sáng sớm”.",
       "options": [
         "早上",
         "早正",
@@ -804,7 +804,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 4",
-      "prompt": "Chọn Hán tự có phiên âm “shàngwǔ” và nghĩa “Buổi sáng”.",
+      "prompt": "Chọn Hán tự có nghĩa “Buổi sáng”.",
       "options": [
         "正午",
         "上午",
@@ -822,7 +822,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 4",
-      "prompt": "Chọn Hán tự có phiên âm “zhōngwǔ” và nghĩa “Buổi trưa”.",
+      "prompt": "Chọn Hán tự có nghĩa “Buổi trưa”.",
       "options": [
         "上午",
         "中国",
@@ -840,7 +840,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 4",
-      "prompt": "Chọn Hán tự có phiên âm “xiàwǔ” và nghĩa “Buổi chiều”.",
+      "prompt": "Chọn Hán tự có nghĩa “Buổi chiều”.",
       "options": [
         "不午",
         "卡午",
@@ -858,7 +858,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 4",
-      "prompt": "Chọn Hán tự có phiên âm “wǎnshang” và nghĩa “Buổi tối”.",
+      "prompt": "Chọn Hán tự có nghĩa “Buổi tối”.",
       "options": [
         "晚土",
         "晚正",
@@ -876,7 +876,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 4",
-      "prompt": "Chọn Hán tự có phiên âm “bànyè” và nghĩa “Nửa đêm”.",
+      "prompt": "Chọn Hán tự có nghĩa “Nửa đêm”.",
       "options": [
         "拌夜",
         "半夜",
@@ -894,7 +894,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 4",
-      "prompt": "Chọn Hán tự có phiên âm “lái” và nghĩa “Đến”.",
+      "prompt": "Chọn Hán tự có nghĩa “Đến”.",
       "options": [
         "来",
         "米",
@@ -912,7 +912,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 4",
-      "prompt": "Chọn Hán tự có phiên âm “dào” và nghĩa “Đến, tới”.",
+      "prompt": "Chọn Hán tự có nghĩa “Đến, tới”.",
       "options": [
         "至",
         "倒",
@@ -930,7 +930,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 4",
-      "prompt": "Chọn Hán tự có phiên âm “sījī” và nghĩa “Tài xế”.",
+      "prompt": "Chọn Hán tự có nghĩa “Tài xế”.",
       "options": [
         "司机",
         "晚上",
@@ -948,7 +948,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 4",
-      "prompt": "Chọn Hán tự có phiên âm “nǚshì” và nghĩa “Quý cô, quý bà”.",
+      "prompt": "Chọn Hán tự có nghĩa “Quý cô, quý bà”.",
       "options": [
         "好士",
         "女士",
@@ -966,7 +966,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 4",
-      "prompt": "Chọn Hán tự có phiên âm “gūniang” và nghĩa “Cô gái”.",
+      "prompt": "Chọn Hán tự có nghĩa “Cô gái”.",
       "options": [
         "你好",
         "学生",
@@ -984,7 +984,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 4",
-      "prompt": "Chọn Hán tự có phiên âm “mèimei” và nghĩa “Em gái”.",
+      "prompt": "Chọn Hán tự có nghĩa “Em gái”.",
       "options": [
         "妹昧",
         "妹妹",
@@ -1002,7 +1002,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 4",
-      "prompt": "Chọn Hán tự có phiên âm “xiǎojiějie” và nghĩa “Cô gái trẻ (thân mật)”.",
+      "prompt": "Chọn Hán tự có nghĩa “Cô gái trẻ (thân mật)”.",
       "options": [
         "小姐租",
         "小姐姐",
@@ -1020,7 +1020,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 4",
-      "prompt": "Chọn Hán tự có phiên âm “měinǚ” và nghĩa “Người đẹp”.",
+      "prompt": "Chọn Hán tự có nghĩa “Người đẹp”.",
       "options": [
         "美妈",
         "羊女",
@@ -1038,7 +1038,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 4",
-      "prompt": "Chọn Hán tự có phiên âm “xiǎogēge” và nghĩa “Chàng trai trẻ (thân mật)”.",
+      "prompt": "Chọn Hán tự có nghĩa “Chàng trai trẻ (thân mật)”.",
       "options": [
         "小哥哥",
         "尖哥哥",
@@ -1056,7 +1056,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 4",
-      "prompt": "Chọn Hán tự có phiên âm “shuàigē” và nghĩa “Anh đẹp trai”.",
+      "prompt": "Chọn Hán tự có nghĩa “Anh đẹp trai”.",
       "options": [
         "帅歌",
         "帅哥",
@@ -1074,7 +1074,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 4",
-      "prompt": "Chọn Hán tự có phiên âm “Rénmín Guǎngchǎng” và nghĩa “Quảng trường Nhân dân”.",
+      "prompt": "Chọn Hán tự có nghĩa “Quảng trường Nhân dân”.",
       "options": [
         "入民广场",
         "人民广场",
@@ -1092,7 +1092,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 4",
-      "prompt": "Chọn Hán tự có phiên âm “xuéxiào” và nghĩa “Trường học”.",
+      "prompt": "Chọn Hán tự có nghĩa “Trường học”.",
       "options": [
         "觉校",
         "学校",
@@ -1110,7 +1110,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 4",
-      "prompt": "Chọn Hán tự có phiên âm “gōngsī” và nghĩa “Công ty”.",
+      "prompt": "Chọn Hán tự có nghĩa “Công ty”.",
       "options": [
         "再见",
         "公司",
@@ -1128,7 +1128,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 4",
-      "prompt": "Chọn Hán tự có phiên âm “yīyuàn” và nghĩa “Bệnh viện”.",
+      "prompt": "Chọn Hán tự có nghĩa “Bệnh viện”.",
       "options": [
         "知道",
         "医院",
@@ -1146,7 +1146,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 4",
-      "prompt": "Chọn Hán tự có phiên âm “chāoshì” và nghĩa “Siêu thị”.",
+      "prompt": "Chọn Hán tự có nghĩa “Siêu thị”.",
       "options": [
         "英国",
         "哪儿",
@@ -1164,7 +1164,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 4",
-      "prompt": "Chọn Hán tự có phiên âm “sùshè” và nghĩa “Ký túc xá”.",
+      "prompt": "Chọn Hán tự có nghĩa “Ký túc xá”.",
       "options": [
         "谢谢",
         "经理",
@@ -1182,7 +1182,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 4",
-      "prompt": "Chọn Hán tự có phiên âm “diànyǐngyuàn” và nghĩa “Rạp chiếu phim”.",
+      "prompt": "Chọn Hán tự có nghĩa “Rạp chiếu phim”.",
       "options": [
         "电影院",
         "马先生",
@@ -1200,7 +1200,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 4",
-      "prompt": "Chọn Hán tự có phiên âm “gǎnxiè” và nghĩa “Cảm ơn, biết ơn”.",
+      "prompt": "Chọn Hán tự có nghĩa “Cảm ơn, biết ơn”.",
       "options": [
         "感谢",
         "那些",
@@ -1218,7 +1218,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 4",
-      "prompt": "Chọn Hán tự có phiên âm “bú yòng xiè” và nghĩa “Không cần cảm ơn”.",
+      "prompt": "Chọn Hán tự có nghĩa “Không cần cảm ơn”.",
       "options": [
         "下用谢",
         "木用谢",
@@ -1236,7 +1236,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 4",
-      "prompt": "Chọn Hán tự có phiên âm “kèqi” và nghĩa “Khách sáo, lịch sự”.",
+      "prompt": "Chọn Hán tự có nghĩa “Khách sáo, lịch sự”.",
       "options": [
         "请问",
         "贵姓",

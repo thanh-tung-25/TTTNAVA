@@ -492,7 +492,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 7",
-      "prompt": "Chọn Hán tự có phiên âm “fùjìn” và nghĩa “Gần đây, lân cận”.",
+      "prompt": "Chọn Hán tự có nghĩa “Gần đây, lân cận”.",
       "options": [
         "附听",
         "附斤",
@@ -510,7 +510,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 7",
-      "prompt": "Chọn Hán tự có phiên âm “yínháng” và nghĩa “Ngân hàng”.",
+      "prompt": "Chọn Hán tự có nghĩa “Ngân hàng”.",
       "options": [
         "地方",
         "小姐",
@@ -528,7 +528,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 7",
-      "prompt": "Chọn Hán tự có phiên âm “jì” và nghĩa “Gửi”.",
+      "prompt": "Chọn Hán tự có nghĩa “Gửi”.",
       "options": [
         "倚",
         "寄",
@@ -546,7 +546,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 7",
-      "prompt": "Chọn Hán tự có phiên âm “kuàidì” và nghĩa “Chuyển phát nhanh”.",
+      "prompt": "Chọn Hán tự có nghĩa “Chuyển phát nhanh”.",
       "options": [
         "诀递",
         "快递",
@@ -564,7 +564,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 7",
-      "prompt": "Chọn Hán tự có phiên âm “shōu” và nghĩa “Nhận, thu”.",
+      "prompt": "Chọn Hán tự có nghĩa “Nhận, thu”.",
       "options": [
         "放",
         "改",
@@ -582,7 +582,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 7",
-      "prompt": "Chọn Hán tự có phiên âm “qǔ” và nghĩa “Lấy, rút”.",
+      "prompt": "Chọn Hán tự có nghĩa “Lấy, rút”.",
       "options": [
         "聚",
         "敢",
@@ -600,7 +600,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 7",
-      "prompt": "Chọn Hán tự có phiên âm “jiā” và nghĩa “Nhà; lượng từ cho cửa hàng, công ty”.",
+      "prompt": "Chọn Hán tự có nghĩa “Nhà; lượng từ cho cửa hàng, công ty”.",
       "options": [
         "往",
         "冢",
@@ -618,7 +618,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 7",
-      "prompt": "Chọn Hán tự có phiên âm “fángzi” và nghĩa “Ngôi nhà”.",
+      "prompt": "Chọn Hán tự có nghĩa “Ngôi nhà”.",
       "options": [
         "房子",
         "橙子",
@@ -636,7 +636,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 7",
-      "prompt": "Chọn Hán tự có phiên âm “fángjiān” và nghĩa “Căn phòng”.",
+      "prompt": "Chọn Hán tự có nghĩa “Căn phòng”.",
       "options": [
         "朋友",
         "房子",
@@ -654,7 +654,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 7",
-      "prompt": "Chọn Hán tự có phiên âm “chāoshì” và nghĩa “Siêu thị”.",
+      "prompt": "Chọn Hán tự có nghĩa “Siêu thị”.",
       "options": [
         "正在",
         "女士",
@@ -672,7 +672,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 7",
-      "prompt": "Chọn Hán tự có phiên âm “shìchǎng” và nghĩa “Chợ”.",
+      "prompt": "Chọn Hán tự có nghĩa “Chợ”.",
       "options": [
         "商场",
         "最近",
@@ -690,7 +690,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 7",
-      "prompt": "Chọn Hán tự có phiên âm “shūdiàn” và nghĩa “Hiệu sách”.",
+      "prompt": "Chọn Hán tự có nghĩa “Hiệu sách”.",
       "options": [
         "书站",
         "书店",
@@ -708,7 +708,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 7",
-      "prompt": "Chọn Hán tự có phiên âm “diàn” và nghĩa “Cửa hàng, tiệm”.",
+      "prompt": "Chọn Hán tự có nghĩa “Cửa hàng, tiệm”.",
       "options": [
         "站",
         "店",
@@ -726,7 +726,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 7",
-      "prompt": "Chọn Hán tự có phiên âm “shāngdiàn” và nghĩa “Cửa hàng”.",
+      "prompt": "Chọn Hán tự có nghĩa “Cửa hàng”.",
       "options": [
         "商点",
         "商站",
@@ -744,7 +744,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 7",
-      "prompt": "Chọn Hán tự có phiên âm “shāngchǎng” và nghĩa “Trung tâm thương mại”.",
+      "prompt": "Chọn Hán tự có nghĩa “Trung tâm thương mại”.",
       "options": [
         "商场",
         "商店",
@@ -762,7 +762,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 7",
-      "prompt": "Chọn Hán tự có phiên âm “jiù” và nghĩa “Chính là, ngay, liền”.",
+      "prompt": "Chọn Hán tự có nghĩa “Chính là, ngay, liền”.",
       "options": [
         "京",
         "凉",
@@ -780,7 +780,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 7",
-      "prompt": "Chọn Hán tự có phiên âm “sòng” và nghĩa “Tặng, đưa, tiễn”.",
+      "prompt": "Chọn Hán tự có nghĩa “Tặng, đưa, tiễn”.",
       "options": [
         "达",
         "关",
@@ -798,7 +798,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 7",
-      "prompt": "Chọn Hán tự có phiên âm “gěi” và nghĩa “Cho”.",
+      "prompt": "Chọn Hán tự có nghĩa “Cho”.",
       "options": [
         "绘",
         "结",
@@ -816,7 +816,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 7",
-      "prompt": "Chọn Hán tự có phiên âm “jiē” và nghĩa “Đón, nhận”.",
+      "prompt": "Chọn Hán tự có nghĩa “Đón, nhận”.",
       "options": [
         "捷",
         "接",
@@ -834,7 +834,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 7",
-      "prompt": "Chọn Hán tự có phiên âm “zhù” và nghĩa “Sống, ở”.",
+      "prompt": "Chọn Hán tự có nghĩa “Sống, ở”.",
       "options": [
         "往",
         "注",
@@ -852,7 +852,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 7",
-      "prompt": "Chọn Hán tự có phiên âm “gēn” và nghĩa “Với, cùng”.",
+      "prompt": "Chọn Hán tự có nghĩa “Với, cùng”.",
       "options": [
         "恨",
         "跟",
@@ -870,7 +870,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 7",
-      "prompt": "Chọn Hán tự có phiên âm “yìqǐ” và nghĩa “Cùng nhau”.",
+      "prompt": "Chọn Hán tự có nghĩa “Cùng nhau”.",
       "options": [
         "十起",
         "二起",
@@ -888,7 +888,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 7",
-      "prompt": "Chọn Hán tự có phiên âm “cóng” và nghĩa “Từ”.",
+      "prompt": "Chọn Hán tự có nghĩa “Từ”.",
       "options": [
         "众",
         "丛",
@@ -906,7 +906,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 7",
-      "prompt": "Chọn Hán tự có phiên âm “wǎng” và nghĩa “Hướng về, đi về phía”.",
+      "prompt": "Chọn Hán tự có nghĩa “Hướng về, đi về phía”.",
       "options": [
         "住",
         "注",
@@ -924,7 +924,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 7",
-      "prompt": "Chọn Hán tự có phiên âm “qián” và nghĩa “Trước”.",
+      "prompt": "Chọn Hán tự có nghĩa “Trước”.",
       "options": [
         "煎",
         "箭",
@@ -942,7 +942,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 7",
-      "prompt": "Chọn Hán tự có phiên âm “hòu” và nghĩa “Sau”.",
+      "prompt": "Chọn Hán tự có nghĩa “Sau”.",
       "options": [
         "石",
         "司",
@@ -960,7 +960,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 7",
-      "prompt": "Chọn Hán tự có phiên âm “guǎi” và nghĩa “Rẽ”.",
+      "prompt": "Chọn Hán tự có nghĩa “Rẽ”.",
       "options": [
         "另",
         "拐",
@@ -978,7 +978,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 7",
-      "prompt": "Chọn Hán tự có phiên âm “duìmiàn” và nghĩa “Đối diện”.",
+      "prompt": "Chọn Hán tự có nghĩa “Đối diện”.",
       "options": [
         "对面",
         "对百",
@@ -996,7 +996,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 7",
-      "prompt": "Chọn Hán tự có phiên âm “pángbiān” và nghĩa “Bên cạnh”.",
+      "prompt": "Chọn Hán tự có nghĩa “Bên cạnh”.",
       "options": [
         "旁功",
         "旁劝",
@@ -1014,7 +1014,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 7",
-      "prompt": "Chọn Hán tự có phiên âm “wàimiàn” và nghĩa “Bên ngoài”.",
+      "prompt": "Chọn Hán tự có nghĩa “Bên ngoài”.",
       "options": [
         "外西",
         "外百",
@@ -1032,7 +1032,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 7",
-      "prompt": "Chọn Hán tự có phiên âm “lǐmiàn” và nghĩa “Bên trong”.",
+      "prompt": "Chọn Hán tự có nghĩa “Bên trong”.",
       "options": [
         "里百",
         "里面",
@@ -1050,7 +1050,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 7",
-      "prompt": "Chọn Hán tự có phiên âm “mǐ” và nghĩa “Mét”.",
+      "prompt": "Chọn Hán tự có nghĩa “Mét”.",
       "options": [
         "米",
         "木",
@@ -1068,7 +1068,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 7",
-      "prompt": "Chọn Hán tự có phiên âm “zuǒbian” và nghĩa “Bên trái”.",
+      "prompt": "Chọn Hán tự có nghĩa “Bên trái”.",
       "options": [
         "左边",
         "在边",
@@ -1086,7 +1086,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 7",
-      "prompt": "Chọn Hán tự có phiên âm “yòubian” và nghĩa “Bên phải”.",
+      "prompt": "Chọn Hán tự có nghĩa “Bên phải”.",
       "options": [
         "右力",
         "右功",
@@ -1104,7 +1104,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 7",
-      "prompt": "Chọn Hán tự có phiên âm “dōng” và nghĩa “Đông”.",
+      "prompt": "Chọn Hán tự có nghĩa “Đông”.",
       "options": [
         "练",
         "冻",
@@ -1122,7 +1122,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 7",
-      "prompt": "Chọn Hán tự có phiên âm “xī” và nghĩa “Tây”.",
+      "prompt": "Chọn Hán tự có nghĩa “Tây”.",
       "options": [
         "洒",
         "西",
@@ -1140,7 +1140,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 7",
-      "prompt": "Chọn Hán tự có phiên âm “nán” và nghĩa “Nam”.",
+      "prompt": "Chọn Hán tự có nghĩa “Nam”.",
       "options": [
         "南",
         "楠",
@@ -1158,7 +1158,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 7",
-      "prompt": "Chọn Hán tự có phiên âm “běi” và nghĩa “Bắc”.",
+      "prompt": "Chọn Hán tự có nghĩa “Bắc”.",
       "options": [
         "此",
         "北",
@@ -1176,7 +1176,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 7",
-      "prompt": "Chọn Hán tự có phiên âm “biān” và nghĩa “Bên, phía”.",
+      "prompt": "Chọn Hán tự có nghĩa “Bên, phía”.",
       "options": [
         "功",
         "边",
@@ -1194,7 +1194,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 7",
-      "prompt": "Chọn Hán tự có phiên âm “ránhòu” và nghĩa “Sau đó”.",
+      "prompt": "Chọn Hán tự có nghĩa “Sau đó”.",
       "options": [
         "然后",
         "然司",
@@ -1212,7 +1212,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 7",
-      "prompt": "Chọn Hán tự có phiên âm “zuìjìn” và nghĩa “Gần đây, dạo này”.",
+      "prompt": "Chọn Hán tự có nghĩa “Gần đây, dạo này”.",
       "options": [
         "最听",
         "最斤",
@@ -1230,7 +1230,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 7",
-      "prompt": "Chọn Hán tự có phiên âm “yóujú” và nghĩa “Bưu điện”.",
+      "prompt": "Chọn Hán tự có nghĩa “Bưu điện”.",
       "options": [
         "那些",
         "邮局",
@@ -1248,7 +1248,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 7",
-      "prompt": "Chọn Hán tự có phiên âm “jiǔdiàn” và nghĩa “Khách sạn”.",
+      "prompt": "Chọn Hán tự có nghĩa “Khách sạn”.",
       "options": [
         "酒点",
         "酒占",
@@ -1266,7 +1266,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 7",
-      "prompt": "Chọn Hán tự có phiên âm “fàndiàn” và nghĩa “Nhà hàng”.",
+      "prompt": "Chọn Hán tự có nghĩa “Nhà hàng”.",
       "options": [
         "饭站",
         "饮店",
@@ -1284,7 +1284,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 7",
-      "prompt": "Chọn Hán tự có phiên âm “gōngsī” và nghĩa “Công ty”.",
+      "prompt": "Chọn Hán tự có nghĩa “Công ty”.",
       "options": [
         "公斤",
         "公司",
@@ -1302,7 +1302,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 7",
-      "prompt": "Chọn Hán tự có phiên âm “yì jiā gōngsī” và nghĩa “Một công ty”.",
+      "prompt": "Chọn Hán tự có nghĩa “Một công ty”.",
       "options": [
         "一家公司",
         "二家公司",
@@ -1320,7 +1320,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 7",
-      "prompt": "Chọn Hán tự có phiên âm “shàng” và nghĩa “Trên, lên”.",
+      "prompt": "Chọn Hán tự có nghĩa “Trên, lên”.",
       "options": [
         "土",
         "上",
@@ -1338,7 +1338,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 7",
-      "prompt": "Chọn Hán tự có phiên âm “xià” và nghĩa “Dưới, xuống”.",
+      "prompt": "Chọn Hán tự có nghĩa “Dưới, xuống”.",
       "options": [
         "下",
         "卡",
@@ -1356,7 +1356,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 7",
-      "prompt": "Chọn Hán tự có phiên âm “shǒu” và nghĩa “Tay”.",
+      "prompt": "Chọn Hán tự có nghĩa “Tay”.",
       "options": [
         "手",
         "掌",
@@ -1374,7 +1374,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 7",
-      "prompt": "Chọn Hán tự có phiên âm “gōnglǐ” và nghĩa “Kilômét”.",
+      "prompt": "Chọn Hán tự có nghĩa “Kilômét”.",
       "options": [
         "公司",
         "公斤",
@@ -1392,7 +1392,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 7",
-      "prompt": "Chọn Hán tự có phiên âm “zǒu” và nghĩa “Đi”.",
+      "prompt": "Chọn Hán tự có nghĩa “Đi”.",
       "options": [
         "赶",
         "起",
@@ -1410,7 +1410,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 7",
-      "prompt": "Chọn Hán tự có phiên âm “zuǒ” và nghĩa “Trái”.",
+      "prompt": "Chọn Hán tự có nghĩa “Trái”.",
       "options": [
         "左",
         "圭",
@@ -1428,7 +1428,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 7",
-      "prompt": "Chọn Hán tự có phiên âm “yòu” và nghĩa “Phải”.",
+      "prompt": "Chọn Hán tự có nghĩa “Phải”.",
       "options": [
         "古",
         "石",
@@ -1446,7 +1446,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 7",
-      "prompt": "Chọn Hán tự có phiên âm “dōngbian” và nghĩa “Phía đông”.",
+      "prompt": "Chọn Hán tự có nghĩa “Phía đông”.",
       "options": [
         "陈边",
         "东边",
@@ -1464,7 +1464,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 7",
-      "prompt": "Chọn Hán tự có phiên âm “xībian” và nghĩa “Phía tây”.",
+      "prompt": "Chọn Hán tự có nghĩa “Phía tây”.",
       "options": [
         "晒边",
         "西力",
@@ -1482,7 +1482,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 7",
-      "prompt": "Chọn Hán tự có phiên âm “nánbian” và nghĩa “Phía nam”.",
+      "prompt": "Chọn Hán tự có nghĩa “Phía nam”.",
       "options": [
         "南劝",
         "献边",
@@ -1500,7 +1500,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 7",
-      "prompt": "Chọn Hán tự có phiên âm “běibian” và nghĩa “Phía bắc”.",
+      "prompt": "Chọn Hán tự có nghĩa “Phía bắc”.",
       "options": [
         "北功",
         "北边",
@@ -1518,7 +1518,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 7",
-      "prompt": "Chọn Hán tự có phiên âm “wǎng qián zǒu” và nghĩa “Đi về phía trước”.",
+      "prompt": "Chọn Hán tự có nghĩa “Đi về phía trước”.",
       "options": [
         "住前走",
         "柱前走",
@@ -1536,7 +1536,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 7",
-      "prompt": "Chọn Hán tự có phiên âm “wǎng zuǒ zǒu” và nghĩa “Đi về bên trái”.",
+      "prompt": "Chọn Hán tự có nghĩa “Đi về bên trái”.",
       "options": [
         "住左走",
         "往存走",
@@ -1554,7 +1554,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 7",
-      "prompt": "Chọn Hán tự có phiên âm “wǎng yòu zǒu” và nghĩa “Đi về bên phải”.",
+      "prompt": "Chọn Hán tự có nghĩa “Đi về bên phải”.",
       "options": [
         "住右走",
         "往后走",
@@ -1572,7 +1572,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 7",
-      "prompt": "Chọn Hán tự có phiên âm “zuǒ guǎi” và nghĩa “Rẽ trái”.",
+      "prompt": "Chọn Hán tự có nghĩa “Rẽ trái”.",
       "options": [
         "左拐",
         "左别",
@@ -1590,7 +1590,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 7",
-      "prompt": "Chọn Hán tự có phiên âm “yòu guǎi” và nghĩa “Rẽ phải”.",
+      "prompt": "Chọn Hán tự có nghĩa “Rẽ phải”.",
       "options": [
         "右另",
         "右拐",
@@ -1608,7 +1608,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 7",
-      "prompt": "Chọn Hán tự có phiên âm “Zhōngguó Yínháng” và nghĩa “Ngân hàng Trung Quốc”.",
+      "prompt": "Chọn Hán tự có nghĩa “Ngân hàng Trung Quốc”.",
       "options": [
         "中困银行",
         "中国银行",
@@ -1626,7 +1626,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 7",
-      "prompt": "Chọn Hán tự có phiên âm “Běijīng Yínháng” và nghĩa “Ngân hàng Bắc Kinh”.",
+      "prompt": "Chọn Hán tự có nghĩa “Ngân hàng Bắc Kinh”.",
       "options": [
         "兆京银行",
         "比京银行",
@@ -1644,7 +1644,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 7",
-      "prompt": "Chọn Hán tự có phiên âm “Sìchuān Fàndiàn” và nghĩa “Nhà hàng Tứ Xuyên”.",
+      "prompt": "Chọn Hán tự có nghĩa “Nhà hàng Tứ Xuyên”.",
       "options": [
         "回川饭店",
         "四川饭店",
@@ -1662,7 +1662,7 @@
     {
       "type": "choice",
       "title": "Từ mới bài 7",
-      "prompt": "Chọn Hán tự có phiên âm “Quánjiā Chāoshì” và nghĩa “Siêu thị FamilyMart”.",
+      "prompt": "Chọn Hán tự có nghĩa “Siêu thị FamilyMart”.",
       "options": [
         "全冢超市",
         "全逐超市",

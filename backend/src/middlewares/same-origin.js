@@ -7,7 +7,11 @@ export function requireSameOrigin(request, _response, next) {
     return;
   }
   const origin = request.get('origin');
-  const allowed = [env.appOrigin, ...(process.env.VERCEL && process.env.VERCEL_URL ? ['https://' + process.env.VERCEL_URL] : [])];
+  const allowed = [
+    env.appOrigin,
+    'https://tttnava.vercel.app',
+    ...(process.env.VERCEL && process.env.VERCEL_URL ? ['https://' + process.env.VERCEL_URL] : []),
+  ];
   if (origin && !allowed.includes(origin)) {
     next(new AppError(403, 'CSRF_ORIGIN', 'Yêu cầu không đến từ ứng dụng hợp lệ'));
     return;

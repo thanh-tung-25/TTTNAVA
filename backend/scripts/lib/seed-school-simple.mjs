@@ -31,10 +31,10 @@ export async function seedSchoolSimple(run,{postgres=false,content,foundations=f
  const groups=content.groups.filter(guide=>Boolean(guide.metadata.foundation)===foundations),options={postgres,ignore:true};
  if(foundations){
   const [year]=await run('SELECT id FROM school_years ORDER BY is_active DESC,sort_order,id LIMIT 1');assert(year,'Missing active school year');
-  const chapters=[],lessons=[],topics=[];
+  const chapters=[],lessons=[],topics=[],lessonSorts=new Map();
   for(const {metadata:g}of groups){
-   chapters.push([g.chapterId,year.id,g.grade,'year',g.subjectId,g.chapterName,g.chapterId,g.sortOrder,'Ôn kiến thức · Bộ bài tự biên soạn']);
-   for(const part of g.parts){topics.push([part.topicId,g.subjectId,g.grade,g.title,part.topicId,g.sortOrder]);lessons.push([part.id,g.chapterId,part.topicId,g.title,1]);}
+   chapters.push([g.chapterId,year.id,g.grade,g.semester||'year',g.subjectId,g.chapterName,g.chapterId,g.sortOrder,'Ôn kiến thức · Bộ bài tự biên soạn']);
+   for(const part of g.parts){const lessonSort=(lessonSorts.get(g.chapterId)||0)+1;lessonSorts.set(g.chapterId,lessonSort);topics.push([part.topicId,g.subjectId,g.grade,g.title,part.topicId,g.sortOrder]);lessons.push([part.id,g.chapterId,part.topicId,g.title,lessonSort]);}
   }
   await insertSchoolRows(run,'curriculum_chapters',['id','school_year_id','grade','semester','subject_id','name','slug','sort_order','book_label'],chapters,options);
   await insertSchoolRows(run,'topics',['id','subject_id','grade','name','slug','sort_order'],topics,options);

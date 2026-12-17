@@ -29344,362 +29344,1442 @@
       ]
     },
     {
-      "id": "school-math-6-l01",
+      "id": "toan-6-b01",
       "grade": 6,
       "subjectId": "toan",
-      "title": "Ôn kiến thức: Số tự nhiên, tập hợp và thứ tự phép tính",
-      "chapterId": "school-math-6-c01",
-      "chapterName": "Ôn kiến thức · Số tự nhiên, tập hợp và thứ tự phép tính",
-      "semester": "year",
+      "title": "Bài 1: Tập hợp",
+      "chapterId": "toan-6-c01",
+      "chapterName": "Ôn kiến thức · Chương I: Tập hợp các số tự nhiên",
+      "semester": "hk1",
       "sortOrder": 101,
       "foundation": true,
       "parts": [
         {
-          "id": "school-math-6-l01",
-          "topicId": "school-math-6-l01",
-          "title": "Số tự nhiên, tập hợp và thứ tự phép tính"
+          "id": "toan-6-b01",
+          "topicId": "toan-6-b01",
+          "title": "Bài 1: Tập hợp"
         }
       ]
     },
     {
-      "id": "school-math-6-l02",
+      "id": "toan-6-b02",
       "grade": 6,
       "subjectId": "toan",
-      "title": "Ôn kiến thức: Chia hết, ước chung và bội chung",
-      "chapterId": "school-math-6-c02",
-      "chapterName": "Ôn kiến thức · Chia hết, ước chung và bội chung",
-      "semester": "year",
-      "sortOrder": 102,
-      "foundation": true,
-      "parts": [
-        {
-          "id": "school-math-6-l02",
-          "topicId": "school-math-6-l02",
-          "title": "Chia hết, ước chung và bội chung"
-        }
-      ]
-    },
-    {
-      "id": "school-math-6-l03",
-      "grade": 6,
-      "subjectId": "toan",
-      "title": "Ôn kiến thức: Số nguyên và quy tắc dấu",
-      "chapterId": "school-math-6-c03",
-      "chapterName": "Ôn kiến thức · Số nguyên và quy tắc dấu",
-      "semester": "year",
-      "sortOrder": 103,
-      "foundation": true,
-      "parts": [
-        {
-          "id": "school-math-6-l03",
-          "topicId": "school-math-6-l03",
-          "title": "Số nguyên và quy tắc dấu"
-        }
-      ]
-    },
-    {
-      "id": "school-math-6-l04",
-      "grade": 6,
-      "subjectId": "toan",
-      "title": "Ôn kiến thức: Phân số và phép tính phân số",
-      "chapterId": "school-math-6-c04",
-      "chapterName": "Ôn kiến thức · Phân số và phép tính phân số",
-      "semester": "year",
-      "sortOrder": 104,
-      "foundation": true,
-      "parts": [
-        {
-          "id": "school-math-6-l04",
-          "topicId": "school-math-6-l04",
-          "title": "Phân số và phép tính phân số"
-        }
-      ]
-    },
-    {
-      "id": "school-math-6-l05",
-      "grade": 6,
-      "subjectId": "toan",
-      "title": "Ôn kiến thức: Số thập phân, tỉ số và phần trăm",
-      "chapterId": "school-math-6-c05",
-      "chapterName": "Ôn kiến thức · Số thập phân, tỉ số và phần trăm",
-      "semester": "year",
-      "sortOrder": 105,
-      "foundation": true,
-      "parts": [
-        {
-          "id": "school-math-6-l05",
-          "topicId": "school-math-6-l05",
-          "title": "Số thập phân, tỉ số và phần trăm"
-        }
-      ]
-    },
-    {
-      "id": "school-math-6-l06",
-      "grade": 6,
-      "subjectId": "toan",
-      "title": "Ôn kiến thức: Chu vi, diện tích các hình phẳng",
-      "chapterId": "school-math-6-c06",
-      "chapterName": "Ôn kiến thức · Chu vi, diện tích các hình phẳng",
-      "semester": "year",
-      "sortOrder": 106,
-      "foundation": true,
-      "parts": [
-        {
-          "id": "school-math-6-l06",
-          "topicId": "school-math-6-l06",
-          "title": "Chu vi, diện tích các hình phẳng"
-        }
-      ]
-    },
-    {
-      "id": "school-math-6-l07",
-      "grade": 6,
-      "subjectId": "toan",
-      "title": "Ôn kiến thức: Đoạn thẳng và trung điểm",
-      "chapterId": "school-math-6-c07",
-      "chapterName": "Ôn kiến thức · Đoạn thẳng và trung điểm",
-      "semester": "year",
-      "sortOrder": 107,
-      "foundation": true,
-      "parts": [
-        {
-          "id": "school-math-6-l07",
-          "topicId": "school-math-6-l07",
-          "title": "Đoạn thẳng và trung điểm"
-        }
-      ]
-    },
-    {
-      "id": "school-math-6-l08",
-      "grade": 6,
-      "subjectId": "toan",
-      "title": "Ôn kiến thức: Góc và số đo góc",
-      "chapterId": "school-math-6-c08",
-      "chapterName": "Ôn kiến thức · Góc và số đo góc",
-      "semester": "year",
-      "sortOrder": 108,
-      "foundation": true,
-      "parts": [
-        {
-          "id": "school-math-6-l08",
-          "topicId": "school-math-6-l08",
-          "title": "Góc và số đo góc"
-        }
-      ]
-    },
-    {
-      "id": "school-math-6-l09",
-      "grade": 6,
-      "subjectId": "toan",
-      "title": "Ôn kiến thức: Bảng số liệu và biểu đồ",
-      "chapterId": "school-math-6-c09",
-      "chapterName": "Ôn kiến thức · Bảng số liệu và biểu đồ",
-      "semester": "year",
-      "sortOrder": 109,
-      "foundation": true,
-      "parts": [
-        {
-          "id": "school-math-6-l09",
-          "topicId": "school-math-6-l09",
-          "title": "Bảng số liệu và biểu đồ"
-        }
-      ]
-    },
-    {
-      "id": "school-math-6-l10",
-      "grade": 6,
-      "subjectId": "toan",
-      "title": "Ôn kiến thức: Khả năng xảy ra và xác suất thực nghiệm",
-      "chapterId": "school-math-6-c10",
-      "chapterName": "Ôn kiến thức · Khả năng xảy ra và xác suất thực nghiệm",
-      "semester": "year",
-      "sortOrder": 110,
-      "foundation": true,
-      "parts": [
-        {
-          "id": "school-math-6-l10",
-          "topicId": "school-math-6-l10",
-          "title": "Khả năng xảy ra và xác suất thực nghiệm"
-        }
-      ]
-    },
-    {
-      "id": "school-math-7-l01",
-      "grade": 7,
-      "subjectId": "toan",
-      "title": "Ôn kiến thức: Số hữu tỉ và phép tính",
-      "chapterId": "school-math-7-c01",
-      "chapterName": "Ôn kiến thức · Số hữu tỉ và phép tính",
-      "semester": "year",
+      "title": "Bài 2: Cách ghi số tự nhiên",
+      "chapterId": "toan-6-c01",
+      "chapterName": "Ôn kiến thức · Chương I: Tập hợp các số tự nhiên",
+      "semester": "hk1",
       "sortOrder": 101,
       "foundation": true,
       "parts": [
         {
-          "id": "school-math-7-l01",
-          "topicId": "school-math-7-l01",
-          "title": "Số hữu tỉ và phép tính"
+          "id": "toan-6-b02",
+          "topicId": "toan-6-b02",
+          "title": "Bài 2: Cách ghi số tự nhiên"
         }
       ]
     },
     {
-      "id": "school-math-7-l02",
-      "grade": 7,
+      "id": "toan-6-b03",
+      "grade": 6,
       "subjectId": "toan",
-      "title": "Ôn kiến thức: Căn bậc hai số học và số thực",
-      "chapterId": "school-math-7-c02",
-      "chapterName": "Ôn kiến thức · Căn bậc hai số học và số thực",
-      "semester": "year",
+      "title": "Bài 3: Thứ tự trong tập hợp các số tự nhiên",
+      "chapterId": "toan-6-c01",
+      "chapterName": "Ôn kiến thức · Chương I: Tập hợp các số tự nhiên",
+      "semester": "hk1",
+      "sortOrder": 101,
+      "foundation": true,
+      "parts": [
+        {
+          "id": "toan-6-b03",
+          "topicId": "toan-6-b03",
+          "title": "Bài 3: Thứ tự trong tập hợp các số tự nhiên"
+        }
+      ]
+    },
+    {
+      "id": "toan-6-b04",
+      "grade": 6,
+      "subjectId": "toan",
+      "title": "Bài 4: Phép cộng và phép trừ số tự nhiên",
+      "chapterId": "toan-6-c01",
+      "chapterName": "Ôn kiến thức · Chương I: Tập hợp các số tự nhiên",
+      "semester": "hk1",
+      "sortOrder": 101,
+      "foundation": true,
+      "parts": [
+        {
+          "id": "toan-6-b04",
+          "topicId": "toan-6-b04",
+          "title": "Bài 4: Phép cộng và phép trừ số tự nhiên"
+        }
+      ]
+    },
+    {
+      "id": "toan-6-b05",
+      "grade": 6,
+      "subjectId": "toan",
+      "title": "Bài 5: Phép nhân và phép chia số tự nhiên",
+      "chapterId": "toan-6-c01",
+      "chapterName": "Ôn kiến thức · Chương I: Tập hợp các số tự nhiên",
+      "semester": "hk1",
+      "sortOrder": 101,
+      "foundation": true,
+      "parts": [
+        {
+          "id": "toan-6-b05",
+          "topicId": "toan-6-b05",
+          "title": "Bài 5: Phép nhân và phép chia số tự nhiên"
+        }
+      ]
+    },
+    {
+      "id": "toan-6-b06",
+      "grade": 6,
+      "subjectId": "toan",
+      "title": "Bài 6: Luỹ thừa với số mũ tự nhiên",
+      "chapterId": "toan-6-c01",
+      "chapterName": "Ôn kiến thức · Chương I: Tập hợp các số tự nhiên",
+      "semester": "hk1",
+      "sortOrder": 101,
+      "foundation": true,
+      "parts": [
+        {
+          "id": "toan-6-b06",
+          "topicId": "toan-6-b06",
+          "title": "Bài 6: Luỹ thừa với số mũ tự nhiên"
+        }
+      ]
+    },
+    {
+      "id": "toan-6-b07",
+      "grade": 6,
+      "subjectId": "toan",
+      "title": "Bài 7: Thứ tự thực hiện các phép tính",
+      "chapterId": "toan-6-c01",
+      "chapterName": "Ôn kiến thức · Chương I: Tập hợp các số tự nhiên",
+      "semester": "hk1",
+      "sortOrder": 101,
+      "foundation": true,
+      "parts": [
+        {
+          "id": "toan-6-b07",
+          "topicId": "toan-6-b07",
+          "title": "Bài 7: Thứ tự thực hiện các phép tính"
+        }
+      ]
+    },
+    {
+      "id": "toan-6-b08",
+      "grade": 6,
+      "subjectId": "toan",
+      "title": "Bài 8: Quan hệ chia hết và tính chất",
+      "chapterId": "toan-6-c02",
+      "chapterName": "Ôn kiến thức · Chương II: Tính chia hết trong tập hợp các số tự nhiên",
+      "semester": "hk1",
       "sortOrder": 102,
       "foundation": true,
       "parts": [
         {
-          "id": "school-math-7-l02",
-          "topicId": "school-math-7-l02",
-          "title": "Căn bậc hai số học và số thực"
+          "id": "toan-6-b08",
+          "topicId": "toan-6-b08",
+          "title": "Bài 8: Quan hệ chia hết và tính chất"
         }
       ]
     },
     {
-      "id": "school-math-7-l03",
-      "grade": 7,
+      "id": "toan-6-b09",
+      "grade": 6,
       "subjectId": "toan",
-      "title": "Ôn kiến thức: Tỉ lệ thức và dãy tỉ số bằng nhau",
-      "chapterId": "school-math-7-c03",
-      "chapterName": "Ôn kiến thức · Tỉ lệ thức và dãy tỉ số bằng nhau",
-      "semester": "year",
+      "title": "Bài 9: Dấu hiệu chia hết",
+      "chapterId": "toan-6-c02",
+      "chapterName": "Ôn kiến thức · Chương II: Tính chia hết trong tập hợp các số tự nhiên",
+      "semester": "hk1",
+      "sortOrder": 102,
+      "foundation": true,
+      "parts": [
+        {
+          "id": "toan-6-b09",
+          "topicId": "toan-6-b09",
+          "title": "Bài 9: Dấu hiệu chia hết"
+        }
+      ]
+    },
+    {
+      "id": "toan-6-b10",
+      "grade": 6,
+      "subjectId": "toan",
+      "title": "Bài 10: Số nguyên tố",
+      "chapterId": "toan-6-c02",
+      "chapterName": "Ôn kiến thức · Chương II: Tính chia hết trong tập hợp các số tự nhiên",
+      "semester": "hk1",
+      "sortOrder": 102,
+      "foundation": true,
+      "parts": [
+        {
+          "id": "toan-6-b10",
+          "topicId": "toan-6-b10",
+          "title": "Bài 10: Số nguyên tố"
+        }
+      ]
+    },
+    {
+      "id": "toan-6-b11",
+      "grade": 6,
+      "subjectId": "toan",
+      "title": "Bài 11: Ước chung. Ước chung lớn nhất",
+      "chapterId": "toan-6-c02",
+      "chapterName": "Ôn kiến thức · Chương II: Tính chia hết trong tập hợp các số tự nhiên",
+      "semester": "hk1",
+      "sortOrder": 102,
+      "foundation": true,
+      "parts": [
+        {
+          "id": "toan-6-b11",
+          "topicId": "toan-6-b11",
+          "title": "Bài 11: Ước chung. Ước chung lớn nhất"
+        }
+      ]
+    },
+    {
+      "id": "toan-6-b12",
+      "grade": 6,
+      "subjectId": "toan",
+      "title": "Bài 12: Bội chung. Bội chung nhỏ nhất",
+      "chapterId": "toan-6-c02",
+      "chapterName": "Ôn kiến thức · Chương II: Tính chia hết trong tập hợp các số tự nhiên",
+      "semester": "hk1",
+      "sortOrder": 102,
+      "foundation": true,
+      "parts": [
+        {
+          "id": "toan-6-b12",
+          "topicId": "toan-6-b12",
+          "title": "Bài 12: Bội chung. Bội chung nhỏ nhất"
+        }
+      ]
+    },
+    {
+      "id": "toan-6-b13",
+      "grade": 6,
+      "subjectId": "toan",
+      "title": "Bài 13: Tập hợp các số nguyên",
+      "chapterId": "toan-6-c03",
+      "chapterName": "Ôn kiến thức · Chương III: Số nguyên",
+      "semester": "hk1",
       "sortOrder": 103,
       "foundation": true,
       "parts": [
         {
-          "id": "school-math-7-l03",
-          "topicId": "school-math-7-l03",
-          "title": "Tỉ lệ thức và dãy tỉ số bằng nhau"
+          "id": "toan-6-b13",
+          "topicId": "toan-6-b13",
+          "title": "Bài 13: Tập hợp các số nguyên"
         }
       ]
     },
     {
-      "id": "school-math-7-l04",
-      "grade": 7,
+      "id": "toan-6-b14",
+      "grade": 6,
       "subjectId": "toan",
-      "title": "Ôn kiến thức: Đại lượng tỉ lệ thuận và tỉ lệ nghịch",
-      "chapterId": "school-math-7-c04",
-      "chapterName": "Ôn kiến thức · Đại lượng tỉ lệ thuận và tỉ lệ nghịch",
-      "semester": "year",
+      "title": "Bài 14: Phép cộng và phép trừ số nguyên",
+      "chapterId": "toan-6-c03",
+      "chapterName": "Ôn kiến thức · Chương III: Số nguyên",
+      "semester": "hk1",
+      "sortOrder": 103,
+      "foundation": true,
+      "parts": [
+        {
+          "id": "toan-6-b14",
+          "topicId": "toan-6-b14",
+          "title": "Bài 14: Phép cộng và phép trừ số nguyên"
+        }
+      ]
+    },
+    {
+      "id": "toan-6-b15",
+      "grade": 6,
+      "subjectId": "toan",
+      "title": "Bài 15: Quy tắc dấu ngoặc",
+      "chapterId": "toan-6-c03",
+      "chapterName": "Ôn kiến thức · Chương III: Số nguyên",
+      "semester": "hk1",
+      "sortOrder": 103,
+      "foundation": true,
+      "parts": [
+        {
+          "id": "toan-6-b15",
+          "topicId": "toan-6-b15",
+          "title": "Bài 15: Quy tắc dấu ngoặc"
+        }
+      ]
+    },
+    {
+      "id": "toan-6-b16",
+      "grade": 6,
+      "subjectId": "toan",
+      "title": "Bài 16: Phép nhân số nguyên",
+      "chapterId": "toan-6-c03",
+      "chapterName": "Ôn kiến thức · Chương III: Số nguyên",
+      "semester": "hk1",
+      "sortOrder": 103,
+      "foundation": true,
+      "parts": [
+        {
+          "id": "toan-6-b16",
+          "topicId": "toan-6-b16",
+          "title": "Bài 16: Phép nhân số nguyên"
+        }
+      ]
+    },
+    {
+      "id": "toan-6-b17",
+      "grade": 6,
+      "subjectId": "toan",
+      "title": "Bài 17: Phép chia hết. Ước và bội của một số nguyên",
+      "chapterId": "toan-6-c03",
+      "chapterName": "Ôn kiến thức · Chương III: Số nguyên",
+      "semester": "hk1",
+      "sortOrder": 103,
+      "foundation": true,
+      "parts": [
+        {
+          "id": "toan-6-b17",
+          "topicId": "toan-6-b17",
+          "title": "Bài 17: Phép chia hết. Ước và bội của một số nguyên"
+        }
+      ]
+    },
+    {
+      "id": "toan-6-b18",
+      "grade": 6,
+      "subjectId": "toan",
+      "title": "Bài 18: Hình tam giác đều. Hình vuông. Hình lục giác đều",
+      "chapterId": "toan-6-c04",
+      "chapterName": "Ôn kiến thức · Chương IV: Một số hình phẳng trong thực tiễn",
+      "semester": "hk1",
       "sortOrder": 104,
       "foundation": true,
       "parts": [
         {
-          "id": "school-math-7-l04",
-          "topicId": "school-math-7-l04",
-          "title": "Đại lượng tỉ lệ thuận và tỉ lệ nghịch"
+          "id": "toan-6-b18",
+          "topicId": "toan-6-b18",
+          "title": "Bài 18: Hình tam giác đều. Hình vuông. Hình lục giác đều"
         }
       ]
     },
     {
-      "id": "school-math-7-l05",
-      "grade": 7,
+      "id": "toan-6-b19",
+      "grade": 6,
       "subjectId": "toan",
-      "title": "Ôn kiến thức: Đa thức một biến",
-      "chapterId": "school-math-7-c05",
-      "chapterName": "Ôn kiến thức · Đa thức một biến",
-      "semester": "year",
+      "title": "Bài 19: Hình chữ nhật. Hình thoi. Hình bình hành. Hình thang cân",
+      "chapterId": "toan-6-c04",
+      "chapterName": "Ôn kiến thức · Chương IV: Một số hình phẳng trong thực tiễn",
+      "semester": "hk1",
+      "sortOrder": 104,
+      "foundation": true,
+      "parts": [
+        {
+          "id": "toan-6-b19",
+          "topicId": "toan-6-b19",
+          "title": "Bài 19: Hình chữ nhật. Hình thoi. Hình bình hành. Hình thang cân"
+        }
+      ]
+    },
+    {
+      "id": "toan-6-b20",
+      "grade": 6,
+      "subjectId": "toan",
+      "title": "Bài 20: Chu vi và diện tích của một số tứ giác đã học",
+      "chapterId": "toan-6-c04",
+      "chapterName": "Ôn kiến thức · Chương IV: Một số hình phẳng trong thực tiễn",
+      "semester": "hk1",
+      "sortOrder": 104,
+      "foundation": true,
+      "parts": [
+        {
+          "id": "toan-6-b20",
+          "topicId": "toan-6-b20",
+          "title": "Bài 20: Chu vi và diện tích của một số tứ giác đã học"
+        }
+      ]
+    },
+    {
+      "id": "toan-6-b21",
+      "grade": 6,
+      "subjectId": "toan",
+      "title": "Bài 21: Hình có trục đối xứng",
+      "chapterId": "toan-6-c05",
+      "chapterName": "Ôn kiến thức · Chương V: Tính đối xứng của hình phẳng trong tự nhiên",
+      "semester": "hk2",
       "sortOrder": 105,
       "foundation": true,
       "parts": [
         {
-          "id": "school-math-7-l05",
-          "topicId": "school-math-7-l05",
-          "title": "Đa thức một biến"
+          "id": "toan-6-b21",
+          "topicId": "toan-6-b21",
+          "title": "Bài 21: Hình có trục đối xứng"
         }
       ]
     },
     {
-      "id": "school-math-7-l06",
-      "grade": 7,
+      "id": "toan-6-b22",
+      "grade": 6,
       "subjectId": "toan",
-      "title": "Ôn kiến thức: Góc đối đỉnh, tia phân giác và đường thẳng song song",
-      "chapterId": "school-math-7-c06",
-      "chapterName": "Ôn kiến thức · Góc đối đỉnh, tia phân giác và đường thẳng song song",
-      "semester": "year",
+      "title": "Bài 22: Hình có tâm đối xứng",
+      "chapterId": "toan-6-c05",
+      "chapterName": "Ôn kiến thức · Chương V: Tính đối xứng của hình phẳng trong tự nhiên",
+      "semester": "hk2",
+      "sortOrder": 105,
+      "foundation": true,
+      "parts": [
+        {
+          "id": "toan-6-b22",
+          "topicId": "toan-6-b22",
+          "title": "Bài 22: Hình có tâm đối xứng"
+        }
+      ]
+    },
+    {
+      "id": "toan-6-b23",
+      "grade": 6,
+      "subjectId": "toan",
+      "title": "Bài 23: Mở rộng phân số. Phân số bằng nhau",
+      "chapterId": "toan-6-c06",
+      "chapterName": "Ôn kiến thức · Chương VI: Phân số",
+      "semester": "hk2",
       "sortOrder": 106,
       "foundation": true,
       "parts": [
         {
-          "id": "school-math-7-l06",
-          "topicId": "school-math-7-l06",
-          "title": "Góc đối đỉnh, tia phân giác và đường thẳng song song"
+          "id": "toan-6-b23",
+          "topicId": "toan-6-b23",
+          "title": "Bài 23: Mở rộng phân số. Phân số bằng nhau"
         }
       ]
     },
     {
-      "id": "school-math-7-l07",
-      "grade": 7,
+      "id": "toan-6-b24",
+      "grade": 6,
       "subjectId": "toan",
-      "title": "Ôn kiến thức: Tam giác và bất đẳng thức tam giác",
-      "chapterId": "school-math-7-c07",
-      "chapterName": "Ôn kiến thức · Tam giác và bất đẳng thức tam giác",
-      "semester": "year",
+      "title": "Bài 24: So sánh phân số. Hỗn số dương",
+      "chapterId": "toan-6-c06",
+      "chapterName": "Ôn kiến thức · Chương VI: Phân số",
+      "semester": "hk2",
+      "sortOrder": 106,
+      "foundation": true,
+      "parts": [
+        {
+          "id": "toan-6-b24",
+          "topicId": "toan-6-b24",
+          "title": "Bài 24: So sánh phân số. Hỗn số dương"
+        }
+      ]
+    },
+    {
+      "id": "toan-6-b25",
+      "grade": 6,
+      "subjectId": "toan",
+      "title": "Bài 25: Phép cộng và phép trừ phân số",
+      "chapterId": "toan-6-c06",
+      "chapterName": "Ôn kiến thức · Chương VI: Phân số",
+      "semester": "hk2",
+      "sortOrder": 106,
+      "foundation": true,
+      "parts": [
+        {
+          "id": "toan-6-b25",
+          "topicId": "toan-6-b25",
+          "title": "Bài 25: Phép cộng và phép trừ phân số"
+        }
+      ]
+    },
+    {
+      "id": "toan-6-b26",
+      "grade": 6,
+      "subjectId": "toan",
+      "title": "Bài 26: Phép nhân và phép chia phân số",
+      "chapterId": "toan-6-c06",
+      "chapterName": "Ôn kiến thức · Chương VI: Phân số",
+      "semester": "hk2",
+      "sortOrder": 106,
+      "foundation": true,
+      "parts": [
+        {
+          "id": "toan-6-b26",
+          "topicId": "toan-6-b26",
+          "title": "Bài 26: Phép nhân và phép chia phân số"
+        }
+      ]
+    },
+    {
+      "id": "toan-6-b27",
+      "grade": 6,
+      "subjectId": "toan",
+      "title": "Bài 27: Hai bài toán về phân số",
+      "chapterId": "toan-6-c06",
+      "chapterName": "Ôn kiến thức · Chương VI: Phân số",
+      "semester": "hk2",
+      "sortOrder": 106,
+      "foundation": true,
+      "parts": [
+        {
+          "id": "toan-6-b27",
+          "topicId": "toan-6-b27",
+          "title": "Bài 27: Hai bài toán về phân số"
+        }
+      ]
+    },
+    {
+      "id": "toan-6-b28",
+      "grade": 6,
+      "subjectId": "toan",
+      "title": "Bài 28: Số thập phân",
+      "chapterId": "toan-6-c07",
+      "chapterName": "Ôn kiến thức · Chương VII: Số thập phân",
+      "semester": "hk2",
       "sortOrder": 107,
       "foundation": true,
       "parts": [
         {
-          "id": "school-math-7-l07",
-          "topicId": "school-math-7-l07",
-          "title": "Tam giác và bất đẳng thức tam giác"
+          "id": "toan-6-b28",
+          "topicId": "toan-6-b28",
+          "title": "Bài 28: Số thập phân"
         }
       ]
     },
     {
-      "id": "school-math-7-l08",
-      "grade": 7,
+      "id": "toan-6-b29",
+      "grade": 6,
       "subjectId": "toan",
-      "title": "Ôn kiến thức: Các trường hợp bằng nhau của tam giác",
-      "chapterId": "school-math-7-c08",
-      "chapterName": "Ôn kiến thức · Các trường hợp bằng nhau của tam giác",
-      "semester": "year",
+      "title": "Bài 29: Tính toán với số thập phân",
+      "chapterId": "toan-6-c07",
+      "chapterName": "Ôn kiến thức · Chương VII: Số thập phân",
+      "semester": "hk2",
+      "sortOrder": 107,
+      "foundation": true,
+      "parts": [
+        {
+          "id": "toan-6-b29",
+          "topicId": "toan-6-b29",
+          "title": "Bài 29: Tính toán với số thập phân"
+        }
+      ]
+    },
+    {
+      "id": "toan-6-b30",
+      "grade": 6,
+      "subjectId": "toan",
+      "title": "Bài 30: Làm tròn và ước lượng",
+      "chapterId": "toan-6-c07",
+      "chapterName": "Ôn kiến thức · Chương VII: Số thập phân",
+      "semester": "hk2",
+      "sortOrder": 107,
+      "foundation": true,
+      "parts": [
+        {
+          "id": "toan-6-b30",
+          "topicId": "toan-6-b30",
+          "title": "Bài 30: Làm tròn và ước lượng"
+        }
+      ]
+    },
+    {
+      "id": "toan-6-b31",
+      "grade": 6,
+      "subjectId": "toan",
+      "title": "Bài 31: Một số bài toán về tỉ số và tỉ số phần trăm",
+      "chapterId": "toan-6-c07",
+      "chapterName": "Ôn kiến thức · Chương VII: Số thập phân",
+      "semester": "hk2",
+      "sortOrder": 107,
+      "foundation": true,
+      "parts": [
+        {
+          "id": "toan-6-b31",
+          "topicId": "toan-6-b31",
+          "title": "Bài 31: Một số bài toán về tỉ số và tỉ số phần trăm"
+        }
+      ]
+    },
+    {
+      "id": "toan-6-b32",
+      "grade": 6,
+      "subjectId": "toan",
+      "title": "Bài 32: Điểm và đường thẳng",
+      "chapterId": "toan-6-c08",
+      "chapterName": "Ôn kiến thức · Chương VIII: Những hình hình học cơ bản",
+      "semester": "hk2",
       "sortOrder": 108,
       "foundation": true,
       "parts": [
         {
-          "id": "school-math-7-l08",
-          "topicId": "school-math-7-l08",
-          "title": "Các trường hợp bằng nhau của tam giác"
+          "id": "toan-6-b32",
+          "topicId": "toan-6-b32",
+          "title": "Bài 32: Điểm và đường thẳng"
         }
       ]
     },
     {
-      "id": "school-math-7-l09",
-      "grade": 7,
+      "id": "toan-6-b33",
+      "grade": 6,
       "subjectId": "toan",
-      "title": "Ôn kiến thức: Lăng trụ đứng và hình hộp",
-      "chapterId": "school-math-7-c09",
-      "chapterName": "Ôn kiến thức · Lăng trụ đứng và hình hộp",
-      "semester": "year",
+      "title": "Bài 33: Điểm nằm giữa hai điểm. Tia",
+      "chapterId": "toan-6-c08",
+      "chapterName": "Ôn kiến thức · Chương VIII: Những hình hình học cơ bản",
+      "semester": "hk2",
+      "sortOrder": 108,
+      "foundation": true,
+      "parts": [
+        {
+          "id": "toan-6-b33",
+          "topicId": "toan-6-b33",
+          "title": "Bài 33: Điểm nằm giữa hai điểm. Tia"
+        }
+      ]
+    },
+    {
+      "id": "toan-6-b34",
+      "grade": 6,
+      "subjectId": "toan",
+      "title": "Bài 34: Đoạn thẳng. Độ dài đoạn thẳng",
+      "chapterId": "toan-6-c08",
+      "chapterName": "Ôn kiến thức · Chương VIII: Những hình hình học cơ bản",
+      "semester": "hk2",
+      "sortOrder": 108,
+      "foundation": true,
+      "parts": [
+        {
+          "id": "toan-6-b34",
+          "topicId": "toan-6-b34",
+          "title": "Bài 34: Đoạn thẳng. Độ dài đoạn thẳng"
+        }
+      ]
+    },
+    {
+      "id": "toan-6-b35",
+      "grade": 6,
+      "subjectId": "toan",
+      "title": "Bài 35: Trung điểm của đoạn thẳng",
+      "chapterId": "toan-6-c08",
+      "chapterName": "Ôn kiến thức · Chương VIII: Những hình hình học cơ bản",
+      "semester": "hk2",
+      "sortOrder": 108,
+      "foundation": true,
+      "parts": [
+        {
+          "id": "toan-6-b35",
+          "topicId": "toan-6-b35",
+          "title": "Bài 35: Trung điểm của đoạn thẳng"
+        }
+      ]
+    },
+    {
+      "id": "toan-6-b36",
+      "grade": 6,
+      "subjectId": "toan",
+      "title": "Bài 36: Góc",
+      "chapterId": "toan-6-c08",
+      "chapterName": "Ôn kiến thức · Chương VIII: Những hình hình học cơ bản",
+      "semester": "hk2",
+      "sortOrder": 108,
+      "foundation": true,
+      "parts": [
+        {
+          "id": "toan-6-b36",
+          "topicId": "toan-6-b36",
+          "title": "Bài 36: Góc"
+        }
+      ]
+    },
+    {
+      "id": "toan-6-b37",
+      "grade": 6,
+      "subjectId": "toan",
+      "title": "Bài 37: Số đo góc",
+      "chapterId": "toan-6-c08",
+      "chapterName": "Ôn kiến thức · Chương VIII: Những hình hình học cơ bản",
+      "semester": "hk2",
+      "sortOrder": 108,
+      "foundation": true,
+      "parts": [
+        {
+          "id": "toan-6-b37",
+          "topicId": "toan-6-b37",
+          "title": "Bài 37: Số đo góc"
+        }
+      ]
+    },
+    {
+      "id": "toan-6-b38",
+      "grade": 6,
+      "subjectId": "toan",
+      "title": "Bài 38: Dữ liệu và thu thập dữ liệu",
+      "chapterId": "toan-6-c09",
+      "chapterName": "Ôn kiến thức · Chương IX: Dữ liệu và xác suất thực nghiệm",
+      "semester": "hk2",
       "sortOrder": 109,
       "foundation": true,
       "parts": [
         {
-          "id": "school-math-7-l09",
-          "topicId": "school-math-7-l09",
-          "title": "Lăng trụ đứng và hình hộp"
+          "id": "toan-6-b38",
+          "topicId": "toan-6-b38",
+          "title": "Bài 38: Dữ liệu và thu thập dữ liệu"
         }
       ]
     },
     {
-      "id": "school-math-7-l10",
+      "id": "toan-6-b39",
+      "grade": 6,
+      "subjectId": "toan",
+      "title": "Bài 39: Bảng thống kê và biểu đồ tranh",
+      "chapterId": "toan-6-c09",
+      "chapterName": "Ôn kiến thức · Chương IX: Dữ liệu và xác suất thực nghiệm",
+      "semester": "hk2",
+      "sortOrder": 109,
+      "foundation": true,
+      "parts": [
+        {
+          "id": "toan-6-b39",
+          "topicId": "toan-6-b39",
+          "title": "Bài 39: Bảng thống kê và biểu đồ tranh"
+        }
+      ]
+    },
+    {
+      "id": "toan-6-b40",
+      "grade": 6,
+      "subjectId": "toan",
+      "title": "Bài 40: Biểu đồ cột",
+      "chapterId": "toan-6-c09",
+      "chapterName": "Ôn kiến thức · Chương IX: Dữ liệu và xác suất thực nghiệm",
+      "semester": "hk2",
+      "sortOrder": 109,
+      "foundation": true,
+      "parts": [
+        {
+          "id": "toan-6-b40",
+          "topicId": "toan-6-b40",
+          "title": "Bài 40: Biểu đồ cột"
+        }
+      ]
+    },
+    {
+      "id": "toan-6-b41",
+      "grade": 6,
+      "subjectId": "toan",
+      "title": "Bài 41: Biểu đồ cột kép",
+      "chapterId": "toan-6-c09",
+      "chapterName": "Ôn kiến thức · Chương IX: Dữ liệu và xác suất thực nghiệm",
+      "semester": "hk2",
+      "sortOrder": 109,
+      "foundation": true,
+      "parts": [
+        {
+          "id": "toan-6-b41",
+          "topicId": "toan-6-b41",
+          "title": "Bài 41: Biểu đồ cột kép"
+        }
+      ]
+    },
+    {
+      "id": "toan-6-b42",
+      "grade": 6,
+      "subjectId": "toan",
+      "title": "Bài 42: Kết quả có thể và sự kiện trong trò chơi, thí nghiệm",
+      "chapterId": "toan-6-c09",
+      "chapterName": "Ôn kiến thức · Chương IX: Dữ liệu và xác suất thực nghiệm",
+      "semester": "hk2",
+      "sortOrder": 109,
+      "foundation": true,
+      "parts": [
+        {
+          "id": "toan-6-b42",
+          "topicId": "toan-6-b42",
+          "title": "Bài 42: Kết quả có thể và sự kiện trong trò chơi, thí nghiệm"
+        }
+      ]
+    },
+    {
+      "id": "toan-6-b43",
+      "grade": 6,
+      "subjectId": "toan",
+      "title": "Bài 43: Xác suất thực nghiệm",
+      "chapterId": "toan-6-c09",
+      "chapterName": "Ôn kiến thức · Chương IX: Dữ liệu và xác suất thực nghiệm",
+      "semester": "hk2",
+      "sortOrder": 109,
+      "foundation": true,
+      "parts": [
+        {
+          "id": "toan-6-b43",
+          "topicId": "toan-6-b43",
+          "title": "Bài 43: Xác suất thực nghiệm"
+        }
+      ]
+    },
+    {
+      "id": "toan-7-b01",
       "grade": 7,
       "subjectId": "toan",
-      "title": "Ôn kiến thức: Thống kê và xác suất đơn giản",
-      "chapterId": "school-math-7-c10",
-      "chapterName": "Ôn kiến thức · Thống kê và xác suất đơn giản",
-      "semester": "year",
+      "title": "Bài 1: Tập hợp các số hữu tỉ",
+      "chapterId": "toan-7-c01",
+      "chapterName": "Ôn kiến thức · Chương I: Số hữu tỉ",
+      "semester": "hk1",
+      "sortOrder": 101,
+      "foundation": true,
+      "parts": [
+        {
+          "id": "toan-7-b01",
+          "topicId": "toan-7-b01",
+          "title": "Bài 1: Tập hợp các số hữu tỉ"
+        }
+      ]
+    },
+    {
+      "id": "toan-7-b02",
+      "grade": 7,
+      "subjectId": "toan",
+      "title": "Bài 2: Cộng, trừ, nhân, chia số hữu tỉ",
+      "chapterId": "toan-7-c01",
+      "chapterName": "Ôn kiến thức · Chương I: Số hữu tỉ",
+      "semester": "hk1",
+      "sortOrder": 101,
+      "foundation": true,
+      "parts": [
+        {
+          "id": "toan-7-b02",
+          "topicId": "toan-7-b02",
+          "title": "Bài 2: Cộng, trừ, nhân, chia số hữu tỉ"
+        }
+      ]
+    },
+    {
+      "id": "toan-7-b03",
+      "grade": 7,
+      "subjectId": "toan",
+      "title": "Bài 3: Luỹ thừa với số mũ tự nhiên của một số hữu tỉ",
+      "chapterId": "toan-7-c01",
+      "chapterName": "Ôn kiến thức · Chương I: Số hữu tỉ",
+      "semester": "hk1",
+      "sortOrder": 101,
+      "foundation": true,
+      "parts": [
+        {
+          "id": "toan-7-b03",
+          "topicId": "toan-7-b03",
+          "title": "Bài 3: Luỹ thừa với số mũ tự nhiên của một số hữu tỉ"
+        }
+      ]
+    },
+    {
+      "id": "toan-7-b04",
+      "grade": 7,
+      "subjectId": "toan",
+      "title": "Bài 4: Thứ tự thực hiện các phép tính. Quy tắc chuyển vế",
+      "chapterId": "toan-7-c01",
+      "chapterName": "Ôn kiến thức · Chương I: Số hữu tỉ",
+      "semester": "hk1",
+      "sortOrder": 101,
+      "foundation": true,
+      "parts": [
+        {
+          "id": "toan-7-b04",
+          "topicId": "toan-7-b04",
+          "title": "Bài 4: Thứ tự thực hiện các phép tính. Quy tắc chuyển vế"
+        }
+      ]
+    },
+    {
+      "id": "toan-7-b05",
+      "grade": 7,
+      "subjectId": "toan",
+      "title": "Bài 5: Làm quen với số thập phân vô hạn tuần hoàn",
+      "chapterId": "toan-7-c02",
+      "chapterName": "Ôn kiến thức · Chương II: Số thực",
+      "semester": "hk1",
+      "sortOrder": 102,
+      "foundation": true,
+      "parts": [
+        {
+          "id": "toan-7-b05",
+          "topicId": "toan-7-b05",
+          "title": "Bài 5: Làm quen với số thập phân vô hạn tuần hoàn"
+        }
+      ]
+    },
+    {
+      "id": "toan-7-b06",
+      "grade": 7,
+      "subjectId": "toan",
+      "title": "Bài 6: Số vô tỉ. Căn bậc hai số học",
+      "chapterId": "toan-7-c02",
+      "chapterName": "Ôn kiến thức · Chương II: Số thực",
+      "semester": "hk1",
+      "sortOrder": 102,
+      "foundation": true,
+      "parts": [
+        {
+          "id": "toan-7-b06",
+          "topicId": "toan-7-b06",
+          "title": "Bài 6: Số vô tỉ. Căn bậc hai số học"
+        }
+      ]
+    },
+    {
+      "id": "toan-7-b07",
+      "grade": 7,
+      "subjectId": "toan",
+      "title": "Bài 7: Tập hợp các số thực",
+      "chapterId": "toan-7-c02",
+      "chapterName": "Ôn kiến thức · Chương II: Số thực",
+      "semester": "hk1",
+      "sortOrder": 102,
+      "foundation": true,
+      "parts": [
+        {
+          "id": "toan-7-b07",
+          "topicId": "toan-7-b07",
+          "title": "Bài 7: Tập hợp các số thực"
+        }
+      ]
+    },
+    {
+      "id": "toan-7-b08",
+      "grade": 7,
+      "subjectId": "toan",
+      "title": "Bài 8: Góc ở vị trí đặc biệt. Tia phân giác của một góc",
+      "chapterId": "toan-7-c03",
+      "chapterName": "Ôn kiến thức · Chương III: Góc và đường thẳng song song",
+      "semester": "hk1",
+      "sortOrder": 103,
+      "foundation": true,
+      "parts": [
+        {
+          "id": "toan-7-b08",
+          "topicId": "toan-7-b08",
+          "title": "Bài 8: Góc ở vị trí đặc biệt. Tia phân giác của một góc"
+        }
+      ]
+    },
+    {
+      "id": "toan-7-b09",
+      "grade": 7,
+      "subjectId": "toan",
+      "title": "Bài 9: Hai đường thẳng song song và dấu hiệu nhận biết",
+      "chapterId": "toan-7-c03",
+      "chapterName": "Ôn kiến thức · Chương III: Góc và đường thẳng song song",
+      "semester": "hk1",
+      "sortOrder": 103,
+      "foundation": true,
+      "parts": [
+        {
+          "id": "toan-7-b09",
+          "topicId": "toan-7-b09",
+          "title": "Bài 9: Hai đường thẳng song song và dấu hiệu nhận biết"
+        }
+      ]
+    },
+    {
+      "id": "toan-7-b10",
+      "grade": 7,
+      "subjectId": "toan",
+      "title": "Bài 10: Tiên đề Euclid. Tính chất của hai đường thẳng song song",
+      "chapterId": "toan-7-c03",
+      "chapterName": "Ôn kiến thức · Chương III: Góc và đường thẳng song song",
+      "semester": "hk1",
+      "sortOrder": 103,
+      "foundation": true,
+      "parts": [
+        {
+          "id": "toan-7-b10",
+          "topicId": "toan-7-b10",
+          "title": "Bài 10: Tiên đề Euclid. Tính chất của hai đường thẳng song song"
+        }
+      ]
+    },
+    {
+      "id": "toan-7-b11",
+      "grade": 7,
+      "subjectId": "toan",
+      "title": "Bài 11: Định lí và chứng minh định lí",
+      "chapterId": "toan-7-c03",
+      "chapterName": "Ôn kiến thức · Chương III: Góc và đường thẳng song song",
+      "semester": "hk1",
+      "sortOrder": 103,
+      "foundation": true,
+      "parts": [
+        {
+          "id": "toan-7-b11",
+          "topicId": "toan-7-b11",
+          "title": "Bài 11: Định lí và chứng minh định lí"
+        }
+      ]
+    },
+    {
+      "id": "toan-7-b12",
+      "grade": 7,
+      "subjectId": "toan",
+      "title": "Bài 12: Tổng các góc trong một tam giác",
+      "chapterId": "toan-7-c04",
+      "chapterName": "Ôn kiến thức · Chương IV: Tam giác bằng nhau",
+      "semester": "hk1",
+      "sortOrder": 104,
+      "foundation": true,
+      "parts": [
+        {
+          "id": "toan-7-b12",
+          "topicId": "toan-7-b12",
+          "title": "Bài 12: Tổng các góc trong một tam giác"
+        }
+      ]
+    },
+    {
+      "id": "toan-7-b13",
+      "grade": 7,
+      "subjectId": "toan",
+      "title": "Bài 13: Hai tam giác bằng nhau. Trường hợp bằng nhau thứ nhất của tam giác",
+      "chapterId": "toan-7-c04",
+      "chapterName": "Ôn kiến thức · Chương IV: Tam giác bằng nhau",
+      "semester": "hk1",
+      "sortOrder": 104,
+      "foundation": true,
+      "parts": [
+        {
+          "id": "toan-7-b13",
+          "topicId": "toan-7-b13",
+          "title": "Bài 13: Hai tam giác bằng nhau. Trường hợp bằng nhau thứ nhất của tam giác"
+        }
+      ]
+    },
+    {
+      "id": "toan-7-b14",
+      "grade": 7,
+      "subjectId": "toan",
+      "title": "Bài 14: Trường hợp bằng nhau thứ hai và thứ ba của tam giác",
+      "chapterId": "toan-7-c04",
+      "chapterName": "Ôn kiến thức · Chương IV: Tam giác bằng nhau",
+      "semester": "hk1",
+      "sortOrder": 104,
+      "foundation": true,
+      "parts": [
+        {
+          "id": "toan-7-b14",
+          "topicId": "toan-7-b14",
+          "title": "Bài 14: Trường hợp bằng nhau thứ hai và thứ ba của tam giác"
+        }
+      ]
+    },
+    {
+      "id": "toan-7-b15",
+      "grade": 7,
+      "subjectId": "toan",
+      "title": "Bài 15: Các trường hợp bằng nhau của tam giác vuông",
+      "chapterId": "toan-7-c04",
+      "chapterName": "Ôn kiến thức · Chương IV: Tam giác bằng nhau",
+      "semester": "hk1",
+      "sortOrder": 104,
+      "foundation": true,
+      "parts": [
+        {
+          "id": "toan-7-b15",
+          "topicId": "toan-7-b15",
+          "title": "Bài 15: Các trường hợp bằng nhau của tam giác vuông"
+        }
+      ]
+    },
+    {
+      "id": "toan-7-b16",
+      "grade": 7,
+      "subjectId": "toan",
+      "title": "Bài 16: Tam giác cân. Đường trung trực của đoạn thẳng",
+      "chapterId": "toan-7-c04",
+      "chapterName": "Ôn kiến thức · Chương IV: Tam giác bằng nhau",
+      "semester": "hk1",
+      "sortOrder": 104,
+      "foundation": true,
+      "parts": [
+        {
+          "id": "toan-7-b16",
+          "topicId": "toan-7-b16",
+          "title": "Bài 16: Tam giác cân. Đường trung trực của đoạn thẳng"
+        }
+      ]
+    },
+    {
+      "id": "toan-7-b17",
+      "grade": 7,
+      "subjectId": "toan",
+      "title": "Bài 17: Thu thập và phân loại dữ liệu",
+      "chapterId": "toan-7-c05",
+      "chapterName": "Ôn kiến thức · Chương V: Thu thập và biểu diễn dữ liệu",
+      "semester": "hk1",
+      "sortOrder": 105,
+      "foundation": true,
+      "parts": [
+        {
+          "id": "toan-7-b17",
+          "topicId": "toan-7-b17",
+          "title": "Bài 17: Thu thập và phân loại dữ liệu"
+        }
+      ]
+    },
+    {
+      "id": "toan-7-b18",
+      "grade": 7,
+      "subjectId": "toan",
+      "title": "Bài 18: Biểu đồ hình quạt tròn",
+      "chapterId": "toan-7-c05",
+      "chapterName": "Ôn kiến thức · Chương V: Thu thập và biểu diễn dữ liệu",
+      "semester": "hk1",
+      "sortOrder": 105,
+      "foundation": true,
+      "parts": [
+        {
+          "id": "toan-7-b18",
+          "topicId": "toan-7-b18",
+          "title": "Bài 18: Biểu đồ hình quạt tròn"
+        }
+      ]
+    },
+    {
+      "id": "toan-7-b19",
+      "grade": 7,
+      "subjectId": "toan",
+      "title": "Bài 19: Biểu đồ đoạn thẳng",
+      "chapterId": "toan-7-c05",
+      "chapterName": "Ôn kiến thức · Chương V: Thu thập và biểu diễn dữ liệu",
+      "semester": "hk1",
+      "sortOrder": 105,
+      "foundation": true,
+      "parts": [
+        {
+          "id": "toan-7-b19",
+          "topicId": "toan-7-b19",
+          "title": "Bài 19: Biểu đồ đoạn thẳng"
+        }
+      ]
+    },
+    {
+      "id": "toan-7-b20",
+      "grade": 7,
+      "subjectId": "toan",
+      "title": "Bài 20: Tỉ lệ thức",
+      "chapterId": "toan-7-c06",
+      "chapterName": "Ôn kiến thức · Chương VI: Tỉ lệ thức và đại lượng tỉ lệ",
+      "semester": "hk2",
+      "sortOrder": 106,
+      "foundation": true,
+      "parts": [
+        {
+          "id": "toan-7-b20",
+          "topicId": "toan-7-b20",
+          "title": "Bài 20: Tỉ lệ thức"
+        }
+      ]
+    },
+    {
+      "id": "toan-7-b21",
+      "grade": 7,
+      "subjectId": "toan",
+      "title": "Bài 21: Tính chất của dãy tỉ số bằng nhau",
+      "chapterId": "toan-7-c06",
+      "chapterName": "Ôn kiến thức · Chương VI: Tỉ lệ thức và đại lượng tỉ lệ",
+      "semester": "hk2",
+      "sortOrder": 106,
+      "foundation": true,
+      "parts": [
+        {
+          "id": "toan-7-b21",
+          "topicId": "toan-7-b21",
+          "title": "Bài 21: Tính chất của dãy tỉ số bằng nhau"
+        }
+      ]
+    },
+    {
+      "id": "toan-7-b22",
+      "grade": 7,
+      "subjectId": "toan",
+      "title": "Bài 22: Đại lượng tỉ lệ thuận",
+      "chapterId": "toan-7-c06",
+      "chapterName": "Ôn kiến thức · Chương VI: Tỉ lệ thức và đại lượng tỉ lệ",
+      "semester": "hk2",
+      "sortOrder": 106,
+      "foundation": true,
+      "parts": [
+        {
+          "id": "toan-7-b22",
+          "topicId": "toan-7-b22",
+          "title": "Bài 22: Đại lượng tỉ lệ thuận"
+        }
+      ]
+    },
+    {
+      "id": "toan-7-b23",
+      "grade": 7,
+      "subjectId": "toan",
+      "title": "Bài 23: Đại lượng tỉ lệ nghịch",
+      "chapterId": "toan-7-c06",
+      "chapterName": "Ôn kiến thức · Chương VI: Tỉ lệ thức và đại lượng tỉ lệ",
+      "semester": "hk2",
+      "sortOrder": 106,
+      "foundation": true,
+      "parts": [
+        {
+          "id": "toan-7-b23",
+          "topicId": "toan-7-b23",
+          "title": "Bài 23: Đại lượng tỉ lệ nghịch"
+        }
+      ]
+    },
+    {
+      "id": "toan-7-b24",
+      "grade": 7,
+      "subjectId": "toan",
+      "title": "Bài 24: Biểu thức đại số",
+      "chapterId": "toan-7-c07",
+      "chapterName": "Ôn kiến thức · Chương VII: Biểu thức đại số và đa thức một biến",
+      "semester": "hk2",
+      "sortOrder": 107,
+      "foundation": true,
+      "parts": [
+        {
+          "id": "toan-7-b24",
+          "topicId": "toan-7-b24",
+          "title": "Bài 24: Biểu thức đại số"
+        }
+      ]
+    },
+    {
+      "id": "toan-7-b25",
+      "grade": 7,
+      "subjectId": "toan",
+      "title": "Bài 25: Đa thức một biến",
+      "chapterId": "toan-7-c07",
+      "chapterName": "Ôn kiến thức · Chương VII: Biểu thức đại số và đa thức một biến",
+      "semester": "hk2",
+      "sortOrder": 107,
+      "foundation": true,
+      "parts": [
+        {
+          "id": "toan-7-b25",
+          "topicId": "toan-7-b25",
+          "title": "Bài 25: Đa thức một biến"
+        }
+      ]
+    },
+    {
+      "id": "toan-7-b26",
+      "grade": 7,
+      "subjectId": "toan",
+      "title": "Bài 26: Phép cộng và phép trừ đa thức một biến",
+      "chapterId": "toan-7-c07",
+      "chapterName": "Ôn kiến thức · Chương VII: Biểu thức đại số và đa thức một biến",
+      "semester": "hk2",
+      "sortOrder": 107,
+      "foundation": true,
+      "parts": [
+        {
+          "id": "toan-7-b26",
+          "topicId": "toan-7-b26",
+          "title": "Bài 26: Phép cộng và phép trừ đa thức một biến"
+        }
+      ]
+    },
+    {
+      "id": "toan-7-b27",
+      "grade": 7,
+      "subjectId": "toan",
+      "title": "Bài 27: Phép nhân đa thức một biến",
+      "chapterId": "toan-7-c07",
+      "chapterName": "Ôn kiến thức · Chương VII: Biểu thức đại số và đa thức một biến",
+      "semester": "hk2",
+      "sortOrder": 107,
+      "foundation": true,
+      "parts": [
+        {
+          "id": "toan-7-b27",
+          "topicId": "toan-7-b27",
+          "title": "Bài 27: Phép nhân đa thức một biến"
+        }
+      ]
+    },
+    {
+      "id": "toan-7-b28",
+      "grade": 7,
+      "subjectId": "toan",
+      "title": "Bài 28: Phép chia đa thức một biến",
+      "chapterId": "toan-7-c07",
+      "chapterName": "Ôn kiến thức · Chương VII: Biểu thức đại số và đa thức một biến",
+      "semester": "hk2",
+      "sortOrder": 107,
+      "foundation": true,
+      "parts": [
+        {
+          "id": "toan-7-b28",
+          "topicId": "toan-7-b28",
+          "title": "Bài 28: Phép chia đa thức một biến"
+        }
+      ]
+    },
+    {
+      "id": "toan-7-b29",
+      "grade": 7,
+      "subjectId": "toan",
+      "title": "Bài 29: Làm quen với biến cố",
+      "chapterId": "toan-7-c08",
+      "chapterName": "Ôn kiến thức · Chương VIII: Làm quen với biến cố và xác suất của biến cố",
+      "semester": "hk2",
+      "sortOrder": 108,
+      "foundation": true,
+      "parts": [
+        {
+          "id": "toan-7-b29",
+          "topicId": "toan-7-b29",
+          "title": "Bài 29: Làm quen với biến cố"
+        }
+      ]
+    },
+    {
+      "id": "toan-7-b30",
+      "grade": 7,
+      "subjectId": "toan",
+      "title": "Bài 30: Làm quen với xác suất của biến cố",
+      "chapterId": "toan-7-c08",
+      "chapterName": "Ôn kiến thức · Chương VIII: Làm quen với biến cố và xác suất của biến cố",
+      "semester": "hk2",
+      "sortOrder": 108,
+      "foundation": true,
+      "parts": [
+        {
+          "id": "toan-7-b30",
+          "topicId": "toan-7-b30",
+          "title": "Bài 30: Làm quen với xác suất của biến cố"
+        }
+      ]
+    },
+    {
+      "id": "toan-7-b31",
+      "grade": 7,
+      "subjectId": "toan",
+      "title": "Bài 31: Quan hệ giữa góc và cạnh đối diện trong một tam giác",
+      "chapterId": "toan-7-c09",
+      "chapterName": "Ôn kiến thức · Chương IX: Quan hệ giữa các yếu tố trong một tam giác",
+      "semester": "hk2",
+      "sortOrder": 109,
+      "foundation": true,
+      "parts": [
+        {
+          "id": "toan-7-b31",
+          "topicId": "toan-7-b31",
+          "title": "Bài 31: Quan hệ giữa góc và cạnh đối diện trong một tam giác"
+        }
+      ]
+    },
+    {
+      "id": "toan-7-b32",
+      "grade": 7,
+      "subjectId": "toan",
+      "title": "Bài 32: Quan hệ giữa đường vuông góc và đường xiên",
+      "chapterId": "toan-7-c09",
+      "chapterName": "Ôn kiến thức · Chương IX: Quan hệ giữa các yếu tố trong một tam giác",
+      "semester": "hk2",
+      "sortOrder": 109,
+      "foundation": true,
+      "parts": [
+        {
+          "id": "toan-7-b32",
+          "topicId": "toan-7-b32",
+          "title": "Bài 32: Quan hệ giữa đường vuông góc và đường xiên"
+        }
+      ]
+    },
+    {
+      "id": "toan-7-b33",
+      "grade": 7,
+      "subjectId": "toan",
+      "title": "Bài 33: Quan hệ giữa ba cạnh của một tam giác",
+      "chapterId": "toan-7-c09",
+      "chapterName": "Ôn kiến thức · Chương IX: Quan hệ giữa các yếu tố trong một tam giác",
+      "semester": "hk2",
+      "sortOrder": 109,
+      "foundation": true,
+      "parts": [
+        {
+          "id": "toan-7-b33",
+          "topicId": "toan-7-b33",
+          "title": "Bài 33: Quan hệ giữa ba cạnh của một tam giác"
+        }
+      ]
+    },
+    {
+      "id": "toan-7-b34",
+      "grade": 7,
+      "subjectId": "toan",
+      "title": "Bài 34: Sự đồng quy của ba đường trung tuyến, ba đường phân giác trong một tam giác",
+      "chapterId": "toan-7-c09",
+      "chapterName": "Ôn kiến thức · Chương IX: Quan hệ giữa các yếu tố trong một tam giác",
+      "semester": "hk2",
+      "sortOrder": 109,
+      "foundation": true,
+      "parts": [
+        {
+          "id": "toan-7-b34",
+          "topicId": "toan-7-b34",
+          "title": "Bài 34: Sự đồng quy của ba đường trung tuyến, ba đường phân giác trong một tam giác"
+        }
+      ]
+    },
+    {
+      "id": "toan-7-b35",
+      "grade": 7,
+      "subjectId": "toan",
+      "title": "Bài 35: Sự đồng quy của ba đường trung trực, ba đường cao trong một tam giác",
+      "chapterId": "toan-7-c09",
+      "chapterName": "Ôn kiến thức · Chương IX: Quan hệ giữa các yếu tố trong một tam giác",
+      "semester": "hk2",
+      "sortOrder": 109,
+      "foundation": true,
+      "parts": [
+        {
+          "id": "toan-7-b35",
+          "topicId": "toan-7-b35",
+          "title": "Bài 35: Sự đồng quy của ba đường trung trực, ba đường cao trong một tam giác"
+        }
+      ]
+    },
+    {
+      "id": "toan-7-b36",
+      "grade": 7,
+      "subjectId": "toan",
+      "title": "Bài 36: Hình hộp chữ nhật và hình lập phương",
+      "chapterId": "toan-7-c10",
+      "chapterName": "Ôn kiến thức · Chương X: Một số hình khối trong thực tiễn",
+      "semester": "hk2",
       "sortOrder": 110,
       "foundation": true,
       "parts": [
         {
-          "id": "school-math-7-l10",
-          "topicId": "school-math-7-l10",
-          "title": "Thống kê và xác suất đơn giản"
+          "id": "toan-7-b36",
+          "topicId": "toan-7-b36",
+          "title": "Bài 36: Hình hộp chữ nhật và hình lập phương"
+        }
+      ]
+    },
+    {
+      "id": "toan-7-b37",
+      "grade": 7,
+      "subjectId": "toan",
+      "title": "Bài 37: Hình lăng trụ đứng tam giác và hình lăng trụ đứng tứ giác",
+      "chapterId": "toan-7-c10",
+      "chapterName": "Ôn kiến thức · Chương X: Một số hình khối trong thực tiễn",
+      "semester": "hk2",
+      "sortOrder": 110,
+      "foundation": true,
+      "parts": [
+        {
+          "id": "toan-7-b37",
+          "topicId": "toan-7-b37",
+          "title": "Bài 37: Hình lăng trụ đứng tam giác và hình lăng trụ đứng tứ giác"
         }
       ]
     },

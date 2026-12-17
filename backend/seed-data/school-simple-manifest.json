@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "guideCount": 1651,
-  "newQuestionCount": 17994,
+  "guideCount": 1711,
+  "newQuestionCount": 19793,
   "privateAssets": true,
   "files": [
     {
@@ -12,9 +12,9 @@
     },
     {
       "name": "math-foundations.json",
-      "sha256": "dc00481eeac902ec33ac0ea9d6cacd627f73ab3dac1e4bf27eb8cb87135ecd23",
-      "guides": 59,
-      "questions": 1542
+      "sha256": "008b34c15d8d06b645e2741dc420a8984fc71968357e22e3cd08aed4369261a8",
+      "guides": 119,
+      "questions": 3341
     },
     {
       "name": "languages.json",

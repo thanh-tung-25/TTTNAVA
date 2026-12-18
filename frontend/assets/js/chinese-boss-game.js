@@ -117,6 +117,6 @@ export async function renderChineseBossGame(host,profile){
   app.replaceChildren(panel,el('div',{class:'boss-result-actions'},[button('Thử lại',()=>renderSetup(),true),el('a',{class:'boss-button',href:'/pages/student/chinese/?level='+level,text:'Về hành trình HSK'})]));window.scrollTo({top:0,behavior:'smooth'});
  }
  app.replaceChildren(heading(),status);status.textContent='Đang tải từ vựng HSK '+level+'…';
- try{const response=await api('/api/v1/chinese/dictionary?'+new URLSearchParams({courseId:profile.course.id}));bank=response.data.words.filter(word=>word.hanzi&&word.meaning);status.textContent=`${bank.length} từ · HSK ${level}`;renderSetup();}
+ try{const response=await api('/api/v1/chinese/dictionary?'+new URLSearchParams({courseId:profile.course.id}));bank=response.data.words.filter(word=>word.hanzi&&word.meaning);status.textContent='';renderSetup();}
  catch(error){status.textContent=error.message;renderSetup();}
 }

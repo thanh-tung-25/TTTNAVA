@@ -1,5 +1,12 @@
 import {mountChineseDictionary} from './chinese-dictionary.js';
+const topbarStyle=()=>{
+ if(document.querySelector('link[data-chinese-topbar-style]'))return;
+ document.head.append(Object.assign(document.createElement('link'),{rel:'stylesheet',href:'/assets/css/chinese-topbar-course.css',dataset:{chineseTopbarStyle:''}}));
+};
 export function configureChinesePage(profile,params){
+ topbarStyle();
+ const pagebar=document.querySelector('.chinese-pagebar'),header=document.getElementById('app-header'),headerInner=header?.querySelector('.topbar-inner'),userTools=headerInner?.querySelector('.topbar-user');
+ if(pagebar&&header&&headerInner&&!headerInner.contains(pagebar)){header.classList.add('has-chinese-course');headerInner.insertBefore(pagebar,userTools);}
  const title=document.querySelector('.chinese-pagebar h1');
  if(title)title.textContent=profile.course.title||'Tiếng Trung HSK '+profile.course.level;
  document.body.classList.toggle('is-studying',params.has('set')||params.has('attempt'));

@@ -51,7 +51,7 @@ export async function renderChineseBossGame(host,profile){
   app.replaceChildren(heading(),el('section',{class:'boss-arena-preview'},[
    el('div',{class:'boss-preview-copy'},[el('span',{class:'boss-eyebrow',text:'ẢI HSK '+level}),el('h3',{text:boss}),el('p',{text:`${needed} từ · ${selected.hearts} tim`}),el('div',{class:'boss-reward-pill'},[el('span',{text:'Thắng: +1 💎/ngày'})])]),
    el('div',{class:'boss-dragon','aria-hidden':'true'},[el('span',{class:'boss-dragon-orb'}),el('span',{class:'boss-dragon-face',text:face}),el('span',{class:'boss-dragon-name',text:'BOSS'})]),
-  ]),el('div',{class:'boss-setup-grid'},[renderModePicker(),selection]),
+  ]),renderModePicker(),selection,
    status,button(busy?'Đang chuẩn bị…':'Bắt đầu trận đấu',startBattle,true),
   );
  }

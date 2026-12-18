@@ -10,9 +10,9 @@ const animals=[
 const bosses=['Long Vương Mây Tím','Hỏa Long','Thủ Lĩnh Băng Sơn','Rồng Ngọc Lục Bảo','Ma Vương Hán Tự','Long Vương Thiên Không'];
 const bossFaces=['🐲','🔥','🧊','🐉','👹','🌪️'];
 const modes=[
- {id:'meaning',name:'Hiểu nghĩa',icon:'👀',description:'Nhìn chữ Hán và tự gõ nghĩa tiếng Việt.',note:'Đang mở',available:true},
- {id:'pinyin',name:'Nghe pinyin',icon:'🎧',description:'Nghe phát âm rồi gõ pinyin bằng chữ Latin.',note:'Sắp mở',available:false},
- {id:'hanzi',name:'Viết chữ Hán',icon:'✍️',description:'Dùng bàn phím pinyin trong game để chọn chữ Hán.',note:'Sắp mở',available:false},
+ {id:'meaning',name:'Hiểu nghĩa',icon:'👀',note:'Đang mở',available:true},
+ {id:'pinyin',name:'Nghe pinyin',icon:'🎧',note:'Sắp mở',available:false},
+ {id:'hanzi',name:'Viết chữ Hán',icon:'✍️',note:'Sắp mở',available:false},
 ];
 const normalize=value=>String(value||'').normalize('NFD').replace(/\p{M}/gu,'').replace(/đ/giu,'d').toLocaleLowerCase('vi').replace(/[^\p{L}\p{N}\s]/gu,' ').trim().replace(/\s+/gu,' ');
 function meanings(word){return [...new Set([word.meaning,...String(word.meaning||'').split(/[,;，；/、]/u).map(part=>part.replace(/\([^)]*\)/gu,'').trim())].filter(Boolean).map(normalize).filter(Boolean))];}
@@ -25,34 +25,33 @@ export async function renderChineseBossGame(host,profile){
  const status=el('p',{class:'boss-live-status',role:'status','aria-live':'polite'});
  host.replaceChildren(app);
  function heading(){return el('header',{class:'boss-heading'},[
-  el('div',{class:'boss-heading-copy'},[el('span',{class:'boss-eyebrow',text:'ĐẤU TRƯỜNG · HSK '+level}),el('h2',{text:'Đấu trường thú HSK'}),el('p',{text:'Chọn kiểu trả lời và bạn đồng hành, nhìn chữ Hán rồi gõ nghĩa tiếng Việt để đánh bại boss.'})]),
+  el('div',{class:'boss-heading-copy'},[el('span',{class:'boss-eyebrow',text:'ĐẤU TRƯỜNG · HSK '+level}),el('h2',{text:'Đấu trường thú HSK'})]),
   el('img',{class:'boss-hero-art',src:'/assets/images/welcome/chinese-3d.webp',alt:'Các bạn thú cùng khám phá tiếng Trung',loading:'eager'}),
  ]);}
  function renderModePicker(){
   return el('section',{class:'boss-modes','aria-label':'Chọn kiểu trả lời'},[
-   el('div',{class:'boss-section-title'},[el('div',{},[el('span',{class:'boss-eyebrow',text:'CHỐT KIỂU TRẢ LỜI'}),el('h3',{text:'Trận này con trả lời bằng cách nào?'})]),el('span',{class:'boss-selection-note',text:'Chọn một lần, giữ nguyên bàn phím suốt trận'})]),
+   el('div',{class:'boss-section-title'},[el('div',{},[el('h3',{text:'Kiểu trả lời'})])]),
    el('div',{class:'boss-mode-grid'},modes.map(item=>{
     const active=mode===item.id,card=el('button',{type:'button',class:'boss-mode-card'+(active?' is-selected':''),'aria-pressed':String(active),onclick:()=>{if(!item.available||active)return;mode=item.id;renderSetup();}});
     if(!item.available)card.disabled=true;
-    card.append(el('span',{class:'boss-mode-icon','aria-hidden':'true',text:item.icon}),el('span',{class:'boss-mode-copy'},[el('strong',{text:item.name}),el('span',{text:item.description}),el('small',{class:'boss-mode-note',text:item.note})]));return card;
+    card.append(el('span',{class:'boss-mode-icon','aria-hidden':'true',text:item.icon}),el('span',{class:'boss-mode-copy'},[el('strong',{text:item.name}),el('small',{class:'boss-mode-note',text:item.note})]));return card;
    })),
   ]);
  }
  function renderSetup(){
   const animalGrid=el('div',{class:'boss-animal-grid'},animals.map(animal=>{
    const card=el('button',{type:'button',class:'boss-animal-card'+(selected.id===animal.id?' is-selected':''),'aria-pressed':String(selected.id===animal.id),onclick:()=>{selected=animal;localStorage.setItem('ttnava-boss-animal',animal.id);renderSetup();}});
-   card.append(el('span',{class:'boss-animal-glow'}),el('img',{src:animal.image,alt:'',width:104,height:112}),el('strong',{text:animal.name}),el('span',{class:'boss-animal-title',text:animal.title}),el('span',{class:'boss-animal-hearts',text:'♥'.repeat(animal.hearts)+'♡'.repeat(4-animal.hearts)}));
+   card.append(el('span',{class:'boss-animal-glow'}),el('img',{src:animal.image,alt:'',width:104,height:112}),el('strong',{text:animal.name}),el('span',{class:'boss-animal-hearts',text:'♥'.repeat(animal.hearts)+'♡'.repeat(4-animal.hearts)}));
    return card;
   }));
   const selection=el('section',{class:'boss-selection'},[
-   el('div',{class:'boss-section-title'},[el('div',{},[el('span',{class:'boss-eyebrow',text:'CHỌN ĐỒNG ĐỘI'}),el('h3',{text:'Ai sẽ cùng con vào trận?'})]),el('span',{class:'boss-selection-note',text:'Có thể đổi bạn thú trước mỗi trận'})]),
+   el('div',{class:'boss-section-title'},[el('div',{},[el('h3',{text:'Bạn đồng hành'})])]),
    animalGrid,
   ]);
   app.replaceChildren(heading(),el('section',{class:'boss-arena-preview'},[
-   el('div',{class:'boss-preview-copy'},[el('span',{class:'boss-eyebrow',text:'ẢI HSK '+level}),el('h3',{text:boss}),el('p',{text:`Trả lời đúng ${needed} từ · ${selected.hearts} trái tim`}),el('div',{class:'boss-reward-pill'},[el('span',{text:'Thắng trận nhận 1 💎 mỗi ngày'})])]),
+   el('div',{class:'boss-preview-copy'},[el('span',{class:'boss-eyebrow',text:'ẢI HSK '+level}),el('h3',{text:boss}),el('p',{text:`${needed} từ · ${selected.hearts} tim`}),el('div',{class:'boss-reward-pill'},[el('span',{text:'Thắng: +1 💎/ngày'})])]),
    el('div',{class:'boss-dragon','aria-hidden':'true'},[el('span',{class:'boss-dragon-orb'}),el('span',{class:'boss-dragon-face',text:face}),el('span',{class:'boss-dragon-name',text:'BOSS'})]),
-  ]),renderModePicker(),selection,
-   el('section',{class:'boss-howto'},[el('span',{text:'⚔'}),el('div',{},[el('strong',{text:'Cách chơi'}),el('p',{text:'Mỗi lượt chỉ cần gõ tiếng Việt. Trả lời sai thì mất một trái tim; có thể xem gợi ý pinyin sau khi kiểm tra.'})])]),
+  ]),el('div',{class:'boss-setup-grid'},[renderModePicker(),selection]),
    status,button(busy?'Đang chuẩn bị…':'Bắt đầu trận đấu',startBattle,true),
   );
  }
@@ -73,26 +72,26 @@ export async function renderChineseBossGame(host,profile){
   const heartRow=el('div',{class:'boss-heart-row','aria-label':hearts+' trái tim còn lại'},Array.from({length:selected.hearts},(_,n)=>el('span',{class:n<hearts?'is-alive':'is-lost',text:'♥','aria-hidden':'true'})));
   const answerInput=el('input',{class:'boss-answer-input',type:'text',lang:'vi',inputmode:'text',autocapitalize:'off',autocorrect:'off',autocomplete:'off',spellcheck:'false',enterkeyhint:'done',maxlength:'160',placeholder:'Gõ nghĩa tiếng Việt…','aria-label':'Gõ nghĩa tiếng Việt'});if(busy)answerInput.disabled=true;
   answerInput.addEventListener('keydown',event=>{if(event.key==='Enter'&&!busy){event.preventDefault();checkAnswer();}});
-  const challenge=el('section',{class:'boss-challenge'},[el('div',{class:'boss-challenge-top'},[el('span',{class:'boss-eyebrow',text:'NHÌN CHỮ HÁN · GÕ NGHĨA TIẾNG VIỆT'}),heartRow]),el('p',{class:'boss-hanzi',lang:'zh-CN',text:question.hanzi}),questionAudio(question.hanzi,{language:'zh-CN',label:'Nghe chữ Hán'}),el('label',{class:'boss-answer-label'},[el('span',{text:'Nghĩa tiếng Việt'}),answerInput]),
-   ...(showHint?[el('p',{class:'boss-hint',text:`Gợi ý: đọc là ${question.pinyin||'chưa có phiên âm'}. Con gõ lại nghĩa tiếng Việt nhé.`})]:[]),
-   el('p',{class:'boss-feedback'+(message?' is-visible':''),role:'status',text:message}),el('p',{class:'boss-keyboard-note',text:'Giữ bàn phím tiếng Việt suốt trận. Nhấn Enter để đánh.'}),button(busy?'Đang kiểm tra…':'Đánh',checkAnswer,true)]);
+  const challenge=el('section',{class:'boss-challenge'},[el('div',{class:'boss-challenge-top'},[el('span',{class:'boss-eyebrow',text:'GÕ NGHĨA'}),heartRow]),el('p',{class:'boss-hanzi',lang:'zh-CN',text:question.hanzi}),questionAudio(question.hanzi,{language:'zh-CN',label:'Nghe chữ Hán'}),answerInput,
+   ...(showHint?[el('p',{class:'boss-hint',text:`Gợi ý: ${question.pinyin||'chưa có phiên âm'}. Gõ lại nghĩa nhé.`})]:[]),
+   el('p',{class:'boss-feedback'+(message?' is-visible':''),role:'status',text:message}),el('p',{class:'boss-keyboard-note',text:'Enter để đánh.'}),button(busy?'Đang kiểm tra…':'Đánh',checkAnswer,true)]);
   app.replaceChildren(top,arena,challenge);
   challenge.querySelector('.boss-answer-input')?.focus({preventScroll:true});
  }
  async function checkAnswer(){
   if(busy)return;
   const input=app.querySelector('.boss-answer-input'),value=input?.value?.trim();
-  if(!value){input?.focus();const feedback=app.querySelector('.boss-feedback');if(feedback){feedback.textContent='Con hãy gõ nghĩa tiếng Việt trước khi đánh nhé.';feedback.classList.add('is-visible','is-warn');}return;}
+  if(!value){input?.focus();const feedback=app.querySelector('.boss-feedback');if(feedback){feedback.textContent='Gõ nghĩa tiếng Việt trước nhé.';feedback.classList.add('is-visible','is-warn');}return;}
   const question=questions[index],accepted=meanings(question),correct=accepted.includes(normalize(value));
-  if(correct){wrongTries=0;showHint=false;index++;if(index>=questions.length){await finishBattle(questions.map((q,n)=>'boss:'+q.id+':'+n));return;}renderBattle(`Đúng rồi! ${selected.name} ra đòn chính xác!`,'hit');return;}
+  if(correct){wrongTries=0;showHint=false;index++;if(index>=questions.length){await finishBattle(questions.map((q,n)=>'boss:'+q.id+':'+n));return;}renderBattle('Đúng rồi! Ra đòn!','hit');return;}
   wrongTries++;showHint=true;
-  if(selected.id==='bunny'&&wrongTries===1){renderBattle('Thỏ ngọc né đòn giúp con. Xem gợi ý rồi gõ lại nhé!','block');return;}
+  if(selected.id==='bunny'&&wrongTries===1){renderBattle('Thỏ né đòn! Xem gợi ý nhé.','block');return;}
   hearts=Math.max(0,hearts-1);if(hearts===0){renderLoss();return;}
-  renderBattle('Boss phản đòn! Xem gợi ý rồi thử lại nhé.','attack');
+  renderBattle('Sai rồi! Xem gợi ý nhé.','attack');
  }
  async function finishBattle(actions){
   if(!session||busy)return;busy=true;pendingActions=actions;
-  const feedback=app.querySelector('.boss-feedback');if(feedback){feedback.textContent='Boss đang tan biến…';feedback.classList.add('is-visible');}
+  const feedback=app.querySelector('.boss-feedback');if(feedback){feedback.textContent='Đang lưu thưởng…';feedback.classList.add('is-visible');}
   app.querySelectorAll('input,button').forEach(control=>{control.disabled=true;});
   try{
    const response=await api('/api/v1/experience/study-sessions/'+session.id+'/finish',{method:'POST',body:{actions}});
@@ -113,11 +112,11 @@ export async function renderChineseBossGame(host,profile){
   app.replaceChildren(panel,el('div',{class:'boss-result-actions'},actions));window.scrollTo({top:0,behavior:'smooth'});
  }
  function renderLoss(){
-  const panel=resultShell('is-loss','Boss mạnh quá rồi!','Con đã học thêm từ mới. Chọn bạn đồng hành rồi thử lại nhé.');
+  const panel=resultShell('is-loss','Boss mạnh quá rồi!','Chọn bạn thú rồi thử lại nhé.');
   const question=questions[index];if(question)panel.append(el('p',{class:'boss-answer-reveal',text:`${question.hanzi} · ${question.meaning}${question.pinyin?' · '+question.pinyin:''}`}));
   app.replaceChildren(panel,el('div',{class:'boss-result-actions'},[button('Thử lại',()=>renderSetup(),true),el('a',{class:'boss-button',href:'/pages/student/chinese/?level='+level,text:'Về hành trình HSK'})]));window.scrollTo({top:0,behavior:'smooth'});
  }
  app.replaceChildren(heading(),status);status.textContent='Đang tải từ vựng HSK '+level+'…';
- try{const response=await api('/api/v1/chinese/dictionary?'+new URLSearchParams({courseId:profile.course.id}));bank=response.data.words.filter(word=>word.hanzi&&word.meaning);status.textContent=`${bank.length} từ sẵn sàng · HSK ${level}`;renderSetup();}
+ try{const response=await api('/api/v1/chinese/dictionary?'+new URLSearchParams({courseId:profile.course.id}));bank=response.data.words.filter(word=>word.hanzi&&word.meaning);status.textContent=`${bank.length} từ · HSK ${level}`;renderSetup();}
  catch(error){status.textContent=error.message;renderSetup();}
 }

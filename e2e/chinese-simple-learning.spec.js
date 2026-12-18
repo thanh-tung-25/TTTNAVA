@@ -229,7 +229,7 @@ test('boss arena keeps Vietnamese input and rewards a win',async({page})=>{
  await expect(modes.nth(0)).toHaveAttribute('aria-pressed','true');await expect(modes.nth(0)).toBeEnabled();
  await expect(modes.nth(1)).toBeDisabled();await expect(modes.nth(2)).toBeDisabled();
  const cardLayout=await page.locator('.boss-mode-card').first().evaluate(card=>{const copy=card.querySelector('.boss-mode-copy'),name=copy.querySelector('strong');return {card:card.getBoundingClientRect().width,copy:copy.getBoundingClientRect().width,nameWidth:name.getBoundingClientRect().width,nameScroll:name.scrollWidth};});
- expect(cardLayout.copy).toBeGreaterThan(cardLayout.card*.7);
+ expect(cardLayout.copy).toBeGreaterThan(60);
  expect(cardLayout.nameScroll).toBeLessThanOrEqual(Math.ceil(cardLayout.nameWidth)+1);
  const actionAboveNav=selector=>page.locator(selector).evaluate(node=>{const nav=document.querySelector('.student-navigation')?.getBoundingClientRect(),limit=nav&&nav.top>innerHeight*.5?nav.top:innerHeight;return node.getBoundingClientRect().bottom<=limit+1;});
  if(page.viewportSize().width<=640)expect(await actionAboveNav('.boss-game > .boss-button.is-primary')).toBe(true);

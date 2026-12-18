@@ -19,7 +19,7 @@ test.beforeAll(async()=>{
 });
 test.afterAll(async()=>{server.closeAllConnections();await new Promise(resolve=>server.close(resolve));});
 async function mock(page){
- const state={active:null,created:[],fail:false,finished:false,courses:[course],selectedCourse:course,rankingRequests:[],rankingFail:false,rankings:{week:[],month:[],all:[]},errors:[]};page.on('pageerror',e=>state.errors.push(e.message));
+ const state={active:null,created:[],fail:false,finished:false,courses:[course],selectedCourse:course,rankingRequests:[],rankingFail:false,rankings:{week:[],month:[],all:[]},bossWords:[],bossSessionBody:null,bossFinishBody:null,errors:[]};page.on('pageerror',e=>state.errors.push(e.message));
  await page.addInitScript(()=>localStorage.setItem('ttnava-course','hsk-1'));
  await page.route('**/api/v1/**',async route=>{
   const req=route.request(),p=new URL(req.url()).pathname;let data={};
@@ -43,6 +43,9 @@ async function mock(page){
   else if(p.endsWith('/speaking/availability'))data={configured:false,reason:'Chưa bật chấm AI.'};
   else if(p.endsWith('/courses'))data=state.courses;
   else if(p.endsWith('/courses/orders'))data=[];
+  else if(p.endsWith('/chinese/dictionary'))data={count:state.bossWords.length,words:state.bossWords};
+  else if(p.endsWith('/experience/study-sessions')&&req.method()==='POST'){state.bossSessionBody=req.postDataJSON();data={id:'boss-session'};}
+  else if(p.endsWith('/experience/study-sessions/boss-session/finish')&&req.method()==='POST'){state.bossFinishBody=req.postDataJSON();data={reward:{earned:1,reason:'awarded'}};}
   else if(p.endsWith('/chinese/notebook')||p.endsWith('/chinese/history')||p.endsWith('/chinese/tests'))data=[];
   await route.fulfill({json:{data}});
  });return state;
@@ -69,7 +72,7 @@ test('HSK 1 shows all ten lessons and nests the original tools under three paren
  await expect(first.getByRole('link',{name:'Giao tiếp với AI',exact:true})).toBeHidden();
  await fits(page);await page.screenshot({path:'test-results/chinese-lessons-'+info.project.name+'.png'});
  const initial=page.url(),groups=[
-  ['Bài tập',['Quiz 20 câu'],['Luyện nghe','Luyện vận dụng','Bài đọc']],
+  ['Bài tập',['Quiz 20 câu'],['Gõ nghĩa tiếng Việt','Luyện nghe','Luyện vận dụng','Bài đọc']],
   ['Nhận mặt chữ',[],['Thẻ lật','Từ mới']],
   ['Luyện nói với AI',[],['Luyện nói theo bài','Giao tiếp với AI','Phố tiếng Trung']],
  ];
@@ -88,11 +91,11 @@ test('HSK 1 shows all ten lessons and nests the original tools under three paren
  await expect(page.locator('.chinese-course-tools')).toHaveCount(0);
  await expect(page.getByRole('link',{name:'Sổ từ',exact:true})).toBeHidden();
  await page.locator('.student-account summary').click();
- for(const name of ['Sổ từ','Kết quả học tập','Bài kiểm tra','Bài được giao'])await expect(page.getByRole('navigation',{name:'Tiện ích học tập'}).getByRole('link',{name,exact:true})).toBeVisible();
+ for(const name of ['Đấu trường thú HSK','Sổ từ','Kết quả học tập','Bài kiểm tra','Bài được giao'])await expect(page.getByRole('navigation',{name:'Tiện ích học tập'}).getByRole('link',{name,exact:true})).toBeVisible();
  await page.keyboard.press('Escape');
- for(const name of ['Khóa học','Bài học','Bài kiểm tra','Xếp hạng','Cá nhân'])await expect(page.locator('.student-primary-nav').getByRole('link',{name,exact:true})).toBeVisible();
- await expect(page.locator('.student-primary-nav')).toHaveAttribute('data-count','5');
- await expect(page.locator('.student-primary-nav').getByRole('link')).toHaveCount(5);
+ for(const name of ['Khóa học','Bài học','Đấu trường thú','Bài kiểm tra','Xếp hạng','Cá nhân'])await expect(page.locator('.student-primary-nav').getByRole('link',{name,exact:true})).toBeVisible();
+ await expect(page.locator('.student-primary-nav')).toHaveAttribute('data-count','6');
+ await expect(page.locator('.student-primary-nav').getByRole('link')).toHaveCount(6);
  await expect(page.locator('.student-primary-nav').getByRole('link',{name:'Ôn luyện',exact:true})).toHaveCount(0);
  await expect(page.locator('.chinese-level-picker,.chinese-welcome')).toHaveCount(0);
  expect(state.errors).toEqual([]);
@@ -207,7 +210,7 @@ test('Chinese diamond ranking opens from navigation and handles time ranges retr
  if(info.project.name.startsWith('mobile')){
   const viewport=page.viewportSize();
   await page.setViewportSize({width:320,height:680});const bounds=await page.locator('.student-primary-nav .nav-link').evaluateAll(nodes=>nodes.map(n=>{const r=n.getBoundingClientRect();return {left:r.left,right:r.right,top:r.top,width:r.width};}));
-  expect(bounds).toHaveLength(5);expect(bounds.every(r=>r.left>=0&&r.right<=320&&r.width>=44&&Math.abs(r.top-bounds[0].top)<1)).toBe(true);
+  expect(bounds).toHaveLength(6);expect(bounds.every(r=>r.left>=0&&r.right<=320&&r.width>=44&&Math.abs(r.top-bounds[0].top)<1)).toBe(true);
   await expect(page.locator('.rank-row').first()).toBeInViewport();await page.setViewportSize(viewport);
  }
  await fits(page);await page.screenshot({path:'test-results/chinese-ranking-'+info.project.name+'.png'});
@@ -217,8 +220,37 @@ test('Chinese diamond ranking opens from navigation and handles time ranges retr
  expect(state.rankingRequests.every(r=>r.program==='chinese')).toBe(true);expect(state.created).toHaveLength(0);expect(state.errors).toEqual([]);
 });
 
-test('non-Chinese courses keep four navigation items and the general leaderboard grade filter',async({page})=>{
+test('boss arena keeps Vietnamese input and rewards a win',async({page})=>{
+ const state=await mock(page);
+ state.bossWords=['你好','谢谢','老师','朋友','学生','苹果'].map((hanzi,n)=>({id:'boss-'+n,hanzi,pinyin:'pinyin-'+n,meaning:'Nghĩa '+n}));
+ await page.goto(origin+'/pages/student/chinese/?view=game');
+ await expect(page.locator('.boss-mode-card')).toHaveCount(3);
+ const modes=page.locator('.boss-mode-card');
+ await expect(modes.nth(0)).toHaveAttribute('aria-pressed','true');await expect(modes.nth(0)).toBeEnabled();
+ await expect(modes.nth(1)).toBeDisabled();await expect(modes.nth(2)).toBeDisabled();
+ expect(await page.locator('.boss-mode-copy').first().evaluate(node=>node.getBoundingClientRect().width)).toBeGreaterThan(110);
+ await page.getByRole('button',{name:'Bắt đầu trận đấu',exact:true}).click();
+ await expect(page.locator('.boss-hanzi')).toBeVisible();
+ const input=page.locator('.boss-answer-input');
+ await expect(input).toHaveAttribute('lang','vi');await expect(input).toHaveAttribute('inputmode','text');
+ const meanings=Object.fromEntries(state.bossWords.map(w=>[w.hanzi,w.meaning]));
+ await input.fill('câu trả lời sai');await input.press('Enter');
+ await expect(page.locator('.boss-hint')).toContainText('Gợi ý');await expect(page.locator('.boss-heart-row .is-lost')).toHaveCount(1);
+ for(let n=0;n<5;n++){
+  await expect(page.locator('.boss-hanzi')).toBeVisible();
+  const hanzi=await page.locator('.boss-hanzi').innerText(),answer=meanings[hanzi];
+  expect(answer).toBeTruthy();
+  const field=page.locator('.boss-answer-input');await field.fill(answer);await field.press('Enter');
+  if(n<4)await page.waitForFunction(prev=>document.querySelector('.boss-hanzi')?.textContent!==prev,hanzi);
+ }
+ await expect(page.locator('.boss-result.is-win')).toContainText('+1 kim cương');
+ expect(state.bossSessionBody).toEqual({activity:'lab',source_id:'chinese',unit:'boss'});
+ expect(state.bossFinishBody.actions).toHaveLength(5);
+ expect(state.bossFinishBody.actions.every(action=>/^boss:boss-\d+:\d+$/.test(action))).toBe(true);
+ await fits(page);expect(state.errors).toEqual([]);
+});
+test('non-Chinese courses keep six navigation items and the general leaderboard grade filter',async({page})=>{
  const state=await mock(page);state.selectedCourse={id:'grade-3',kind:'primary',level:3,title:'Lớp 3'};state.rankings.week=[{rank:1,profileId:'student',displayName:'Ngọc Anh',avatarKey:'meo',grade:3,diamonds:20}];
- await page.goto(origin+'/pages/student/leaderboard/');await expect(page.locator('.rank-row')).toHaveCount(1);await expect(page.locator('.student-primary-nav .nav-link')).toHaveCount(4);await expect(page.locator('#grade-filter')).toBeVisible();
+ await page.goto(origin+'/pages/student/leaderboard/');await expect(page.locator('.rank-row')).toHaveCount(1);await expect(page.locator('.student-primary-nav .nav-link')).toHaveCount(6);for(const name of ['Khóa học','Bài học','Quiz theo bài','Bài kiểm tra','Đề thi','Cá nhân'])await expect(page.locator('.student-primary-nav').getByRole('link',{name,exact:true})).toBeVisible();await expect(page.locator('#grade-filter')).toBeVisible();
  await page.locator('#grade-filter').selectOption('3');await expect.poll(()=>state.rankingRequests.at(-1)?.grade).toBe('3');expect(state.rankingRequests.every(r=>!r.program)).toBe(true);expect(state.errors).toEqual([]);
 });

@@ -10,7 +10,7 @@ const animals=[
 const bosses=['Long Vương Mây Tím','Hỏa Long','Thủ Lĩnh Băng Sơn','Rồng Ngọc Lục Bảo','Ma Vương Hán Tự','Long Vương Thiên Không'];
 const bossFaces=['🐲','🔥','🧊','🐉','👹','🌪️'];
 const modes=[
- {id:'meaning',name:'Hiểu nghĩa',icon:'👀',description:'Nhìn chữ Hán và tự gõ nghĩa tiếng Việt.',note:'Đang mở · Bàn phím tiếng Việt xuyên suốt trận',available:true},
+ {id:'meaning',name:'Hiểu nghĩa',icon:'👀',description:'Nhìn chữ Hán và tự gõ nghĩa tiếng Việt.',note:'Đang mở',available:true},
  {id:'pinyin',name:'Nghe pinyin',icon:'🎧',description:'Nghe phát âm rồi gõ pinyin bằng chữ Latin.',note:'Sắp mở',available:false},
  {id:'hanzi',name:'Viết chữ Hán',icon:'✍️',description:'Dùng bàn phím pinyin trong game để chọn chữ Hán.',note:'Sắp mở',available:false},
 ];
@@ -49,7 +49,7 @@ export async function renderChineseBossGame(host,profile){
    animalGrid,
   ]);
   app.replaceChildren(heading(),el('section',{class:'boss-arena-preview'},[
-   el('div',{class:'boss-preview-copy'},[el('span',{class:'boss-eyebrow',text:'ẢI HSK '+level}),el('h3',{text:boss}),el('p',{text:`Trả lời đúng ${needed} từ để phá khiên boss. Con có ${selected.hearts} trái tim.`}),el('div',{class:'boss-reward-pill'},[el('span',{text:'💎'}),el('span',{text:'Thắng trận nhận 1 kim cương mỗi ngày'})])]),
+   el('div',{class:'boss-preview-copy'},[el('span',{class:'boss-eyebrow',text:'ẢI HSK '+level}),el('h3',{text:boss}),el('p',{text:`Trả lời đúng ${needed} từ · ${selected.hearts} trái tim`}),el('div',{class:'boss-reward-pill'},[el('span',{text:'Thắng trận nhận 1 💎 mỗi ngày'})])]),
    el('div',{class:'boss-dragon','aria-hidden':'true'},[el('span',{class:'boss-dragon-orb'}),el('span',{class:'boss-dragon-face',text:face}),el('span',{class:'boss-dragon-name',text:'BOSS'})]),
   ]),renderModePicker(),selection,
    el('section',{class:'boss-howto'},[el('span',{text:'⚔'}),el('div',{},[el('strong',{text:'Cách chơi'}),el('p',{text:'Mỗi lượt chỉ cần gõ tiếng Việt. Trả lời sai thì mất một trái tim; có thể xem gợi ý pinyin sau khi kiểm tra.'})])]),
@@ -62,12 +62,12 @@ export async function renderChineseBossGame(host,profile){
    if(!bank.length){const response=await api('/api/v1/chinese/dictionary?'+new URLSearchParams({courseId:profile.course.id}));bank=response.data.words.filter(word=>word.hanzi&&word.meaning);}
    if(bank.length<needed)throw Error('Chưa đủ từ vựng cho trận boss ở cấp HSK này.');
    const started=await api('/api/v1/experience/study-sessions',{method:'POST',body:{activity:'lab',source_id:'chinese',unit:'boss'}});session=started.data;
-   questions=shuffled(bank).slice(0,needed);index=0;hearts=selected.hearts;wrongTries=0;showHint=false;pendingActions=null;busy=false;status.textContent='';renderBattle();
+   questions=shuffled(bank).slice(0,needed);index=0;hearts=selected.hearts;wrongTries=0;showHint=false;pendingActions=null;busy=false;status.textContent='';renderBattle();window.scrollTo({top:0,behavior:'smooth'});
   }catch(error){busy=false;status.textContent=error.message;renderSetup();}
  }
  function renderBattle(message='',effect=''){
   const remaining=Math.max(0,questions.length-index),hp=Math.round(remaining/questions.length*100),question=questions[index];
-  const top=el('header',{class:'boss-round-top'},[el('a',{href:'/pages/student/chinese/?level='+level,class:'boss-back',text:'← Bản đồ HSK'}),el('span',{class:'boss-eyebrow',text:'HSK '+level+' · '+boss+' · HIỂU NGHĨA'}),el('span',{class:'boss-turn-count',text:`TỪ ${Math.min(index+1,questions.length)} / ${questions.length}`})]);
+  const top=el('header',{class:'boss-round-top'},[el('a',{href:'/pages/student/chinese/?level='+level,class:'boss-back',text:'← Bản đồ HSK'}),el('span',{class:'boss-eyebrow',text:'HSK '+level+' · HIỂU NGHĨA'}),el('span',{class:'boss-turn-count',text:`TỪ ${Math.min(index+1,questions.length)} / ${questions.length}`})]);
   const arena=el('section',{class:'boss-battle-arena'+(effect?' is-'+effect:'')},[el('div',{class:'boss-battle-mascot'},[el('img',{src:selected.image,alt:selected.name}),el('span',{text:selected.name})]),el('div',{class:'boss-battle-enemy'},[el('span',{class:'boss-battle-spark',text:'✦'}),el('span',{class:'boss-battle-emoji',text:face}),el('strong',{text:boss}),el('div',{class:'boss-health-track',role:'progressbar','aria-label':'Khiên boss còn '+hp+'%','aria-valuemin':'0','aria-valuemax':'100','aria-valuenow':String(hp)},[el('span')]),el('small',{text:`KHIÊN ${hp}%`})])]);
   arena.querySelector('.boss-health-track span').style.width=hp+'%';
   const heartRow=el('div',{class:'boss-heart-row','aria-label':hearts+' trái tim còn lại'},Array.from({length:selected.hearts},(_,n)=>el('span',{class:n<hearts?'is-alive':'is-lost',text:'♥','aria-hidden':'true'})));
@@ -110,14 +110,14 @@ export async function renderChineseBossGame(host,profile){
   const panel=resultShell('is-win','Boss đã bị đánh bại!',errorText?'Trận thắng đã ghi nhận; phần thưởng đang chờ kết nối để lưu.':rewardText);
   if(errorText)panel.append(el('p',{class:'boss-save-error',text:errorText}));
   const actions=[];if(errorText&&pendingActions)actions.push(button('Thử lưu thưởng',()=>finishBattle(pendingActions),true));actions.push(button('Đấu lại',()=>{pendingActions=null;renderSetup();},!errorText),el('a',{class:'boss-button',href:'/pages/student/chinese/?level='+level,text:'Về hành trình HSK'}));
-  app.replaceChildren(heading(),panel,el('div',{class:'boss-result-actions'},actions));
+  app.replaceChildren(panel,el('div',{class:'boss-result-actions'},actions));window.scrollTo({top:0,behavior:'smooth'});
  }
  function renderLoss(){
   const panel=resultShell('is-loss','Boss mạnh quá rồi!','Con đã học thêm từ mới. Chọn bạn đồng hành rồi thử lại nhé.');
   const question=questions[index];if(question)panel.append(el('p',{class:'boss-answer-reveal',text:`${question.hanzi} · ${question.meaning}${question.pinyin?' · '+question.pinyin:''}`}));
-  app.replaceChildren(heading(),panel,el('div',{class:'boss-result-actions'},[button('Thử lại',()=>renderSetup(),true),el('a',{class:'boss-button',href:'/pages/student/chinese/?level='+level,text:'Về hành trình HSK'})]));
+  app.replaceChildren(panel,el('div',{class:'boss-result-actions'},[button('Thử lại',()=>renderSetup(),true),el('a',{class:'boss-button',href:'/pages/student/chinese/?level='+level,text:'Về hành trình HSK'})]));window.scrollTo({top:0,behavior:'smooth'});
  }
  app.replaceChildren(heading(),status);status.textContent='Đang tải từ vựng HSK '+level+'…';
- try{const response=await api('/api/v1/chinese/dictionary?'+new URLSearchParams({courseId:profile.course.id}));bank=response.data.words.filter(word=>word.hanzi&&word.meaning);status.textContent=`${bank.length} từ đã sẵn sàng cho hành trình HSK ${level}.`;renderSetup();}
+ try{const response=await api('/api/v1/chinese/dictionary?'+new URLSearchParams({courseId:profile.course.id}));bank=response.data.words.filter(word=>word.hanzi&&word.meaning);status.textContent=`${bank.length} từ sẵn sàng · HSK ${level}`;renderSetup();}
  catch(error){status.textContent=error.message;renderSetup();}
 }

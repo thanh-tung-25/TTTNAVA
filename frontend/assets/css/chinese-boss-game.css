@@ -23,4 +23,156 @@
 @media(prefers-reduced-motion:reduce){.boss-game *{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
 .boss-modes{margin-top:25px}.boss-mode-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.boss-mode-card{display:flex;align-items:center;gap:12px;min-height:92px;padding:14px 15px;text-align:left;border:1px solid #e6ddef;border-radius:20px;background:linear-gradient(160deg,#fff,#faf7ff);color:var(--boss-ink);box-shadow:inset 0 2px 0 #fff,0 4px 0 #e8e1ef;cursor:pointer;font:inherit;transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease}.boss-mode-card:hover:not(:disabled){transform:translateY(-2px);border-color:#c7b4e6}.boss-mode-card.is-selected{border-color:#8e6bc4;background:linear-gradient(160deg,#fff,#f3ecff);box-shadow:inset 0 2px 0 #fff,0 4px 0 #bda9db,0 0 0 3px #a58acb2e}.boss-mode-card:disabled{opacity:.58;cursor:not-allowed;box-shadow:inset 0 2px 0 #fff,0 3px 0 #ece7f1}.boss-mode-icon{display:grid;place-items:center;flex:0 0 44px;width:44px;height:44px;border-radius:15px;background:#f2eafd;font-size:1.35rem}.boss-mode-copy{display:flex;flex:1;min-width:0;flex-direction:column;gap:3px}.boss-mode-copy strong{font-size:.95rem}.boss-mode-copy span{color:var(--boss-muted);font-size:.74rem;line-height:1.45}.boss-mode-card .boss-mode-note{display:block;color:#7f6a9f;font-size:.62rem;font-weight:750;line-height:1.35}.boss-mode-card:disabled .boss-mode-note{color:#9a91a8}.boss-mode-card:focus-visible{outline:3px solid #9877cd;outline-offset:3px}.boss-modes+.boss-selection{margin-top:24px}.boss-keyboard-note{margin:0 0 10px;color:#9790a6;font-size:.73rem;text-align:center}.boss-feedback.is-warn{color:#a4594a;font-weight:750}
 @keyframes boss-enemy-hit{0%,100%{transform:none;filter:none}30%{transform:translateX(-7px) rotate(-5deg);filter:brightness(1.25)}65%{transform:translateX(6px) rotate(4deg)}}@keyframes boss-mascot-hit{0%,100%{transform:none}30%{transform:translateX(-6px)}65%{transform:translateX(5px)}}.boss-battle-arena.is-hit .boss-battle-emoji{animation:boss-enemy-hit .38s ease}.boss-battle-arena.is-hit .boss-battle-enemy{animation:boss-enemy-hit .38s ease}.boss-battle-arena.is-attack .boss-battle-mascot,.boss-battle-arena.is-block .boss-battle-mascot{animation:boss-mascot-hit .38s ease}.boss-battle-arena.is-block .boss-battle-mascot{filter:drop-shadow(0 0 12px #9b7bd3)}
-@media(max-width:640px){.boss-mode-grid{grid-template-columns:1fr}.boss-mode-card{min-height:74px;padding:11px 12px}.boss-mode-copy span{font-size:.72rem}}
+@media(max-width:1099px){
+ .boss-game{max-width:820px;padding:18px;border-radius:26px}
+ .boss-heading{min-height:0;padding:2px 4px 12px;gap:14px;align-items:center}
+ .boss-heading-copy{flex:1;min-width:0}
+ .boss-heading h2{margin:4px 0 3px;font-size:clamp(1.45rem,3.2vw,2rem);line-height:1.12}
+ .boss-heading p{font-size:.88rem;line-height:1.5}
+ .boss-hero-art{flex:none;width:104px;height:104px}
+ .boss-arena-preview{min-height:0;padding:14px 18px;gap:14px;border-radius:22px}
+ .boss-preview-copy{flex:1;min-width:0}
+ .boss-preview-copy h3{margin:4px 0;font-size:clamp(1.25rem,2.4vw,1.6rem)}
+ .boss-preview-copy>p{margin:0 0 8px;font-size:.88rem;line-height:1.5}
+ .boss-reward-pill{padding:6px 10px;font-size:.75rem}
+ .boss-dragon{flex:0 0 108px;height:108px}
+ .boss-dragon-orb{inset:8px}
+ .boss-dragon-face{font-size:4.4rem}
+ .boss-dragon-name{bottom:4px;padding:3px 8px;font-size:.52rem}
+ .boss-modes{margin-top:16px}
+ .boss-section-title{margin-bottom:8px;gap:10px;align-items:end}
+ .boss-section-title h3{font-size:1.05rem}
+ .boss-selection-note{font-size:.72rem}
+ .boss-mode-grid{gap:8px}
+ .boss-mode-card{min-height:0;padding:10px 12px;gap:10px;border-radius:17px;align-items:flex-start}
+ .boss-mode-icon{flex:0 0 38px;width:38px;height:38px;border-radius:12px;font-size:1.2rem}
+ .boss-mode-copy{gap:2px}
+ .boss-mode-copy strong{font-size:.88rem}
+ .boss-mode-copy span{font-size:.7rem;line-height:1.4}
+ .boss-mode-card .boss-mode-note{font-size:.58rem;line-height:1.25;margin-top:1px}
+ .boss-selection{margin-top:16px}
+ .boss-animal-grid{gap:10px}
+ .boss-animal-card{min-height:0;padding:10px 10px 12px;gap:3px;border-radius:18px}
+ .boss-animal-glow{top:7px;width:80px;height:74px}
+ .boss-animal-card img{width:82px;height:88px}
+ .boss-animal-card strong{font-size:.92rem}
+ .boss-animal-title{font-size:.68rem}
+ .boss-animal-hearts{margin-top:2px;font-size:.74rem}
+ .boss-howto{margin:14px 0;padding:10px 14px;gap:10px;border-radius:16px}
+ .boss-howto>span{width:36px;height:36px;border-radius:12px;font-size:1.05rem}
+ .boss-howto strong{font-size:.85rem;margin-bottom:1px}
+ .boss-howto p{font-size:.78rem;line-height:1.4}
+ .boss-live-status{margin:8px 0;font-size:.78rem}
+ .boss-game>.boss-button.is-primary{min-height:46px;padding:9px 16px;font-size:.98rem}
+ .boss-round-top{margin:0 0 10px;gap:8px;flex-wrap:nowrap}
+ .boss-round-top .boss-eyebrow{order:0;width:auto;min-width:0;font-size:.66rem;text-align:left;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+ .boss-back{font-size:.78rem}
+ .boss-turn-count{font-size:.74rem;white-space:nowrap}
+ .boss-battle-arena{gap:24px;min-height:0;padding:12px 16px;border-radius:20px}
+ .boss-battle-mascot,.boss-battle-enemy{min-width:100px;gap:2px}
+ .boss-battle-mascot img{width:78px;height:86px}
+ .boss-battle-emoji{font-size:4.2rem}
+ .boss-battle-mascot span,.boss-battle-enemy strong{font-size:.78rem}
+ .boss-battle-spark{top:-4px;right:10px;font-size:1.1rem}
+ .boss-health-track{width:140px;height:10px;margin-top:2px}
+ .boss-battle-enemy small{font-size:.56rem}
+ .boss-challenge{margin:10px auto 0;padding:14px 16px;border-radius:20px}
+ .boss-challenge-top{align-items:center;flex-direction:row;gap:8px}
+ .boss-challenge-top .boss-eyebrow{min-width:0;font-size:.64rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+ .boss-heart-row{align-self:auto;flex:none;gap:3px;font-size:.95rem}
+ .boss-hanzi{margin:4px 0 2px;font-size:clamp(2.7rem,6vw,3.4rem);line-height:1.05}
+ .boss-challenge>.question-audio,.boss-challenge>button[aria-label^="Nghe"]{margin:2px auto 4px;gap:.45rem}
+ body[data-role=student] .boss-challenge .question-audio button{min-height:34px;padding:5px 11px;font-size:.78rem;border-radius:11px}
+ .boss-challenge .question-audio [role=status]{font-size:.72rem}
+ .boss-answer-label{margin-top:4px}
+ .boss-answer-label>span{margin-bottom:3px;font-size:.72rem}
+ .boss-answer-input{min-height:42px;padding:8px 11px;font-size:.9rem;border-radius:12px}
+ .boss-hint{margin:2px 0 4px;padding:6px 9px;font-size:.74rem;line-height:1.35;border-radius:10px}
+ .boss-feedback{min-height:14px;margin:3px 0;font-size:.74rem;line-height:1.35}
+ .boss-keyboard-note{display:none}
+ body[data-role=student] .boss-game .boss-challenge .boss-button.is-primary{min-height:42px;padding:8px 14px;font-size:.94rem;border-radius:13px}
+ .boss-result{min-height:0;margin:2px auto 10px;padding:20px 18px;gap:4px;border-radius:22px}
+ .boss-result>img{width:90px;height:96px}
+ .boss-result h3{margin:2px 0;font-size:1.4rem}
+ .boss-result p{font-size:.86rem;line-height:1.5}
+ .boss-result-burst{top:10px;right:16px;font-size:2.2rem}
+ .boss-answer-reveal{margin-top:4px!important;padding:6px 10px;font-size:.78rem!important}
+ .boss-result-actions{flex-direction:row;flex-wrap:wrap;gap:8px}
+ .boss-result-actions .boss-button{flex:1;width:auto;min-width:140px;min-height:44px;padding:8px 12px;font-size:.88rem;border-radius:13px}
+}
+@media(max-width:640px){
+ .boss-game{max-width:none;padding:12px;border-radius:22px}
+ .boss-heading{min-height:0;padding:2px 2px 8px;gap:8px;align-items:center}
+ .boss-heading-copy{flex:1;min-width:0}
+ .boss-heading .boss-eyebrow{font-size:.58rem;letter-spacing:.08em}
+ .boss-heading h2{margin:2px 0 0;font-size:1.3rem;line-height:1.12}
+ .boss-heading p{display:none}
+ .boss-hero-art{flex:none;width:72px;height:72px}
+ .boss-arena-preview{min-height:0;padding:8px 10px;gap:8px;border-radius:18px}
+ .boss-preview-copy{flex:1;min-width:0}
+ .boss-preview-copy .boss-eyebrow{font-size:.56rem}
+ .boss-preview-copy h3{margin:2px 0;font-size:1.02rem;line-height:1.15}
+ .boss-preview-copy>p{margin:0 0 4px;font-size:.7rem;line-height:1.3}
+ .boss-reward-pill{padding:3px 7px;gap:4px;font-size:.6rem;line-height:1.25}
+ .boss-dragon{flex:0 0 60px;height:60px}
+ .boss-dragon-orb{inset:4px}
+ .boss-dragon-face{font-size:2.55rem}
+ .boss-dragon-name{bottom:2px;padding:2px 5px;font-size:.42rem}
+ .boss-modes{margin-top:8px}
+ .boss-section-title{margin-bottom:5px;gap:2px;align-items:flex-start;flex-direction:column}
+ .boss-section-title .boss-eyebrow,.boss-section-title .boss-selection-note{display:none}
+ .boss-section-title h3{margin:0;font-size:.92rem;line-height:1.2}
+ .boss-mode-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+ .boss-mode-card{flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:0;padding:6px 4px 7px;border-radius:14px;text-align:center}
+ .boss-mode-icon{flex:none;width:26px;height:26px;border-radius:9px;font-size:1rem}
+ .boss-mode-copy{flex:none;align-items:center;gap:2px;width:100%}
+ .boss-mode-copy strong{font-size:.72rem;line-height:1.25}
+ .boss-mode-copy span{display:none}
+ .boss-mode-card .boss-mode-note{font-size:.54rem;line-height:1.2;margin-top:0}
+ .boss-selection{margin-top:8px}
+ .boss-animal-grid{gap:6px}
+ .boss-animal-card{min-height:0;gap:2px;padding:6px 4px 7px;border-radius:15px}
+ .boss-animal-glow{top:4px;width:54px;height:48px}
+ .boss-animal-card img{width:56px;height:58px}
+ .boss-animal-card strong{font-size:.78rem;line-height:1.2}
+ .boss-animal-title{display:none}
+ .boss-animal-hearts{margin-top:0;font-size:.62rem;letter-spacing:.08em}
+ .boss-howto{display:none}
+ .boss-live-status{margin:3px 0 4px;font-size:.66rem;line-height:1.25}
+ body[data-role=student] .boss-game>.boss-button.is-primary{min-height:44px;padding:8px 14px;font-size:.95rem;border-radius:13px}
+ .boss-round-top{margin:0 0 7px;gap:6px;flex-wrap:nowrap}
+ .boss-round-top .boss-eyebrow{font-size:.56rem}
+ .boss-back{font-size:.74rem}
+ .boss-turn-count{font-size:.68rem}
+ .boss-battle-arena{gap:12px;min-height:0;padding:8px 10px;border-radius:18px}
+ .boss-battle-mascot,.boss-battle-enemy{min-width:78px;gap:1px}
+ .boss-battle-mascot img{width:58px;height:64px}
+ .boss-battle-emoji{font-size:3rem}
+ .boss-battle-mascot span,.boss-battle-enemy strong{font-size:.68rem}
+ .boss-battle-enemy{min-width:105px}
+ .boss-battle-spark{top:-2px;right:8px;font-size:.9rem}
+ .boss-health-track{width:100px;height:8px;margin-top:2px;border-width:1px}
+ .boss-battle-enemy small{font-size:.5rem;letter-spacing:.1em}
+ .boss-challenge{margin:7px auto 0;padding:10px 12px;border-radius:18px}
+ .boss-challenge-top{gap:6px}
+ .boss-challenge-top .boss-eyebrow{font-size:.56rem;letter-spacing:.03em}
+ .boss-heart-row{font-size:.85rem;gap:2px}
+ .boss-hanzi{margin:2px 0 0;font-size:clamp(2rem,9vw,2.5rem);line-height:1.05}
+ .boss-challenge>.question-audio,.boss-challenge>button[aria-label^="Nghe"]{margin:2px auto 3px;gap:.4rem}
+ body[data-role=student] .boss-challenge .question-audio button{min-height:30px;padding:3px 9px;font-size:.7rem;border-radius:9px}
+ .boss-challenge .question-audio [role=status]{font-size:.65rem}
+ .boss-answer-label{margin-top:3px}
+ .boss-answer-label>span{margin-bottom:2px;font-size:.66rem}
+ .boss-answer-input{min-height:38px;padding:6px 10px;font-size:.86rem;border-radius:11px}
+ .boss-hint{margin:2px 0 3px;padding:5px 8px;font-size:.68rem;line-height:1.3;border-radius:9px}
+ .boss-feedback{min-height:12px;margin:2px 0;font-size:.68rem;line-height:1.3}
+ body[data-role=student] .boss-game .boss-challenge .boss-button.is-primary{min-height:40px;padding:6px 12px;font-size:.9rem;border-radius:12px}
+ .boss-result{min-height:0;margin:2px auto 8px;padding:14px 12px;border-radius:20px;gap:3px}
+ .boss-result>img{width:76px;height:82px}
+ .boss-result h3{margin:2px 0;font-size:1.2rem}
+ .boss-result p{font-size:.78rem;line-height:1.4}
+ .boss-result-burst{top:8px;right:12px;font-size:1.8rem}
+ .boss-answer-reveal{margin-top:3px!important;padding:5px 8px;font-size:.72rem!important}
+ .boss-result-actions{flex-direction:row;flex-wrap:wrap;gap:6px}
+ .boss-result-actions .boss-button{flex:1;width:auto;min-width:0;min-height:40px;padding:6px 8px;font-size:.78rem;line-height:1.2;white-space:normal;border-radius:12px}
+}

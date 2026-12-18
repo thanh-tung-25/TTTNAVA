@@ -228,9 +228,14 @@ test('boss arena keeps Vietnamese input and rewards a win',async({page})=>{
  const modes=page.locator('.boss-mode-card');
  await expect(modes.nth(0)).toHaveAttribute('aria-pressed','true');await expect(modes.nth(0)).toBeEnabled();
  await expect(modes.nth(1)).toBeDisabled();await expect(modes.nth(2)).toBeDisabled();
- expect(await page.locator('.boss-mode-copy').first().evaluate(node=>node.getBoundingClientRect().width)).toBeGreaterThan(110);
+ const cardLayout=await page.locator('.boss-mode-card').first().evaluate(card=>{const copy=card.querySelector('.boss-mode-copy'),name=copy.querySelector('strong');return {card:card.getBoundingClientRect().width,copy:copy.getBoundingClientRect().width,nameWidth:name.getBoundingClientRect().width,nameScroll:name.scrollWidth};});
+ expect(cardLayout.copy).toBeGreaterThan(cardLayout.card*.7);
+ expect(cardLayout.nameScroll).toBeLessThanOrEqual(Math.ceil(cardLayout.nameWidth)+1);
+ const actionAboveNav=selector=>page.locator(selector).evaluate(node=>{const nav=document.querySelector('.student-navigation')?.getBoundingClientRect(),limit=nav&&nav.top>innerHeight*.5?nav.top:innerHeight;return node.getBoundingClientRect().bottom<=limit+1;});
+ if(page.viewportSize().width<=640)expect(await actionAboveNav('.boss-game > .boss-button.is-primary')).toBe(true);
  await page.getByRole('button',{name:'Bắt đầu trận đấu',exact:true}).click();
  await expect(page.locator('.boss-hanzi')).toBeVisible();
+ if(page.viewportSize().width<=640)expect(await actionAboveNav('.boss-challenge .boss-button.is-primary')).toBe(true);
  const input=page.locator('.boss-answer-input');
  await expect(input).toHaveAttribute('lang','vi');await expect(input).toHaveAttribute('inputmode','text');
  const meanings=Object.fromEntries(state.bossWords.map(w=>[w.hanzi,w.meaning]));

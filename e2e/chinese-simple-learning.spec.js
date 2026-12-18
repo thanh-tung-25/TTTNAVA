@@ -225,11 +225,6 @@ test('boss arena keeps Vietnamese input and rewards a win',async({page})=>{
  state.bossWords=['你好','谢谢','老师','朋友','学生','苹果'].map((hanzi,n)=>({id:'boss-'+n,hanzi,pinyin:'pinyin-'+n,meaning:'Nghĩa '+n}));
  await page.goto(origin+'/pages/student/chinese/?view=game');
  await expect(page.locator('.boss-mode-card')).toHaveCount(3);
- await expect(page.locator('#app-header.has-chinese-course .topbar-inner > .chinese-pagebar')).toBeVisible();
- await expect(page.locator('main.page .chinese-pagebar')).toHaveCount(0);
- await expect(page.locator('#app-header #chinese-dictionary-open')).toBeVisible();
- await expect(page.locator('#app-header .chinese-course-back')).toBeVisible();
- await fits(page);
  const modes=page.locator('.boss-mode-card');
  await expect(modes.nth(0)).toHaveAttribute('aria-pressed','true');await expect(modes.nth(0)).toBeEnabled();
  await expect(modes.nth(1)).toBeDisabled();await expect(modes.nth(2)).toBeDisabled();

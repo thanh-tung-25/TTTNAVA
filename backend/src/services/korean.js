@@ -4,10 +4,11 @@ import { query, withTransaction, dialectSql } from '../config/db.js';
 import { AppError, badRequest, notFound } from '../utils/errors.js';
 import { koreanBooks, koreanLessons } from '../data/korean-curriculum.js';
 import {insertLedger} from './ledger-service.js';
+import {generatePilot,checkQuestion} from './korean-question-generator.js';
 
 const parseJson=value=>typeof value==='string'?JSON.parse(value):value;
 const lessonStatuses=['outline','draft','review','published','archived'];
-const itemStatuses=['draft','review','published','archived'];
+const itemStatuses=['draft','review','pending_review','approved','published','rejected','archived'];
 const kinds=['vocabulary','grammar','dialogue','reading','question','writing'];
 const itemData=(value,kind)=>{
  if(!value||typeof value!=='object'||Array.isArray(value))throw badRequest('Dữ liệu mục học không hợp lệ.');
@@ -26,6 +27,16 @@ export function hangeulCourse(){return {title:'Nhập môn Hangeul',status:'publ
  {id:'syllables',title:'Cấu tạo âm tiết và quy tắc ghép chữ',cards:[['가','ㄱ + ㅏ'],['고','ㄱ + ㅗ'],['한','ㅎ + ㅏ + ㄴ'],['글','ㄱ + ㅡ + ㄹ']]},
  {id:'batchim',title:'Patchim và quy tắc phát âm',cards:[['받침','Phụ âm cuối âm tiết'],['ㄱ ㅋ ㄲ','Âm cuối thường quy về [k̚]'],['ㄴ','Âm cuối [n]'],['ㄷ ㅅ ㅈ ㅊ ㅌ ㅎ','Âm cuối thường quy về [t̚]'],['ㄹ','Âm cuối [l]'],['ㅁ','Âm cuối [m]'],['ㅂ ㅍ','Âm cuối thường quy về [p̚]'],['한국어','Nối phụ âm cuối sang nguyên âm đầu của âm tiết sau'],['국물','비음화 · thay đổi âm cuối trước phụ âm mũi'],['좋다','ㅎ có thể làm bật hơi phụ âm kế tiếp'],['같이','구개음화 · ㄷ/ㅌ trước 이']]}]};}
 export async function hangeulProgress(studentId){const [row]=await query('SELECT completed_sections,updated_at FROM korean_hangeul_progress WHERE student_id=?',[studentId]);return row?{completed_sections:parseJson(row.completed_sections),updated_at:row.updated_at}:{completed_sections:[]};}
+export async function hangeulQuestions(){const rows=await query("SELECT id,data FROM korean_items WHERE lesson_id IS NULL AND hangeul_section IS NOT NULL AND kind='question' AND status='published' ORDER BY position,id");return rows.map(row=>{const data=parseJson(row.data);delete data.accepted;delete data.explanation;return {id:row.id,data};});}
+export async function submitHangeulQuiz(studentId,answers){
+ if(!answers||typeof answers!=='object'||Array.isArray(answers))throw badRequest('Câu trả lời không hợp lệ.');
+ const rows=await query("SELECT id,data FROM korean_items WHERE lesson_id IS NULL AND hangeul_section IS NOT NULL AND kind='question' AND status='published' ORDER BY position,id");if(!rows.length)throw badRequest('Chưa có câu Hangeul được duyệt và xuất bản.');
+ const clean=value=>String(value??'').normalize('NFC').trim().replace(/\\s+/g,' ').toLocaleLowerCase('vi');let correct=0;
+ const questions=rows.map(row=>{const data=parseJson(row.data),ok=(data.accepted||[]).some(value=>clean(value)===clean(answers[row.id]));if(ok)correct++;return {id:row.id,data};});
+ const score=Math.round(correct/questions.length*10000)/100,id=randomUUID();let delta=0;
+ await withTransaction(async c=>{const run=async(sql,p=[]) => (await c.query(sql,p))[0];await run('SELECT id FROM profiles WHERE id=? FOR UPDATE',[studentId]);const [balance]=await run('SELECT COALESCE(SUM(amount),0) total FROM diamond_ledger WHERE profile_id=?',[studentId]);delta=score===100?3:score>=70?1:Number(balance.total)>=1?-1:0;await run('INSERT INTO korean_hangeul_attempts(id,student_id,answers,snapshot,score,total,correct,diamonds_delta) VALUES (?,?,?,?,?,?,?,?)',[id,studentId,JSON.stringify(answers),JSON.stringify(questions),score,questions.length,correct,delta]);if(delta)await insertLedger(c,{profileId:studentId,amount:delta,reason:score===100?'korean_perfect':score>=70?'korean_complete':'korean_low',refType:'korean_hangeul',refId:id});});
+ return {id,score,total:questions.length,correct,diamonds_delta:delta,results:questions.map(({id,data})=>({id,correct:(data.accepted||[]).some(value=>clean(value)===clean(answers[id])),explanation:data.explanation||''}))};
+}
 export async function saveHangeulProgress(studentId,body){const allowed=new Set(hangeulCourse().lessons.map(item=>item.id));if(!Array.isArray(body?.completed_sections)||body.completed_sections.some(id=>!allowed.has(id)))throw badRequest('Mục Hangeul không hợp lệ.');await query(dialectSql('INSERT INTO korean_hangeul_progress(student_id,completed_sections) VALUES (?,?) ON DUPLICATE KEY UPDATE completed_sections=VALUES(completed_sections),updated_at=CURRENT_TIMESTAMP(3)','INSERT INTO korean_hangeul_progress(student_id,completed_sections) VALUES (?,?) ON CONFLICT(student_id) DO UPDATE SET completed_sections=EXCLUDED.completed_sections,updated_at=CURRENT_TIMESTAMP'),[studentId,JSON.stringify([...new Set(body.completed_sections)])]);return {saved:true};}
 
 export async function catalog(admin=false,level=null){
@@ -40,7 +51,7 @@ export async function lesson(id,admin=false,studentId=null,includeAnswers=false)
  if(!row||(!admin&&row.status!=='published'))throw notFound('Không tìm thấy bài học.');
  const items=await query(`SELECT id,kind,position,data,status FROM korean_items WHERE lesson_id=? ${admin?'':'AND status=\'published\''} ORDER BY position,id`,[id]);
  const progress=studentId?(await query('SELECT read_items,updated_at FROM korean_progress WHERE student_id=? AND lesson_id=?',[studentId,id]))[0]||null:null;
- return {lesson:row,items:items.map(i=>{const data=parseJson(i.data);if(!admin&&!includeAnswers&&i.kind==='question'){delete data.accepted;delete data.explanation;}return {...i,data};}),progress:progress?{...progress,read_items:parseJson(progress.read_items)}:null};
+ return {lesson:row,items:items.map(i=>{const data=parseJson(i.data);if(!admin&&i.kind==='question'){if(!includeAnswers){delete data.accepted;delete data.explanation;}delete data.audio_text;}return {...i,data};}),progress:progress?{...progress,read_items:parseJson(progress.read_items)}:null};
 }
 export async function saveLesson(id,body){
  if(!lessonStatuses.includes(body?.status))throw badRequest('Trạng thái bài không hợp lệ.');
@@ -89,6 +100,60 @@ export async function progressSummary(studentId,level=1){
  const result=lessons.map(row=>{const content=itemMap.get(row.id)||{},review=reviewMap.get(row.id)||{},read=readMap.get(row.id)||{},attempt=attemptMap.get(row.id)||{};const totalWords=content.vocabulary||0,studiedWords=Number(review.studied||0),rememberedWords=Number(review.remembered||0),readTotal=(content.grammar||0)+(content.dialogue||0)+(content.reading||0),readDone=Math.min(Number(read.read_count||0),readTotal),lessonTotal=totalWords+readTotal,lessonDone=Math.min(studiedWords,totalWords)+readDone,pct=lessonTotal?Math.floor(lessonDone*100/lessonTotal):null;total+=lessonTotal;done+=lessonDone;return {id:row.id,book_id:row.book_id,book_title:row.book_title,book_position:row.book_position,title:row.title,position:row.position,status:row.status,total_words:totalWords,studied_words:studiedWords,remembered_words:rememberedWords,read_total:readTotal,read_done:readDone,quiz_attempts:Number(attempt.attempts||0),percent:pct};});
  const books=[...new Map(lessons.map(row=>[row.book_id,{id:row.book_id,title:row.book_title,position:row.book_position,lessons:[]}])).values()];for(const item of result)books.find(book=>book.id===item.book_id)?.lessons.push(item);for(const book of books)book.completed=book.lessons.length===15&&book.lessons.every(row=>row.status==='published'&&row.percent===100);
  return {level,books,lessons:result,words:{studied:result.reduce((n,row)=>n+row.studied_words,0),remembered:result.reduce((n,row)=>n+row.remembered_words,0)},overall_percent:total?Math.floor(done*100/total):null};
+}
+const pilotScope=scope=>scope==='hangeul'?'hangeul':'ko-b1-l01';
+function generationCandidates(scope,category){const all=generatePilot(pilotScope(scope));return category==='all'?all:all.filter(item=>item.data.category===category);}
+export async function generationBatches(){
+ const rows=await query('SELECT * FROM korean_generation_batches ORDER BY created_at DESC LIMIT 100');
+ return rows.map(row=>({...row,requested_count:Number(row.requested_count),generated_count:Number(row.generated_count),duplicate_count:Number(row.duplicate_count),cursor_position:Number(row.cursor_position)}));
+}
+export async function generationBatchItems(id){
+ const [batch]=await query('SELECT * FROM korean_generation_batches WHERE id=?',[id]);if(!batch)throw notFound('Không tìm thấy lô biên soạn.');
+ const items=await query('SELECT id,kind,position,data,status,hangeul_section FROM korean_items WHERE batch_id=? ORDER BY position,id',[id]);
+ return {batch,items:items.map(item=>({...item,data:parseJson(item.data)}))};
+}
+export async function createGenerationBatch(adminId,body){
+ const scope=body?.scope==='hangeul'?'hangeul':body?.scope==='lesson-1'?'lesson':null;
+ const category=String(body?.category||'all'),count=Number(body?.count??100);
+ if(!scope||!Number.isInteger(count)||count<1||count>100||!['all','vocabulary','grammar','reading','listening','conversation','mixed','hangeul'].includes(category))throw badRequest('Phạm vi, nhóm câu hỏi hoặc số lượng batch không hợp lệ.');
+ if(scope==='hangeul'&&category!=='all'&&category!=='hangeul')throw badRequest('Hangeul chỉ hỗ trợ nhóm câu hỏi Hangeul.');
+ if(scope==='lesson'&&category==='hangeul')throw badRequest('Bài 1 không hỗ trợ nhóm Hangeul.');
+ const available=generationCandidates(scope,category),id=randomUUID(),wanted=Math.min(count,available.length);
+ if(scope==='lesson'&&!await query('SELECT id FROM korean_lessons WHERE id=?',['ko-b1-l01']).then(rows=>rows[0]))throw badRequest('Chưa seed danh mục bài 1 (ko-b1-l01).');
+ await query('INSERT INTO korean_generation_batches(id,scope_kind,scope_id,category,requested_count,status,created_by) VALUES (?,?,?,?,?,?,?)',[id,scope,scope==='lesson'?'ko-b1-l01':'hangeul',category,count,'queued',adminId]);
+ await query('INSERT INTO korean_generation_events(id,batch_id,actor_id,event_type,details) VALUES (?,?,?,?,?)',[randomUUID(),id,adminId,'created',JSON.stringify({scope,category,requested:count,available:available.length})]);
+ return continueGenerationBatch(adminId,id);
+}
+export async function continueGenerationBatch(adminId,id){
+ return withTransaction(async c=>{
+  const run=async(sql,p=[]) => (await c.query(sql,p))[0];
+  const [batch]=await run('SELECT * FROM korean_generation_batches WHERE id=? FOR UPDATE',[id]);if(!batch)throw notFound('Không tìm thấy lô biên soạn.');
+  if(['pending_review','approved','published','rejected'].includes(batch.status))return {batch,created:0,done:true};
+  const scope=batch.scope_kind==='hangeul'?'hangeul':'lesson',all=generationCandidates(scope,batch.category),start=Number(batch.cursor_position),wanted=Math.min(Number(batch.requested_count),all.length),portion=all.slice(start,Math.min(wanted,start+25));
+  let created=0,duplicates=Number(batch.duplicate_count);
+  for(const item of portion){const valid=checkQuestion(item);if(!valid.ok)continue;
+   const data={...item.data,approved:false};const itemId=randomUUID();
+   try { await run('INSERT INTO korean_items(id,lesson_id,kind,position,data,status,hangeul_section,scope_key,content_hash,batch_id) VALUES (?,?,?,?,?,?,?,?,?,?)',[itemId,scope==='lesson'?'ko-b1-l01':null,item.kind,item.position,JSON.stringify(data),'pending_review',item.hangeul_section||null,scope==='lesson'?'ko-b1-l01':'hangeul',item.hash,id]);created++; }
+   catch(error){if(error?.code==='ER_DUP_ENTRY'||error?.code==='23505'){duplicates++;continue;}throw error;}
+  }
+  const cursor=Math.min(wanted,start+portion.length),done=cursor>=wanted||portion.length===0;
+  const ready=all.filter(item=>checkQuestion(item).ok).length,remainder=Math.max(0,Number(batch.requested_count)-ready);
+  const status=done?(remainder>0?'partial':'pending_review'):'queued';
+  await run('UPDATE korean_generation_batches SET generated_count=generated_count+?,duplicate_count=?,cursor_position=?,status=?,updated_at=CURRENT_TIMESTAMP WHERE id=?',[created,duplicates,cursor,status,id]);
+  await run('INSERT INTO korean_generation_events(id,batch_id,actor_id,event_type,details) VALUES (?,?,?,?,?)',[randomUUID(),id,adminId,'batch',JSON.stringify({created,duplicates,cursor,status})]);
+  const [updated]=await run('SELECT * FROM korean_generation_batches WHERE id=?',[id]);return {batch:updated,created,done:status==='pending_review'||status==='partial',shortage:remainder};
+ });
+}
+export async function reviewGenerationBatch(adminId,id,action){
+ if(!['approve','publish','reject'].includes(action))throw badRequest('Thao tác duyệt batch không hợp lệ.');
+ return withTransaction(async c=>{const run=async(sql,p=[]) => (await c.query(sql,p))[0];const [batch]=await run('SELECT * FROM korean_generation_batches WHERE id=? FOR UPDATE',[id]);if(!batch)throw notFound('Không tìm thấy lô biên soạn.');
+  const from=action==='approve'||action==='reject'?(batch.status==='partial'?'partial':'pending_review'):'approved';if(batch.status!==from)throw badRequest(`Lô phải ở trạng thái ${from} trước thao tác này.`);
+  const to=action==='approve'?'approved':action==='publish'?'published':'rejected';
+  if(action==='approve')await run(dialectSql("UPDATE korean_items SET status='approved',data=JSON_SET(data,'$.approved',true) WHERE batch_id=? AND status='pending_review'","UPDATE korean_items SET status='approved',data=jsonb_set(data,'{approved}','true'::jsonb) WHERE batch_id=? AND status='pending_review'"),[id]);
+  else await run('UPDATE korean_items SET status=? WHERE batch_id=? AND status=?',[to,id,from]);
+  await run('UPDATE korean_generation_batches SET status=?,updated_at=CURRENT_TIMESTAMP WHERE id=?',[to,id]);
+  await run('INSERT INTO korean_generation_events(id,batch_id,actor_id,event_type,details) VALUES (?,?,?,?,?)',[randomUUID(),id,adminId,action,JSON.stringify({status:to})]);return {id,status:to};
+ });
 }
 export async function submitQuiz(studentId,lessonId,answers){
  if(!answers||typeof answers!=='object'||Array.isArray(answers))throw badRequest('Câu trả lời không hợp lệ.');const doc=await lesson(lessonId,false,studentId,true),questions=doc.items.filter(i=>i.kind==='question'&&i.data.approved===true);

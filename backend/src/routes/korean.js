@@ -17,8 +17,9 @@ router.use(asyncHandler(async(req,_res,next)=>{
  await requireCourse(req.user.id,`korean-${Math.max(1,Math.min(3,level))}`);next();
 }));
 router.get('/catalog',handle(req=>service.catalog(req.user.role==='admin',Number((req.get('X-Course-Id')||'').match(/^korean-([1-3])$/)?.[1])||1)));
-router.get('/hangeul',handle(req=>service.hangeulProgress(req.user.id).then(progress=>({...service.hangeulCourse(),progress}))));
+router.get('/hangeul',handle(req=>Promise.all([service.hangeulProgress(req.user.id),service.hangeulQuestions()]).then(([progress,questions])=>({...service.hangeulCourse(),progress,questions}))));
 router.put('/hangeul/progress',requireStudent,handle(req=>service.saveHangeulProgress(req.user.id,req.body)));
+router.post('/hangeul/quiz',requireStudent,rateLimit({windowMs:60000,max:20,keyPrefix:'korean-hangeul-quiz'}),handle(req=>service.submitHangeulQuiz(req.user.id,req.body.answers)));
 router.get('/lessons/:id',handle(req=>service.lesson(req.params.id,req.user.role==='admin',req.user.id)));
 router.put('/lessons/:id/progress',requireStudent,handle(req=>service.markProgress(req.user.id,req.params.id,req.body)));
 router.put('/reviews/:id',requireStudent,handle(req=>service.review(req.user.id,req.params.id,req.body)));
@@ -34,4 +35,9 @@ router.put('/writing-submissions/:id/review',handle(req=>service.reviewWriting(r
 router.put('/lessons/:id',handle(req=>service.saveLesson(req.params.id,req.body)));
 router.put('/lessons/:id/items',handle(req=>service.saveItems(req.params.id,req.body)));
 router.post('/lessons/:id/imports',rateLimit({windowMs:60000,max:10,keyPrefix:'korean-import'}),uploadDocx,handle(req=>service.importDocx(req.params.id,req.file)));
+router.get('/generation-batches',handle(()=>service.generationBatches()));
+router.get('/generation-batches/:id',handle(req=>service.generationBatchItems(req.params.id)));
+router.post('/generation-batches',rateLimit({windowMs:60000,max:10,keyPrefix:'korean-generation'}),handle(req=>service.createGenerationBatch(req.user.id,req.body)));
+router.post('/generation-batches/:id/continue',handle(req=>service.continueGenerationBatch(req.user.id,req.params.id)));
+router.post('/generation-batches/:id/:action',handle(req=>service.reviewGenerationBatch(req.user.id,req.params.id,req.params.action)));
 export default router;

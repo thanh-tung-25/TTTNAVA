@@ -18,11 +18,32 @@ CREATE TABLE IF NOT EXISTS korean_lessons (
  FOREIGN KEY(book_id) REFERENCES korean_books(id), INDEX(book_id,status,position)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 CREATE TABLE IF NOT EXISTS korean_items (
- id CHAR(36) PRIMARY KEY, lesson_id VARCHAR(32) NOT NULL,
+ id CHAR(36) PRIMARY KEY, lesson_id VARCHAR(32) NULL,
  kind ENUM('vocabulary','grammar','dialogue','reading','question','writing') NOT NULL,
  position SMALLINT UNSIGNED NOT NULL DEFAULT 1, data JSON NOT NULL,
- status ENUM('draft','review','published','archived') NOT NULL DEFAULT 'draft',
+ status ENUM('draft','review','pending_review','approved','published','rejected','archived') NOT NULL DEFAULT 'draft',
+ hangeul_section VARCHAR(32) NULL, scope_key VARCHAR(64) NULL, content_hash CHAR(64) NULL,
  FOREIGN KEY(lesson_id) REFERENCES korean_lessons(id), INDEX(lesson_id,status,kind,position)
+ ,UNIQUE KEY uq_korean_item_scope_hash(scope_key,content_hash)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+CREATE TABLE IF NOT EXISTS korean_generation_batches (
+ id CHAR(36) PRIMARY KEY, scope_kind ENUM('hangeul','lesson','book','level','program') NOT NULL,
+ scope_id VARCHAR(40) NOT NULL, category VARCHAR(32) NOT NULL, requested_count SMALLINT UNSIGNED NOT NULL,
+ generated_count SMALLINT UNSIGNED NOT NULL DEFAULT 0, duplicate_count SMALLINT UNSIGNED NOT NULL DEFAULT 0,
+ cursor_position SMALLINT UNSIGNED NOT NULL DEFAULT 0,
+ status ENUM('queued','running','pending_review','approved','published','rejected','partial','failed') NOT NULL DEFAULT 'queued',
+ provider VARCHAR(24) NOT NULL DEFAULT 'curated_local', error_text VARCHAR(1000) NOT NULL DEFAULT '',
+ created_by CHAR(36) NULL, created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3), updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+ FOREIGN KEY(created_by) REFERENCES profiles(id) ON DELETE SET NULL, INDEX(status,created_at), INDEX(scope_kind,scope_id,category)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+ALTER TABLE korean_items ADD COLUMN batch_id CHAR(36) NULL,
+ ADD CONSTRAINT fk_korean_item_batch FOREIGN KEY(batch_id) REFERENCES korean_generation_batches(id) ON DELETE SET NULL;
+CREATE TABLE IF NOT EXISTS korean_generation_events (
+ id CHAR(36) PRIMARY KEY, batch_id CHAR(36) NOT NULL, actor_id CHAR(36) NULL,
+ event_type VARCHAR(32) NOT NULL, details JSON NOT NULL,
+ created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+ FOREIGN KEY(batch_id) REFERENCES korean_generation_batches(id) ON DELETE CASCADE,
+ FOREIGN KEY(actor_id) REFERENCES profiles(id) ON DELETE SET NULL, INDEX(batch_id,created_at)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 CREATE TABLE IF NOT EXISTS korean_progress (
  student_id CHAR(36) NOT NULL, lesson_id VARCHAR(32) NOT NULL, read_items JSON NOT NULL,
@@ -63,6 +84,12 @@ CREATE TABLE IF NOT EXISTS korean_writing_submissions (
  FOREIGN KEY(student_id) REFERENCES profiles(id) ON DELETE CASCADE,
  FOREIGN KEY(item_id) REFERENCES korean_items(id), FOREIGN KEY(reviewed_by) REFERENCES profiles(id) ON DELETE SET NULL,
  INDEX(student_id,submitted_at), INDEX(score,submitted_at)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+CREATE TABLE IF NOT EXISTS korean_hangeul_attempts (
+ id CHAR(36) PRIMARY KEY, student_id CHAR(36) NOT NULL, answers JSON NOT NULL, snapshot JSON NOT NULL,
+ score DECIMAL(5,2) NOT NULL, total SMALLINT UNSIGNED NOT NULL, correct SMALLINT UNSIGNED NOT NULL,
+ diamonds_delta SMALLINT NOT NULL DEFAULT 0, started_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+ FOREIGN KEY(student_id) REFERENCES profiles(id) ON DELETE CASCADE, INDEX(student_id,started_at)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 INSERT IGNORE INTO courses(id,kind,level,title,description,payment_instructions)
 VALUES ('korean-1','korean',1,'Tiếng Hàn · Sơ cấp','Tiếng Hàn Tổng hợp dành cho người Việt Nam · Quyển 1–2',''),

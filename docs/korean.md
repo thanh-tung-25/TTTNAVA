@@ -34,3 +34,13 @@ Học sinh mở Tiếng Hàn từ trang Chọn khóa học. Hangeul có thẻ t�
 ## Trạng thái nội dung
 
 `outline` là mục lục; `draft` là nội dung đang soạn; `review` chờ duyệt; `published` học sinh được mở; `archived` đã ẩn. Không nhập nội dung sách chưa được cấp phép và không coi khung 90 bài là nội dung nguyên bản của giáo trình.
+
+## Pilot biên soạn câu hỏi
+
+Sau migration `056_korean`, admin có thể mở phần “Biên soạn câu hỏi theo batch”. Pilot có 36 câu Hangeul. Bài 1 có 100 bản nháp ứng viên theo phân bổ 30 từ vựng, 20 ngữ pháp, 15 đọc, 15 nghe, 10 hội thoại và 10 tổng hợp; hiện 85 câu đủ điều kiện duyệt và 15 câu nghe bị chặn vì chưa có audio. Các câu là nội dung biên soạn mới; không phải câu hỏi TOPIK chính thức.
+
+Batch được lưu cùng con trỏ, số câu trùng, dấu vết thao tác và trạng thái. Lô tối đa 25 câu mỗi lượt; admin có thể tiếp tục lô dở, xem câu/đáp án/giải thích, duyệt, từ chối hoặc xuất bản sau khi duyệt. Câu trùng bị chặn theo hash phạm vi+nội dung. Không có lệnh gọi AI trả phí trong pilot. Yêu cầu 100 câu cho Hangeul chỉ tạo 36 câu hợp lệ và ghi trạng thái `partial` thay vì lặp mẫu để đủ số.
+
+Các câu nghe pilot có kịch bản lời đọc, nhưng chưa có audio được đính kèm và giao diện học sinh chưa phát kịch bản này. Bộ kiểm tra loại 15 câu nghe khỏi batch có thể duyệt; cần bổ sung và duyệt audio trước khi tính chúng là câu nghe hoàn thiện.
+
+Chạy kiểm tra nội dung cục bộ: `node --test backend/tests/korean-question-generator.node-test.mjs`. Migration và dữ liệu pilot chưa được ghi vào cơ sở dữ liệu trong quá trình phát triển; admin tạo batch sau khi môi trường đã chạy migration.

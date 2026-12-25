@@ -43,4 +43,4 @@ Batch được lưu cùng con trỏ, số câu trùng, dấu vết thao tác và
 
 Các câu nghe pilot có kịch bản lời đọc, nhưng chưa có audio được đính kèm và giao diện học sinh chưa phát kịch bản này. Bộ kiểm tra loại 15 câu nghe khỏi batch có thể duyệt; cần bổ sung và duyệt audio trước khi tính chúng là câu nghe hoàn thiện.
 
-Chạy kiểm tra nội dung cục bộ: `node --test backend/tests/korean-question-generator.node-test.mjs`. Migration và dữ liệu pilot chưa được ghi vào cơ sở dữ liệu trong quá trình phát triển; admin tạo batch sau khi môi trường đã chạy migration.
+Chạy kiểm tra nội dung cục bộ: `node --test backend/tests/korean-question-generator.node-test.mjs`. Migration và pilot đã được nạp vào schema Supabase `ttnava_stage`: 6 quyển, 90 bài outline, 85 câu bài 1 và 36 câu Hangeul ở trạng thái `pending_review`. Hai batch đang `partial` vì thiếu audio nghe và số câu Hangeul có nguồn hợp lệ còn hạn chế. Học sinh chưa thấy câu cho đến khi admin duyệt và xuất bản.

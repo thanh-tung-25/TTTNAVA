@@ -31,7 +31,7 @@ export async function hangeulQuestions(){const rows=await query("SELECT id,data 
 export async function submitHangeulQuiz(studentId,answers){
  if(!answers||typeof answers!=='object'||Array.isArray(answers))throw badRequest('Câu trả lời không hợp lệ.');
  const rows=await query("SELECT id,data FROM korean_items WHERE lesson_id IS NULL AND hangeul_section IS NOT NULL AND kind='question' AND status='published' ORDER BY position,id");if(!rows.length)throw badRequest('Chưa có câu Hangeul được duyệt và xuất bản.');
- const clean=value=>String(value??'').normalize('NFC').trim().replace(/\\s+/g,' ').toLocaleLowerCase('vi');let correct=0;
+ const clean=value=>String(value??'').normalize('NFC').trim().replace(/\s+/g,' ').toLocaleLowerCase('vi');let correct=0;
  const questions=rows.map(row=>{const data=parseJson(row.data),ok=(data.accepted||[]).some(value=>clean(value)===clean(answers[row.id]));if(ok)correct++;return {id:row.id,data};});
  const score=Math.round(correct/questions.length*10000)/100,id=randomUUID();let delta=0;
  await withTransaction(async c=>{const run=async(sql,p=[]) => (await c.query(sql,p))[0];await run('SELECT id FROM profiles WHERE id=? FOR UPDATE',[studentId]);const [balance]=await run('SELECT COALESCE(SUM(amount),0) total FROM diamond_ledger WHERE profile_id=?',[studentId]);delta=score===100?3:score>=70?1:Number(balance.total)>=1?-1:0;await run('INSERT INTO korean_hangeul_attempts(id,student_id,answers,snapshot,score,total,correct,diamonds_delta) VALUES (?,?,?,?,?,?,?,?)',[id,studentId,JSON.stringify(answers),JSON.stringify(questions),score,questions.length,correct,delta]);if(delta)await insertLedger(c,{profileId:studentId,amount:delta,reason:score===100?'korean_perfect':score>=70?'korean_complete':'korean_low',refType:'korean_hangeul',refId:id});});
@@ -133,8 +133,8 @@ export async function continueGenerationBatch(adminId,id){
   let created=0,duplicates=Number(batch.duplicate_count);
   for(const item of portion){const valid=checkQuestion(item);if(!valid.ok)continue;
    const data={...item.data,approved:false};const itemId=randomUUID();
-   try { await run('INSERT INTO korean_items(id,lesson_id,kind,position,data,status,hangeul_section,scope_key,content_hash,batch_id) VALUES (?,?,?,?,?,?,?,?,?,?)',[itemId,scope==='lesson'?'ko-b1-l01':null,item.kind,item.position,JSON.stringify(data),'pending_review',item.hangeul_section||null,scope==='lesson'?'ko-b1-l01':'hangeul',item.hash,id]);created++; }
-   catch(error){if(error?.code==='ER_DUP_ENTRY'||error?.code==='23505'){duplicates++;continue;}throw error;}
+   const inserted=await run(dialectSql('INSERT IGNORE INTO korean_items(id,lesson_id,kind,position,data,status,hangeul_section,scope_key,content_hash,batch_id) VALUES (?,?,?,?,?,?,?,?,?,?)','INSERT INTO korean_items(id,lesson_id,kind,position,data,status,hangeul_section,scope_key,content_hash,batch_id) VALUES (?,?,?,?,?,?,?,?,?,?) ON CONFLICT(scope_key,content_hash) DO NOTHING'),[itemId,scope==='lesson'?'ko-b1-l01':null,item.kind,item.position,JSON.stringify(data),'pending_review',item.hangeul_section||null,scope==='lesson'?'ko-b1-l01':'hangeul',item.hash,id]);
+   if(Number(inserted.affectedRows||0))created++;else duplicates++;
   }
   const cursor=Math.min(wanted,start+portion.length),done=cursor>=wanted||portion.length===0;
   const ready=all.filter(item=>checkQuestion(item).ok).length,remainder=Math.max(0,Number(batch.requested_count)-ready);

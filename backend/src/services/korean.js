@@ -41,7 +41,9 @@ export async function saveHangeulProgress(studentId,body){const allowed=new Set(
 
 export async function catalog(admin=false,level=null){
  const books=await query('SELECT * FROM korean_books ORDER BY position');
- const conditions=[admin?'1=1':"l.status='published'"];if(!admin&&level)conditions.push(`b.level_id=${Number(level)}`);
+ // Keep the full curriculum visible to students. Lesson content remains protected
+ // by lesson(), which still only serves published lessons to non-admin users.
+ const conditions=['1=1'];if(!admin&&level)conditions.push(`b.level_id=${Number(level)}`);
  let lessons=await query(`SELECT l.*,b.level_id,b.title book_title FROM korean_lessons l JOIN korean_books b ON b.id=l.book_id WHERE ${conditions.join(' AND ')} ORDER BY b.position,l.position`);
  if(!books.length&&!lessons.length){return {levels:[{id:1,title:'Sơ cấp'},{id:2,title:'Trung cấp'},{id:3,title:'Cao cấp'}],books:koreanBooks.filter(b=>admin||b.level_id===level),lessons:koreanLessons.filter(r=>admin||r.level===level).map(r=>({id:`ko-b${r.book}-l${String(r.position).padStart(2,'0')}`,book_id:r.book,level_id:r.level,title:r.title+' ('+r.korean+')',position:r.position,status:'outline'})),hangeul:hangeulCourse(),seed_required:true};}
  return {levels:[{id:1,title:'Sơ cấp'},{id:2,title:'Trung cấp'},{id:3,title:'Cao cấp'}],books,lessons,hangeul:hangeulCourse()};

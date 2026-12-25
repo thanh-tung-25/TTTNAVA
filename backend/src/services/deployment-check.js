@@ -7,6 +7,7 @@ requiredTables.push('chinese_street_lessons','chinese_street_progress');
 requiredTables.push('user_access_tracking','user_access_events');
 requiredTables.push('study_activity_sessions');
 requiredTables.push('chinese_daily_study');
+requiredTables.push('korean_books','korean_lessons','korean_items','korean_progress','korean_hangeul_progress','korean_reviews','korean_attempts','korean_documents','korean_writing_submissions');
 requiredTables.push('course_paid_access','course_payment_migrations','course_free_periods','course_momo_settings','course_momo_payments');
 requiredTables.push('course_free_grants');
 requiredTables.push('course_registration_free');

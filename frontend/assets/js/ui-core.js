@@ -10,6 +10,7 @@ const ADMIN_NAV = [
   ['feedback', '/pages/admin/feedback/', 'Phản ánh người dùng'],
   ['courses', '/pages/admin/courses/', 'Khóa học & thanh toán'],
   ['chinese', '/pages/admin/chinese/', 'Quản lý Tiếng Trung'],
+  ['korean', '/pages/admin/korean/', 'Quản lý Tiếng Hàn'],
   ['students', '/pages/admin/students/', 'Học sinh'],
   ['access-history','/pages/admin/access-history/','Lịch sử truy cập'],
   ['questions', '/pages/admin/questions/', 'Nội dung học tập'],
@@ -23,13 +24,13 @@ let diamondTotal = null;
 let diamondPrograms = null;
 let diamondProgram = null;
 let diamondRequest = 0;
-const programLabels = {primary:'Tiểu học',secondary:'THCS',highschool:'THPT',chinese:'Tiếng Trung'};
+const programLabels = {primary:'Tiểu học',secondary:'THCS',highschool:'THPT',chinese:'Tiếng Trung',korean:'Tiếng Hàn'};
 const courseCatalogUrl = program => '/pages/student/courses/' + (program ? '?program=' + encodeURIComponent(program) : '');
 
 function renderHeader(profile, role, active) {
   if(active==='worksheets')active='questions';
   const nav = role==='admin'?ADMIN_NAV.filter(([key])=>adminSections(profile).includes(key)).map(entry=>entry[0]==='courses'&&adminScope(profile)==='chinese'?[entry[0],entry[1],'Đăng ký Tiếng Trung']:entry):ADMIN_NAV;
-  const home = role === 'admin' ? adminHome(profile) : profile.course?.kind==='chinese'?'/pages/student/chinese/':courseCatalogUrl(diamondProgram);
+  const home = role === 'admin' ? adminHome(profile) : profile.course?.kind==='chinese'?'/pages/student/chinese/':profile.course?.kind==='korean'?'/pages/student/korean/':courseCatalogUrl(diamondProgram);
   const subtitle = role === 'admin'
     ? adminLabels[adminScope(profile)]
     : (profile.course?.title ?? (profile.grade ? `Học sinh lớp ${profile.grade}` : 'Học sinh Tiếng Trung'));

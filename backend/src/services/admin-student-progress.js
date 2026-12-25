@@ -1,4 +1,4 @@
-import {query} from '../config/db.js';
+import {query,dialectSql} from '../config/db.js';
 import {AppError,notFound} from '../utils/errors.js';
 import {adminScopeOf,studentProgramCondition} from '../utils/admin-permissions.js';
 import {studentVisibleCondition} from '../utils/student-visibility.js';
@@ -12,7 +12,7 @@ function hasAnswer(answer){return answer!=null&&(typeof answer!=='object'||answe
 
 export async function getAdminStudentLearningProgress(viewer,studentId,program='chinese'){
  const scope=adminScopeOf(viewer);
- if(!['chinese',...schoolPrograms].includes(program)||!(scope==='super'||scope===program))throw new AppError(403,'ADMIN_SCOPE_FORBIDDEN','This student is outside your management scope.');
+ if(!['chinese','korean',...schoolPrograms].includes(program)||!(scope==='super'||scope===program))throw new AppError(403,'ADMIN_SCOPE_FORBIDDEN','This student is outside your management scope.');
  const [student]=await query(`SELECT p.id,p.display_name,p.username,p.grade FROM profiles p WHERE p.id=? AND p.role='student' AND p.deleted_at IS NULL AND ${studentVisibleCondition(viewer,'p')} AND ${studentProgramCondition('p',program)}`,[studentId]);
  if(!student)throw notFound('Student was not found in your management scope.');
  if(program==='chinese'){
@@ -24,6 +24,12 @@ export async function getAdminStudentLearningProgress(viewer,studentId,program='
   }));
   const active=lessons.filter(lesson=>lesson.percent!==null),overallPercent=active.length?Math.round(active.reduce((sum,lesson)=>sum+lesson.percent,0)/active.length):null;
   return {student:{id:student.id,displayName:student.display_name,username:student.username},course:{id:'chinese',kind:'chinese',title:'Tiếng Trung'},overallPercent,lessons};
+ }
+ if(program==='korean'){
+  const rows=await query(dialectSql(`SELECT l.id lesson_id,l.title,b.level_id,b.position book_position,l.position,COALESCE(MAX(JSON_LENGTH(p.read_items)),0) read_count,COUNT(CASE WHEN i.kind IN ('grammar','dialogue','reading') AND i.status='published' THEN 1 END) total_readable FROM korean_lessons l JOIN korean_books b ON b.id=l.book_id LEFT JOIN korean_progress p ON p.lesson_id=l.id AND p.student_id=? LEFT JOIN korean_items i ON i.lesson_id=l.id WHERE l.status='published' GROUP BY l.id,l.title,b.level_id,b.position,l.position ORDER BY book_position,l.position`,`SELECT l.id lesson_id,l.title,b.level_id,b.position book_position,l.position,COALESCE(MAX(jsonb_array_length(p.read_items)),0) read_count,COUNT(CASE WHEN i.kind IN ('grammar','dialogue','reading') AND i.status='published' THEN 1 END) total_readable FROM korean_lessons l JOIN korean_books b ON b.id=l.book_id LEFT JOIN korean_progress p ON p.lesson_id=l.id AND p.student_id=? LEFT JOIN korean_items i ON i.lesson_id=l.id WHERE l.status='published' GROUP BY l.id,l.title,b.level_id,b.position,l.position ORDER BY book_position,l.position`),[studentId]);
+  const lessons=rows.map(r=>({lessonId:r.lesson_id,title:r.title,level:Number(r.level_id),percent:Number(r.total_readable)?Math.floor(Math.min(Number(r.read_count),Number(r.total_readable))*100/Number(r.total_readable)):null,groups:[]}));
+  const active=lessons.length,overallPercent=active?Math.round(lessons.reduce((n,l)=>n+l.percent,0)/active):null;
+  return {student:{id:student.id,displayName:student.display_name,username:student.username},course:{id:'korean',kind:'korean',title:'Tiếng Hàn'},overallPercent,lessons};
  }
 
  const [course]=await query(`SELECT c.id,c.title,c.level FROM courses c WHERE c.kind=? AND (

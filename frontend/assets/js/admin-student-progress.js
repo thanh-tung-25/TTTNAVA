@@ -21,7 +21,7 @@ function render(data){
  const overall=node('section',{class:'student-progress-overall'},[node('div',{},[node('strong',{text:percentText(data.overallPercent)}),node('span',{text:'Mức bao phủ nội dung toàn khóa'})]),...(data.overallPercent===null?[]:[meter(data.overallPercent,'Tiến độ chung khóa học')])]);
  const lessons=data.lessons.map(lesson=>{
   const groups=lesson.groups.map(group=>node('section',{class:'student-progress-group'},[node('div',{class:'student-progress-group-head'},[node('strong',{text:group.title}),node('span',{text:percentText(group.percent)})]),...group.modes.map(modeRow)]));
-  const levelLabel=data.course.kind==='chinese'?`HSK ${lesson.level||''}`:`Lớp ${lesson.level||''}`;
+  const levelLabel=data.course.kind==='chinese'?`HSK ${lesson.level||''}`:data.course.kind==='korean'?`Cấp ${lesson.level||''}`:`Lớp ${lesson.level||''}`;
   const card=node('article',{class:'student-progress-lesson'},[node('header',{class:'student-progress-lesson-head'},[node('div',{},[node('span',{class:'student-progress-level',text:levelLabel}),node('h3',{text:lesson.title})]),node('strong',{class:'student-progress-percent',text:percentText(lesson.percent)})]),...(lesson.percent===null?[]:[meter(lesson.percent,`Tiến độ ${lesson.title}`)]),node('div',{class:'student-progress-groups'},groups)]);
   return card;
  });

@@ -7,6 +7,7 @@ import {AppError} from '../utils/errors.js';
 
 function ledgerCondition(scope) {
   if(scope==='chinese')return `(dl.ref_type='chinese' OR (dl.ref_type='quest' AND EXISTS(SELECT 1 FROM student_quest_claims sq JOIN courses c ON c.id=sq.course_id WHERE sq.id=dl.ref_id AND sq.profile_id=dl.profile_id AND c.kind='chinese')))`;
+  if(scope==='korean')return "dl.ref_type='korean'";
   if (!schoolPrograms.includes(scope)) return '1=1';
   const grade = schoolGradeCondition(scope,'t.grade');
   return `((dl.ref_type='practice' AND EXISTS(SELECT 1 FROM practice_sessions x JOIN topics t ON t.id=x.topic_id WHERE x.id=dl.ref_id AND ${grade}))
@@ -15,7 +16,7 @@ function ledgerCondition(scope) {
     OR (dl.ref_type='quest' AND EXISTS(SELECT 1 FROM student_quest_claims sq JOIN courses c ON c.id=sq.course_id WHERE sq.id=dl.ref_id AND sq.profile_id=dl.profile_id AND c.kind='${scope}')))`;
 }
 async function topStudentsFor(scope,ledger){
-  const studentFilter=schoolPrograms.includes(scope)||scope==='chinese'?` AND ${studentProgramCondition('p',scope)}`:'';
+  const studentFilter=schoolPrograms.includes(scope)||['chinese','korean'].includes(scope)?` AND ${studentProgramCondition('p',scope)}`:'';
   const rows=await query(`SELECT p.id,p.display_name,p.avatar_key,p.grade,COALESCE(SUM(dl.amount),0) diamonds
     FROM diamond_ledger dl JOIN profiles p ON p.id=dl.profile_id
     WHERE dl.created_at>=${dialectSql('DATE_SUB(CURRENT_TIMESTAMP(3), INTERVAL 7 DAY)',"CURRENT_TIMESTAMP(3) - INTERVAL '7 days'")}
@@ -25,13 +26,13 @@ async function topStudentsFor(scope,ledger){
 }
 export async function getAdminDiamondLeaders(viewer){
   const scope=adminScopeOf(viewer);
-  if(!['super','chinese',...schoolPrograms].includes(scope))throw new AppError(403,'ADMIN_SCOPE_FORBIDDEN','You cannot view the diamond leaderboard.');
+  if(!['super','chinese','korean',...schoolPrograms].includes(scope))throw new AppError(403,'ADMIN_SCOPE_FORBIDDEN','You cannot view the diamond leaderboard.');
   return topStudentsFor(scope,ledgerCondition(scope));
 }
 export async function getAdminStats(scope = 'super') {
   const ledger = ledgerCondition(scope);
   const grade = schoolGradeCondition(scope,'t.grade');
-  const studentFilter = schoolPrograms.includes(scope) ? ' AND '+studentProgramCondition('p',scope) : '';
+  const studentFilter = schoolPrograms.includes(scope)||['chinese','korean'].includes(scope) ? ' AND '+studentProgramCondition('p',scope) : '';
   const [students] = await query(`SELECT COUNT(*) total,
     SUM(CASE WHEN banned_until IS NULL OR banned_until<=CURRENT_TIMESTAMP THEN 1 ELSE 0 END) active
     FROM profiles p WHERE role='student' AND p.deleted_at IS NULL${studentFilter}`);

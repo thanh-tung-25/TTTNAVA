@@ -11,6 +11,7 @@ export function courseReviewCondition(user){
  const scope=adminScopeOf(user);
  if(scope==='super')return '1=1';
  if(scope==='chinese')return "c.kind='chinese'";
+ if(scope==='korean')return "c.kind='korean'";
  throw new AppError(403,'ADMIN_SCOPE_FORBIDDEN','Bạn không có quyền xét duyệt đăng ký học phần này.');
 }
 

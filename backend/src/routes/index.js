@@ -6,6 +6,7 @@ import examRouter from './exam.js';
 import diamondRouter from './diamond.js';
 import adminRouter from './admin.js';
 import chineseRouter from './chinese.js';
+import koreanRouter from './korean.js';
 import courseRouter from './courses.js';
 import worksheetRouter from './worksheets.js';
 import adminContentRouter from './admin-content.js';
@@ -31,6 +32,7 @@ router.use('/admin/content', adminContentRouter);
 router.use('/worksheets', worksheetRouter);
 router.use('/courses', courseRouter);
 router.use('/chinese', chineseRouter);
+router.use('/korean', koreanRouter);
 
 router.use('/auth', authRouter);
 router.use('/catalog', catalogRouter);

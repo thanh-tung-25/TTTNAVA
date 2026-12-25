@@ -13,7 +13,7 @@ export const store = {
   totalPages: 1,
   search: '',
   status: 'active',
-  program: ['primary','secondary','highschool','chinese'].includes(new URLSearchParams(location.search).get('program')) ? new URLSearchParams(location.search).get('program') : '',
+  program: ['primary','secondary','highschool','chinese','korean'].includes(new URLSearchParams(location.search).get('program')) ? new URLSearchParams(location.search).get('program') : '',
   studentsById: new Map(),
   canCreateAccounts: false,
   canManageAccounts: true,
@@ -42,7 +42,7 @@ export function row(student) {
   const deleted = store.status === 'deleted';
   const grade=Number(student.grade),gradeProgram=!student.grade?'chinese':grade<=5?'primary':grade<=9?'secondary':'highschool';
   const progressProgram=store.adminScope==='super'?(store.program||gradeProgram):store.adminScope;
-  const canViewProgress=['chinese','primary','secondary','highschool'].includes(progressProgram)&&!deleted;
+  const canViewProgress=['chinese','korean','primary','secondary','highschool'].includes(progressProgram)&&!deleted;
   return `
     <tr>
       <td>

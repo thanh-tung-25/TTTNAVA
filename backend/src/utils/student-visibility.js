@@ -12,11 +12,13 @@ export function isSharedStudent(profile){
 }
 export function studentVisibleCondition(viewer,alias='p'){
  if(!/^[a-z][a-z0-9_]*$/i.test(alias))throw Error('Invalid profile alias');
- return adminScopeOf(viewer)==='chinese'
-  ?`(${alias}.role<>'student' OR ${alias}.registration_source='self' OR COALESCE(${alias}.student_management_scope,${alias}.student_creator_scope)='chinese')`:'1=1';
+ const scope=adminScopeOf(viewer);
+ return ['chinese','korean'].includes(scope)
+  ?`(${alias}.role<>'student' OR ${alias}.registration_source='self' OR COALESCE(${alias}.student_management_scope,${alias}.student_creator_scope)='${scope}')`:'1=1';
 }
 export function isProfileVisible(viewer,target){
- return Boolean(target)&&(adminScopeOf(viewer)!=='chinese'||target.role!=='student'||isSharedStudent(target)||studentManagementScope(target)==='chinese');
+ const scope=adminScopeOf(viewer);
+ return Boolean(target)&&(!['chinese','korean'].includes(scope)||target.role!=='student'||isSharedStudent(target)||studentManagementScope(target)===scope);
 }
 export function canProfilesInteract(a,b){
  return Boolean(a&&b)&&isProfileVisible(a,b)&&isProfileVisible(b,a);

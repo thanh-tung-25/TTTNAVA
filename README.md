@@ -1,8 +1,8 @@
 # TTNAVA — Báo cáo phát triển và hướng dẫn sử dụng
 
-**Cập nhật: 23/11/2026, giờ Việt Nam.**
+**Cập nhật: 25/12/2026, giờ Việt Nam.**
 
-TTNAVA là website học tập tiếng Việt dành cho học sinh Tiểu học, THCS, THPT và người học Tiếng Trung. Hệ thống kết hợp kiến thức theo bài, ví dụ, luyện tập, quiz, bài kiểm tra, đề thi, giao bài và theo dõi kết quả. Giáo viên quản lý nội dung; phụ huynh xem báo cáo khi đã được học sinh đồng ý liên kết.
+TTNAVA là website học tập tiếng Việt dành cho học sinh Tiểu học, THCS, THPT và người học Tiếng Trung, Tiếng Hàn. Hệ thống kết hợp kiến thức theo bài, ví dụ, luyện tập, quiz, bài kiểm tra, đề thi, giao bài và theo dõi kết quả. Giáo viên quản lý nội dung; phụ huynh xem báo cáo khi đã được học sinh đồng ý liên kết.
 
 Báo cáo này mô tả kết quả đã triển khai, cách dùng, số liệu có hồ sơ và các phần còn phụ thuộc cấu hình. Nó thay thế mô tả giai đoạn đầu chỉ có trắc nghiệm Tiểu học. Nhật ký quyết định và hồ sơ tiếp nối nằm trong [TIEN_DO_DU_AN.md](TIEN_DO_DU_AN.md).
 
@@ -11,6 +11,7 @@ Báo cáo này mô tả kết quả đã triển khai, cách dùng, số liệu 
 - **Quản trị nội dung:** `/pages/admin/questions/`.
 - **Đối chiếu bản đang chạy:** trường `release` trong `/api/v1/health` và `/assets/build-info.json` phải giống nhau.
 - **Cập nhật gần nhất:** sửa tên, thứ tự, trạng thái và xóa/khôi phục bài ngay trên thẻ bài; đã có tải đề Word trực tiếp và báo cáo README chi tiết.
+- **Module Tiếng Hàn:** xem [hướng dẫn Tiếng Hàn](docs/korean.md) để chạy migration, tạo khung 90 bài và quản trị nội dung.
 
 ## 1. Mục tiêu và phạm vi sản phẩm
 

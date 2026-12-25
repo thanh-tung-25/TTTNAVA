@@ -12,10 +12,14 @@ export async function courseProfile(profile,active) {
   location.replace('/pages/student/chinese/');
   throw new Error('Đang mở danh sách bài học Tiếng Trung…');
  }
+ if(course.kind==='korean'&&['home','learning'].includes(active)){
+  location.replace('/pages/student/korean/');
+  throw new Error('Đang mở danh sách bài học Tiếng Hàn…');
+ }
  return profile;
 }
 export function enterCourse(course) {
  localStorage.setItem('ttnava-course',course.id);
  document.cookie='ttnava_course='+encodeURIComponent(course.id)+'; Path=/; SameSite=Lax';
- location.assign(course.kind==='chinese'?'/pages/student/chinese/':'/pages/student/learning/');
+ location.assign(course.kind==='chinese'?'/pages/student/chinese/':course.kind==='korean'?'/pages/student/korean/':'/pages/student/learning/');
 }

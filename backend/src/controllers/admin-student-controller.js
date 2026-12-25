@@ -16,7 +16,7 @@ import {getAdminStudentLearningProgress} from '../services/admin-student-progres
 
 const listQuery = z.object({
   q: z.string().trim().max(120).optional(),
-  program: z.enum(['chinese','primary','secondary','highschool']).optional(),
+  program: z.enum(['chinese','korean','primary','secondary','highschool']).optional(),
   status:z.enum(['active','deleted']).default('active'),
 });
 
@@ -27,17 +27,17 @@ export const listStudentsHandler = asyncHandler(async (request, response) => {
   if (scope!=='super' && program && program!==scope) throw new AppError(403,'ADMIN_SCOPE_FORBIDDEN','Bạn chỉ được xem học sinh thuộc chương trình mình quản lý.');
   if(status==='deleted'&&scope!=='super')throw new AppError(403,'ADMIN_SCOPE_FORBIDDEN','Chỉ admin tổng được xem thùng rác tài khoản.');
   const result = await listStudents(page, limit, q ?? '', scope==='super' ? program ?? '' : scope,request.user,status);
-  if (scope!=='super') result.items = result.items.map(student=>({...student,...(!canViewStudentEmail(request.user)?{email:undefined}:{}),...(scope==='chinese'?{grade:null}:{})}));
+  if (scope!=='super') result.items = result.items.map(student=>({...student,...(!canViewStudentEmail(request.user)?{email:undefined}:{}),...(['chinese','korean'].includes(scope)?{grade:null}:{})}));
   response.set('Cache-Control','private, no-store').json({ data: result.items, pagination: { page, limit, total: result.total } });
 });
 
 export const studentLearningProgressHandler = asyncHandler(async (request, response) => {
-  const program=z.enum(['chinese','primary','secondary','highschool']).parse(request.query.program||'chinese');
+  const program=z.enum(['chinese','korean','primary','secondary','highschool']).parse(request.query.program||'chinese');
   response.set('Cache-Control','private, no-store').json({data:await getAdminStudentLearningProgress(request.user,request.params.id,program)});
 });
 
 export const createStudentHandler = asyncHandler(async (request, response) => {
-  const schema = adminScopeOf(request.user) === 'chinese' ? createChineseStudentSchema : createStudentSchema;
+  const schema = ['chinese','korean'].includes(adminScopeOf(request.user)) ? createChineseStudentSchema : createStudentSchema;
   const payload = schema.parse(request.body);
   response.status(201).json({ data: await createStudent(payload,request.user) });
 });

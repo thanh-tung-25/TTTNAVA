@@ -31,8 +31,8 @@ function renderCourses(){
   const action=button(c.unlocked?'Vào học':free?registeringFree.has(c.id)?'Đang đăng ký…':'Đăng ký miễn phí':'Xem khóa học',event=>c.unlocked?enterCourse(c):free?registerFree(c,event):showCourse(c),Boolean(c.unlocked||free));
   action.disabled=!c.unlocked&&registeringFree.has(c.id);
   const card=el('article',{class:'course-tile'},[
-   el('span',{class:'course-lock'+(c.unlocked?' open':''),text:label}),el('img',{src:'/assets/images/mascot-'+(c.kind==='chinese'?'panda':'lion')+'.svg',alt:'',width:86,height:92}),
-   el('h3',{text:c.title}),p(c.description),p(individual?'Được cấp miễn phí':c.access_category==='paid'?money(c.price_vnd):free?'Miễn phí · 0đ':money(c.price_vnd),'course-price'),
+   el('span',{class:'course-lock'+(c.unlocked?' open':''),text:label}),el('img',{src:'/assets/images/mascot-'+(['chinese','korean'].includes(c.kind)?'bunny':'lion')+'.svg',alt:'',width:86,height:92}),
+  el('h3',{text:c.title}),p(c.description),p(individual?'Được cấp miễn phí':c.access_category==='paid'?money(c.price_vnd):free?'Miễn phí · 0đ':money(c.price_vnd),'course-price'),
    p(c.access_category==='paid'||individual?(c.access_expires_at?'Quyền học đến '+formatDate(c.access_expires_at,false):'Quyền học không giới hạn thời hạn'):free?'Học miễn phí 1 năm từ ngày đăng ký khóa học':c.duration_days?c.duration_days+' ngày kể từ khi thanh toán thành công':'Thanh toán một lần · Học không giới hạn thời hạn'),
    ...(free?[p('Nhận đăng ký miễn phí đến '+formatDate(c.free_ends_at)+' · 1 năm từ ngày đăng ký khóa học','course-free-tag')]:c.free_starts_at?[p('Mở đăng ký miễn phí từ '+formatDate(c.free_starts_at),'course-free-tag')]:[]),
    ...(c.grant_id&&!c.grant_revoked_at&&new Date(c.grant_starts_at)>new Date()?[p('Được cấp miễn phí từ '+formatDate(c.grant_starts_at)+' đến '+formatDate(c.grant_ends_at),'course-free-tag')]:[]),
@@ -133,13 +133,13 @@ async function refresh(){
  if(next!=null)freeTimer=setTimeout(()=>refresh().catch(e=>notice.textContent=e.message),Math.min(next+500,2147483000));
 }
 function syncProgram(){setDiamondProgram(filter);const url=new URL(location.href);if(filter)url.searchParams.set('program',filter);else url.searchParams.delete('program');history.replaceState(null,'',url.pathname+url.search+url.hash);}
-document.querySelectorAll('[data-kind]').forEach(b=>b.onclick=()=>{filter=b.dataset.kind;syncProgram();document.querySelectorAll('[data-kind]').forEach(other=>other.setAttribute('aria-pressed',String(other===b)));document.querySelector('#course-heading').textContent='Khóa học '+({primary:'Tiểu học',secondary:'THCS',highschool:'THPT',chinese:'Tiếng Trung'}[filter]);renderCourses();});
+document.querySelectorAll('[data-kind]').forEach(b=>b.onclick=()=>{filter=b.dataset.kind;syncProgram();document.querySelectorAll('[data-kind]').forEach(other=>other.setAttribute('aria-pressed',String(other===b)));document.querySelector('#course-heading').textContent='Khóa học '+({primary:'Tiểu học',secondary:'THCS',highschool:'THPT',chinese:'Tiếng Trung',korean:'Tiếng Hàn'}[filter]);renderCourses();});
 document.querySelector('#all-courses').onclick=()=>{filter='';syncProgram();document.querySelectorAll('[data-kind]').forEach(b=>b.setAttribute('aria-pressed','false'));document.querySelector('#course-heading').textContent='Tất cả khóa học';renderCourses();};
 document.querySelector('.dialog-close').onclick=()=>dialog.close();document.querySelector('#refresh-orders').onclick=()=>refresh().catch(e=>notice.textContent=e.message);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden){if(watchId)checkPayment(watchId);refresh().catch(()=>{});}});
 window.addEventListener('pagehide',()=>{stopWatch();clearTimeout(freeTimer);},{once:true});
 initPage('student','courses').then(async()=>{
  const params=new URLSearchParams(location.search);if(params.has('locked'))notice.textContent='Quyền học đã hết hạn hoặc khóa học chưa được mở. Bạn có thể xem lịch miễn phí và học phí bên dưới.';
- await refresh();const kind=params.get('program');if(['primary','secondary','highschool','chinese'].includes(kind))document.querySelector('[data-kind='+kind+']').click();
+ await refresh();const kind=params.get('program');if(['primary','secondary','highschool','chinese','korean'].includes(kind))document.querySelector('[data-kind='+kind+']')?.click();
  const id=params.get('payment');if(id&&/^[0-9a-f-]{36}$/iu.test(id)){notice.textContent='Đang xác nhận kết quả thanh toán MoMo…';watchPayment(id);}
 }).catch(e=>notice.textContent=e.message);

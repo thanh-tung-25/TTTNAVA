@@ -13,6 +13,7 @@ export async function coursePageGuard(req,res,next) {
     return res.redirect('/pages/student/learning/'+(params.size?'?'+params.toString():''));
    }
   }
+  if(course.kind==='korean'&&['/home','/learning'].includes(req.path.replace(/\/$/,'')))return res.redirect('/pages/student/korean/');
   next();
  }
  catch(error){if(error.code==='COURSE_LOCKED')res.redirect('/pages/student/courses/');else next(error);}

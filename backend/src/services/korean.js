@@ -7,6 +7,13 @@ import {insertLedger} from './ledger-service.js';
 import {generatePilot,checkQuestion} from './korean-question-generator.js';
 
 const parseJson=value=>typeof value==='string'?JSON.parse(value):value;
+const cleanAnswer=value=>String(value??'').normalize('NFC').trim().replace(/\s+/g,' ').toLocaleLowerCase('vi');
+export function evaluateKoreanAnswer(data,answer){
+ const accepted=(data.accepted||[]).map(cleanAnswer),multi=['multi','multiple','multiple_choice','match'].includes(data.type);let correct;
+ if(multi){const actual=(Array.isArray(answer)?answer:[answer]).map(cleanAnswer).filter(Boolean),expected=[...accepted].sort();actual.sort();correct=actual.length===expected.length&&actual.every((value,index)=>value===expected[index]);}
+ else correct=accepted.includes(cleanAnswer(answer));
+ return {correct,explanation:data.explanation||'',correct_answer:(data.accepted||[]).map(String).join(' / ')};
+}
 const lessonStatuses=['outline','draft','review','published','archived'];
 const itemStatuses=['draft','review','pending_review','approved','published','rejected','archived'];
 const kinds=['vocabulary','grammar','dialogue','reading','question','writing'];
@@ -28,6 +35,7 @@ export function hangeulCourse(){return {title:'Nhập môn Hangeul',status:'publ
  {id:'batchim',title:'Patchim và quy tắc phát âm',cards:[['받침','Phụ âm cuối âm tiết'],['ㄱ ㅋ ㄲ','Âm cuối thường quy về [k̚]'],['ㄴ','Âm cuối [n]'],['ㄷ ㅅ ㅈ ㅊ ㅌ ㅎ','Âm cuối thường quy về [t̚]'],['ㄹ','Âm cuối [l]'],['ㅁ','Âm cuối [m]'],['ㅂ ㅍ','Âm cuối thường quy về [p̚]'],['한국어','Nối phụ âm cuối sang nguyên âm đầu của âm tiết sau'],['국물','비음화 · thay đổi âm cuối trước phụ âm mũi'],['좋다','ㅎ có thể làm bật hơi phụ âm kế tiếp'],['같이','구개음화 · ㄷ/ㅌ trước 이']]}]};}
 export async function hangeulProgress(studentId){const [row]=await query('SELECT completed_sections,updated_at FROM korean_hangeul_progress WHERE student_id=?',[studentId]);return row?{completed_sections:parseJson(row.completed_sections),updated_at:row.updated_at}:{completed_sections:[]};}
 export async function hangeulQuestions(){const rows=await query("SELECT id,data FROM korean_items WHERE lesson_id IS NULL AND hangeul_section IS NOT NULL AND kind='question' AND status='published' ORDER BY position,id");return rows.map(row=>{const data=parseJson(row.data);delete data.accepted;delete data.explanation;return {id:row.id,data};});}
+export async function checkHangeulAnswer(questionId,answer){const[ row ]=await query("SELECT data FROM korean_items WHERE id=? AND lesson_id IS NULL AND hangeul_section IS NOT NULL AND kind='question' AND status='published'",[questionId]);if(!row)throw notFound('Không tìm thấy câu Hangeul.');return evaluateKoreanAnswer(parseJson(row.data),answer);}
 export async function submitHangeulQuiz(studentId,answers){
  if(!answers||typeof answers!=='object'||Array.isArray(answers))throw badRequest('Câu trả lời không hợp lệ.');
  const rows=await query("SELECT id,data FROM korean_items WHERE lesson_id IS NULL AND hangeul_section IS NOT NULL AND kind='question' AND status='published' ORDER BY position,id");if(!rows.length)throw badRequest('Chưa có câu Hangeul được duyệt và xuất bản.');
@@ -164,6 +172,7 @@ export async function submitQuiz(studentId,lessonId,answers,questionIds=null){
  let delta=0;
  await withTransaction(async c=>{const run=async(sql,p=[]) => (await c.query(sql,p))[0];await run('SELECT id FROM profiles WHERE id=? FOR UPDATE',[studentId]);const [balance]=await run('SELECT COALESCE(SUM(amount),0) total FROM diamond_ledger WHERE profile_id=?',[studentId]);delta=score===100?3:score>=70?1:Number(balance.total)>=1?-1:0;await run('INSERT INTO korean_attempts(id,student_id,lesson_id,answers,snapshot,score,total,correct,diamonds_delta,finished_at) VALUES (?,?,?,?,?,?,?,?,?,CURRENT_TIMESTAMP(3))',[id,studentId,lessonId,JSON.stringify(answers),JSON.stringify(questions),score,questions.length,correct,delta]);if(delta)await insertLedger(c,{profileId:studentId,amount:delta,reason:score===100?'korean_perfect':score>=70?'korean_complete':'korean_low',refType:'korean',refId:id});});return {id,score,total:questions.length,correct,diamonds_delta:delta,results:result};
 }
+export async function checkQuizAnswer(studentId,lessonId,questionId,answer){const doc=await lesson(lessonId,false,studentId,true),item=doc.items.find(row=>row.id===questionId&&row.kind==='question'&&row.data.approved===true);if(!item)throw notFound('Không tìm thấy câu hỏi đã duyệt.');return evaluateKoreanAnswer(item.data,answer);}
 export async function importDocx(lessonId,file){
  if(!file?.buffer)throw badRequest('Chưa nhận được tệp Word.');const [target]=await query('SELECT id FROM korean_lessons WHERE id=?',[lessonId]);if(!target)throw notFound();const sha=createHash('sha256').update(file.buffer).digest('hex');if((await query('SELECT id FROM korean_documents WHERE sha256=?',[sha])).length)throw new AppError(409,'DUPLICATE_DOCUMENT','Tài liệu này đã được tải lên.');
  const buffer=file.buffer;if(buffer.length<22||buffer.readUInt16LE(0)!==0x4b50)throw badRequest('Tệp không phải DOCX hợp lệ.');let end=-1;for(let p=buffer.length-22;p>=Math.max(0,buffer.length-65557);p--)if(buffer.readUInt32LE(p)===0x06054b50){end=p;break;}if(end<0)throw badRequest('Cấu trúc DOCX không hợp lệ.');const entries=buffer.readUInt16LE(end+10);let offset=buffer.readUInt32LE(end+16),total=0;if(entries>2000||offset===0xffffffff)throw badRequest('Tệp Word vượt giới hạn cấu trúc.');for(let index=0;index<entries;index++){if(offset+46>buffer.length||buffer.readUInt32LE(offset)!==0x02014b50)throw badRequest('Cấu trúc DOCX không hợp lệ.');total+=buffer.readUInt32LE(offset+24);if(total>80*1024*1024)throw badRequest('Tệp Word giải nén vượt 80 MB.');offset+=46+buffer.readUInt16LE(offset+28)+buffer.readUInt16LE(offset+30)+buffer.readUInt16LE(offset+32);}

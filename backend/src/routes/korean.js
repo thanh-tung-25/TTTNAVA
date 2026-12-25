@@ -19,6 +19,7 @@ router.use(asyncHandler(async(req,_res,next)=>{
 router.get('/catalog',handle(req=>service.catalog(req.user.role==='admin',Number((req.get('X-Course-Id')||'').match(/^korean-([1-3])$/)?.[1])||1)));
 router.get('/hangeul',handle(req=>Promise.all([service.hangeulProgress(req.user.id),service.hangeulQuestions()]).then(([progress,questions])=>({...service.hangeulCourse(),progress,questions}))));
 router.put('/hangeul/progress',requireStudent,handle(req=>service.saveHangeulProgress(req.user.id,req.body)));
+router.post('/hangeul/quiz/check',requireStudent,rateLimit({windowMs:60000,max:60,keyPrefix:'korean-hangeul-check'}),handle(req=>service.checkHangeulAnswer(req.body.question_id,req.body.answer)));
 router.post('/hangeul/quiz',requireStudent,rateLimit({windowMs:60000,max:20,keyPrefix:'korean-hangeul-quiz'}),handle(req=>service.submitHangeulQuiz(req.user.id,req.body.answers)));
 router.get('/lessons/:id',handle(req=>service.lesson(req.params.id,req.user.role==='admin',req.user.id)));
 router.put('/lessons/:id/progress',requireStudent,handle(req=>service.markProgress(req.user.id,req.params.id,req.body)));
@@ -26,6 +27,7 @@ router.put('/reviews/:id',requireStudent,handle(req=>service.review(req.user.id,
 router.get('/notebook',requireStudent,handle(req=>service.notebook(req.user.id,Number((req.get('X-Course-Id')||'').match(/^korean-([1-3])$/)?.[1])||1)));
 router.get('/history',requireStudent,handle(req=>service.history(req.user.id,Number((req.get('X-Course-Id')||'').match(/^korean-([1-3])$/)?.[1])||1)));
 router.get('/progress',requireStudent,handle(req=>service.progressSummary(req.user.id,Number((req.get('X-Course-Id')||'').match(/^korean-([1-3])$/)?.[1])||1)));
+router.post('/lessons/:id/quiz/check',requireStudent,rateLimit({windowMs:60000,max:60,keyPrefix:'korean-quiz-check'}),handle(req=>service.checkQuizAnswer(req.user.id,req.params.id,req.body.question_id,req.body.answer)));
 router.post('/lessons/:id/quiz',requireStudent,rateLimit({windowMs:60000,max:20,keyPrefix:'korean-quiz'}),handle(req=>service.submitQuiz(req.user.id,req.params.id,req.body.answers,req.body.question_ids)));
 router.post('/items/:id/writing',requireStudent,rateLimit({windowMs:60000,max:20,keyPrefix:'korean-writing'}),handle(req=>service.submitWriting(req.user.id,req.params.id,req.body)));
 router.use(requireAdmin,asyncHandler((req,res,next)=>['super','korean'].includes(adminScopeOf(req.user))?next():requireAdminScope('super')(req,res,next)));

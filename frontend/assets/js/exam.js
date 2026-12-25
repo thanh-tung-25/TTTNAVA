@@ -67,7 +67,7 @@ async function main() {
   document.body.dataset.examCatalog=papers?'papers':'checks';
   if(papers){document.title='Đề thi — TTNAVA';document.querySelector('.practice-welcome h1').textContent='Đề thi của lớp bạn';document.querySelector('.practice-welcome p:last-child').textContent='Chọn môn học, đợt thi và bộ đề giáo viên đã đăng.';document.querySelector('.practice-welcome .eyebrow').firstChild.textContent='ĐỀ THI ';document.querySelector('.assessment-modes').hidden=true;document.querySelector('.assessment-help').textContent='Mỗi đề có thời gian, cấu trúc và đáp án do giáo viên thiết lập. Kết quả được chấm sau khi nộp bài.';}
   if (store.profile.grade === null) {
-    window.location.replace('/pages/student/chinese/?view=tests');
+    window.location.replace(store.profile.course?.kind==='korean'?'/pages/student/korean/?view=tests':'/pages/student/chinese/?view=tests');
     return;
   }
   store.subjectId = schoolNavigationSubject(store.profile);syncSchoolNavigationSubject(store.subjectId,store.profile);

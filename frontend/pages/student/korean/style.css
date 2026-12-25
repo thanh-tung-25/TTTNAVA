@@ -68,3 +68,19 @@
 .korean-admin-page .korean-preview{max-height:45vh;overflow:auto;background:#f6f1fa;padding:.8rem;border-radius:10px;white-space:pre-wrap}
 .korean-admin-page #notice:empty{display:none}
 @media(max-width:760px){.korean-page{padding-inline:1rem}.korean-page .korean-hero{align-items:flex-start;padding:1rem}.korean-page .korean-hero img{width:65px;height:auto}.korean-page .korean-flip{min-height:200px;padding:1rem}.korean-pagebar{gap:8px;min-height:64px;padding:9px 11px;margin-bottom:14px;border-radius:17px}.korean-course-emblem{width:42px;height:42px}.korean-pagebar h1{font-size:1.25rem}.korean-pagebar .chinese-course-caption{font-size:.58rem}.korean-pagebar .chinese-course-back{font-size:.75rem;padding:.3rem}.korean-study-modes{position:static;width:100%;justify-content:flex-start;overflow-x:auto;flex-wrap:nowrap}.korean-study-modes .btn{flex:none;white-space:nowrap}.korean-page .korean-quicklinks{justify-content:center;flex-wrap:wrap}.korean-page .korean-lesson-grid{grid-template-columns:1fr}.korean-page .korean-lesson-card{padding:15px}.korean-page .korean-lesson-primary{gap:6px}.korean-page .korean-lesson-primary .btn{min-height:52px;padding:9px 5px;font-size:.75rem}.korean-admin-page{padding-inline:13px}.korean-admin-page .korean-admin-layout{grid-template-columns:1fr}.korean-admin-page .korean-outline-list{max-height:35vh}.korean-admin-page .korean-admin-panel{padding:18px}.korean-admin-page .korean-admin-panel textarea{min-height:42vh}}
+.korean-page,.korean-page *{box-sizing:border-box}
+.korean-page .korean-card,.korean-page .korean-item{min-width:0;overflow-wrap:anywhere}
+.korean-page .korean-card button,.korean-page .korean-item button{max-width:100%;white-space:normal}
+.korean-page .korean-quiz-card form{display:grid;gap:12px;min-width:0}
+.korean-page .korean-quiz-card fieldset{min-width:0;margin:0;padding:16px;border:1px solid #e8dcef;border-radius:16px;background:#fff}
+.korean-page .korean-quiz-card fieldset legend{max-width:100%;padding:0 5px;color:#60477e;font-weight:750;white-space:normal;overflow-wrap:anywhere}
+.korean-page .korean-quiz-card fieldset label{display:flex;align-items:flex-start;gap:9px;margin:8px 0;padding:10px 12px;border:1px solid #eee6f3;border-radius:12px;background:#fcfaff;line-height:1.5;overflow-wrap:anywhere}
+.korean-page .korean-quiz-card fieldset label input{flex:none;margin-top:4px}
+.korean-page .korean-question-counter{margin:2px 0;color:#8769a1;font-weight:750}
+.korean-page .korean-question-controls{display:flex;justify-content:flex-start;align-items:center;gap:10px;flex-wrap:wrap}
+.korean-page .korean-question-controls .btn[hidden]{display:none}
+.korean-page .korean-listening input,.korean-page .korean-speaking input,.korean-page .korean-quiz-card input[type=text],.korean-page .korean-quiz-card select{display:block;width:100%;max-width:520px;min-width:0;min-height:48px;margin:10px 0;padding:11px 14px;border:1px solid #dfd2ee;border-radius:13px;background:#fff;color:#514262;font:inherit}
+.korean-page .korean-listening .korean-actions{justify-content:flex-start;margin:.55rem 0 0}
+.korean-page .korean-speaking-result{max-width:100%;overflow-wrap:anywhere}
+.korean-page .korean-reading-text{max-width:72ch;line-height:1.8;white-space:pre-wrap}
+@media(max-width:760px){.korean-page{width:100%;max-width:100%;padding-inline:12px}.korean-page .korean-lesson-grid{grid-template-columns:1fr}.korean-page .korean-question-controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.korean-page .korean-question-controls .btn{width:100%;min-width:0;margin:0;padding:10px 6px}.korean-page .korean-question-controls .btn[hidden]{display:none}.korean-page .korean-quiz-card{padding:14px}.korean-page .korean-quiz-card fieldset{padding:12px}.korean-page .korean-listening .korean-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%}.korean-page .korean-listening .korean-actions .btn{width:100%;min-width:0;margin:0;padding:10px 7px}}

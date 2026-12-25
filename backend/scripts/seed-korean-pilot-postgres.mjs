@@ -1,9 +1,10 @@
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { randomUUID } from 'node:crypto';
+import { randomUUID, createHash } from 'node:crypto';
 import dotenv from 'dotenv';
 import { koreanBooks, koreanLessons } from '../src/data/korean-curriculum.js';
 import { generatePilot, checkQuestion } from '../src/services/korean-question-generator.js';
+import { koreanLessonOneContent } from '../src/data/korean-pilot-content.js';
 
 const backendRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 dotenv.config({ path: path.join(backendRoot, '.env.vercel'), quiet: true });
@@ -25,7 +26,7 @@ for (const batch of pilotItems) {
 }
 
 if (!apply) {
- console.log(JSON.stringify({ apply: false, books: koreanBooks.length, lessons: koreanLessons.length,
+ console.log(JSON.stringify({ apply: false, books: koreanBooks.length, lessons: koreanLessons.length, lessonContent: koreanLessonOneContent.length,
   batches: pilotItems.map(({ scopeId, requested, ready, shortage }) => ({ scopeId, requested, ready, shortage })) }));
  process.exit(0);
 }
@@ -38,6 +39,15 @@ try {
   for (const row of koreanLessons) {
    const id = `ko-b${row.book}-l${String(row.position).padStart(2, '0')}`;
    await run('INSERT INTO korean_lessons(id,book_id,title,position,status) VALUES (?,?,?,?,?) ON CONFLICT(id) DO NOTHING', [id, row.book, `${row.title} (${row.korean})`, row.position, 'outline']);
+  }
+  let contentInserted = 0;
+  for (const item of koreanLessonOneContent) {
+   const hash = createHash('sha256').update(JSON.stringify([item.kind,item.data])).digest('hex');
+   const inserted = await run(`INSERT INTO korean_items
+    (id,lesson_id,kind,position,data,status,scope_key,content_hash)
+    VALUES (?,?,?, ?,?::jsonb,'published','ko-b1-l01-content',?) ON CONFLICT(scope_key,content_hash) DO NOTHING`,
+    [randomUUID(),'ko-b1-l01',item.kind,item.position,JSON.stringify(item.data),hash]);
+   contentInserted += Number(inserted.affectedRows||0);
   }
   const saved = [];
   for (const batch of pilotItems) {
@@ -73,9 +83,9 @@ try {
     [randomUUID(), batchId, 'pilot_seeded', JSON.stringify({ inserted, readyCandidates: readyItems.length, shortage: actualShortage })]);
    saved.push({ scopeId: batch.scopeId, inserted, alreadyPresent: readyItems.length - inserted, shortage: actualShortage, status, batch: batchId });
   }
-  return saved;
+  return { lessonContentInserted: contentInserted, batches: saved };
  });
- console.log(JSON.stringify({ applied: true, schema: process.env.PGSCHEMA, books: koreanBooks.length, lessons: koreanLessons.length, batches: result }));
+ console.log(JSON.stringify({ applied: true, schema: process.env.PGSCHEMA, books: koreanBooks.length, lessons: koreanLessons.length, lessonContentInserted: result.lessonContentInserted, batches: result.batches }));
 } catch (error) {
  console.error(JSON.stringify({ applied: false, code: error.code || 'KOREAN_PILOT_SEED_FAILED', message: error.message }));
  process.exitCode = 1;

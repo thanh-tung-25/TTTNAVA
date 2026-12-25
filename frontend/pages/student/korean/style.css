@@ -1,7 +1,12 @@
 .korean-page{max-width:940px;padding-bottom:110px;color:#514262}
-.korean-pagebar{min-height:62px;margin:.2rem 0 1rem}
+.korean-pagebar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:76px;margin:0 0 24px;padding:12px 16px;border:2px solid #fff;border-radius:22px;background:linear-gradient(110deg,#f2eafb,#fff4e7);box-shadow:0 5px 0 #e5d8ed,0 12px 24px #6d4a8a0b}
+.korean-pagebar .chinese-title{display:flex;align-items:center;gap:11px;min-width:0}
+.korean-pagebar .chinese-course-caption{display:block;margin-bottom:3px;color:#9b83ab;font-size:.65rem;font-weight:800;letter-spacing:.08em}
 .korean-pagebar h1{font:700 1.5rem/1.3 var(--font-body,sans-serif);margin:0;color:#514262}
-.korean-course-emblem{display:grid;place-items:center;width:42px;height:42px;border:1px solid #ded0ec;border-radius:14px;background:linear-gradient(145deg,#fff,#f1e8fa);box-shadow:0 3px 0 #e4d9ee;color:#805cc0;font-size:1.2rem;font-weight:800}
+.korean-course-emblem{display:grid;place-items:center;width:48px;height:48px;flex:none;border:1px solid #ded0ec;border-radius:15px;background:linear-gradient(145deg,#fff,#f1e8fa);box-shadow:0 3px 0 #e4d9ee;color:#805cc0;font-size:1.3rem;font-weight:800}
+.korean-pagebar .chinese-course-back{display:flex;align-items:center;min-height:44px;padding:.35rem .65rem;border-radius:12px;color:#73529d;font-size:.85rem;text-decoration:none;flex:none}
+.korean-pagebar .chinese-course-back:hover{background:#f0e8f8}
+.is-studying .korean-pagebar{display:none}
 .korean-page .korean-hero{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin:0 0 1.2rem;padding:1.3rem 1.5rem;border:1px solid #e1d3ee;border-radius:25px;background:linear-gradient(120deg,#f1e9fc,#fff5e4);box-shadow:0 5px 0 #e7dcef}
 .korean-page .korean-hero h1{margin:.2rem 0;color:#60477e}
 .korean-page .korean-card,.korean-page .korean-item{margin:1rem 0;padding:1.25rem;border:1px solid #e5d9ef;border-radius:20px;background:linear-gradient(145deg,#fffefa,#fcf8ff);box-shadow:inset 0 2px 0 #fff,0 5px 0 #e8dff1;color:#514262}
@@ -14,6 +19,16 @@
 .korean-page .korean-flip strong{font-size:clamp(2.5rem,7vw,4rem);line-height:1.5}
 .korean-page .korean-flip .korean-roman{display:block;margin-top:.8rem;font-size:1.2rem}
 .korean-page .korean-actions{display:flex;justify-content:center;gap:.6rem;flex-wrap:wrap;margin:1rem 0}
+.korean-page .korean-lesson-primary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:14px 0 0}
+.korean-page .korean-lesson-primary .btn{display:flex;align-items:center;justify-content:center;min-width:0;min-height:58px;margin:0;padding:10px 8px;border:1px solid #dfd2f1;border-radius:14px;background:#f1eafb;color:#604093;box-shadow:0 4px 0 #ddd0ea;font-size:.85rem;font-weight:700;white-space:normal}
+.korean-page .korean-lesson-primary .btn:first-child{background:linear-gradient(#aa86e0,#8156c5);border-color:#9c76d4;color:#fff;box-shadow:0 5px 0 #644095}
+.korean-page .korean-lesson-primary .btn:nth-child(2){background:linear-gradient(#ffdda8,#ffc77e);border-color:#f0c18b;color:#8d6036;box-shadow:0 5px 0 #d5a26a}
+.korean-page .korean-lesson-primary .btn:nth-child(3){background:linear-gradient(#cdf0df,#a6dcc4);border-color:#add8c2;color:#41775f;box-shadow:0 5px 0 #83b29c}
+.korean-page .korean-lesson-primary .btn:disabled{background:#f3f1f5;color:#99909f;border-color:#e8e3ec;box-shadow:0 4px 0 #e2dbe9}
+.korean-study-modes{position:sticky;top:88px;z-index:4;display:flex;flex-wrap:wrap;justify-content:center;gap:5px;width:fit-content;max-width:100%;margin:0 auto 1rem;padding:6px;border:1px solid #dfd2ee;border-radius:18px;background:linear-gradient(#f3eafb,#eae0f5);box-shadow:inset 0 2px 0 #fff9,0 4px 0 #ddcfe9}
+.korean-study-modes .btn{min-height:40px;margin:0;border:0;border-radius:11px;background:transparent;color:#806798;box-shadow:none;padding:.55rem .9rem;font-weight:650}
+.korean-study-modes .btn[aria-current=page]{background:linear-gradient(#fff,#fcf7ff);color:#604093;box-shadow:0 3px 0 #dfd1ec}
+.korean-study-modes .btn:disabled{opacity:.45;cursor:not-allowed}
 .korean-page .korean-flip:focus-visible,.korean-page button:focus-visible{outline:3px solid #bba0dc;outline-offset:3px}
 .korean-page .korean-status{display:inline-block;padding:.3rem .65rem;border-radius:9px;background:#fff1d8;color:#785012;font-size:.85rem}
 .korean-page .korean-status.published{background:#e3f6ec;color:#22613f}
@@ -38,4 +53,4 @@
 .korean-admin-page .korean-item{margin:.7rem 0;padding:1rem;border:1px solid #e5d9ef;border-radius:17px;background:#fffdfb}
 .korean-admin-page .korean-preview{max-height:45vh;overflow:auto;background:#f6f1fa;padding:.8rem;border-radius:10px;white-space:pre-wrap}
 .korean-admin-page #notice:empty{display:none}
-@media(max-width:760px){.korean-page{padding-inline:1rem}.korean-page .korean-hero{align-items:flex-start;padding:1rem}.korean-page .korean-hero img{width:65px;height:auto}.korean-page .korean-flip{min-height:200px;padding:1rem}.korean-admin-page{padding-inline:13px}.korean-admin-page .korean-admin-layout{grid-template-columns:1fr}.korean-admin-page .korean-outline-list{max-height:35vh}.korean-admin-page .korean-admin-panel{padding:18px}.korean-admin-page .korean-admin-panel textarea{min-height:42vh}}
+@media(max-width:760px){.korean-page{padding-inline:1rem}.korean-page .korean-hero{align-items:flex-start;padding:1rem}.korean-page .korean-hero img{width:65px;height:auto}.korean-page .korean-flip{min-height:200px;padding:1rem}.korean-pagebar{gap:8px;min-height:64px;padding:9px 11px;margin-bottom:14px;border-radius:17px}.korean-course-emblem{width:42px;height:42px}.korean-pagebar h1{font-size:1.25rem}.korean-pagebar .chinese-course-caption{font-size:.58rem}.korean-pagebar .chinese-course-back{font-size:.75rem;padding:.3rem}.korean-study-modes{position:static;width:100%;justify-content:flex-start;overflow-x:auto;flex-wrap:nowrap}.korean-study-modes .btn{flex:none;white-space:nowrap}.korean-page .korean-lesson-primary{gap:6px}.korean-page .korean-lesson-primary .btn{min-height:52px;padding:9px 5px;font-size:.75rem}.korean-admin-page{padding-inline:13px}.korean-admin-page .korean-admin-layout{grid-template-columns:1fr}.korean-admin-page .korean-outline-list{max-height:35vh}.korean-admin-page .korean-admin-panel{padding:18px}.korean-admin-page .korean-admin-panel textarea{min-height:42vh}}

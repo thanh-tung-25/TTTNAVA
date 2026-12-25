@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {generatePilot,checkQuestion} from '../src/services/korean-question-generator.js';
+import {koreanLessonOneContent} from '../src/data/korean-pilot-content.js';
 
 test('Hangeul pilot produces distinct reviewable questions',()=>{
  const items=generatePilot('hangeul');
@@ -17,4 +18,11 @@ test('Lesson 1 pilot reports unavailable listening audio instead of publishing p
  assert.equal(items.filter(item=>checkQuestion(item).ok).length,85);
  assert.equal(new Set(items.map(item=>item.hash)).size,items.length);
  assert.ok(items.filter(item=>item.data.category==='listening').every(item=>checkQuestion(item).problems.includes('audio-required')));
+});
+
+test('Lesson 1 contains authored vocabulary, grammar, dialogues, readings and writing rubric',()=>{
+ const count=kind=>koreanLessonOneContent.filter(item=>item.kind===kind).length;
+ assert.deepEqual({vocabulary:count('vocabulary'),grammar:count('grammar'),dialogue:count('dialogue'),reading:count('reading'),writing:count('writing')},{vocabulary:45,grammar:4,dialogue:2,reading:3,writing:1});
+ assert.ok(koreanLessonOneContent.filter(item=>item.kind==='vocabulary').every(item=>item.data.korean&&item.data.romanization&&item.data.meaning&&item.data.part_of_speech&&item.data.usage&&item.data.example&&item.data.example_meaning));
+ assert.ok(koreanLessonOneContent.find(item=>item.kind==='writing').data.rubric.length>=3);
 });

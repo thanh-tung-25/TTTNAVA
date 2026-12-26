@@ -3,9 +3,7 @@
   "grade": 1,
   "subjectId": "tieng-anh",
   "yearId": "2026-2027",
-  "sources": [
-    "https://cuppy.hoclieu.vn/book/g1-english-global-success"
-  ],
+  "sources": ["https://cuppy.hoclieu.vn/book/g1-english-global-success"],
   "note": "Mục lục theo sách; từ vựng và câu hỏi bổ trợ tự soạn, có từ mở rộng. Không thay thế bài nghe, luyện nói và các bài tập nguyên bản SGK.",
   "chapters": [
     {
@@ -19,9 +17,7 @@
           "name": "Unit 1. In the school playground",
           "title": "Unit 1. In the school playground",
           "kind": "unit",
-          "unitNumbers": [
-            1
-          ],
+          "unitNumbers": [1],
           "sortOrder": 1
         },
         {
@@ -29,9 +25,7 @@
           "name": "Unit 2. In the dining room",
           "title": "Unit 2. In the dining room",
           "kind": "unit",
-          "unitNumbers": [
-            2
-          ],
+          "unitNumbers": [2],
           "sortOrder": 2
         },
         {
@@ -39,10 +33,7 @@
           "name": "Fun time 1 – Unit 1–2",
           "title": "Fun time 1 – Unit 1–2",
           "kind": "fun",
-          "unitNumbers": [
-            1,
-            2
-          ],
+          "unitNumbers": [1, 2],
           "sortOrder": 3
         },
         {
@@ -50,9 +41,7 @@
           "name": "Unit 3. At the street market",
           "title": "Unit 3. At the street market",
           "kind": "unit",
-          "unitNumbers": [
-            3
-          ],
+          "unitNumbers": [3],
           "sortOrder": 4
         },
         {
@@ -60,9 +49,7 @@
           "name": "Unit 4. In the bedroom",
           "title": "Unit 4. In the bedroom",
           "kind": "unit",
-          "unitNumbers": [
-            4
-          ],
+          "unitNumbers": [4],
           "sortOrder": 5
         },
         {
@@ -70,12 +57,7 @@
           "name": "Review 1 – Unit 1–4",
           "title": "Review 1 – Unit 1–4",
           "kind": "review",
-          "unitNumbers": [
-            1,
-            2,
-            3,
-            4
-          ],
+          "unitNumbers": [1, 2, 3, 4],
           "sortOrder": 6
         }
       ]
@@ -91,9 +73,7 @@
           "name": "Unit 5. At the fish and chip shop",
           "title": "Unit 5. At the fish and chip shop",
           "kind": "unit",
-          "unitNumbers": [
-            5
-          ],
+          "unitNumbers": [5],
           "sortOrder": 7
         },
         {
@@ -101,9 +81,7 @@
           "name": "Unit 6. In the classroom",
           "title": "Unit 6. In the classroom",
           "kind": "unit",
-          "unitNumbers": [
-            6
-          ],
+          "unitNumbers": [6],
           "sortOrder": 8
         },
         {
@@ -111,10 +89,7 @@
           "name": "Fun time 2 – Unit 5–6",
           "title": "Fun time 2 – Unit 5–6",
           "kind": "fun",
-          "unitNumbers": [
-            5,
-            6
-          ],
+          "unitNumbers": [5, 6],
           "sortOrder": 9
         },
         {
@@ -122,9 +97,7 @@
           "name": "Unit 7. In the garden",
           "title": "Unit 7. In the garden",
           "kind": "unit",
-          "unitNumbers": [
-            7
-          ],
+          "unitNumbers": [7],
           "sortOrder": 10
         },
         {
@@ -132,9 +105,7 @@
           "name": "Unit 8. In the park",
           "title": "Unit 8. In the park",
           "kind": "unit",
-          "unitNumbers": [
-            8
-          ],
+          "unitNumbers": [8],
           "sortOrder": 11
         },
         {
@@ -142,12 +113,7 @@
           "name": "Review 2 – Unit 5–8",
           "title": "Review 2 – Unit 5–8",
           "kind": "review",
-          "unitNumbers": [
-            5,
-            6,
-            7,
-            8
-          ],
+          "unitNumbers": [5, 6, 7, 8],
           "sortOrder": 12
         }
       ]
@@ -163,9 +129,7 @@
           "name": "Unit 9. In the shop",
           "title": "Unit 9. In the shop",
           "kind": "unit",
-          "unitNumbers": [
-            9
-          ],
+          "unitNumbers": [9],
           "sortOrder": 13
         },
         {
@@ -173,9 +137,7 @@
           "name": "Unit 10. At the zoo",
           "title": "Unit 10. At the zoo",
           "kind": "unit",
-          "unitNumbers": [
-            10
-          ],
+          "unitNumbers": [10],
           "sortOrder": 14
         },
         {
@@ -183,10 +145,7 @@
           "name": "Fun time 3 – Unit 9–10",
           "title": "Fun time 3 – Unit 9–10",
           "kind": "fun",
-          "unitNumbers": [
-            9,
-            10
-          ],
+          "unitNumbers": [9, 10],
           "sortOrder": 15
         },
         {
@@ -194,9 +153,7 @@
           "name": "Unit 11. At the bus stop",
           "title": "Unit 11. At the bus stop",
           "kind": "unit",
-          "unitNumbers": [
-            11
-          ],
+          "unitNumbers": [11],
           "sortOrder": 16
         },
         {
@@ -204,9 +161,7 @@
           "name": "Unit 12. At the lake",
           "title": "Unit 12. At the lake",
           "kind": "unit",
-          "unitNumbers": [
-            12
-          ],
+          "unitNumbers": [12],
           "sortOrder": 17
         },
         {
@@ -214,12 +169,7 @@
           "name": "Review 3 – Unit 9–12",
           "title": "Review 3 – Unit 9–12",
           "kind": "review",
-          "unitNumbers": [
-            9,
-            10,
-            11,
-            12
-          ],
+          "unitNumbers": [9, 10, 11, 12],
           "sortOrder": 18
         }
       ]
@@ -235,9 +185,7 @@
           "name": "Unit 13. In the school canteen",
           "title": "Unit 13. In the school canteen",
           "kind": "unit",
-          "unitNumbers": [
-            13
-          ],
+          "unitNumbers": [13],
           "sortOrder": 19
         },
         {
@@ -245,9 +193,7 @@
           "name": "Unit 14. In the toy shop",
           "title": "Unit 14. In the toy shop",
           "kind": "unit",
-          "unitNumbers": [
-            14
-          ],
+          "unitNumbers": [14],
           "sortOrder": 20
         },
         {
@@ -255,10 +201,7 @@
           "name": "Fun time 4 – Unit 13–14",
           "title": "Fun time 4 – Unit 13–14",
           "kind": "fun",
-          "unitNumbers": [
-            13,
-            14
-          ],
+          "unitNumbers": [13, 14],
           "sortOrder": 21
         },
         {
@@ -266,9 +209,7 @@
           "name": "Unit 15. At the football match",
           "title": "Unit 15. At the football match",
           "kind": "unit",
-          "unitNumbers": [
-            15
-          ],
+          "unitNumbers": [15],
           "sortOrder": 22
         },
         {
@@ -276,9 +217,7 @@
           "name": "Unit 16. At home",
           "title": "Unit 16. At home",
           "kind": "unit",
-          "unitNumbers": [
-            16
-          ],
+          "unitNumbers": [16],
           "sortOrder": 23
         },
         {
@@ -286,12 +225,7 @@
           "name": "Review 4 – Unit 13–16",
           "title": "Review 4 – Unit 13–16",
           "kind": "review",
-          "unitNumbers": [
-            13,
-            14,
-            15,
-            16
-          ],
+          "unitNumbers": [13, 14, 15, 16],
           "sortOrder": 24
         }
       ]

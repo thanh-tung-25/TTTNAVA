@@ -1,8 +1,15 @@
 // Reviewed sentence pairs. The generator checks every Chinese character in
 // prompts and choices against the cumulative user vocabulary through this lesson.
-const pairs=text=>text.trim().split('\n').map(line=>{const [hanzi,meaning]=line.split('|');return {hanzi,meaning};});
-export const q1QuizApplication={
- 1:pairs(`你好！|Xin chào!
+const pairs = (text) =>
+  text
+    .trim()
+    .split("\n")
+    .map((line) => {
+      const [hanzi, meaning] = line.split("|");
+      return { hanzi, meaning };
+    });
+export const q1QuizApplication = {
+  1: pairs(`你好！|Xin chào!
 您好！|Xin chào ngài! (lịch sự)
 老师好！|Chào thầy/cô!
 大家好！|Chào mọi người!
@@ -22,7 +29,7 @@ export const q1QuizApplication={
 她是经理。|Cô ấy là giám đốc.
 他们是老板。|Họ là những ông chủ.
 我们是老师。|Chúng tôi là giáo viên.`),
- 2:pairs(`你是哪国人？|Bạn là người nước nào?
+  2: pairs(`你是哪国人？|Bạn là người nước nào?
 我是越南人。|Tôi là người Việt Nam.
 他是中国人。|Anh ấy là người Trung Quốc.
 她是美国人。|Cô ấy là người Mỹ.
@@ -42,7 +49,7 @@ export const q1QuizApplication={
 毛笔很贵。|Bút lông rất đắt.
 飞机很新。|Máy bay rất mới.
 你呢？|Còn bạn thì sao?`),
- 3:pairs(`请进！|Mời vào!
+  3: pairs(`请进！|Mời vào!
 请坐！|Mời ngồi!
 这是我的名片。|Đây là danh thiếp của tôi.
 那是他的朋友。|Kia là bạn của anh ấy.
@@ -62,7 +69,7 @@ export const q1QuizApplication={
 我认识马先生。|Tôi quen ông Mã.
 这是王女士。|Đây là bà Vương.
 请问，您忙吗？|Xin hỏi, ngài có bận không?`),
- 4:pairs(`你去哪儿？|Bạn đi đâu?
+  4: pairs(`你去哪儿？|Bạn đi đâu?
 我去人民广场。|Tôi đi đến Quảng trường Nhân dân.
 学校离公司很近。|Trường học ở rất gần công ty.
 医院离学校很远。|Bệnh viện ở rất xa trường học.
@@ -82,7 +89,7 @@ export const q1QuizApplication={
 你下午来吗？|Buổi chiều bạn có đến không?
 我有钱。|Tôi có tiền.
 不用谢！|Không cần cảm ơn!`),
- 5:pairs(`你要吃什么？|Bạn muốn ăn gì?
+  5: pairs(`你要吃什么？|Bạn muốn ăn gì?
 我要一碗米饭。|Tôi muốn một bát cơm.
 你喝茶还是牛奶？|Bạn uống trà hay sữa bò?
 我想买两个包子。|Tôi muốn mua hai chiếc bánh bao.
@@ -102,7 +109,7 @@ export const q1QuizApplication={
 我想买两本汉语书。|Tôi muốn mua hai quyển sách tiếng Hán.
 这是什么水果？|Đây là loại hoa quả gì?
 我想喝一杯茶。|Tôi muốn uống một cốc trà.`),
- 6:pairs(`你在哪儿工作？|Bạn làm việc ở đâu?
+  6: pairs(`你在哪儿工作？|Bạn làm việc ở đâu?
 我在苹果公司工作。|Tôi làm việc ở công ty Apple.
 她正在看电视。|Cô ấy đang xem ti vi.
 我现在去上课。|Bây giờ tôi đi học.
@@ -122,7 +129,7 @@ export const q1QuizApplication={
 这是什么地方？|Đây là nơi nào?
 汉语很难。|Tiếng Hán rất khó.
 你能打电话吗？|Bạn có thể gọi điện thoại không?`),
- 7:pairs(`附近有银行吗？|Gần đây có ngân hàng không?
+  7: pairs(`附近有银行吗？|Gần đây có ngân hàng không?
 我去邮局寄快递。|Tôi đến bưu điện gửi chuyển phát nhanh.
 书店在超市旁边。|Hiệu sách ở bên cạnh siêu thị.
 银行就在公司对面。|Ngân hàng ở ngay đối diện công ty.
@@ -142,7 +149,7 @@ export const q1QuizApplication={
 学校外面有商店。|Bên ngoài trường học có cửa hàng.
 从公司到银行很近。|Từ công ty đến ngân hàng rất gần.
 我想去银行取钱。|Tôi muốn đến ngân hàng rút tiền.`),
- 8:pairs(`你的生日是几月几号？|Sinh nhật của bạn là ngày mấy tháng mấy?
+  8: pairs(`你的生日是几月几号？|Sinh nhật của bạn là ngày mấy tháng mấy?
 生日快乐！|Chúc mừng sinh nhật!
 今天是星期五。|Hôm nay là thứ Sáu.
 你明天有空儿吗？|Ngày mai bạn có rảnh không?
@@ -162,7 +169,7 @@ export const q1QuizApplication={
 我去过中国。|Tôi đã từng đến Trung Quốc.
 我属马。|Tôi cầm tinh con ngựa.
 现在是三点半。|Bây giờ là ba giờ rưỡi.`),
- 9:pairs(`你喜欢中国电影还是美国电影？|Bạn thích phim Trung Quốc hay phim Mỹ?
+  9: pairs(`你喜欢中国电影还是美国电影？|Bạn thích phim Trung Quốc hay phim Mỹ?
 我坐地铁去公司。|Tôi đi tàu điện ngầm đến công ty.
 她骑自行车去学校。|Cô ấy đạp xe đạp đến trường.
 我们走路去银行吧。|Chúng ta đi bộ đến ngân hàng nhé.
@@ -182,7 +189,7 @@ export const q1QuizApplication={
 我想去电影院看电影。|Tôi muốn đến rạp chiếu phim xem phim.
 我每天早上跑步。|Tôi chạy bộ mỗi sáng sớm.
 他喜欢骑马。|Anh ấy thích cưỡi ngựa.`),
- 10:pairs(`你家有几口人？|Gia đình bạn có mấy người?
+  10: pairs(`你家有几口人？|Gia đình bạn có mấy người?
 我爸爸是医生。|Bố tôi là bác sĩ.
 她妈妈是律师。|Mẹ cô ấy là luật sư.
 我弟弟今年十岁。|Năm nay em trai tôi mười tuổi.

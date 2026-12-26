@@ -1,21 +1,25 @@
-import { query } from '../config/db.js';
-import { AppError } from '../utils/errors.js';
-import { parseJson } from '../utils/normalize.js';
-import { toIso } from '../utils/time.js';
-import { normalizeQuestionStatus } from './admin-question-validation.js';
-import { currentQuestionScope, resolveQuestionScope } from './curriculum-scope.js';
+import { query } from "../config/db.js";
+import { AppError } from "../utils/errors.js";
+import { parseJson } from "../utils/normalize.js";
+import { toIso } from "../utils/time.js";
+import { normalizeQuestionStatus } from "./admin-question-validation.js";
+import {
+  currentQuestionScope,
+  resolveQuestionScope,
+} from "./curriculum-scope.js";
 
 function addStatusFilter(where, status) {
-  if (status === 'published') where.push("q.status = 'published'");
-  else if (status === 'hidden') where.push("q.status = 'hidden'");
-  else if (status === 'draft') where.push("q.status IN ('draft', 'visible')");
+  if (status === "published") where.push("q.status = 'published'");
+  else if (status === "hidden") where.push("q.status = 'hidden'");
+  else if (status === "draft") where.push("q.status IN ('draft', 'visible')");
 }
 
 async function scopeFilter(filters) {
   const scope = await resolveQuestionScope(filters);
-  if (scope.lessonId) return { sql: 'q.topic_id = ?', params: [scope.topicId], scope };
+  if (scope.lessonId)
+    return { sql: "q.topic_id = ?", params: [scope.topicId], scope };
   return {
-    sql: 'q.topic_id IN (SELECT topic_id FROM curriculum_lessons WHERE chapter_id = ?)',
+    sql: "q.topic_id IN (SELECT topic_id FROM curriculum_lessons WHERE chapter_id = ?)",
     params: [scope.chapterId],
     scope,
   };
@@ -28,13 +32,19 @@ export async function listQuestions(filters, page, limit) {
   where.push(scoped.sql);
   params.push(...scoped.params);
   addStatusFilter(where, filters.status);
-  if (filters.type) { where.push('q.type = ?'); params.push(filters.type); }
-  if (filters.difficulty) { where.push('q.difficulty = ?'); params.push(filters.difficulty); }
+  if (filters.type) {
+    where.push("q.type = ?");
+    params.push(filters.type);
+  }
+  if (filters.difficulty) {
+    where.push("q.difficulty = ?");
+    params.push(filters.difficulty);
+  }
   if (filters.q) {
-    where.push('(q.prompt LIKE ? OR q.id LIKE ?)');
+    where.push("(q.prompt LIKE ? OR q.id LIKE ?)");
     params.push(`%${filters.q}%`, `%${filters.q}%`);
   }
-  const whereSql = `WHERE ${where.join(' AND ')}`;
+  const whereSql = `WHERE ${where.join(" AND ")}`;
   const offset = (page - 1) * limit;
 
   const rows = await query(
@@ -102,9 +112,10 @@ export async function getQuestionDetail(questionId) {
      WHERE q.id = ? LIMIT 1`,
     [questionId],
   );
-  if (!rows[0]) throw new AppError(404, 'QUESTION_NOT_FOUND', 'Câu hỏi không tồn tại');
+  if (!rows[0])
+    throw new AppError(404, "QUESTION_NOT_FOUND", "Câu hỏi không tồn tại");
   const options = await query(
-    'SELECT opt_key, option_text FROM question_options WHERE question_id = ? ORDER BY sort_order ASC, opt_key ASC',
+    "SELECT opt_key, option_text FROM question_options WHERE question_id = ? ORDER BY sort_order ASC, opt_key ASC",
     [questionId],
   );
   const row = rows[0];
@@ -122,15 +133,22 @@ export async function getQuestionDetail(questionId) {
     subjectId: row.subject_id,
     subjectName: row.subject_name,
     ...scope,
-    options: options.map((option) => ({ key: option.opt_key, text: option.option_text })),
+    options: options.map((option) => ({
+      key: option.opt_key,
+      text: option.option_text,
+    })),
     answer: parseJson(row.answer_json),
     explanation: row.explanation,
-    createdBy: row.created_by ? { id: row.created_by, displayName: row.creator_name } : null,
-    updatedBy: row.updated_by ? { id: row.updated_by, displayName: row.updater_name } : null,
+    createdBy: row.created_by
+      ? { id: row.created_by, displayName: row.creator_name }
+      : null,
+    updatedBy: row.updated_by
+      ? { id: row.updated_by, displayName: row.updater_name }
+      : null,
     createdAt: toIso(row.created_at),
     updatedAt: toIso(row.updated_at),
     publishedAt: toIso(row.published_at),
   };
 }
 
-export { validateQuestionPayload } from './admin-question-validation.js';
+export { validateQuestionPayload } from "./admin-question-validation.js";

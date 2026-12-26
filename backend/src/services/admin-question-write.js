@@ -1,16 +1,19 @@
-import { query, withTransaction } from '../config/db.js';
-import { AppError } from '../utils/errors.js';
-import { parseJson } from '../utils/normalize.js';
-import { toIso } from '../utils/time.js';
-import { normalizeQuestionStatus, validateQuestionPayload } from './admin-question-validation.js';
-import { resolveQuestionScope } from './curriculum-scope.js';
-import { getQuestionDetail } from './admin-questions.js';
+import { query, withTransaction } from "../config/db.js";
+import { AppError } from "../utils/errors.js";
+import { parseJson } from "../utils/normalize.js";
+import { toIso } from "../utils/time.js";
+import {
+  normalizeQuestionStatus,
+  validateQuestionPayload,
+} from "./admin-question-validation.js";
+import { resolveQuestionScope } from "./curriculum-scope.js";
+import { getQuestionDetail } from "./admin-questions.js";
 
 function statusAction(currentStatus, nextStatus) {
-  if (currentStatus === nextStatus) return 'update';
-  if (nextStatus === 'hidden') return 'hide';
-  if (nextStatus === 'published') return 'publish';
-  return 'unpublish';
+  if (currentStatus === nextStatus) return "update";
+  if (nextStatus === "hidden") return "hide";
+  if (nextStatus === "published") return "publish";
+  return "unpublish";
 }
 
 export async function updateQuestion(questionId, adminId, payload) {
@@ -20,14 +23,22 @@ export async function updateQuestion(questionId, adminId, payload) {
      WHERE q.id = ? LIMIT 1`,
     [questionId],
   );
-  if (!currentRows[0]) throw new AppError(404, 'QUESTION_NOT_FOUND', 'Câu hỏi không tồn tại');
+  if (!currentRows[0])
+    throw new AppError(404, "QUESTION_NOT_FOUND", "Câu hỏi không tồn tại");
   const current = currentRows[0];
 
-  const hasScope = Boolean(payload.lessonId || payload.chapterId || payload.topicId);
+  const hasScope = Boolean(
+    payload.lessonId || payload.chapterId || payload.topicId,
+  );
   let topicId = current.topic_id;
   if (hasScope) {
     const scope = await resolveQuestionScope(payload);
-    if (!scope.topicId) throw new AppError(400, 'SCOPE_REQUIRED', 'Vui lòng chọn bài học cho câu hỏi');
+    if (!scope.topicId)
+      throw new AppError(
+        400,
+        "SCOPE_REQUIRED",
+        "Vui lòng chọn bài học cho câu hỏi",
+      );
     topicId = scope.topicId;
   }
 
@@ -35,17 +46,20 @@ export async function updateQuestion(questionId, adminId, payload) {
   const clean = validateQuestionPayload(type, payload);
   const currentStatus = normalizeQuestionStatus(current);
   const nextStatus = clean.status ?? currentStatus;
-  const publishedAt = nextStatus === 'published'
-    ? (currentStatus === 'published' ? current.published_at : new Date())
-    : null;
+  const publishedAt =
+    nextStatus === "published"
+      ? currentStatus === "published"
+        ? current.published_at
+        : new Date()
+      : null;
 
   await withTransaction(async (connection) => {
     const [optionRows] = await connection.query(
-      'SELECT opt_key, option_text FROM question_options WHERE question_id = ? ORDER BY sort_order ASC',
+      "SELECT opt_key, option_text FROM question_options WHERE question_id = ? ORDER BY sort_order ASC",
       [questionId],
     );
     const [answerRows] = await connection.query(
-      'SELECT answer_json, explanation FROM question_answers WHERE question_id = ?',
+      "SELECT answer_json, explanation FROM question_answers WHERE question_id = ?",
       [questionId],
     );
 
@@ -56,7 +70,10 @@ export async function updateQuestion(questionId, adminId, payload) {
       difficulty: current.difficulty,
       status: currentStatus,
       imageUrl: current.image_url,
-      options: optionRows.map((option) => ({ key: option.opt_key, text: option.option_text })),
+      options: optionRows.map((option) => ({
+        key: option.opt_key,
+        text: option.option_text,
+      })),
       answer: parseJson(answerRows[0]?.answer_json),
       explanation: answerRows[0]?.explanation,
     };
@@ -66,18 +83,30 @@ export async function updateQuestion(questionId, adminId, payload) {
        SET topic_id = ?, type = ?, prompt = ?, difficulty = ?, status = ?,
            image_url = ?, updated_by = ?, published_at = ?
        WHERE id = ?`,
-      [topicId, type, clean.prompt, clean.difficulty, nextStatus, clean.imageUrl,
-        adminId, publishedAt, questionId],
+      [
+        topicId,
+        type,
+        clean.prompt,
+        clean.difficulty,
+        nextStatus,
+        clean.imageUrl,
+        adminId,
+        publishedAt,
+        questionId,
+      ],
     );
-    await connection.query('DELETE FROM question_options WHERE question_id = ?', [questionId]);
+    await connection.query(
+      "DELETE FROM question_options WHERE question_id = ?",
+      [questionId],
+    );
     for (const option of clean.options) {
       await connection.query(
-        'INSERT INTO question_options (question_id, opt_key, option_text, sort_order) VALUES (?, ?, ?, ?)',
+        "INSERT INTO question_options (question_id, opt_key, option_text, sort_order) VALUES (?, ?, ?, ?)",
         [questionId, option.key, option.text, option.sortOrder],
       );
     }
     await connection.query(
-      'UPDATE question_answers SET answer_json = ?, explanation = ? WHERE question_id = ?',
+      "UPDATE question_answers SET answer_json = ?, explanation = ? WHERE question_id = ?",
       [JSON.stringify(clean.answer), clean.explanation, questionId],
     );
 
@@ -95,8 +124,13 @@ export async function updateQuestion(questionId, adminId, payload) {
     await connection.query(
       `INSERT INTO atomic_question_writes (question_id, admin_id, action, before_json, after_json)
        VALUES (?, ?, ?, ?, ?)`,
-      [questionId, adminId, statusAction(currentStatus, nextStatus),
-        JSON.stringify(before), JSON.stringify(after)],
+      [
+        questionId,
+        adminId,
+        statusAction(currentStatus, nextStatus),
+        JSON.stringify(before),
+        JSON.stringify(after),
+      ],
     );
   });
 

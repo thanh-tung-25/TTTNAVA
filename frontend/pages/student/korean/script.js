@@ -149,7 +149,7 @@ async function learn(id){
   const korean=isKorean();const cardReward=studyReward({activity:'cards',sourceId:id,required:Math.min(5,words.length)});
   if(words.length)cardReward.begin();
   let vocab=words.length>0&&!questions.some(q=>q.id===(params.get('word')||last));
-  let deckKey=id+':'+(vocab?'vocabulary':'question'),deck=sessionStudyDeck(vocab?words:questions,deckKey),current=Math.max(0,deck.findIndex(w=>w.id===(params.get('word')||last))),flipped=false,frontMode='hanzi';
+  let deckKey=id+':'+(vocab?'vocabulary':'question'),deck=sessionStudyDeck(vocab?words:questions,deckKey),current=Math.max(0,deck.findIndex(w=>w.id===(params.get('word')||last))),flipped=false,frontMode=korean?'korean':'hanzi';
   const answers=new Map(),area=el('div'),caption=el('p',{class:'learn-caption',text:vocab?'Thẻ từ vựng':'Thẻ câu hỏi'});
   root().append(caption);
   const flip=async()=>{
@@ -164,11 +164,11 @@ async function learn(id){
    const face=action('',flip);face.className='flashcard';face.setAttribute('aria-label','Lật thẻ');face.setAttribute('aria-pressed',String(flipped));
    if(vocab){
     if(!flipped)face.append(el('div',{class:'hanzi',text:d[frontMode]||'Chưa có dữ liệu cho mặt thẻ này'}));
-    else face.append(el('div',{class:'hanzi',text:d.hanzi}),el('div',{class:'pinyin',text:d.pinyin||''}),el('p',{class:'card-meaning',text:d.meaning}),...['example','example_pinyin','example_meaning','mnemonic','radicals'].filter(k=>d[k]).map(k=>el('p',{text:d[k]})),...(d.image_url?[el('img',{src:d.image_url,alt:d.meaning})]:[]));
+    else face.append(el('div',{class:'hanzi',text:d.korean||d.hanzi}),el('div',{class:'pinyin',text:d.romanization||d.pinyin||''}),el('p',{class:'card-meaning',text:d.meaning}),...['example','example_pinyin','example_meaning','mnemonic','radicals'].filter(k=>d[k]).map(k=>el('p',{text:d[k]})),...(d.image_url?[el('img',{src:d.image_url,alt:d.meaning})]:[]));
    }else if(!flipped)face.append(el('p',{class:'study-prompt',text:chineseQuestionPrompt(d.prompt)}));
    else face.append(el('p',{class:'card-meaning',text:answer?.accepted?.join(' / ')||''}),el('p',{class:'study-explanation',text:answer?.explanation||''}));
    area.append(el('p',{class:'card-count',text:`Thẻ ${current+1} / ${deck.length}`}),face,el('div',{class:'card-controls'},[action('← Trước',()=>move(-1)),action('Lật thẻ',flip,true),action('Tiếp →',()=>move(1))]));
-   area.append(questionAudio(vocab?(flipped?[d.hanzi,d.meaning].filter(Boolean).join('. '):d[frontMode]||''):chineseQuestionPrompt(d.prompt)));
+   area.append(questionAudio(vocab?(flipped?[d.korean||d.hanzi,d.meaning].filter(Boolean).join('. '):d[frontMode]||d.korean||d.hanzi||''):chineseQuestionPrompt(d.prompt)));
    if(vocab){
     const review=catalog.reviews.find(r=>r.item_id===item.id),tools=el('div',{class:'learn-actions'}),audio=audioButton(d);if(audio)tools.append(audio);else area.append(el('p',{class:'muted',text:'Thẻ này chưa có âm thanh hoặc thiết bị chưa có giọng đọc tiếng Hàn.'}));
     for(const [memory,label]of [['new','Chưa nhớ'],['review','Cần ôn'],['remembered','Đã nhớ']])tools.append(action(label,async()=>{const r=await request('/reviews/'+item.id,'PUT',{event_id:crypto.randomUUID(),memory});upsert(r);await save(item.id);cardReward.item(item.id);notice('Đã lưu tự đánh giá và lịch ôn.');await move(1);}));
@@ -179,7 +179,7 @@ async function learn(id){
   const shuffle=action('Trộn thẻ',async()=>{deck=sessionStudyDeck(deck,deckKey,{reshuffle:true});current=0;flipped=false;render();await save(deck[0].id);});
   const settings=[shuffle];
   if(words.length){
-   const front=field('Mặt trước','front','hanzi','text',[['hanzi',korean?'Hangul':'Chữ Hán'],['meaning','Nghĩa tiếng Việt'],['pinyin','Phiên âm']]);front.onchange=()=>{frontMode=front.querySelector('select').value;flipped=false;render();};settings.push(front);
+   const front=field('Mặt trước','front',frontMode,'text',[[korean?'korean':'hanzi',korean?'Hangul':'Chữ Hán'],['meaning','Nghĩa tiếng Việt'],[korean?'romanization':'pinyin','Phiên âm']]);front.onchange=()=>{frontMode=front.querySelector('select').value;flipped=false;render();};settings.push(front);
    const groups=[...new Set(words.map(w=>w.data.group).filter(Boolean))];
    if(korean&&groups.length>1){
     const group=field('Nhóm từ','group','all','text',[['all','Tất cả'],...groups.map(g=>[g,g])]);group.onchange=()=>{if(!vocab)return;const value=group.querySelector('select').value;deckKey=id+':vocabulary:'+value;deck=sessionStudyDeck(words.filter(w=>value==='all'||w.data.group===value),deckKey);current=0;flipped=false;render();};settings.push(group);
@@ -215,12 +215,12 @@ function speakKorean(set,items){
 function upsert(r){const n=catalog.reviews.findIndex(v=>v.item_id===r.item_id);if(n>=0)catalog.reviews[n]=r;else catalog.reviews.push(r);}
 function audioButton(d){
  if(d.audio_url)return action('▶ Nghe mẫu',()=>new Audio(d.audio_url).play());
- const korean=isKorean(),voice=window.speechSynthesis?.getVoices().find(v=>(korean?/^ko(-|_)/i:/^zh(-|_)/i).test(v.lang));if(!voice||!d.hanzi)return null;
- return action('▶ Nghe mẫu',()=>{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(d.hanzi);u.voice=voice;u.lang=voice.lang;speechSynthesis.speak(u);});
+ const korean=isKorean(),voice=window.speechSynthesis?.getVoices().find(v=>(korean?/^ko(-|_)/i:/^zh(-|_)/i).test(v.lang));const text=d.korean||d.hanzi;if(!voice||!text)return null;
+ return action('▶ Nghe mẫu',()=>{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.voice=voice;u.lang=voice.lang;speechSynthesis.speak(u);});
 }
 async function notebook(){
  const f=el('form',{},[field('Từ cần ôn','filter',params.get('filter')||'','text',[['','Tất cả'],['favorite','Yêu thích'],['new','Chưa nhớ'],['wrong','Thường nhầm'],['due','Đến hạn ôn']])]),list=el('div');
- const load=async()=>{const rows=await request('/notebook?'+new URLSearchParams(new FormData(f)));list.replaceChildren(...(rows.length?rows.map(w=>card(w.data.hanzi,[el('p',{class:'pinyin',text:w.data.pinyin||''}),el('p',{text:w.data.meaning}),link('Ôn từ này',{set:w.set_id,word:w.id})])):[el('p',{text:'Chưa có từ trong danh sách này.'})]));animalPath(list,{selector:':scope > .card',title:'Ôn từ',hint:''});};f.onchange=()=>load().catch(error);root().append(f,list);await load();
+ const load=async()=>{const rows=await request('/notebook?'+new URLSearchParams(new FormData(f)));list.replaceChildren(...(rows.length?rows.map(w=>card(w.data.korean||w.data.hanzi,[el('p',{class:'pinyin',text:w.data.romanization||w.data.pinyin||''}),el('p',{text:w.data.meaning}),link('Ôn từ này',{set:w.set_id,word:w.id})])):[el('p',{text:'Chưa có từ trong danh sách này.'})]));animalPath(list,{selector:':scope > .card',title:'Ôn từ',hint:''});};f.onchange=()=>load().catch(error);root().append(f,list);await load();
 }
 async function tests(){
  const [rows,progress]=await Promise.all([request('/tests'),request('/study-time')]),main=rows.filter(t=>t.reward_policy==='record_best'),daily=rows.filter(t=>t.reward_policy==='daily_3');

@@ -4,7 +4,7 @@ import {uniqueStudyWords,shuffleStudy} from './chinese-study-variety.js';
 import {studyReward} from './study-reward.js';
 
 export function listeningStages(words,size=10){
- const unique=uniqueStudyWords(words).filter(i=>i.data.hanzi&&i.data.meaning);
+ const unique=uniqueStudyWords(words).filter(i=>(i.data.korean||i.data.hanzi)&&i.data.meaning);
  return Array.from({length:Math.ceil(unique.length/size)},(_,n)=>unique.slice(n*size,(n+1)*size));
 }
 const button=(text,action,primary=false)=>el('button',{type:'button',class:'btn '+(primary?'btn-primary':'btn-secondary'),text,onclick:action});
@@ -37,7 +37,7 @@ export function listeningPractice(host,words,setId){
   const item=state.deck[state.index],status=el('p',{role:'status','aria-live':'polite'}),choices=el('div',{class:'hub-listen-options'}),seen=new Set([item.data.meaning]);
   const distractors=shuffleStudy(all.filter(i=>i.id!==item.id&&i.data.meaning!==item.data.meaning)).filter(i=>{if(seen.has(i.data.meaning))return false;seen.add(i.data.meaning);return true;}).slice(0,3),options=shuffleStudy([item,...distractors]);
   const next=button('Câu tiếp theo',()=>{state.index++;state.answer=null;showQuestion();},true);next.hidden=state.answer===null;
-  const feedback=()=>{status.textContent=(state.answer===item.id?'Đúng rồi! ':'Chưa đúng. ')+item.data.hanzi+' · '+(item.data.pinyin||'')+' · '+item.data.meaning;};
+  const feedback=()=>{status.textContent=(state.answer===item.id?'Đúng rồi! ':'Chưa đúng. ')+(item.data.korean||item.data.hanzi)+' · '+(item.data.romanization||item.data.pinyin||'')+' · '+item.data.meaning;};
   for(const [n,option]of options.entries()){
    const answer=button(option.data.meaning,()=>{
     if(state.answer!==null)return;
@@ -49,7 +49,7 @@ export function listeningPractice(host,words,setId){
   }
   if(state.answer!==null)feedback();
   const bar=el('header',{class:'listening-round-bar'},[button('← Chọn chặng',showStages),el('span',{text:'Chặng '+(selected+1)+' / '+stages.length})]);
-  app.replaceChildren(bar,el('section',{class:'hub-card listening-question'},[el('h3',{class:'quiz-prompt',text:'Nghe và chọn nghĩa · '+(state.index+1)+'/'+state.deck.length}),questionAudio(item.data.hanzi,{language:lang,label:korean?'Nghe từ tiếng Hàn':'Nghe từ tiếng Trung'}),choices,status,next]));
+  app.replaceChildren(bar,el('section',{class:'hub-card listening-question'},[el('h3',{class:'quiz-prompt',text:'Nghe và chọn nghĩa · '+(state.index+1)+'/'+state.deck.length}),questionAudio(item.data.korean||item.data.hanzi,{language:lang,label:korean?'Nghe từ tiếng Hàn':'Nghe từ tiếng Trung'}),choices,status,next]));
  }
  function showResult(){
   const state=sessions.get(selected);

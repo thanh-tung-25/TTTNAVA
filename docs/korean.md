@@ -19,6 +19,17 @@ node backend/scripts/seed-korean-curriculum.mjs --apply
 
 Seed tạo 6 quyển và 90 bài theo danh sách yêu cầu. Bài có trạng thái `outline`, không được tính là đã soạn, đã duyệt hoặc đã xuất bản. Script từ chối ghi khi host database không phải local và không thay đổi các dòng đã tồn tại.
 
+## Nội dung sáu quyển
+
+Nội dung nguyên bản cho 89 bài sau bài pilot được tạo từ `backend/src/data/korean-course-content.js`. Mỗi bài có 4 mục từ vựng theo chủ đề, một điểm ngữ pháp có ví dụ dịch nghĩa, hội thoại, bài đọc, đề viết kèm tiêu chí và 12 câu trắc nghiệm đã duyệt. Để xem trước số lượng hoặc nạp vào Supabase `ttnava_stage`:
+
+```powershell
+node backend/scripts/seed-korean-full-curriculum.mjs
+node backend/scripts/seed-korean-full-curriculum.mjs --apply
+```
+
+Lệnh seed giữ nguyên bài 1, không ghi đè nội dung đã có và có thể chạy lại an toàn. Dữ liệu hiện tại đã xuất bản đủ 6 quyển/90 bài; 89 bài mới có 1.780 mục nội dung và 1.068 câu quiz.
+
 ## Quản trị nội dung
 
 Admin tổng hoặc admin Tiếng Hàn mở `/pages/admin/korean/`. Nội dung bài có thể quản lý ở dạng JSON; các loại mục gồm `vocabulary`, `grammar`, `dialogue`, `reading`, `question` và `writing`. Từ vựng dùng `korean`, `romanization`, `meaning`, `part_of_speech`, `example`, `example_meaning`, `audio_url` và `image_url`. Câu hỏi cần `prompt`, `options`, `accepted`, `type`, `explanation`; câu hỏi phải được admin duyệt trước khi xuất bản.
@@ -43,4 +54,4 @@ Batch được lưu cùng con trỏ, số câu trùng, dấu vết thao tác và
 
 Các câu nghe pilot có kịch bản lời đọc, nhưng chưa có audio được đính kèm và giao diện học sinh chưa phát kịch bản này. Bộ kiểm tra loại 15 câu nghe khỏi batch có thể duyệt; cần bổ sung và duyệt audio trước khi tính chúng là câu nghe hoàn thiện.
 
-Chạy kiểm tra nội dung cục bộ: `node --test backend/tests/korean-question-generator.node-test.mjs`. Migration và pilot đã được nạp vào schema Supabase `ttnava_stage`: 6 quyển, 90 bài outline; bài 1 có 45 từ, 4 điểm ngữ pháp, 2 hội thoại, 3 bài đọc, 1 đề viết, 85 câu quiz và 36 câu Hangeul ở trạng thái `pending_review`. Hai batch đang `partial` vì thiếu audio nghe và số câu Hangeul có nguồn hợp lệ còn hạn chế. Học sinh chưa thấy câu cho đến khi admin duyệt và xuất bản.
+Migration, pilot và nội dung sáu quyển đã được nạp vào schema Supabase `ttnava_stage`: cả 6 quyển đều có 15/15 bài xuất bản. Toàn bộ ngân hàng có 401 mục từ vựng, 93 điểm ngữ pháp, 91 hội thoại, 92 bài đọc, 90 đề viết và 1.153 câu quiz đã duyệt/xuất bản. Hangeul có 36 câu quiz đã xuất bản. Câu hỏi quiz được chấm ngay từng câu, có đáp án và giải thích sau khi trả lời. Phát âm nghe/nói dùng giọng `ko-KR` của thiết bị; chưa có file thu âm riêng cho từng bài.

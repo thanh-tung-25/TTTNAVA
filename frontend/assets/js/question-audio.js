@@ -1,11 +1,12 @@
 // Shared opt-in reading. Only explicit prompt text is passed in, never answer DOM.
 let active=null,sequence=0;
 const vietnamese=/[ăâđêôơưáàảãạấầẩẫậắằẳẵặéèẻẽẹếềểễệíìỉĩịóòỏõọốồổỗộớờởỡợúùủũụứừửữựýỳỷỹỵ]/iu;
+const koreanScript=/[\uac00-\ud7a3\u1100-\u11ff\u3130-\u318f]/u;
 export function speechParts(text,language='vi-VN'){
  const plain=String(text||'').replace(/_{2,}|\.{3,}|…/gu,language.startsWith('en')?' blank ':' chỗ trống ');
- return (plain.match(/\p{Script=Han}+[，。！？、：；“”‘’]*|[^\p{Script=Han}]+/gu)||[]).flatMap(part=>{
+ return (plain.match(/\p{Script=Han}+[，。！？、：；“”‘’]*|[\p{Script=Hangul}]+|[^\p{Script=Han}\p{Script=Hangul}]+/gu)||[]).flatMap(part=>{
   if(!part.trim())return [];
-  const lang=/\p{Script=Han}/u.test(part)?'zh-CN':vietnamese.test(part)?'vi-VN':language;
+  const lang=/\p{Script=Han}/u.test(part)?'zh-CN':koreanScript.test(part)?'ko-KR':vietnamese.test(part)?'vi-VN':language;
   const spoken=lang==='vi-VN'?part.replace(/[×*]/g,' nhân ').replace(/÷/g,' chia ').replace(/\+/g,' cộng ').replace(/(?<=\d)\s*[-−]\s*(?=\d)/g,' trừ ').replace(/=/g,' bằng ').replace(/</g,' bé hơn ').replace(/>/g,' lớn hơn '):part;
   // Keep utterances short enough for browser speech engines.
   return (spoken.match(/[\s\S]{1,180}/gu)||[]).filter(text=>text.trim()).map(text=>({text,lang}));

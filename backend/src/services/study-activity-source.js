@@ -1,6 +1,7 @@
 import {z} from 'zod';
 import {query} from '../config/db.js';
 import {getSet,getItems,json} from '../repositories/chinese.js';
+import {getSet as getKoreanSet,getItems as getKoreanItems} from './korean-learning.js';
 import {requireCourse} from './course-service.js';
 import {badRequest} from '../utils/errors.js';
 import {speakingQuestions} from '../../../frontend/assets/js/chinese-speaking-data.js';
@@ -11,14 +12,24 @@ export const studyStartSchema=z.object({activity:z.enum(['cards','words','listen
 export async function studySnapshot(user,courseId,input){
  const course=await requireCourse(user,courseId);
  if(input.activity==='lab'){
-  if(!['toan','tieng-viet','tieng-anh','khoa-hoc','chinese','math','language','english','science'].includes(input.source_id))throw badRequest('Hoạt động không hợp lệ.');
-  if(course.kind==='chinese'&&input.source_id!=='chinese'||course.kind!=='chinese'&&input.source_id==='chinese')throw badRequest('Hoạt động không thuộc khóa đang học.');
+  if(!['toan','tieng-viet','tieng-anh','khoa-hoc','chinese','korean','math','language','english','science'].includes(input.source_id))throw badRequest('Hoạt động không hợp lệ.');
+  if(course.kind==='chinese'&&input.source_id!=='chinese'||course.kind==='korean'&&input.source_id!=='korean'||!['chinese','korean'].includes(course.kind)&&['chinese','korean'].includes(input.source_id))throw badRequest('Hoạt động không thuộc khóa đang học.');
   return {required:5,items:[],kind:'interaction'};
  }
- z.uuid().parse(input.source_id);const set=await getSet(input.source_id,false);
- if(course.kind!=='chinese'||course.id!=='hsk-'+set.level_id)throw badRequest('Bài học không thuộc khóa đang chọn.');
- const items=await getItems(set.id),words=uniqueStudyWords(items.filter(i=>i.kind==='vocabulary'&&i.data.hanzi&&i.data.meaning));
+ const korean=course.kind==='korean';
+ let set,items;
+ if(korean){
+  z.string().min(1).max(80).parse(input.source_id);set=await getKoreanSet(input.source_id,false);
+  if(course.id!=='korean-'+set.level_id)throw badRequest('Bài học không thuộc khóa đang chọn.');
+  items=await getKoreanItems(set.id);
+ }else{
+  z.uuid().parse(input.source_id);set=await getSet(input.source_id,false);
+  if(course.kind!=='chinese'||course.id!=='hsk-'+set.level_id)throw badRequest('Bài học không thuộc khóa đang chọn.');
+  items=await getItems(set.id);
+ }
+ const words=uniqueStudyWords(items.filter(i=>i.kind==='vocabulary'&&i.data.hanzi&&i.data.meaning));
  if(input.activity==='application'){
+  if(korean)throw badRequest('Bài chưa có hoạt động phù hợp.');
   if(!['all','mixed','order','fix','fill','dialogue'].includes(input.unit))throw badRequest('Dạng vận dụng không hợp lệ.');
   const [row]=await query("SELECT data FROM chinese_activities WHERE lesson_id=? AND status='published'",[set.lesson_id]);
   const tasks=json(row?.data)?.tasks||[],allowed=tasks.map((data,index)=>({id:String(index),data})).filter(t=>['all','mixed'].includes(input.unit)||t.data.type===input.unit);
@@ -28,6 +39,7 @@ export async function studySnapshot(user,courseId,input){
   const texts=items.filter(i=>['grammar','reading','dialogue'].includes(i.kind)&&i.data.practice!=='speaking');if(!texts.length)throw badRequest('Bài chưa có nội dung đọc.');return {required:texts.length,items:texts.map(i=>({id:i.id})),kind:'view'};
  }
  if(input.activity==='recording'&&items.some(i=>i.kind==='vocabulary'||i.kind==='dialogue')){
+  if(korean)return {required:5,items:items.filter(i=>i.kind==='vocabulary').slice(0,5).map(i=>({id:i.id,text:i.data.hanzi})),kind:'recording'};
   const [activity]=await query("SELECT data FROM chinese_activities WHERE lesson_id=? AND status='published'",[set.lesson_id]);
   return {required:5,items:speakingQuestions(json(activity?.data),items).map((q,n)=>({id:String(n+1),text:q.text})),kind:'recording'};
  }

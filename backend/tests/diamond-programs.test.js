@@ -52,7 +52,7 @@ it('uses the earned activity rather than the current profile grade or enrollment
 });
 it('returns explicit zero totals for a program without earnings',async()=>{
  const r=await emptyClient.get('/api/v1/diamonds/summary');expect(r.status).toBe(200);
- expect(r.body.data.programs).toEqual({primary:{total:0,week:0,month:0},secondary:{total:0,week:0,month:0},chinese:{total:0,week:0,month:0}});
+ expect(r.body.data.programs).toEqual({primary:{total:0,week:0,month:0},secondary:{total:0,week:0,month:0},highschool:{total:0,week:0,month:0},chinese:{total:0,week:0,month:0},korean:{total:0,week:0,month:0}});
 });
 it('does not assign missing or another learner’s source records to a program',async()=>{
  const foreignPractice=await practice(other,1,2),foreignQuest=await quest(other,'hsk-1');

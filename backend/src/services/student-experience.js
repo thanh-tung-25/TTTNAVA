@@ -45,19 +45,31 @@ export async function learningCatalog(user,courseId){
  const course=await requireCourse(user,courseId);
  let rows;
  if(course.kind==='chinese')rows=await query("SELECT s.id,s.title AS name,l.title AS section,COUNT(i.id) total FROM chinese_sets s JOIN chinese_lessons l ON l.id=s.lesson_id LEFT JOIN chinese_items i ON i.set_id=s.id AND i.active=1 AND i.kind IN ('question','vocabulary') WHERE l.level_id=? AND s.status='published' AND l.status='published' GROUP BY s.id,s.title,l.title,l.position,s.position ORDER BY l.position,s.position,s.id",[course.level]);
+ else if(course.kind==='korean')rows=await query("SELECT l.id,l.title AS name,l.title AS section,COUNT(i.id) total FROM korean_lessons l JOIN korean_books b ON b.id=l.book_id LEFT JOIN korean_items i ON i.lesson_id=l.id AND i.status='published' AND i.kind IN ('question','vocabulary') WHERE b.level_id=? AND l.status='published' GROUP BY l.id,l.title,b.position,l.position ORDER BY b.position,l.position,l.id",[course.level]);
  else rows=await query(`SELECT t.id,t.name,t.subject_id,COUNT(q.id) total FROM topics t LEFT JOIN questions q ON q.topic_id=t.id AND q.status='published' WHERE t.grade=? AND ${topicVisibleSql()} GROUP BY t.id,t.name,t.subject_id,t.sort_order ORDER BY t.subject_id,t.sort_order,t.id`,[course.level]);
- const [focus]=await query('SELECT topic_id,set_id FROM student_focus WHERE profile_id=? AND course_id=?',[user,courseId]);
- return {course,items:rows.map(r=>({...r,total:Number(r.total)})),focus:focus||{}};
+ const [focus]=await query('SELECT topic_id,set_id,focus_id FROM student_focus WHERE profile_id=? AND course_id=?',[user,courseId]);
+ return {course,items:rows.map(r=>({...r,total:Number(r.total)})),focus:course.kind==='korean'?{...(focus||{}),set_id:focus?.focus_id||null}:focus||{}};
 }
 export async function labVocabulary(user,courseId){
- const course=await requireCourse(user,courseId);if(course.kind!=='chinese')return [];
+ const course=await requireCourse(user,courseId);
+ if(course.kind==='korean'){
+  const rows=await query("SELECT i.id,i.data FROM korean_items i JOIN korean_lessons l ON l.id=i.lesson_id JOIN korean_books b ON b.id=l.book_id WHERE i.status='published' AND i.kind='vocabulary' AND l.status='published' AND b.level_id=? ORDER BY l.position,i.position,i.id LIMIT 100",[course.level]);
+  return rows.map(r=>({id:r.id,...json(r.data)})).filter(r=>r.korean&&r.meaning).map(({id,korean,romanization,meaning})=>({id,hanzi:korean,pinyin:romanization||'',meaning,korean,romanization:romanization||''}));
+ }
+ if(course.kind!=='chinese')return [];
  const rows=await query("SELECT i.id,i.data FROM chinese_items i JOIN chinese_sets s ON s.id=i.set_id JOIN chinese_lessons l ON l.id=s.lesson_id WHERE i.active=1 AND i.kind='vocabulary' AND s.status='published' AND l.status='published' AND l.level_id=? ORDER BY l.position,s.position,i.position LIMIT 100",[course.level]);
  return rows.map(r=>({id:r.id,...json(r.data)})).filter(r=>r.hanzi&&r.meaning).map(({id,hanzi,pinyin,meaning})=>({id,hanzi,pinyin,meaning}));
 }
 export async function saveFocus(user,courseId,body){
  const {itemId}=z.object({itemId:z.string().max(60).nullable()}).strict().parse(body),catalog=await learningCatalog(user,courseId);
  if(itemId&&!catalog.items.some(r=>r.id===itemId))throw badRequest('Bài học không thuộc khóa đang chọn.');
- await withTransaction(async c=>{const run=txRun(c);await activeStudent(user,run,true);await run('DELETE FROM student_focus WHERE profile_id=? AND course_id=?',[user,courseId]);
+ await withTransaction(async c=>{const run=txRun(c);await activeStudent(user,run,true);
+  if(catalog.course.kind==='korean'){
+   await run(dialectSql('INSERT INTO student_focus(profile_id,course_id,focus_id) VALUES (?,?,?) ON DUPLICATE KEY UPDATE focus_id=VALUES(focus_id)',
+    'INSERT INTO student_focus(profile_id,course_id,focus_id) VALUES (?,?,?) ON CONFLICT(profile_id,course_id) DO UPDATE SET focus_id=EXCLUDED.focus_id'),[user,courseId,itemId]);
+   return;
+  }
+  await run('DELETE FROM student_focus WHERE profile_id=? AND course_id=?',[user,courseId]);
   await run('INSERT INTO student_focus(profile_id,course_id,topic_id,set_id) VALUES (?,?,?,?)',[user,courseId,catalog.course.kind==='chinese'?null:itemId,catalog.course.kind==='chinese'?itemId:null]);
  });return {saved:true};
 }
@@ -79,6 +91,23 @@ export async function sourceItems(user,courseId,{itemId=null,review=false,count=
     items.push({id:row.id,type:'single_choice',prompt:'Chọn nghĩa của '+d.hanzi,options,answer:{key:options.find(o=>o.text===d.meaning).key},explanation:d.hanzi+' · '+(d.pinyin||'')+' · '+d.meaning,skill:row.set_id,label:row.set_title,subject:'chinese'});
    }
   }
+ }else if(course.kind==='korean'){
+  const rows=await query("SELECT i.*,l.id AS lesson_id,l.title AS set_title FROM korean_items i JOIN korean_lessons l ON l.id=i.lesson_id JOIN korean_books b ON b.id=l.book_id WHERE i.status='published' AND i.kind IN ('question','vocabulary') AND b.level_id=? AND l.status='published'"+(itemId?' AND l.id=?':'')+' ORDER BY b.position,l.position,i.position,i.id LIMIT 3000',[course.level,...(itemId?[itemId]:[])]);
+  const vocabulary=rows.filter(r=>r.kind==='vocabulary').map(r=>({...r,data:json(r.data)}));
+  for(const row of rows){const d=json(row.data);
+   const word=d.korean??d.hanzi,reading=d.romanization??d.pinyin??'';
+   if(row.kind==='question'&&d.approved&&Array.isArray(d.accepted)&&d.accepted.length){
+    const choices=Array.isArray(d.options)?d.options.filter(o=>typeof o==='string'):[],correct=choices.filter(o=>d.accepted.includes(o));
+    const options=d.type==='choice'&&choices.length>=2&&correct.length===1?seededShuffle(choices,randomUUID()).map((text,i)=>({key:String(i),text})):[];
+    const taskWords=!options.length&&choices.length&&['ordering','matching','match','multi','multiple'].includes(d.type)?'\nCác mục trong bài: '+choices.join(' · ')+(d.type==='match'&&d.targets?.length?'\nCác nghĩa cần ghép: '+d.targets.join(' · '):''):'';
+    items.push({id:row.id,type:options.length?'single_choice':'fill_in',prompt:chineseQuestionPrompt(d.prompt)+taskWords,options,answer:options.length?{key:options.find(o=>o.text===correct[0]).key}:{accepted:d.accepted},explanation:d.explanation||'',skill:row.lesson_id,label:row.set_title,subject:'korean'});
+   }
+   else if(row.kind==='vocabulary'&&word&&d.meaning){
+    const others=[...new Set(vocabulary.map(v=>v.data.meaning).filter(m=>m&&m!==d.meaning))].slice(0,3);if(!others.length)continue;
+    const options=seededShuffle([d.meaning,...others],randomUUID()).map((text,i)=>({key:String(i),text}));
+    items.push({id:row.id,type:'single_choice',prompt:'Chọn nghĩa của '+word,options,answer:{key:options.find(o=>o.text===d.meaning).key},explanation:word+' · '+reading+' · '+d.meaning,skill:row.lesson_id,label:row.set_title,subject:'korean'});
+   }
+  }
  }else{
   const rows=await query(`SELECT q.id,t.id AS topic_id,t.name,t.subject_id FROM questions q JOIN topics t ON t.id=q.topic_id WHERE q.status='published' AND t.grade=? AND ${topicVisibleSql()}`+(itemId?' AND t.id=?':'')+(subject?' AND t.subject_id=?':'')+' ORDER BY '+dialectSql('RAND()','random()')+' LIMIT 100',[course.level,...(itemId?[itemId]:[]),...(subject?[subject]:[])]);
   const chosen=seededShuffle(rows,randomUUID()).slice(0,Math.max(80,count*6)),questions=await loadQuestionsByIds(chosen.map(r=>r.id)),byId=new Map(chosen.map(r=>[r.id,r]));
@@ -87,7 +116,7 @@ export async function sourceItems(user,courseId,{itemId=null,review=false,count=
  items=seededShuffle(items,randomUUID());
  const wrong=review?await wrongNotebook(user,courseId):[],wrongIds=new Set(wrong.map(r=>r.id));
  if(review&&wrongIds.size){
-  if(course.kind!=='chinese'){
+  if(!['chinese','korean'].includes(course.kind)){
    const preferred=await loadQuestionsByIds([...wrongIds].filter(id=>!id.includes(':')).slice(0,100));
    const allowedTopics=await query(`SELECT t.id,t.name,t.subject_id FROM topics t WHERE t.grade=? AND ${topicVisibleSql()}`,[course.level]);const topics=new Map(allowedTopics.map(t=>[t.id,t]));
    for(const q of preferred){const topic=topics.get(q.topic_id);if(q.status!=='published'||!topic||itemId&&q.topic_id!==itemId)continue;items.unshift({id:q.id,type:q.type,prompt:q.prompt,options:q.options,answer:q.answer,explanation:q.explanation||'',skill:q.topic_id,label:topic.name,subject:topic.subject_id});}
@@ -174,13 +203,17 @@ export async function experienceProgress(user,courseId){
 export async function experienceDashboard(user,courseId){
  const [prefs,report,skills,runs]=await Promise.all([preferences(user),familyReport(user,courseId),experienceProgress(user,courseId),query('SELECT id,title,status,created_at,finished_at FROM learning_runs WHERE profile_id=? AND course_id=? ORDER BY created_at DESC LIMIT 20',[user,courseId])]);
  let resume=runs.find(r=>r.status==='open');if(resume)resume={...resume,href:runLink(resume.id)};
- if(!resume&&report.course.kind!=='chinese'){
+ if(!resume&&!['chinese','korean'].includes(report.course.kind)){
   const [old]=await query("SELECT p.id,t.name,t.subject_id FROM practice_sessions p JOIN topics t ON t.id=p.topic_id WHERE p.student_id=? AND t.grade=? AND p.status='in_progress' ORDER BY p.started_at DESC LIMIT 1",[user,report.course.level]);
   if(old)resume={title:old.name,href:'/pages/student/practice/?'+new URLSearchParams({session:old.id,subject:old.subject_id})};
  }
  if(!resume&&report.course.kind==='chinese'){
   const pending=await query('SELECT a.id,a.snapshot,l.level_id FROM chinese_attempts a LEFT JOIN chinese_sets s ON s.id=a.set_id LEFT JOIN chinese_lessons l ON l.id=s.lesson_id WHERE a.student_id=? AND a.finished_at IS NULL AND a.abandoned_at IS NULL ORDER BY a.started_at DESC LIMIT 20',[user]);
   const row=pending.find(r=>Number(r.level_id)===Number(report.course.level)||(json(r.snapshot).course_ids||[]).includes(courseId));if(row)resume={title:json(row.snapshot).title||'Bài Tiếng Trung đang học',href:'/pages/student/chinese/?attempt='+row.id};
+ }
+ if(!resume&&report.course.kind==='korean'){
+  const pending=await query('SELECT a.id,a.snapshot,b.level_id FROM korean_attempts a LEFT JOIN korean_lessons l ON l.id=COALESCE(a.set_id,a.lesson_id) LEFT JOIN korean_books b ON b.id=l.book_id WHERE a.student_id=? AND a.finished_at IS NULL AND a.abandoned_at IS NULL ORDER BY a.started_at DESC LIMIT 20',[user]);
+  const row=pending.find(r=>Number(r.level_id)===Number(report.course.level)||(json(r.snapshot).course_ids||[]).includes(courseId));if(row)resume={title:json(row.snapshot).title||'Bài Tiếng Hàn đang học',href:'/pages/student/korean/?attempt='+row.id};
  }
  const completed=runs.filter(r=>r.status==='finished').length;
  return {prefs,course:report.course,resume,runs:runs.map(r=>({...r,href:runLink(r.id)})),skills,week:report.summary,completedRuns:completed,weak:report.weak,day:localDay(),suggestion:skills.find(r=>r.due)||skills.find(r=>r.status==='cần luyện thêm')||null};

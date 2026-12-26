@@ -16,7 +16,7 @@ export function mixStudy(items,{random=Math.random,key=studyConcept,gap=19}={}){
  return output;
 }
 export function uniqueStudyWords(words){
- const seen=new Set();return words.filter(item=>{const d=item.data,key=[d.hanzi,d.pinyin,d.meaning].map(studyText).join('\0');if(seen.has(key))return false;seen.add(key);return true;});
+ const seen=new Set();return words.filter(item=>{const d=item.data,key=[d.korean??d.hanzi,d.romanization??d.pinyin,d.meaning].map(studyText).join('\0');if(seen.has(key))return false;seen.add(key);return true;});
 }
 export function sessionStudyDeck(items,key,{reshuffle=false}={}){
  let storage;try{storage=globalThis.sessionStorage;const ids=JSON.parse(storage?.getItem('ttnava-study-deck:'+key)||'null'),byId=new Map(items.map(item=>[item.id,item]));

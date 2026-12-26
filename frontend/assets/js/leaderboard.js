@@ -9,7 +9,8 @@ const weeklyHistoryTitle = document.getElementById('weekly-history-title');
 const awardNote = document.getElementById('leaderboard-award-note');
 let range = 'week';
 let myId = null;
-let chinese = false;
+let program = null;
+const programLabels = { chinese: 'Tiếng Trung', korean: 'Tiếng Hàn' };
 let requestId = 0;
 const myRanking = document.getElementById('my-ranking');
 
@@ -29,11 +30,11 @@ function row(item, index) {
   const avatar = `<img class="avatar avatar-sm" src="${avatarUrl(item.avatarKey)}" alt="">`;
   return `
     <div class="rank-row${item.profileId === myId ? ' is-me' : ''}">
-      <span class="rank-number">${chinese&&item.diamonds===0?'#'+item.rank:medals(index)}</span>
+      <span class="rank-number">${program&&item.diamonds===0?'#'+item.rank:medals(index)}</span>
       ${avatar}
       <div class="rank-main">
         <strong>${escapeHtml(item.displayName)}${item.profileId === myId ? ' (bạn)' : ''}</strong>
-        <span>${chinese||item.grade===null?'Tiếng Trung':'Lớp '+item.grade}</span>
+        <span>${program||item.grade===null?programLabels[program]||'Tiếng Trung':'Lớp '+item.grade}</span>
       </div>
       ${badge}<span class="rank-diamonds">💎 ${item.diamonds.toLocaleString('vi-VN')}</span>
     </div>`;
@@ -71,14 +72,14 @@ async function load() {
   myRanking.hidden = true;
   listEl.innerHTML = '<div class="loading">Đang tải bảng xếp hạng…</div>';
   try {
-    const query = queryString({ range, limit: 50, ...(chinese?{program:'chinese'}:{grade:gradeFilter.value}) });
+    const query = queryString({ range, limit: 50, ...(program?{program}:{grade:gradeFilter.value}) });
     const payload = await api(`/api/v1/diamonds/leaderboard${query}`);
     if(current!==requestId)return;
     renderAwardHistory(payload.awardHistory);
     listEl.innerHTML = payload.data.length
       ? payload.data.map(row).join('')
       : emptyState('🏆', 'Chưa có ai trên bảng', 'Hãy là người đầu tiên nhận kim cương nhé!');
-    if(chinese){
+    if(program){
       const me=payload.data.find(item=>item.profileId===myId);
       myRanking.textContent=me?`Bạn đang ở hạng #${me.rank} · ${me.diamonds.toLocaleString('vi-VN')} kim cương`:'Cùng học để góp mặt trong top 50 nhé!';
       myRanking.hidden=false;
@@ -103,15 +104,19 @@ gradeFilter.addEventListener('change', load);
 async function main() {
   const profile = await initPage('student', 'leaderboard');
   myId = profile.id;
-  chinese = profile.course?.kind === 'chinese';
-  if(chinese){
-    document.title='Xếp hạng Tiếng Trung — TTNAVA';
-    document.body.classList.add('chinese-leaderboard');
+  const kind = profile.course?.kind;
+  program = ['chinese', 'korean'].includes(kind) ? kind : null;
+  if(program){
+    const label = programLabels[program];
+    document.title='Xếp hạng '+label+' — TTNAVA';
+    document.body.classList.add(program+'-leaderboard');
     document.getElementById('ranking-eyebrow').textContent='CHĂM HỌC MỖI NGÀY';
-    document.getElementById('ranking-title').textContent='Đua kim cương Tiếng Trung';
+    document.getElementById('ranking-title').textContent='Đua kim cương '+label;
     document.getElementById('ranking-description').textContent='Cùng bạn bè chinh phục bảng xếp hạng!';
     document.getElementById('ranking-filters').hidden=true;
-    document.getElementById('ranking-note').hidden=false;
+    const note=document.getElementById('ranking-note');
+    note.textContent='Kim cương bài tập và thưởng nhiệm vụ '+label+' · Mốc tuần/tháng theo giờ Việt Nam.';
+    note.hidden=false;
   }
   await load();
 }

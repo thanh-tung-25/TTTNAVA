@@ -7,7 +7,7 @@ import {AppError} from '../utils/errors.js';
 
 function ledgerCondition(scope) {
   if(scope==='chinese')return `(dl.ref_type='chinese' OR (dl.ref_type='quest' AND EXISTS(SELECT 1 FROM student_quest_claims sq JOIN courses c ON c.id=sq.course_id WHERE sq.id=dl.ref_id AND sq.profile_id=dl.profile_id AND c.kind='chinese')))`;
-  if(scope==='korean')return "dl.ref_type='korean'";
+  if(scope==='korean')return `(dl.ref_type IN ('korean','korean_hangeul') OR (dl.ref_type='quest' AND EXISTS(SELECT 1 FROM student_quest_claims sq JOIN courses c ON c.id=sq.course_id WHERE sq.id=dl.ref_id AND sq.profile_id=dl.profile_id AND c.kind='korean')))`;
   if (!schoolPrograms.includes(scope)) return '1=1';
   const grade = schoolGradeCondition(scope,'t.grade');
   return `((dl.ref_type='practice' AND EXISTS(SELECT 1 FROM practice_sessions x JOIN topics t ON t.id=x.topic_id WHERE x.id=dl.ref_id AND ${grade}))

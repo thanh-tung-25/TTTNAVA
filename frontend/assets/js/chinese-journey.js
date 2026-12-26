@@ -1,4 +1,4 @@
-import {el,request} from './chinese-common.js';
+import {el,request,isKorean} from './chinese-common.js';
 import {chineseQuestionPrompt} from './chinese-question-prompt.js';
 
 const companions=[
@@ -29,7 +29,7 @@ export async function chooseQuiz(setId,start,review=false){
   catch(e){status.textContent=e.message;go.disabled=false;}
  }});
  const heading=el('header',{class:'journey-header'},[
-  el('div',{class:'journey-header-copy'},[el('span',{class:'journey-eyebrow',text:'HÀNH TRÌNH TIẾNG TRUNG'}),el('h2',{text:'Cùng bạn nhỏ khám phá'}),el('p',{text:'Mỗi con vật là một người bạn. Đi từng chặng, học từng chút nhé!'})]),close,
+  el('div',{class:'journey-header-copy'},[el('span',{class:'journey-eyebrow',text:isKorean()?'HÀNH TRÌNH TIẾNG HÀN':'HÀNH TRÌNH TIẾNG TRUNG'}),el('h2',{text:'Cùng bạn nhỏ khám phá'}),el('p',{text:'Mỗi con vật là một người bạn. Đi từng chặng, học từng chút nhé!'})]),close,
   el('div',{class:'journey-overview'},[el('span',{text:done+'/'+plan.blocks.length+' chặng hoàn thành'}),el('progress',{max:Math.max(1,plan.blocks.length),value:done,'aria-label':'Tiến độ hành trình'})])
  ]);
  const tabs=el('nav',{class:'journey-tabs','aria-label':'Cách luyện'},[pathButton,reviewButton]);

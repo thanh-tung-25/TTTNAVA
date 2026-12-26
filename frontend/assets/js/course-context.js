@@ -3,7 +3,7 @@ import { api } from './api.js';
 export async function courseProfile(profile,active) {
  if(active==='courses')return profile;
  const id=localStorage.getItem('ttnava-course')||decodeURIComponent(document.cookie.split('; ').find(c=>c.startsWith('ttnava_course='))?.split('=')[1]||'');
- if(!id){location.replace('/pages/student/courses/');throw new Error('Con chọn khóa học trước nhé.');}
+ if(!id){if(active==='personal')return profile;location.replace('/pages/student/courses/');throw new Error('Con chọn khóa học trước nhé.');}
  const {data:course}=await api('/api/v1/courses/'+encodeURIComponent(id)+'/access');
  localStorage.setItem('ttnava-course',id);
  profile.grade=['primary','secondary','highschool'].includes(course.kind)?Number(course.level):null;

@@ -1,4 +1,4 @@
-import {el,root,link,error} from './chinese-common.js';
+import {el,root,link,error,isKorean} from './chinese-common.js';
 import {modeCounts} from './chinese-learning-modes.js';
 import {lessonProgressButton} from './chinese-lesson-progress.js';
 
@@ -9,7 +9,7 @@ function action(label,fn){
 }
 function unavailable(label,message){return el('button',{type:'button',class:'btn btn-secondary',text:label,disabled:true,title:message});}
 function lessonSections(set,c,lesson,quiz){
- const exercises=[],characters=[],speaking=[];
+ const korean=isKorean(),exercises=[],characters=[],speaking=[];
  if(c.quiz>=20)exercises.push(action('Quiz 20 câu',()=>quiz(set.id)));
  else if(c.quiz)exercises.push(unavailable('Quiz 20 câu','Quiz cần ít nhất 20 câu. Nội dung đang được bổ sung.'));
  if(c.words)exercises.push(link('Gõ nghĩa tiếng Việt',{set:set.id,mode:'write'}));
@@ -19,11 +19,11 @@ function lessonSections(set,c,lesson,quiz){
  if(c.cards)characters.push(link('Thẻ lật',{set:set.id,mode:'cards'}));
  if(c.words)characters.push(link('Từ mới',{set:set.id,mode:'words'}));
  if(c.speak||c.apply)speaking.push(link('Luyện nói theo bài',{set:set.id,mode:'speak'}));
- if(set.id){
+ if(set.id&&!korean){
   speaking.push(link('Giao tiếp với AI',{view:'ai-chat',level:lesson.level_id,lesson:lesson.id}));
   if(Number(lesson.level_id)===1)speaking.push(link('Phố tiếng Trung',{view:'street',level:lesson.level_id,lesson:lesson.id}));
  }
- const groups=[['exercises','Bài tập',exercises,'✎'],['characters','Nhận mặt chữ',characters,'字'],['speaking','Luyện nói với AI',speaking,'♬']];
+ const groups=[['exercises','Bài tập',exercises,'✎'],['characters',korean?'Từ vựng':'Nhận mặt chữ',characters,korean?'한':'字'],['speaking',korean?'Luyện nói':'Luyện nói với AI',speaking,'♬']];
  const host=el('div',{class:'chinese-lesson-sections'}),bar=el('div',{class:'chinese-lesson-primary','aria-label':'Ba phần học chính'}),controls=[];
  host.append(bar);
  for(const [key,label,children,icon]of groups){
@@ -40,10 +40,10 @@ function lessonSections(set,c,lesson,quiz){
  return host;
 }
 export function renderStudentChineseLessons({catalog,params,quiz}){
- const level=Number(params.get('level'))||1,lessons=catalog.lessons.filter(l=>Number(l.level_id)===level);
+ const level=Number(params.get('level'))||1,lessons=catalog.lessons.filter(l=>Number(l.level_id)===level),korean=isKorean();
  root().append(el('header',{class:'chinese-section-heading chinese-course-hero'},[
-  el('div',{class:'chinese-hero-copy'},[el('span',{class:'chinese-hero-eyebrow',text:'CÙNG GẤU TRÚC KHÁM PHÁ'}),el('h2',{text:'Bài học HSK '+level}),el('p',{text:lessons.length+' bài học · Mỗi ngày một bước tiến!'}),el('span',{class:'chinese-hero-hint',text:'Chọn bài, mở nhóm và bắt đầu học.'})]),
-  el('img',{class:'chinese-course-mascot',src:'/assets/images/welcome/chinese-3d.webp',width:184,height:184,alt:'Gấu trúc 3D chào bạn học tiếng Trung',fetchpriority:'high'}),
+  el('div',{class:'chinese-hero-copy'},[el('span',{class:'chinese-hero-eyebrow',text:korean?'CÙNG THỎ NGỌC KHÁM PHÁ':'CÙNG GẤU TRÚC KHÁM PHÁ'}),el('h2',{text:korean?'Bài học Tiếng Hàn':'Bài học HSK '+level}),el('p',{text:lessons.length+' bài học · Mỗi ngày một bước tiến!'}),el('span',{class:'chinese-hero-hint',text:'Chọn bài, mở nhóm và bắt đầu học.'}),...(korean?[el('a',{class:'btn btn-secondary chinese-hangeul-link',href:'?view=hangeul',text:'Học Hangeul'})]:[])]),
+  el('img',{class:'chinese-course-mascot',src:korean?'/assets/images/mascot-bunny.svg':'/assets/images/welcome/chinese-3d.webp',width:korean?130:184,height:korean?140:184,alt:korean?'Thỏ ngọc chào bạn học tiếng Hàn':'Gấu trúc 3D chào bạn học tiếng Trung',fetchpriority:'high'}),
  ]));
  const list=el('div',{class:'chinese-lesson-list'});
  for(const [lessonIndex,lesson]of lessons.entries()){

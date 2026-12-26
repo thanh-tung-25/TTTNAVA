@@ -8,7 +8,7 @@ const card=(title,nodes)=>el('section',{class:'hub-card'},[el('h2',{text:title})
 async function boot(){
  const profile=await initPage('student','study-hub');
  if(view==='search'){
-  const input=el('input',{type:'search','aria-label':'Tìm nội dung',placeholder:profile.course.kind==='chinese'?'Chữ Hán, pinyin hoặc nghĩa tiếng Việt':'Tên bài / chủ đề',maxlength:80,required:true}),results=el('div'),submit=el('button',{type:'submit',class:'btn btn-primary',text:'Tìm'}),form=el('form',{class:'hub-search'},[input,submit]);
+  const korean=profile.course.kind==='korean',input=el('input',{type:'search','aria-label':'Tìm nội dung',placeholder:profile.course.kind==='chinese'?'Chữ Hán, pinyin hoặc nghĩa tiếng Việt':korean?'Từ tiếng Hàn, phiên âm hoặc nghĩa tiếng Việt':'Tên bài / chủ đề',maxlength:80,required:true}),results=el('div'),submit=el('button',{type:'submit',class:'btn btn-primary',text:'Tìm'}),form=el('form',{class:'hub-search'},[input,submit]);
   form.onsubmit=async e=>{e.preventDefault();submit.disabled=true;notice.textContent='Đang tìm…';try{const rows=await request('search?'+new URLSearchParams({q:input.value}));results.replaceChildren(...rows.map(r=>card(r.title,[el('p',{text:r.detail}),link('Mở nội dung',r.href)])));notice.textContent=rows.length+' kết quả trong khóa đang học.';}catch(e){notice.textContent=e.message;}finally{submit.disabled=false;}};out.append(form,results);
  }else if(view==='wrong'){
   const rows=await request('wrong');notice.textContent=rows.length?'Các câu cần ôn. Chọn “Tự thử lại” trước khi mở lời giải.':'Chưa có câu sai đã lưu trong khóa này.';
@@ -16,7 +16,7 @@ async function boot(){
   const filter=el('input',{type:'search','aria-label':'Lọc câu sai',placeholder:'Lọc câu cần ôn'}),list=el('div');
   const render=()=>{const q=filter.value.toLocaleLowerCase('vi');list.replaceChildren(...rows.filter(r=>r.title.toLocaleLowerCase('vi').includes(q)).map(r=>{
    const answer=el('textarea',{'aria-label':'Tự thử lại',rows:2,placeholder:'Con tự trả lời trước khi xem lời giải…'}),details=el('details',{},[el('summary',{text:'Xem lời giải và lượt làm gốc'}),...(r.answer?[el('p',{text:'Đáp án: '+(typeof r.answer==='string'?r.answer:JSON.stringify(r.answer))})]:[]),el('p',{text:r.explanation||'Mở lượt làm gốc để xem đáp án và phản hồi.'}),link('Xem lượt làm gốc',r.href)]);
-   return card(r.title,[questionAudio(r.title),answer,details,...(r.set_id?[link('Ôn câu đã học của bài','/pages/student/chinese/?'+new URLSearchParams({set:r.set_id,mode:'review'}))]:[])]);
+   return card(r.title,[questionAudio(r.title,{language:profile.course.kind==='korean'?'ko-KR':profile.course.kind==='chinese'?'zh-CN':'vi-VN'}),answer,details,...(r.set_id?[link('Ôn câu đã học của bài','/pages/student/'+(profile.course.kind==='korean'?'korean':'chinese')+'/?'+new URLSearchParams({set:r.set_id,mode:'review'}))]:[])]);
   }));};filter.oninput=render;out.append(filter,list);render();
  }else{
   const data=await request('week');const target=data.target;

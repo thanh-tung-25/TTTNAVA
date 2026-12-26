@@ -25,13 +25,19 @@ const mode=(id,title,total,done,available=total>0,extra={})=>({id,title,total,do
 const fraction=node=>node.total?node.done/node.total:0;
 function group(id,title,modes,shared=false){const opened=modes.filter(m=>m.available),ratio=shared?opened.length?fraction(opened[0]):0:opened.length?opened.reduce((n,m)=>n+fraction(m),0)/opened.length:0;return {id,title,available:opened.length>0,percent:opened.length?ratio>=1?100:Math.floor(ratio*100):null,ratio,modes};}
 
-export function buildChineseLessonProgress({lesson,sets=[],items=[],activities=[],reviews=[],progress=[],attempts=[],studies=[],submissions=[],clips=[],chats=[],chatSettings=[],streetSettings=[],streetProgress=[],runs=[],aiAvailable=false}){
+export function buildChineseLessonProgress({lesson,sets=[],items=[],activities=[],reviews=[],progress=[],attempts=[],studies=[],submissions=[],clips=[],chats=[],chatSettings=[],streetSettings=[],streetProgress=[],runs=[],aiAvailable=false,program='chinese'}){
+ const coursePrefix=(program==='korean'?'korean-':'hsk-')+lesson.level_id;
  const sourceSets=sets.filter(set=>set.lesson_id===lesson.id),ownSets=sourceSets.filter(set=>set.status==='published'),setIds=new Set(ownSets.map(set=>set.id)),sourceSetIds=new Set(sourceSets.map(set=>set.id)),all=items.filter(item=>sourceSetIds.has(item.set_id)).map(item=>({...item,data:json(item.data)})),current=all.filter(item=>setIds.has(item.set_id)&&active(item)),byId=new Map(all.map(item=>[item.id,item]));
  const vocabulary=current.filter(item=>item.kind==='vocabulary'&&item.data.hanzi&&item.data.meaning),words=new Set(vocabulary.map(wordProgressKey)),vocabIds=new Map(vocabulary.map(item=>[item.id,wordProgressKey(item)])),learnedWords=new Set(),listened=new Set();
  const questions=current.filter(item=>item.kind==='question'&&item.data.approved),quizKeys=new Set(questions.map(quizProgressKey)),qById=new Map(questions.map(item=>[item.id,item])),quizDone=new Set();
  const reads=current.filter(item=>['reading','grammar','dialogue'].includes(item.kind)&&item.data.practice!=='speaking'),readKeys=new Set(reads.map(readKey)),readDone=new Set();
  const activityRow=activities.find(row=>row.lesson_id===lesson.id&&row.status==='published'),tasks=json(activityRow?.data).tasks||[],taskMap=new Map(tasks.map(task=>[activityProgressKey(task),task])),applied=new Set(),legacyTypes=new Map(),legacyMixed={count:0};
- const speaking=new Map();for(const set of ownSets)for(const q of speakingQuestions({tasks},current.filter(item=>item.set_id===set.id)))speaking.set(spokenKey(q.text),q.text);const spoken=new Set();
+ const korean=program==='korean';
+ const speaking=new Map();
+ if(korean){
+  for(const item of current)if(item.kind==='dialogue'&&item.data.text)for(const line of String(item.data.text).split('\n').map(v=>v.replace(/^\s*[^:\n]{1,20}:\s*/u,'').trim()).filter(Boolean))speaking.set(spokenKey(line),line);
+ }else for(const set of ownSets)for(const q of speakingQuestions({tasks},current.filter(item=>item.set_id===set.id)))speaking.set(spokenKey(q.text),q.text);
+ const spoken=new Set();
  let oldWords=0,oldReads=0,legacy=false,unmapped=false,updatedAt=null;
  const touch=row=>{for(const key of ['updated_at','completed_at','finished_at','last_review','created_at'])if(row[key]&&(!updatedAt||new Date(row[key])>new Date(updatedAt)))updatedAt=row[key];};
  function wordFromId(id,answer){const item=byId.get(id);if(!item||item.kind!=='vocabulary'||answer!==undefined&&text(item.data.meaning)!==text(answer))return null;const key=wordProgressKey(item);return words.has(key)?key:null;}
@@ -44,12 +50,12 @@ export function buildChineseLessonProgress({lesson,sets=[],items=[],activities=[
    markQuestion({...item,data:json(item.data)});touch(attempt);
   }
  }
- for(const run of runs)if(run.course_id==='hsk-'+lesson.level_id){const answers=json(run.answers_json);for(const item of json(run.items_json,[]))if(answers[item.id]){
+ for(const run of runs)if(run.course_id===coursePrefix){const answers=json(run.answers_json);for(const item of json(run.items_json,[]))if(answers[item.id]){
   const word=wordFromId(item.id);if(word){learnedWords.add(word);touch(run);continue;}
   const question=byId.get(item.id);if(question?.kind==='question'&&text(chineseQuestionPrompt(question.data.prompt))===text(chineseQuestionPrompt(item.prompt))){markQuestion(question);touch(run);}
  }}
  for(const row of studies){
-  if(!sourceSetIds.has(row.source_id)||row.course_id!=='hsk-'+lesson.level_id)continue;
+  if(!sourceSetIds.has(row.source_id)||row.course_id!==coursePrefix)continue;
   const snapshot=json(row.snapshot),result=json(row.result),source=snapshot.items||[],known=new Set(result.studied_items||[]),completed=Boolean(row.completed_at),legacyRow=completed&&(!Object.hasOwn(result,'studied_items')||Number(result.legacy_completed)>0),legacyCount=result.legacy_completed??result.completed;
   if(known.size||completed)touch(row);
   if(['words','cards'].includes(row.activity)){
@@ -83,9 +89,11 @@ export function buildChineseLessonProgress({lesson,sets=[],items=[],activities=[
  const streetConfig=json(streetSettings.find(row=>row.lesson_id===lesson.id)?.data,defaultStreetLesson(lesson)),missions=streetConfig?.missions||[],streetDone=missions.filter(task=>streetProgress.some(row=>row.lesson_id===lesson.id&&row.mission_id===task.id&&row.content_hash===hash(task)&&row.completed_at));for(const row of streetProgress)if(row.lesson_id===lesson.id&&row.completed_at)touch(row);
  const groups=[group('exercises','Bài tập',[
   mode('quiz','Quiz',quizKeys.size,quizDone.size,quizKeys.size>=20),mode('listening','Luyện nghe',words.size,listened.size,new Set(vocabulary.map(item=>text(item.data.meaning))).size>=2),mode('application','Luyện vận dụng',taskMap.size,applicationDone,taskMap.size>0,{children:appChildren}),mode('reading','Bài đọc',readKeys.size,Math.max(readDone.size,oldReads))
- ]),group('characters','Nhận mặt chữ',[
+ ]),group('characters',korean?'Từ vựng':'Nhận mặt chữ',[
   mode('words','Từ mới',words.size,wordDone),mode('cards','Thẻ lật',words.size,wordDone)
- ],true),group('speaking','Luyện nói',[
+ ],true),group('speaking','Luyện nói',korean?[
+  mode('speaking','Luyện nói theo bài',speaking.size,spoken.size)
+ ]:[
   mode('speaking','Luyện nói theo bài',speaking.size,spoken.size),mode('ai-chat','Giao tiếp với AI',CHAT_PRACTICE_TURNS,Math.min(CHAT_PRACTICE_TURNS,turns),Boolean(aiAvailable&&chatConfig?.enabled)),mode('street','Phố tiếng Trung',missions.length,streetDone.length,Boolean(streetConfig?.enabled&&missions.length))
  ])];
  const available=groups.filter(g=>g.available),ratio=available.length?available.reduce((n,g)=>n+g.ratio,0)/available.length:0;

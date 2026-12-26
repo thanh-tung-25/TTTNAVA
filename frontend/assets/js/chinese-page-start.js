@@ -3,6 +3,6 @@
 {
  const params=new URLSearchParams(location.search),view=params.get('view');
  const lessonView=!['ai-chat','street','game'].includes(view);
- document.body.classList.toggle('is-studying',lessonView&&(params.has('set')||params.has('attempt')));
+ document.body.classList.toggle('is-studying',(lessonView&&(params.has('set')||params.has('attempt')))||view==='hangeul');
  document.body.classList.toggle('is-speaking',lessonView&&params.get('mode')==='speak');
 }

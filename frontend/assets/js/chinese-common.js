@@ -1,11 +1,13 @@
 import {api,el,toast,escapeHtml} from './api.js';
 export {el,toast,escapeHtml};
-export const request=async(path,method='GET',body)=> (await api('/api/v1/chinese'+path,{method,body})).data;
+export const program=()=>document.body?.dataset?.program==='korean'?'korean':'chinese';
+export const isKorean=()=>program()==='korean';
+export const request=async(path,method='GET',body)=> (await api('/api/v1/'+program()+path,{method,body})).data;
 export const root=()=>document.querySelector('#content');
 export function button(text,action){return el('button',{type:'button',class:'btn btn-secondary',text,onclick:()=>Promise.resolve().then(action).catch(error)});}
 export function error(e){toast(e.message,'error');const out=document.querySelector('#notice');out.textContent=e.message+(e.details?' — '+JSON.stringify(e.details):'');out.className='notice error';}
 export function notice(text){document.querySelector('#notice').textContent=text;}
-export function link(text,params,role='student'){return el('a',{class:'btn btn-secondary',text,href:`/pages/${role}/chinese/?${new URLSearchParams(params)}`});}
+export function link(text,params,role='student'){return el('a',{class:'btn btn-secondary',text,href:`/pages/${role}/${program()}/?${new URLSearchParams(params)}`});}
 export function card(title,children=[]){return el('section',{class:'card'},[el('h2',{text:title}),...children]);}
 export function field(label,name,value='',type='text',options){
  const input=options?el('select',{name},options.map(([v,t])=>el('option',{value:v,text:t}))):el(type==='textarea'?'textarea':'input',{name,type:type==='textarea'?undefined:type});

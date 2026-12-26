@@ -1,7 +1,13 @@
 import { query, dialectSql } from '../config/db.js';
 import { toIso, vnRange } from '../utils/time.js';
 
-function chineseDiamondSource(alias) {
+function programDiamondSource(alias, program) {
+  if (program === 'korean') {
+    return `(${alias}.ref_type IN ('korean','korean_hangeul') OR (${alias}.ref_type='quest' AND EXISTS(
+      SELECT 1 FROM student_quest_claims sq JOIN courses sc ON sc.id=sq.course_id
+      WHERE sq.id=${alias}.ref_id AND sq.profile_id=${alias}.profile_id AND sc.kind='korean'
+    )))`;
+  }
   return `(${alias}.ref_type='chinese' OR (${alias}.ref_type='quest' AND EXISTS(
     SELECT 1 FROM student_quest_claims sq JOIN courses sc ON sc.id=sq.course_id
     WHERE sq.id=${alias}.ref_id AND sq.profile_id=${alias}.profile_id AND sc.kind='chinese'
@@ -47,7 +53,7 @@ export async function diamondProgramTotals(profileId) {
      FROM (
        SELECT dl.amount,dl.created_at,CASE
          WHEN dl.ref_type='chinese' THEN 'chinese'
-         WHEN dl.ref_type='korean' THEN 'korean'
+         WHEN dl.ref_type IN ('korean','korean_hangeul') THEN 'korean'
          WHEN dl.ref_type='quest' THEN qc.kind
          WHEN COALESCE(t.grade,ch.grade) BETWEEN 1 AND 5 THEN 'primary'
          WHEN COALESCE(t.grade,ch.grade) BETWEEN 6 AND 9 THEN 'secondary'
@@ -103,12 +109,12 @@ async function leaderboardRows(start, end, limit, grade, program) {
     params.push(grade);
   }
   params.push(limit);
-  const chinese = program === 'chinese';
-  const ledgerFilter = chinese ? 'AND '+chineseDiamondSource('dl') : '';
-  const programFilter = chinese ? `AND COALESCE(p.account_kind,'student')='student' AND (
-    EXISTS(SELECT 1 FROM diamond_ledger cl WHERE cl.profile_id=p.id AND ${chineseDiamondSource('cl')})
+  const scoped = ['chinese', 'korean'].includes(program) ? program : null;
+  const ledgerFilter = scoped ? 'AND '+programDiamondSource('dl', scoped) : '';
+  const programFilter = scoped ? `AND COALESCE(p.account_kind,'student')='student' AND (
+    EXISTS(SELECT 1 FROM diamond_ledger cl WHERE cl.profile_id=p.id AND ${programDiamondSource('cl', scoped)})
     OR EXISTS(SELECT 1 FROM course_enrollments ce JOIN courses c ON c.id=ce.course_id
-      WHERE ce.student_id=p.id AND c.kind='chinese' AND ce.revoked_at IS NULL
+      WHERE ce.student_id=p.id AND c.kind='${scoped}' AND ce.revoked_at IS NULL
         AND ce.starts_at<=CURRENT_TIMESTAMP(3) AND (ce.expires_at IS NULL OR ce.expires_at>CURRENT_TIMESTAMP(3)))
   )` : '';
 

@@ -1,4 +1,4 @@
-import {el} from './chinese-common.js';
+import {el,isKorean} from './chinese-common.js';
 import {questionAudio,withChoiceAudio,stopQuestionAudio} from './question-audio.js';
 import {uniqueStudyWords,shuffleStudy} from './chinese-study-variety.js';
 import {studyReward} from './study-reward.js';
@@ -11,6 +11,7 @@ const button=(text,action,primary=false)=>el('button',{type:'button',class:'btn 
 export function listeningPractice(host,words,setId){
  const stages=listeningStages(words),all=stages.flat(),sessions=new Map(),app=el('section',{class:'listening-app'});let selected=0;
  host.append(app);
+ const korean=isKorean(),lang=korean?'ko-KR':'zh-CN';
  const hero=()=>el('header',{class:'listening-hero'},[el('div',{},[el('span',{class:'chinese-hero-eyebrow',text:'NGHE TỪNG CHÚT, NHỚ THẬT LÂU'}),el('h2',{text:'Luyện nghe từ trong bài'}),el('p',{text:all.length+' từ · '+stages.length+' chặng · tối đa 10 từ mỗi chặng.'})]),el('img',{src:'/assets/images/mascot-bunny.svg',width:100,height:110,alt:'Thỏ ngọc cùng bạn luyện nghe'})]);
  function showStages(){
   stopQuestionAudio();app.replaceChildren(hero());
@@ -48,11 +49,11 @@ export function listeningPractice(host,words,setId){
   }
   if(state.answer!==null)feedback();
   const bar=el('header',{class:'listening-round-bar'},[button('← Chọn chặng',showStages),el('span',{text:'Chặng '+(selected+1)+' / '+stages.length})]);
-  app.replaceChildren(bar,el('section',{class:'hub-card listening-question'},[el('h3',{class:'quiz-prompt',text:'Nghe và chọn nghĩa · '+(state.index+1)+'/'+state.deck.length}),questionAudio(item.data.hanzi,{label:'Nghe từ tiếng Trung'}),choices,status,next]));
+  app.replaceChildren(bar,el('section',{class:'hub-card listening-question'},[el('h3',{class:'quiz-prompt',text:'Nghe và chọn nghĩa · '+(state.index+1)+'/'+state.deck.length}),questionAudio(item.data.hanzi,{language:lang,label:korean?'Nghe từ tiếng Hàn':'Nghe từ tiếng Trung'}),choices,status,next]));
  }
  function showResult(){
   const state=sessions.get(selected);
-  app.replaceChildren(el('section',{class:'hub-card listening-result'},[el('img',{src:'/assets/images/mascot-panda.svg',width:100,height:110,alt:''}),el('h3',{text:'Hoàn thành chặng '+(selected+1)+'!'}),el('p',{text:state.score+'/'+state.deck.length+' câu đúng'}),el('div',{class:'listening-result-actions'},[button('Về các chặng',showStages),button('Luyện lại chặng này',()=>start(true),true),...(selected<stages.length-1?[button('Chặng tiếp theo',()=>{selected++;showStages();})]:[])])]));
+  app.replaceChildren(el('section',{class:'hub-card listening-result'},[el('img',{src:korean?'/assets/images/mascot-bunny.svg':'/assets/images/mascot-panda.svg',width:100,height:110,alt:''}),el('h3',{text:'Hoàn thành chặng '+(selected+1)+'!'}),el('p',{text:state.score+'/'+state.deck.length+' câu đúng'}),el('div',{class:'listening-result-actions'},[button('Về các chặng',showStages),button('Luyện lại chặng này',()=>start(true),true),...(selected<stages.length-1?[button('Chặng tiếp theo',()=>{selected++;showStages();})]:[])])]));
   app.querySelector('.listening-result').append(state.reward.node);state.reward.finish();
  }
  showStages();

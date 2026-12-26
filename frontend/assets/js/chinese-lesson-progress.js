@@ -1,4 +1,5 @@
 import {api,el} from './api.js';
+const isKorean=()=>document.body?.dataset?.program==='korean';
 
 let activeDialog;
 const label=node=>node.available&&node.percent!==null?node.percent+'%':'Chưa mở';
@@ -25,7 +26,7 @@ export function openChineseLessonProgress({lesson,initial,trigger,onUpdate}){
  const status=el('p',{class:'chinese-progress-sync',role:'status','aria-live':'polite'}),body=el('div',{class:'chinese-progress-content'});
  const dialog=el('dialog',{class:'chinese-progress-dialog','aria-labelledby':'chinese-progress-title'},[
   el('header',{class:'chinese-progress-header'},[
-   el('img',{src:'/assets/images/mascot-panda.svg',width:50,height:56,alt:''}),
+   el('img',{src:isKorean()?'/assets/images/mascot-bunny.svg':'/assets/images/mascot-panda.svg',width:50,height:56,alt:''}),
    el('div',{},[el('span',{class:'chinese-progress-eyebrow',text:'TIẾN ĐỘ BÀI HỌC'}),el('h2',{id:'chinese-progress-title',text:lesson.title})]),close,
   ]),body,status,
   el('footer',{class:'chinese-progress-footer',text:'Phần trăm thể hiện nội dung đã học, không phải điểm số. Học lại một mục không cộng trùng. Phần chưa mở không tính vào tiến độ chung.'}),
@@ -46,7 +47,7 @@ export function openChineseLessonProgress({lesson,initial,trigger,onUpdate}){
   if(closed||busy||document.visibilityState==='hidden')return;busy=true;
   if(!body.childElementCount)status.textContent='Đang đồng bộ tiến độ…';
   try{
-   const {data}=await api('/api/v1/chinese/lessons/'+encodeURIComponent(lesson.id)+'/learning-progress',{cache:'no-store',signal:controller.signal});
+   const {data}=await api('/api/v1/'+(isKorean()?'korean':'chinese')+'/lessons/'+encodeURIComponent(lesson.id)+'/learning-progress',{cache:'no-store',signal:controller.signal});
    if(closed)return;render(data,true);onUpdate?.(data);
   }catch(error){
    if(closed||error.name==='AbortError')return;
@@ -68,7 +69,7 @@ export function openChineseLessonProgress({lesson,initial,trigger,onUpdate}){
 
 export function lessonProgressButton(lesson,catalog){
  const trigger=el('button',{type:'button',class:'chinese-lesson-progress-button','aria-haspopup':'dialog','aria-label':'Xem tiến độ '+lesson.title},[
-  el('img',{class:'chinese-lesson-companion',src:'/assets/images/mascot-panda.svg',width:48,height:52,alt:'',loading:'lazy'}),el('span',{text:'Tiến độ'}),
+  el('img',{class:'chinese-lesson-companion',src:isKorean()?'/assets/images/mascot-bunny.svg':'/assets/images/mascot-panda.svg',width:48,height:52,alt:'',loading:'lazy'}),el('span',{text:'Tiến độ'}),
  ]);
  trigger.onclick=()=>openChineseLessonProgress({lesson,trigger,initial:catalog.lesson_progress?.find(row=>row.lessonId===lesson.id),onUpdate:model=>{
   catalog.lesson_progress??=[];const index=catalog.lesson_progress.findIndex(row=>row.lessonId===model.lessonId);if(index<0)catalog.lesson_progress.push(model);else catalog.lesson_progress[index]=model;

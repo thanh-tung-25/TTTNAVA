@@ -30,16 +30,16 @@
 .weekly-winner-trophy.is-month{filter:none!important}
 .weekly-winner-name{flex:1;min-width:0}.weekly-winner-name strong,.weekly-winner-name small{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.weekly-winner-name strong{font-size:.78rem}.weekly-winner-name small{font-size:.68rem;color:var(--muted)}
 .weekly-winner-score{flex:none;font-size:.72rem;font-weight:700;color:#8064a2}.weekly-history-empty{margin:0;color:var(--muted);font-size:.8rem;line-height:1.6}
-.chinese-leaderboard .leaderboard-hero{border:2px solid #fff;background:linear-gradient(115deg,#eee4fc,#fff1e2);box-shadow:0 6px 0 #e3d6ec;border-radius:28px;padding:28px}
-.chinese-leaderboard .leaderboard-hero h1{font-size:clamp(1.5rem,3vw,2.2rem)}
-.chinese-leaderboard .leaderboard-card .rank-row{background:linear-gradient(120deg,#fff,#faf6ff);box-shadow:0 3px 0 #eee5f4}
-.chinese-leaderboard .leaderboard-card .rank-row.is-me{border:2px solid #b398d2;background:linear-gradient(110deg,#f0e5ff,#fff5df);box-shadow:0 3px 0 #d2bfe7}
-.chinese-leaderboard #range-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:12px}
-.chinese-leaderboard #range-tabs .tab{min-width:0;text-align:center}
+:is(.chinese-leaderboard,.korean-leaderboard) .leaderboard-hero{border:2px solid #fff;background:linear-gradient(115deg,#eee4fc,#fff1e2);box-shadow:0 6px 0 #e3d6ec;border-radius:28px;padding:28px}
+:is(.chinese-leaderboard,.korean-leaderboard) .leaderboard-hero h1{font-size:clamp(1.5rem,3vw,2.2rem)}
+:is(.chinese-leaderboard,.korean-leaderboard) .leaderboard-card .rank-row{background:linear-gradient(120deg,#fff,#faf6ff);box-shadow:0 3px 0 #eee5f4}
+:is(.chinese-leaderboard,.korean-leaderboard) .leaderboard-card .rank-row.is-me{border:2px solid #b398d2;background:linear-gradient(110deg,#f0e5ff,#fff5df);box-shadow:0 3px 0 #d2bfe7}
+:is(.chinese-leaderboard,.korean-leaderboard) #range-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:12px}
+:is(.chinese-leaderboard,.korean-leaderboard) #range-tabs .tab{min-width:0;text-align:center}
 @media(max-width:600px){
- .chinese-leaderboard .leaderboard-hero{display:block;position:relative;padding:20px 16px}
- .chinese-leaderboard .leaderboard-hero h1,.chinese-leaderboard .leaderboard-hero .eyebrow{padding-right:52px}
- .chinese-leaderboard .leaderboard-gem{position:absolute;right:15px;top:20px}
+ :is(.chinese-leaderboard,.korean-leaderboard) .leaderboard-hero{display:block;position:relative;padding:20px 16px}
+ :is(.chinese-leaderboard,.korean-leaderboard) .leaderboard-hero h1,:is(.chinese-leaderboard,.korean-leaderboard) .leaderboard-hero .eyebrow{padding-right:52px}
+ :is(.chinese-leaderboard,.korean-leaderboard) .leaderboard-gem{position:absolute;right:15px;top:20px}
  .leaderboard-gem{width:46px;height:50px;border-radius:16px;font-size:28px}
  .leaderboard-hero h1{font-size:1.4rem}
  .leaderboard-hero p:not(.eyebrow){font-size:.78rem}

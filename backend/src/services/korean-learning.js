@@ -183,7 +183,7 @@ export async function review(user,itemId,body){
   if(!event.affectedRows)return r;
   const count=Number(r.review_count)+(d.memory?1:0),days=d.memory==='remembered'?Math.min(30,2**Math.min(count,5)):d.memory==='review'?1:0;
   const due=new Date(Date.now()+(days?days*86400000:10*60000));
-  await run('UPDATE korean_reviews SET memory=?,favorite=?,review_count=?,last_review=?,next_review=?,last_event=? WHERE student_id=? AND item_id=?',[d.memory??r.memory,d.favorite??r.favorite,count,d.memory?new Date():r.last_review,d.memory?due:r.next_review,eventId,user,itemId]);
+  await run('UPDATE korean_reviews SET memory=?,favorite=?,review_count=?,last_review=?,next_review=?,last_event=?,updated_at=CURRENT_TIMESTAMP(3) WHERE student_id=? AND item_id=?',[d.memory??r.memory,d.favorite??r.favorite,count,d.memory?new Date():r.last_review,d.memory?due:r.next_review,eventId,user,itemId]);
   return (await run('SELECT * FROM korean_reviews WHERE student_id=? AND item_id=?',[user,itemId]))[0];
  });
 }
@@ -378,7 +378,7 @@ async function finalize(a,run){
   delta=score===100?3:score>=70?1:Math.max(0,Number(balance))>=1?-1:0;
   if(delta)await ledger(delta,score===100?'korean_perfect':score>=70?'korean_complete':'korean_low');
  }
- await run('UPDATE korean_attempts SET snapshot=?,answers=?,score=?,diamonds_delta=?,finished_at=CURRENT_TIMESTAMP(3) WHERE id=?',[JSON.stringify(snap),JSON.stringify(answers),score,delta,a.id]);
+ await run('UPDATE korean_attempts SET snapshot=?,answers=?,score=?,diamonds_delta=?,finished_at=CURRENT_TIMESTAMP(3) WHERE id=?',[JSON.stringify(snap),JSON.stringify(answers),score,delta??0,a.id]);
  return (await run('SELECT * FROM korean_attempts WHERE id=?',[a.id]))[0];
 }
 export async function attempt(user,id,action=null,body={}){
@@ -408,8 +408,8 @@ export async function attempt(user,id,action=null,body={}){
   await run('UPDATE korean_attempts SET answers=? WHERE id=?',[JSON.stringify(answers),id]);a.answers=JSON.stringify(answers);
   if(d.lock&&!correct&&q.data.vocabulary_id){
    const v=await run('SELECT id FROM korean_items WHERE id=? AND lesson_id=? AND kind=\'vocabulary\'',[q.data.vocabulary_id,q.set_id]);
-   if(v.length)await run(dialectSql("INSERT INTO korean_reviews(student_id,item_id,memory,wrong_count,next_review) VALUES (?,?,'review',1,CURRENT_TIMESTAMP(3)) ON DUPLICATE KEY UPDATE memory='review',wrong_count=wrong_count+1,next_review=CURRENT_TIMESTAMP(3)",
-    "INSERT INTO korean_reviews(student_id,item_id,memory,wrong_count,next_review) VALUES (?,?,'review',1,CURRENT_TIMESTAMP(3)) ON CONFLICT(student_id,item_id) DO UPDATE SET memory='review',wrong_count=korean_reviews.wrong_count+1,next_review=CURRENT_TIMESTAMP(3)"),[user,q.data.vocabulary_id]);
+   if(v.length)await run(dialectSql("INSERT INTO korean_reviews(student_id,item_id,memory,wrong_count,next_review) VALUES (?,?,'review',1,CURRENT_TIMESTAMP(3)) ON DUPLICATE KEY UPDATE memory='review',wrong_count=wrong_count+1,next_review=CURRENT_TIMESTAMP(3),updated_at=CURRENT_TIMESTAMP(3)",
+    "INSERT INTO korean_reviews(student_id,item_id,memory,wrong_count,next_review) VALUES (?,?,'review',1,CURRENT_TIMESTAMP(3)) ON CONFLICT(student_id,item_id) DO UPDATE SET memory='review',wrong_count=korean_reviews.wrong_count+1,next_review=CURRENT_TIMESTAMP(3),updated_at=CURRENT_TIMESTAMP(3)"),[user,q.data.vocabulary_id]);
   }
   if(['v1','korean_record','korean_daily','hsk1_record','hsk1_daily'].includes(json(a.snapshot).diamonds_policy)&&snap.items.every(i=>answers[i.id]?.locked))return state(await finalize(a,run));
   return state(a);

@@ -15,7 +15,11 @@ if (!process.env.PGHOST?.endsWith('.supabase.com') || process.env.PGSCHEMA !== '
 }
 
 const curriculum = buildKoreanCourseContent(koreanLessons);
-if (curriculum.length !== 90 || curriculum.some((lesson) => lesson.entries.length !== 20)) {
+const validChoiceCount = (lesson) => lesson.entries.filter((item) => item.kind === 'question'
+  && item.data.approved && item.data.type === 'choice'
+  && item.data.options?.length >= 2
+  && item.data.accepted?.some((value) => item.data.options.includes(value))).length;
+if (curriculum.length !== 90 || curriculum.some((lesson) => lesson.entries.length < 28 || validChoiceCount(lesson) < 20)) {
   throw new Error('The Korean course content is incomplete.');
 }
 const toSeed = curriculum.filter((lesson) => lesson.lessonId !== 'ko-b1-l01');
@@ -23,6 +27,8 @@ if (!apply) {
   console.log(JSON.stringify({ apply: false, books: 6, lessons: curriculum.length, lessonsToPublish: toSeed.length,
     lessonContentItems: toSeed.reduce((sum, lesson) => sum + lesson.entries.length, 0),
     questionItems: toSeed.reduce((sum, lesson) => sum + lesson.metadata.questions, 0),
+    minQuestionsPerLesson: Math.min(...curriculum.map((lesson) => lesson.metadata.questions)),
+    maxQuestionsPerLesson: Math.max(...curriculum.map((lesson) => lesson.metadata.questions)),
     levels: [...new Set(curriculum.map((lesson) => lesson.metadata.level))] }));
   process.exit(0);
 }
@@ -47,19 +53,25 @@ try {
       if (Number(existing[0]?.total || 0) > 0 && status !== 'published') {
         throw new Error(`Refusing to publish ${lesson.lessonId}: it already contains non-published content.`);
       }
-      for (const item of lesson.entries) {
-        const hash = createHash('sha256').update(JSON.stringify([lesson.lessonId, item.kind, item.data])).digest('hex');
+      const rows = lesson.entries.map((item) => ({
+        id: randomUUID(), lessonId: lesson.lessonId, kind: item.kind, position: item.position,
+        data: JSON.stringify(item.data), scopeKey,
+        hash: createHash('sha256').update(JSON.stringify([lesson.lessonId, item.kind, item.data])).digest('hex'),
+      }));
+      for (let offset = 0; offset < rows.length; offset += 100) {
+        const chunk = rows.slice(offset, offset + 100);
+        const placeholders = chunk.map(() => "(?,?,?,?,?::jsonb,'published',?,?)").join(',');
+        const params = chunk.flatMap((row) => [row.id, row.lessonId, row.kind, row.position, row.data, row.scopeKey, row.hash]);
         const saved = await run(`INSERT INTO korean_items
           (id,lesson_id,kind,position,data,status,scope_key,content_hash)
-          VALUES (?,?,?,?,?::jsonb,'published',?,?)
-          ON CONFLICT(scope_key,content_hash) DO NOTHING`,
-        [randomUUID(), lesson.lessonId, item.kind, item.position, JSON.stringify(item.data), scopeKey, hash]);
+          VALUES ${placeholders}
+          ON CONFLICT(scope_key,content_hash) DO NOTHING`, params);
         const count = Number(saved.affectedRows || 0);
         inserted += count;
-        alreadyPresent += count ? 0 : 1;
+        alreadyPresent += chunk.length - count;
       }
-      const ready = await run("SELECT COUNT(*)::int total FROM korean_items WHERE lesson_id=? AND status='published' AND (kind<>'question' OR data->>'approved'='true')", [lesson.lessonId]);
-      if (Number(ready[0]?.total || 0) < 1) throw new Error(`No approved published learning items for ${lesson.lessonId}.`);
+      const ready = await run("SELECT COUNT(*)::int total FROM korean_items WHERE lesson_id=? AND status='published' AND kind='question' AND data->>'approved'='true' AND data->>'type'='choice' AND jsonb_array_length(data->'options')>=2", [lesson.lessonId]);
+      if (Number(ready[0]?.total || 0) < 20) throw new Error(`Not enough approved choice questions for ${lesson.lessonId}.`);
       await run("UPDATE korean_lessons SET status='published' WHERE id=? AND status IN ('outline','draft','review')", [lesson.lessonId]);
       published += status === 'published' ? 0 : 1;
     }
@@ -67,7 +79,9 @@ try {
     return { inserted, alreadyPresent, newlyPublished: published, summary };
   });
   console.log(JSON.stringify({ applied: true, schema: process.env.PGSCHEMA, books: 6, lessons: 90,
-    lessonsSeeded: toSeed.length, itemsPerLesson: 20, questionCount: 12, ...result }));
+    lessonsSeeded: toSeed.length, minItemsPerLesson: Math.min(...toSeed.map((lesson) => lesson.entries.length)),
+    minQuestionsPerLesson: Math.min(...toSeed.map((lesson) => lesson.metadata.questions)),
+    maxQuestionsPerLesson: Math.max(...toSeed.map((lesson) => lesson.metadata.questions)), ...result }));
 } catch (error) {
   console.error(JSON.stringify({ applied: false, code: error.code || 'KOREAN_CURRICULUM_SEED_FAILED', message: error.message }));
   process.exitCode = 1;

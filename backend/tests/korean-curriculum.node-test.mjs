@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {koreanBooks,koreanLessons} from '../src/data/korean-curriculum.js';
+import {buildKoreanCourseContent} from '../src/data/korean-course-content.js';
 import {hangeulCourse,evaluateKoreanAnswer} from '../src/services/korean.js';
 
 test('Korean curriculum has six ordered books and 90 lessons, 15 per book',()=>{
@@ -25,4 +26,19 @@ test('Korean quiz checks each answer and returns the correction immediately',()=
  const multiple=evaluateKoreanAnswer({type:'multiple_choice',accepted:['학교','친구']},['친구','학교']);
  assert.equal(right.correct,true);assert.equal(right.explanation,'Đây là từ trường học.');
  assert.equal(wrong.correct,false);assert.equal(wrong.correct_answer,'학교');assert.equal(multiple.correct,true);
+});
+
+test('Every Korean lesson has at least 20 valid approved choice questions',()=>{
+ const curriculum=buildKoreanCourseContent(koreanLessons);
+ assert.equal(curriculum.length,90);
+ for(const lesson of curriculum){
+  const questions=lesson.entries.filter(entry=>entry.kind==='question');
+  const valid=questions.filter(({data})=>data.approved&&data.type==='choice'
+   &&Array.isArray(data.options)&&data.options.length>=2
+   &&Array.isArray(data.accepted)&&data.accepted.length===1&&data.options.includes(data.accepted[0])
+   &&typeof data.prompt==='string'&&data.prompt.trim()&&typeof data.explanation==='string'&&data.explanation.trim()
+   &&new Set(data.options.map(option=>String(option).normalize('NFC').trim().toLocaleLowerCase('vi'))).size===data.options.length);
+  assert.ok(valid.length>=20,`${lesson.lessonId} has only ${valid.length} valid questions`);
+  if(lesson.lessonId.startsWith('ko-b1-l')&&lesson.lessonId!=='ko-b1-l01')assert.ok(valid.length>=176,`${lesson.lessonId} is missing textbook questions`);
+ }
 });

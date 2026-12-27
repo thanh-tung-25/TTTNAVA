@@ -3,11 +3,17 @@
 import { randomUUID, createHash } from 'node:crypto';
 import { koreanBooks, koreanLessons } from '../src/data/korean-curriculum.js';
 import { koreanLessonOneContent } from '../src/data/korean-pilot-content.js';
+import { buildKoreanCourseContent } from '../src/data/korean-course-content.js';
 import { generatePilot, checkQuestion } from '../src/services/korean-question-generator.js';
 
 const apply = process.argv.includes('--apply');
 const lessonQuestions = generatePilot('ko-b1-l01').filter(item => checkQuestion(item).ok);
 const hangeulQuestions = generatePilot('hangeul').filter(item => checkQuestion(item).ok);
+const curriculum = buildKoreanCourseContent(koreanLessons);
+if (curriculum.length !== 90 || curriculum.some(lesson => lesson.entries.length < 28 || lesson.metadata.questions < 20)) {
+  throw new Error('The Korean course content is incomplete.');
+}
+const fullCurriculum = curriculum.filter(lesson => lesson.lessonId !== 'ko-b1-l01');
 
 if (!apply) {
   console.log(JSON.stringify({
@@ -17,6 +23,11 @@ if (!apply) {
     lessonContent: koreanLessonOneContent.length,
     lessonQuestions: lessonQuestions.length,
     hangeulQuestions: hangeulQuestions.length,
+    fullCurriculumLessons: fullCurriculum.length,
+    fullCurriculumItems: fullCurriculum.reduce((sum, lesson) => sum + lesson.entries.length, 0),
+    fullCurriculumQuestions: fullCurriculum.reduce((sum, lesson) => sum + lesson.metadata.questions, 0),
+    minQuestionsPerLesson: Math.min(...curriculum.map(lesson => lesson.metadata.questions)),
+    maxQuestionsPerLesson: Math.max(...curriculum.map(lesson => lesson.metadata.questions)),
   }));
   process.exit(0);
 }
@@ -85,12 +96,52 @@ try {
     for (const item of hangeulQuestions) {
       if (await insertQuestion(item, null, 'hangeul-pilot', item.hangeul_section || null)) hangeulQuestionsInserted++;
     }
+
+    let curriculumItemsInserted = 0;
+    let curriculumItemsExisting = 0;
+    let curriculumPublished = 0;
+    const scopeKey = 'ko-full-curriculum-v1';
+    for (const lesson of fullCurriculum) {
+      const [lessonRow] = await run('SELECT status FROM korean_lessons WHERE id=?', [lesson.lessonId]);
+      if (!lessonRow) throw new Error(`Missing Korean lesson ${lesson.lessonId}.`);
+      const [existing] = await run('SELECT COUNT(*) total FROM korean_items WHERE lesson_id=?', [lesson.lessonId]);
+      if (Number(existing?.total || 0) > 0 && lessonRow.status !== 'published') {
+        throw new Error(`Refusing to publish ${lesson.lessonId}: it already contains non-published content.`);
+      }
+      for (const item of lesson.entries) {
+        const hash = createHash('sha256').update(JSON.stringify([lesson.lessonId, item.kind, item.data])).digest('hex');
+        const [present] = await run('SELECT id FROM korean_items WHERE scope_key=? AND content_hash=?', [scopeKey, hash]);
+        if (present) {
+          curriculumItemsExisting++;
+          continue;
+        }
+        await run(
+          `INSERT INTO korean_items(id,lesson_id,kind,position,data,status,scope_key,content_hash)
+           VALUES (?,?,?,?,?,'published',?,?)`,
+          [randomUUID(), lesson.lessonId, item.kind, item.position, JSON.stringify(item.data), scopeKey, hash],
+        );
+        curriculumItemsInserted++;
+      }
+      const [ready] = await run(
+        "SELECT COUNT(*) total FROM korean_items WHERE lesson_id=? AND status='published' AND (kind<>'question' OR JSON_UNQUOTE(JSON_EXTRACT(data,'$.approved'))='true')",
+        [lesson.lessonId],
+      );
+      if (Number(ready?.total || 0) < 20) throw new Error(`Not enough approved learning items for ${lesson.lessonId}.`);
+      if (lessonRow.status !== 'published') {
+        await run("UPDATE korean_lessons SET status='published' WHERE id=? AND status IN ('outline','draft','review')", [lesson.lessonId]);
+        curriculumPublished++;
+      }
+    }
     return {
       contentInserted,
       lessonQuestionsInserted,
       hangeulQuestionsInserted,
       lessonQuestionsTotal: lessonQuestions.length,
       hangeulQuestionsTotal: hangeulQuestions.length,
+      curriculumLessons: fullCurriculum.length,
+      curriculumItemsInserted,
+      curriculumItemsExisting,
+      curriculumPublished,
     };
   });
   console.log(JSON.stringify({ applied: true, ...result }));

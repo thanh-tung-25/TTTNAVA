@@ -1,5 +1,7 @@
 /* Curated, lesson-specific vocabulary used to build the six Korean books.
  * Each record is [Hangul, simple romanization, Vietnamese meaning]. */
+import { koreanTextbookQuestions } from './korean-textbook-questions.js';
+
 const words = [
 // Book 1 — Sơ cấp 1
 `이름|ireum|tên; 학생|haksaeng|học sinh, sinh viên; 나라|nara|đất nước; 직업|jigeop|nghề nghiệp`,
@@ -164,12 +166,29 @@ const stableOptions = (answer, pool, seed) => {
   const options = [answer, ...Array.from({ length: Math.min(3, unique.length) }, (_, index) => unique[(start + index) % unique.length])];
   return options.sort((left, right) => left === answer ? -1 : right === answer ? 1 : 0);
 };
+const lessonDialogue = (level, context, lexicon) => {
+  const [first, second, third] = lexicon;
+  return level === 1
+    ? [{ speaker: 'A', korean: `오늘은 어떤 주제를 배워요?`, vietnamese: `Hôm nay chúng ta học chủ đề nào?` }, { speaker: 'B', korean: `오늘은 ${context}에 대해 배우고 “${second.korean}”도 익혀요.`, vietnamese: `Hôm nay chúng ta học về ${context.toLocaleLowerCase('vi')} và cả từ “${second.meaning}”.` }]
+    : [{ speaker: 'A', korean: `${context}에 대해 어떻게 생각해요?`, vietnamese: `Bạn nghĩ thế nào về chủ đề ${context.toLocaleLowerCase('vi')}?` }, { speaker: 'B', korean: `“${first.korean}”과 “${second.korean}”의 뜻을 함께 살펴보면 도움이 돼요.`, vietnamese: `Cùng tìm hiểu ${first.meaning} và ${second.meaning} sẽ có ích.` }, { speaker: 'A', korean: `맞아요. “${third.korean}”도 중요하니까 더 알아봐요.`, vietnamese: `Đúng vậy. ${third.meaning} cũng quan trọng nên chúng ta tìm hiểu thêm nhé.` }];
+};
 
 export function buildKoreanCourseContent(lessons) {
   if (words.length !== 90) throw new Error(`Expected 90 lesson vocabularies, received ${words.length}.`);
+  const lexicons = words.map(parseWords);
+  const allTitles = lessons.map((lesson) => lesson.title).filter(Boolean);
+  const availableTitles = allTitles.length >= 4 ? allTitles : [...allTitles, 'Chủ đề khác', 'Giao tiếp hằng ngày', 'Văn hóa Hàn Quốc'];
+  const allDialogueTranslations = [];
+  for (const [lessonIndex, lesson] of lessons.entries()) {
+    const level = Math.ceil(lesson.book / 2);
+    const lexicon = lexicons[lessonIndex];
+    for (const turn of lessonDialogue(level, lesson.title, lexicon)) allDialogueTranslations.push(turn.vietnamese);
+  }
+  const allVocabWords = lexicons.flat().map((word) => word.korean);
+  const allMeanings = lexicons.flat().map((word) => word.meaning);
   return lessons.map((lesson, index) => {
     const level = Math.ceil(lesson.book / 2);
-    const lexicon = parseWords(words[index]);
+    const lexicon = lexicons[index];
     const point = grammar[level][lesson.position - 1];
     const id = `ko-b${lesson.book}-l${String(lesson.position).padStart(2, '0')}`;
     const context = lesson.title;
@@ -180,9 +199,7 @@ export function buildKoreanCourseContent(lessons) {
     for (const word of lexicon) entries.push({ kind: 'vocabulary', position: position++, data: { ...word, lesson_title: context, example: `${word.korean}: ${word.meaning}`, example_translation: `Từ khóa của bài “${context}”: ${word.meaning}.`, tags: [context, `quyển ${lesson.book}`] } });
     entries.push({ kind: 'grammar', position: 1, data: { title: point[0], text: `${point[1]}\n${example}\n${translation}`, explanation: point[1], examples: [{ korean: example, vietnamese: translation }], lesson_title: context, level } });
     const [first, second, third, fourth] = lexicon;
-    const dialogue = level === 1
-      ? [{ speaker: 'A', korean: `오늘은 어떤 주제를 배워요?`, vietnamese: `Hôm nay chúng ta học chủ đề nào?` }, { speaker: 'B', korean: `오늘은 ${context}에 대해 배우고 “${second.korean}”도 익혀요.`, vietnamese: `Hôm nay chúng ta học về ${context.toLocaleLowerCase('vi')} và cả từ “${second.meaning}”.` }]
-      : [{ speaker: 'A', korean: `${context}에 대해 어떻게 생각해요?`, vietnamese: `Bạn nghĩ thế nào về chủ đề ${context.toLocaleLowerCase('vi')}?` }, { speaker: 'B', korean: `“${first.korean}”과 “${second.korean}”의 뜻을 함께 살펴보면 도움이 돼요.`, vietnamese: `Cùng tìm hiểu ${first.meaning} và ${second.meaning} sẽ có ích.` }, { speaker: 'A', korean: `맞아요. “${third.korean}”도 중요하니까 더 알아봐요.`, vietnamese: `Đúng vậy. ${third.meaning} cũng quan trọng nên chúng ta tìm hiểu thêm nhé.` }];
+    const dialogue = lessonDialogue(level, context, lexicon);
     entries.push({ kind: 'dialogue', position: 1, data: { title: `Hội thoại: ${context}`, text: dialogue.map((turn) => `${turn.speaker}: ${turn.korean}`).join('\n'), translation: dialogue.map((turn) => `${turn.speaker}: ${turn.vietnamese}`).join('\n'), setting: `Người học cùng trao đổi về ${context.toLocaleLowerCase('vi')}.`, turns: dialogue, practice_tip: 'Đọc từng lượt thành tiếng, đổi vai rồi thay các từ in đậm bằng từ mới trong bài.' } });
     const readingText = level === 1
       ? `오늘은 ${context}에 대해 배워요. “${first.korean}”의 뜻을 알아봐요. “${second.korean}”도 익히고 예문을 연습해요.`
@@ -217,6 +234,25 @@ export function buildKoreanCourseContent(lessons) {
       const wrong = variant === 'meaning' ? grammarForms.filter((form) => form !== point[0]).map((form) => `Mẫu ${form} được dùng để diễn đạt chức năng “${form === 'V-기 전에' ? 'trước khi làm việc gì' : form === 'N보다' ? 'so sánh hai đối tượng' : form === 'V-(으)면' ? 'nêu điều kiện' : form === 'A/V-지만' ? 'nối hai ý tương phản' : form === 'V-고 싶어요' ? 'nêu mong muốn' : form === 'V-게 되다' ? 'nêu sự thay đổi' : form === 'V-(으)ㄹ수록' ? 'nêu quan hệ càng… càng…' : 'khác'}”.`) : variant === 'example' ? [`${fourth.korean}은/는 ${third.korean}보다 좋아요.`, `${second.korean}에 가기 전에 ${first.korean}을 확인해요.`, `${first.korean}하고 ${second.korean}을 연습해요.`] : variant === 'recognition' ? grammarForms.filter((form) => form !== point[0]).slice(0, 3) : [`Tôi đang học từ vựng của một bài khác.`, `Tôi không hiểu nội dung câu này.`, `Hôm qua tôi đã đi đến trường.`];
       const options = stableOptions(answer, [answer, ...wrong], lesson.position + qpos);
       entries.push({ kind: 'question', position: qpos++, data: { type: 'choice', category: 'grammar', prompt, options, accepted: [answer], explanation: variant === 'translation' ? `“${example}” nghĩa là “${translation}”.` : `Mẫu “${point[0]}”: ${point[1]} Ví dụ: “${example}” — ${translation}`, approved: true, points: 1 } });
+    }
+    const externalWords = allVocabWords.filter((word) => !lexicon.some((item) => normalize(item.korean) === normalize(word)));
+    const extraQuestions = [
+      { category: 'conversation', prompt: `Hội thoại “Hội thoại: ${context}” xoay quanh chủ đề nào?`, answer: context, wrong: availableTitles, explanation: `Hội thoại xoay quanh chủ đề “${context}”.` },
+      { category: 'conversation', prompt: `Trong hội thoại, câu “${dialogue[0].korean}” có nghĩa là gì?`, answer: dialogue[0].vietnamese, wrong: allDialogueTranslations, explanation: `“${dialogue[0].korean}” nghĩa là “${dialogue[0].vietnamese}”.` },
+      { category: 'conversation', prompt: `Trong hội thoại, câu “${dialogue[1].korean}” có nghĩa là gì?`, answer: dialogue[1].vietnamese, wrong: allDialogueTranslations, explanation: `“${dialogue[1].korean}” nghĩa là “${dialogue[1].vietnamese}”.` },
+      { category: 'conversation', prompt: `Trong hội thoại, từ “${second.korean}” có nghĩa là gì?`, answer: second.meaning, wrong: allMeanings, explanation: `Trong hội thoại, “${second.korean}” (${second.romanization}) nghĩa là “${second.meaning}”.` },
+      { category: 'reading', prompt: `Bài đọc “Đọc hiểu: ${context}” nói về chủ đề nào?`, answer: context, wrong: availableTitles, explanation: `Bài đọc triển khai chủ đề “${context}”.` },
+      { category: 'reading', prompt: `Theo bài đọc, từ “${first.korean}” có nghĩa là gì?`, answer: first.meaning, wrong: allMeanings, explanation: `Theo bài đọc, “${first.korean}” (${first.romanization}) nghĩa là “${first.meaning}”.` },
+      { category: 'reading', prompt: `Theo bài đọc, từ “${second.korean}” có nghĩa là gì?`, answer: second.meaning, wrong: allMeanings, explanation: `Theo bài đọc, “${second.korean}” (${second.romanization}) nghĩa là “${second.meaning}”.` },
+      { category: 'reading', prompt: `Từ nào sau đây xuất hiện trong bài đọc “Đọc hiểu: ${context}”?`, answer: first.korean, wrong: externalWords, explanation: `“${first.korean}” xuất hiện trong bài đọc “Đọc hiểu: ${context}”.` },
+    ];
+    for (const question of extraQuestions) {
+      const options = stableOptions(question.answer, [question.answer, ...question.wrong], lesson.position + lesson.book + qpos);
+      entries.push({ kind: 'question', position: qpos++, data: { type: 'choice', category: question.category, prompt: question.prompt, options, accepted: [question.answer], explanation: question.explanation, approved: true, points: 1 } });
+    }
+    const textbookQuestions = koreanTextbookQuestions[id] || [];
+    for (const question of textbookQuestions) {
+      entries.push({ kind: 'question', position: qpos++, data: { type: 'choice', category: question.category, prompt: question.prompt, options: question.options, accepted: question.accepted, explanation: question.explanation, approved: true, points: 1, level: 1, book: lesson.book, lesson: lesson.position, topic: context, difficulty: 'beginner' } });
     }
     return { lessonId: id, entries, metadata: { title: context, level, vocabulary: lexicon.length, questions: qpos - 1 } };
   });

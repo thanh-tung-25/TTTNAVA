@@ -1,6 +1,7 @@
 /* Curated, lesson-specific vocabulary used to build the six Korean books.
  * Each record is [Hangul, simple romanization, Vietnamese meaning]. */
 import { koreanTextbookQuestions } from './korean-textbook-questions.js';
+import { koreanTextbookVocabulary } from './korean-textbook-vocab.js';
 
 const words = [
 // Book 1 — Sơ cấp 1
@@ -197,6 +198,13 @@ export function buildKoreanCourseContent(lessons) {
     const entries = [];
     let position = 1;
     for (const word of lexicon) entries.push({ kind: 'vocabulary', position: position++, data: { ...word, lesson_title: context, example: `${word.korean}: ${word.meaning}`, example_translation: `Từ khóa của bài “${context}”: ${word.meaning}.`, tags: [context, `quyển ${lesson.book}`] } });
+    const seenVocab = new Set(lexicon.map((word) => normalize(word.korean)));
+    for (const word of koreanTextbookVocabulary[id] || []) {
+      if (seenVocab.has(normalize(word.korean))) continue;
+      seenVocab.add(normalize(word.korean));
+      entries.push({ kind: 'vocabulary', position: position++, data: { ...word, group: 'main', topic: context, difficulty: 'beginner', lesson_title: context, tags: [context, 'quyển 1'] } });
+    }
+    const vocabularyCount = position - 1;
     entries.push({ kind: 'grammar', position: 1, data: { title: point[0], text: `${point[1]}\n${example}\n${translation}`, explanation: point[1], examples: [{ korean: example, vietnamese: translation }], lesson_title: context, level } });
     const [first, second, third, fourth] = lexicon;
     const dialogue = lessonDialogue(level, context, lexicon);
@@ -254,6 +262,6 @@ export function buildKoreanCourseContent(lessons) {
     for (const question of textbookQuestions) {
       entries.push({ kind: 'question', position: qpos++, data: { type: 'choice', category: question.category, prompt: question.prompt, options: question.options, accepted: question.accepted, explanation: question.explanation, approved: true, points: 1, level: 1, book: lesson.book, lesson: lesson.position, topic: context, difficulty: 'beginner' } });
     }
-    return { lessonId: id, entries, metadata: { title: context, level, vocabulary: lexicon.length, questions: qpos - 1 } };
+    return { lessonId: id, entries, metadata: { title: context, level, vocabulary: vocabularyCount, questions: qpos - 1 } };
   });
 }

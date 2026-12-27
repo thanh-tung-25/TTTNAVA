@@ -2,7 +2,10 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {koreanBooks,koreanLessons} from '../src/data/korean-curriculum.js';
 import {buildKoreanCourseContent} from '../src/data/korean-course-content.js';
+import {koreanTextbookVocabulary} from '../src/data/korean-textbook-vocab.js';
 import {hangeulCourse,evaluateKoreanAnswer} from '../src/services/korean.js';
+
+const koreanCourse=buildKoreanCourseContent(koreanLessons);
 
 test('Korean curriculum has six ordered books and 90 lessons, 15 per book',()=>{
  assert.equal(koreanBooks.length,6);
@@ -29,9 +32,8 @@ test('Korean quiz checks each answer and returns the correction immediately',()=
 });
 
 test('Every Korean lesson has at least 20 valid approved choice questions',()=>{
- const curriculum=buildKoreanCourseContent(koreanLessons);
- assert.equal(curriculum.length,90);
- for(const lesson of curriculum){
+ assert.equal(koreanCourse.length,90);
+ for(const lesson of koreanCourse){
   const questions=lesson.entries.filter(entry=>entry.kind==='question');
   const valid=questions.filter(({data})=>data.approved&&data.type==='choice'
    &&Array.isArray(data.options)&&data.options.length>=2
@@ -40,5 +42,22 @@ test('Every Korean lesson has at least 20 valid approved choice questions',()=>{
    &&new Set(data.options.map(option=>String(option).normalize('NFC').trim().toLocaleLowerCase('vi'))).size===data.options.length);
   assert.ok(valid.length>=20,`${lesson.lessonId} has only ${valid.length} valid questions`);
   if(lesson.lessonId.startsWith('ko-b1-l')&&lesson.lessonId!=='ko-b1-l01')assert.ok(valid.length>=176,`${lesson.lessonId} is missing textbook questions`);
+ }
+});
+
+test('Book 1 lessons include the full textbook vocabulary',()=>{
+ const book1=koreanCourse.filter(lesson=>lesson.lessonId.startsWith('ko-b1-l'));
+ assert.equal(book1.length,15);
+ const normalize=value=>String(value).normalize('NFC').trim().replace(/\s+/gu,' ').toLocaleLowerCase('vi');
+ for(const lesson of book1){
+  const vocab=lesson.entries.filter(entry=>entry.kind==='vocabulary');
+  assert.ok(vocab.length>=45,`${lesson.lessonId} has only ${vocab.length} vocabulary entries`);
+  assert.equal(lesson.metadata.vocabulary,vocab.length);
+  const keys=vocab.map(entry=>normalize(entry.data.korean));
+  assert.equal(new Set(keys).size,keys.length,`${lesson.lessonId} has duplicate vocabulary`);
+  for(const word of koreanTextbookVocabulary[lesson.lessonId]){
+   assert.ok(keys.includes(normalize(word.korean)),`${lesson.lessonId} is missing ${word.korean}`);
+   assert.ok(word.example&&word.example_meaning&&!/[{}]/.test(word.example),`${lesson.lessonId} has an invalid example for ${word.korean}`);
+  }
  }
 });

@@ -1,487 +1,356 @@
 # -*- coding: utf-8 -*-
-"""Bài đọc, bài nghe và đề viết cho bài kiểm tra cuối khóa - Quyển 1 (Sơ cấp 1)."""
+"""Dữ liệu đọc – nghe – viết cho BÀI KIỂM TRA TỔNG HỢP CUỐI GIÁO TRÌNH.
+
+Toàn bộ câu hỏi đều mới, không lấy lại từ ngân hàng câu hỏi 15 bài.
+Mỗi câu MC: (prompt_vi, [4 phương án], correct_index, explanation_vi).
+"""
 
 READING = [
     {
-        "title": "Một tuần học tập của Lan",
+        "title": "Một ngày của Mai ở Seoul (Bài 1–5)",
         "ko": (
-            "안녕하세요? 제 이름은 응웬 란입니다. 저는 베트남 하노이 사람이에요. "
-            "저는 하노이 대학교에서 한국어를 공부해요. 저는 학생이에요.\n\n"
-            "우리 학교에는 큰 도서관이 있어요. 식당도 있어요. 저는 보통 도서관에서 책을 읽고 숙제를 해요. "
-            "월요일부터 금요일까지 아침 9시에 수업이 시작해요. 수업은 12시에 끝나요. "
-            "점심시간에는 학교 식당에서 친구를 만나서 같이 밥을 먹어요. 오후에는 숙제를 해요.\n\n"
-            "학교가 집에서 조금 멀어요. 저는 매일 아침 7시에 집에서 나와요. "
-            "지하철역까지 걸어가고 지하철을 타요. 학교까지 30분 걸려요. "
-            "저는 저녁 6시에 집에 가요. 집에서 저녁을 먹고 한국어를 공부해요. "
-            "오늘은 3월 15일 금요일이에요. 이번 주 토요일에는 친구를 만나서 영화를 볼 거예요. "
-            "다음 주 월요일에는 시험이 있어요. 이번 주말에는 도서관에서 열심히 공부할 거예요."
+            "안녕하세요? 저는 베트남에서 온 마이예요. 지금 서울에 있어요. "
+            "저는 대학교에서 한국어를 공부해요. 학교는 지하철역 옆에 있어요. "
+            "아침 일곱 시에 일어나서 아침을 먹고 여덟 시에 학교에 가요. "
+            "오전에는 한국어 수업이 있어요. 오후에는 도서관에서 숙제를 해요. "
+            "월요일에는 친구 민수 씨를 만나요. 민수 씨는 한국 학생이에요. "
+            "우리는 학교 앞 카페에서 커피를 마시고 이야기를 해요. "
+            "저녁에는 집에서 한국 음식을 만들어요. 한국 음식은 조금 매워요. "
+            "그래서 저는 물을 많이 마셔요. 주말에는 공원에서 운동을 해요. "
+            "다음 주 금요일은 제 생일이에요. 그래서 친구들을 집에 초대할 거예요. "
+            "한국 생활은 조금 어렵지만 아주 재미있어요."
         ),
         "vi": (
-            "Xin chào? Tên tôi là Nguyễn Lan. Tôi là người Hà Nội, Việt Nam. "
-            "Tôi học tiếng Hàn ở Trường Đại học Hà Nội. Tôi là sinh viên.\n\n"
-            "Trường tôi có một thư viện lớn. Trường cũng có nhà ăn. Tôi thường đọc sách và làm bài tập ở thư viện. "
-            "Từ thứ Hai đến thứ Sáu, tiết học bắt đầu lúc 9 giờ sáng. Tiết học kết thúc lúc 12 giờ. "
-            "Vào giờ ăn trưa, tôi gặp bạn ở nhà ăn của trường và cùng ăn cơm. Buổi chiều tôi làm bài tập.\n\n"
-            "Trường hơi xa nhà. Hằng ngày tôi rời nhà lúc 7 giờ sáng. "
-            "Tôi đi bộ đến ga tàu điện ngầm rồi đi tàu điện ngầm. Đến trường mất 30 phút. "
-            "Tôi về nhà lúc 6 giờ tối. Ở nhà tôi ăn tối rồi học tiếng Hàn. "
-            "Hôm nay là thứ Sáu ngày 15 tháng 3. Thứ Bảy tuần này tôi sẽ gặp bạn và đi xem phim. "
-            "Thứ Hai tuần sau có bài kiểm tra. Cuối tuần này tôi sẽ học chăm chỉ ở thư viện."
+            "Xin chào? Tôi là Mai, đến từ Việt Nam. Hiện tôi đang ở Seoul. "
+            "Tôi học tiếng Hàn ở trường đại học. Trường ở cạnh ga tàu điện ngầm. "
+            "Bảy giờ sáng tôi thức dậy, ăn sáng rồi tám giờ đi đến trường. "
+            "Buổi sáng tôi có tiết tiếng Hàn. Buổi chiều tôi làm bài tập ở thư viện. "
+            "Thứ Hai tôi gặp bạn Min-su. Min-su là học sinh Hàn Quốc. "
+            "Chúng tôi uống cà phê và trò chuyện ở quán cà phê trước trường. "
+            "Buổi tối tôi nấu món ăn Hàn Quốc ở nhà. Món ăn Hàn Quốc hơi cay. "
+            "Vì thế tôi uống nhiều nước. Cuối tuần tôi tập thể dục ở công viên. "
+            "Thứ Sáu tuần sau là sinh nhật tôi. Vì vậy tôi sẽ mời bạn bè đến nhà. "
+            "Cuộc sống ở Hàn Quốc hơi khó khăn nhưng rất thú vị."
         ),
         "questions": [
-            (
-                "Lan là người nước nào?",
-                ["Việt Nam", "Hàn Quốc", "Nhật Bản", "Trung Quốc"],
-                0,
-                "Đoạn văn ghi: '저는 베트남 하노이 사람이에요' (Tôi là người Hà Nội, Việt Nam).",
-            ),
-            (
-                "Lan đến trường bằng cách nào?",
-                [
-                    "Đi xe buýt từ nhà",
-                    "Đi bộ đến ga rồi đi tàu điện ngầm",
-                    "Đi taxi từ nhà",
-                    "Đi xe đạp từ nhà",
-                ],
-                1,
-                "Đoạn văn ghi: '지하철역까지 걸어가고 지하철을 타요' (Đi bộ đến ga tàu điện ngầm rồi đi tàu điện ngầm).",
-            ),
-            (
-                "Vào giờ ăn trưa, Lan làm gì?",
-                [
-                    "Ở nhà ăn trưa một mình",
-                    "Đọc sách ở thư viện",
-                    "Gặp bạn và cùng ăn cơm ở nhà ăn của trường",
-                    "Đi về nhà để ăn trưa",
-                ],
-                2,
-                "Đoạn văn ghi: '점심시간에는 학교 식당에서 친구를 만나서 같이 밥을 먹어요' (Vào giờ ăn trưa, Lan gặp bạn ở nhà ăn của trường và cùng ăn cơm).",
-            ),
-            (
-                "Vì sao cuối tuần này Lan định học chăm chỉ ở thư viện?",
-                [
-                    "Vì thư viện chỉ mở cửa vào cuối tuần",
-                    "Vì bạn của Lan nhờ Lan học cùng",
-                    "Vì cô giáo giao bài tập về thư viện",
-                    "Vì thứ Hai tuần sau có bài kiểm tra",
-                ],
-                3,
-                "Đoạn văn ghi: '다음 주 월요일에는 시험이 있어요. 이번 주말에는 도서관에서 열심히 공부할 거예요' (Thứ Hai tuần sau có bài kiểm tra nên cuối tuần này Lan sẽ học chăm chỉ ở thư viện).",
-            ),
-            (
-                "Nội dung chính của đoạn văn là gì?",
-                [
-                    "Việc học và sinh hoạt của Lan ở trường",
-                    "Kế hoạch đi du lịch hè của Lan",
-                    "Gia đình và ngôi nhà mới của Lan",
-                    "Cách nấu các món ăn Hàn Quốc",
-                ],
-                0,
-                "Đoạn văn lần lượt kể về bản thân Lan, trường học, thói quen hằng ngày và kế hoạch cuối tuần của Lan.",
-            ),
+            ("Mai đến từ quốc gia nào?",
+             ["Hàn Quốc", "Việt Nam", "Trung Quốc", "Nhật Bản"], 1,
+             "Bài đọc nói: '저는 베트남에서 온 마이예요' — 베트남 là Việt Nam."),
+            ("Mai học gì ở trường đại học?",
+             ["Tiếng Anh", "Tiếng Hàn", "Kinh tế", "Máy tính"], 1,
+             "Bài đọc nói: '저는 대학교에서 한국어를 공부해요' — cô học tiếng Hàn."),
+            ("Sáng Mai đến trường lúc mấy giờ?",
+             ["Bảy giờ", "Tám giờ", "Chín giờ", "Mười giờ"], 1,
+             "Bài đọc nói: '아침 일곱 시에 일어나서 아침을 먹고 여덟 시에 학교에 가요' — tám giờ cô đến trường."),
+            ("Buổi chiều Mai làm gì?",
+             ["Làm bài tập ở thư viện", "Đi mua sắm với Min-su", "Tập thể dục ở công viên", "Nấu ăn ở nhà"], 0,
+             "Bài đọc nói: '오후에는 도서관에서 숙제를 해요' — buổi chiều cô làm bài tập ở thư viện."),
+            ("Vì sao Mai uống nhiều nước?",
+             ["Vì trời nóng", "Vì cô tập thể dục nhiều", "Vì món ăn Hàn hơi cay", "Vì cô bị ốm"], 2,
+             "Bài đọc nói: '한국 음식은 조금 매워요. 그래서 저는 물을 많이 마셔요' — vì món ăn hơi cay nên cô uống nhiều nước."),
         ],
     },
     {
-        "title": "Cuối tuần của gia đình Mina",
+        "title": "Chủ nhật của gia đình Lan (Bài 6–10)",
         "ko": (
-            "저는 하노이에 사는 미나예요. 우리 가족은 아버지, 어머니, 남동생과 저, 모두 네 명이에요. "
-            "아버지와 어머니는 회사원이시고 남동생은 고등학생이에요. "
-            "우리 집은 작지만 방이 세 개 있어요. 거실이 넓어서 가족이 같이 TV를 봐요. "
-            "부엌에는 냉장고와 식탁이 있고 제 방에는 침대와 책상이 있어요.\n\n"
-            "토요일 아침에는 어머니와 같이 마트에 가서 과일과 채소를 사고 남동생 옷도 사 줘요. "
-            "그런데 이번 주에는 옷이 조금 비싸서 옷은 안 사고 맛있는 만두를 사요. "
-            "점심에는 가족과 같이 집에서 만두를 만들 거예요. 저는 생선을 안 먹지만 만두는 좋아해요. "
-            "오후에는 거실을 청소하고 숙제를 해요.\n\n"
-            "일요일에는 친구와 공원에서 산책하고 카페에서 커피를 마실 거예요. "
-            "저녁에는 부모님과 통화하고 일찍 자요."
+            "오늘은 일요일이에요. 저는 가족과 함께 집에서 아침을 먹어요. "
+            "우리 가족은 아버지, 어머니, 언니, 남동생, 그리고 저예요. "
+            "아침에 어머니께서 김치찌개를 만들어 주세요. 아침을 먹은 후에 우리는 함께 시장에 가요. "
+            "시장에서 과일과 생선을 사요. 저는 예쁜 모자를 사고 싶어서 모자 가게에 가요. "
+            "모자는 이천 원이에요. 언니는 저보다 키가 크고 아주 다정해요. "
+            "언니는 저에게 예쁜 우산을 사 줘요. 시장에 사람이 많아서 조금 피곤해요. "
+            "그래서 우리는 집에 와서 짜장면을 먹어요. 오후에는 거실에서 영화를 봐요. "
+            "남동생은 소파에서 자요. 저녁에는 가족이 함께 만두를 만들어요. "
+            "오늘은 정말 즐거워요."
         ),
         "vi": (
-            "Tôi là Mina, sống ở Hà Nội. Gia đình tôi có bố, mẹ, em trai và tôi, tất cả là bốn người. "
-            "Bố và mẹ tôi là nhân viên văn phòng, còn em trai tôi là học sinh cấp ba. "
-            "Nhà tôi nhỏ nhưng có ba phòng. Phòng khách rộng nên cả gia đình cùng xem tivi. "
-            "Trong bếp có tủ lạnh và bàn ăn, còn trong phòng tôi có giường và bàn học.\n\n"
-            "Sáng thứ Bảy, tôi cùng mẹ đi siêu thị mua trái cây và rau củ, rồi mua quần áo cho em trai. "
-            "Nhưng tuần này quần áo hơi đắt nên tôi không mua quần áo mà mua bánh bao ngon. "
-            "Vào bữa trưa, cả gia đình sẽ cùng làm bánh bao ở nhà. Tôi không ăn cá nhưng tôi thích bánh bao. "
-            "Buổi chiều tôi dọn phòng khách và làm bài tập.\n\n"
-            "Chủ nhật, tôi sẽ cùng bạn đi dạo ở công viên và uống cà phê ở quán cà phê. "
-            "Buổi tối tôi nói chuyện điện thoại với bố mẹ rồi đi ngủ sớm."
+            "Hôm nay là Chủ nhật. Tôi ăn sáng cùng gia đình ở nhà. "
+            "Gia đình tôi gồm bố, mẹ, chị gái, em trai và tôi. "
+            "Buổi sáng mẹ nấu canh kimchi cho chúng tôi. Sau khi ăn sáng, chúng tôi cùng đi chợ. "
+            "Ở chợ chúng tôi mua trái cây và cá. Tôi muốn mua một chiếc mũ đẹp nên đến cửa hàng mũ. "
+            "Chiếc mũ giá hai nghìn won. Chị gái cao hơn tôi và rất dịu dàng. "
+            "Chị mua cho tôi một chiếc ô đẹp. Chợ có nhiều người nên hơi mệt. "
+            "Vì thế chúng tôi về nhà ăn mì tương đen. Buổi chiều chúng tôi xem phim ở phòng khách. "
+            "Em trai ngủ trên ghế sofa. Buổi tối cả gia đình cùng làm bánh bao. "
+            "Hôm nay thật vui."
         ),
         "questions": [
-            (
-                "Bố mẹ của Mina làm nghề gì?",
-                [
-                    "Bố là bác sĩ, mẹ là giáo viên",
-                    "Cả hai đều là nhân viên văn phòng",
-                    "Bố là tài xế, mẹ ở nhà nội trợ",
-                    "Cả hai đều là giáo viên",
-                ],
-                1,
-                "Đoạn văn ghi: '아버지와 어머니는 회사원이시고' (Bố và mẹ đều là nhân viên văn phòng).",
-            ),
-            (
-                "Trong phòng của Mina có những đồ vật nào?",
-                [
-                    "Tủ lạnh và bàn ăn",
-                    "Sofa và tivi",
-                    "Giường và bàn học",
-                    "Máy giặt và tủ quần áo",
-                ],
-                2,
-                "Đoạn văn ghi: '제 방에는 침대와 책상이 있어요' (Trong phòng tôi có giường và bàn học).",
-            ),
-            (
-                "Vì sao tuần này Mina không mua quần áo?",
-                [
-                    "Vì quần áo hơi đắt",
-                    "Vì không có cỡ vừa",
-                    "Vì em trai không thích quần áo mới",
-                    "Vì chị gái đã mua cho em trai rồi",
-                ],
-                0,
-                "Đoạn văn ghi: '이번 주에는 옷이 조금 비싸서 옷은 안 사고 맛있는 만두를 사요' (Tuần này quần áo hơi đắt nên cô ấy không mua quần áo).",
-            ),
-            (
-                "Gia đình Mina dự định làm gì vào bữa trưa thứ Bảy?",
-                [
-                    "Ra nhà hàng ăn cơm",
-                    "Cùng làm bánh bao ở nhà",
-                    "Đi cắm trại ở công viên",
-                    "Nấu cá và rau ở nhà",
-                ],
-                1,
-                "Đoạn văn ghi: '점심에는 가족과 같이 집에서 만두를 만들 거예요' (Vào bữa trưa, cả gia đình sẽ cùng làm bánh bao ở nhà).",
-            ),
-            (
-                "Chủ nhật Mina có kế hoạch gì?",
-                [
-                    "Đi siêu thị với mẹ",
-                    "Dọn phòng khách và làm bài tập",
-                    "Đi dạo ở công viên và uống cà phê với bạn",
-                    "Cùng em trai xem tivi ở nhà",
-                ],
-                2,
-                "Đoạn văn ghi: '일요일에는 친구와 공원에서 산책하고 카페에서 커피를 마실 거예요' (Chủ nhật, Mina sẽ cùng bạn đi dạo ở công viên và uống cà phê).",
-            ),
+            ("Gia đình Lan có mấy người?",
+             ["Bốn người", "Năm người", "Sáu người", "Bảy người"], 1,
+             "Bài đọc liệt kê: bố, mẹ, chị gái, em trai và Lan — tổng cộng năm người."),
+            ("Buổi sáng mẹ nấu món gì?",
+             ["Canh bánh gạo", "Canh kimchi", "Mì tương đen", "Bánh bao"], 1,
+             "Bài đọc nói: '어머니께서 김치찌개를 만들어 주세요' — mẹ nấu canh kimchi (김치찌개)."),
+            ("Sau khi ăn sáng, cả nhà đi đâu?",
+             ["Đi chợ", "Đi công viên", "Đi xem phim", "Đi thăm ông bà"], 0,
+             "Bài đọc nói: '아침을 먹은 후에 우리는 함께 시장에 가요' — sau bữa sáng cả nhà cùng đi chợ."),
+            ("Lan mua gì ở chợ?",
+             ["Một chiếc mũ", "Một chiếc ô", "Một chiếc áo", "Một đôi giày"], 0,
+             "Bài đọc nói Lan muốn mua mũ nên đến cửa hàng mũ: '저는 예쁜 모자를 사고 싶어서 모자 가게에 가요'."),
+            ("Buổi chiều gia đình Lan làm gì?",
+             ["Đi mua sắm tiếp", "Xem phim ở phòng khách", "Làm bánh bao", "Tập thể dục ở công viên"], 1,
+             "Bài đọc nói: '오후에는 거실에서 영화를 봐요' — buổi chiều họ xem phim ở phòng khách."),
         ],
     },
     {
-        "title": "Kế hoạch cuối tuần của Hoa",
+        "title": "Sinh nhật của Ji-su (Bài 11–15)",
         "ko": (
-            "토요일에는 비가 오고 바람이 많이 불 거예요. 그래서 저는 우산과 우비를 준비하려고 해요. "
-            "요즘 하노이는 아침에는 시원하고 낮에는 더워요. 아침에는 맑지만 저녁에는 조금 추워져요. "
-            "아침에는 따뜻한 옷을 입어야 해요.\n\n"
-            "토요일 저녁에는 친구 생일 파티가 있어요. 저는 친구에게 이어폰을 선물하려고 백화점에 갈 거예요. "
-            "친구는 음악 듣는 것을 좋아해요. 그래서 이어폰이 좋은 선물인 것 같아요. "
-            "파티에는 지하철로 가요. 역에서 친구 집까지 걸어서 10분쯤 걸려요. "
-            "파티에서 저는 친구들과 노래를 부르거나 게임을 할 수 있어요.\n\n"
-            "일요일에는 날씨가 맑으면 공원에서 자전거를 타려고 해요. "
-            "그리고 저녁에는 부모님께 전화를 드려야 해요. "
-            "제 취미는 사진 찍기예요. 공원에서 예쁜 꽃 사진도 찍고 싶어요. "
-            "다음 주에는 친구와 함께 부산에 여행을 가기로 해요. 기차 표를 미리 예약해야 해요."
+            "오늘은 토요일이에요. 아침에 눈이 와서 날씨가 아주 추워요. "
+            "저는 따뜻한 코트를 입고 집을 나와요. 오늘은 친구 지수의 생일이에요. "
+            "그래서 저는 지하철을 타고 지수 집에 가요. 지수 집은 역에서 가까워서 걸어서 오 분쯤 걸려요. "
+            "지수는 음악 듣는 것을 좋아해요. 그래서 저는 지수에게 음악 CD를 선물해요. "
+            "지수 집에는 친구가 다섯 명쯤 있어요. 우리는 케이크를 먹고 생일 축하 노래를 불러요. "
+            "그다음에 우리는 같이 노래방에 가요. 저는 노래를 잘 못하지만 노래방에 가는 것이 재미있어요. "
+            "오후에 우리는 버스를 타고 영화관에 가요. 비가 와서 사람이 많아요. "
+            "그래서 우리는 영화를 보고 집에 일찍 와요. 오늘은 조금 피곤하지만 정말 행복해요."
         ),
         "vi": (
-            "Thứ Bảy trời sẽ mưa và có gió mạnh. Vì vậy tôi định chuẩn bị ô và áo mưa. "
-            "Dạo này Hà Nội buổi sáng mát còn ban ngày thì nóng. Buổi sáng trời quang nhưng buổi tối hơi lạnh đi. "
-            "Buổi sáng tôi phải mặc áo ấm.\n\n"
-            "Tối thứ Bảy có tiệc sinh nhật của bạn. Tôi sẽ đến trung tâm thương mại để tặng bạn tai nghe. "
-            "Bạn tôi thích nghe nhạc. Vì vậy tai nghe có vẻ là một món quà tốt. "
-            "Tôi đi tàu điện ngầm đến bữa tiệc. Từ ga đến nhà bạn đi bộ mất khoảng 10 phút. "
-            "Tại bữa tiệc, tôi có thể hát cùng các bạn hoặc chơi trò chơi.\n\n"
-            "Chủ nhật, nếu thời tiết quang đãng, tôi định đạp xe ở công viên. "
-            "Và buổi tối tôi phải gọi điện cho bố mẹ. "
-            "Sở thích của tôi là chụp ảnh. Tôi cũng muốn chụp ảnh những bông hoa đẹp ở công viên. "
-            "Tuần sau tôi và bạn quyết định đi du lịch Busan. Tôi phải đặt vé tàu trước."
+            "Hôm nay là thứ Bảy. Buổi sáng trời có tuyết nên thời tiết rất lạnh. "
+            "Tôi mặc áo khoác ấm rồi ra khỏi nhà. Hôm nay là sinh nhật bạn Ji-su. "
+            "Vì thế tôi đi tàu điện ngầm đến nhà Ji-su. Nhà Ji-su gần ga nên đi bộ khoảng năm phút là tới. "
+            "Ji-su thích nghe nhạc. Vì vậy tôi tặng Ji-su một đĩa nhạc. "
+            "Ở nhà Ji-su có khoảng năm người bạn. Chúng tôi ăn bánh kem và hát bài chúc mừng sinh nhật. "
+            "Sau đó chúng tôi cùng đi phòng karaoke. Tôi hát không giỏi nhưng đi karaoke rất vui. "
+            "Buổi chiều chúng tôi đi xe buýt đến rạp chiếu phim. Vì trời mưa nên có nhiều người. "
+            "Vì thế chúng tôi xem phim rồi về nhà sớm. Hôm nay hơi mệt nhưng thật hạnh phúc."
         ),
         "questions": [
-            (
-                "Thời tiết thứ Bảy sẽ như thế nào?",
-                [
-                    "Nắng và ấm áp",
-                    "Có tuyết và rất lạnh",
-                    "Có mưa và gió mạnh",
-                    "Có sương mù dày",
-                ],
-                2,
-                "Đoạn văn ghi: '토요일에는 비가 오고 바람이 많이 불 거예요' (Thứ Bảy trời sẽ mưa và có gió mạnh).",
-            ),
-            (
-                "Vì thời tiết thứ Bảy, Hoa dự định chuẩn bị gì?",
-                [
-                    "Ô và áo mưa",
-                    "Áo ấm và găng tay",
-                    "Kem chống nắng và mũ",
-                    "Bản đồ và nước uống",
-                ],
-                0,
-                "Đoạn văn ghi: '그래서 저는 우산과 우비를 준비하려고 해요' (Vì vậy tôi định chuẩn bị ô và áo mưa).",
-            ),
-            (
-                "Vì sao Hoa nghĩ tai nghe là món quà tốt cho bạn?",
-                [
-                    "Vì tai nghe đang được giảm giá",
-                    "Vì bạn của Hoa thích nghe nhạc",
-                    "Vì bạn của Hoa nhờ Hoa mua tai nghe",
-                    "Vì Hoa có hai chiếc tai nghe giống nhau",
-                ],
-                1,
-                "Đoạn văn ghi: '친구는 음악 듣는 것을 좋아해요. 그래서 이어폰이 좋은 선물인 것 같아요' (Bạn thích nghe nhạc nên tai nghe có vẻ là món quà tốt).",
-            ),
-            (
-                "Nếu thời tiết đẹp vào Chủ nhật, Hoa định làm gì?",
-                [
-                    "Đi câu cá ở hồ",
-                    "Ở nhà học bài cả ngày",
-                    "Đi bơi ở bể bơi",
-                    "Đạp xe và chụp ảnh hoa ở công viên",
-                ],
-                3,
-                "Đoạn văn ghi: '일요일에는 날씨가 맑으면 공원에서 자전거를 타려고 해요' và '공원에서 예쁜 꽃 사진도 찍고 싶어요' (Nếu trời quang, Hoa định đạp xe và chụp ảnh hoa ở công viên).",
-            ),
-            (
-                "Kế hoạch của Hoa cho tuần sau là gì?",
-                [
-                    "Cùng bạn đi Busan và phải đặt vé tàu trước",
-                    "Cùng bố mẹ đi Busan bằng ô tô",
-                    "Đi Busan một mình và mua vé máy bay",
-                    "Ở Hà Nội và tổ chức tiệc sinh nhật",
-                ],
-                0,
-                "Đoạn văn ghi: '다음 주에는 친구와 함께 부산에 여행을 가기로 해요. 기차 표를 미리 예약해야 해요' (Tuần sau Hoa và bạn quyết định đi Busan nên phải đặt vé tàu trước).",
-            ),
+            ("Thời tiết buổi sáng hôm đó thế nào?",
+             ["Có tuyết và rất lạnh", "Nắng và nóng", "Gió mạnh nhưng ấm", "Mưa và oi bức"], 0,
+             "Bài đọc nói: '아침에 눈이 와서 날씨가 아주 추워요' — buổi sáng có tuyết nên rất lạnh."),
+            ("Người viết đi đến nhà Ji-su bằng phương tiện gì?",
+             ["Xe buýt", "Tàu điện ngầm", "Taxi", "Đi bộ suốt quãng đường"], 1,
+             "Bài đọc nói: '저는 지하철을 타고 지수 집에 가요' — cô đi tàu điện ngầm đến nhà Ji-su."),
+            ("Người viết tặng Ji-su món quà gì?",
+             ["Một chiếc áo khoác", "Một đĩa nhạc", "Một chiếc bánh kem", "Một bó hoa"], 1,
+             "Bài đọc nói: '저는 지수에게 음악 CD를 선물해요' — cô tặng Ji-su một đĩa nhạc (CD)."),
+            ("Sau khi ăn bánh và hát chúc mừng sinh nhật, họ đi đâu?",
+             ["Đi xem phim", "Đi phòng karaoke", "Đi nhà sách", "Đi công viên"], 1,
+             "Bài đọc nói: '그다음에 우리는 같이 노래방에 가요' — sau đó họ cùng đi phòng karaoke."),
+            ("Buổi chiều họ đi xem phim bằng gì?",
+             ["Tàu điện ngầm", "Đi bộ", "Xe buýt", "Xe đạp"], 2,
+             "Bài đọc nói: '오후에 우리는 버스를 타고 영화관에 가요' — họ đi xe buýt đến rạp chiếu phim."),
         ],
     },
 ]
 
 LISTENING = [
     {
-        "title": "Làm quen ở trường đại học",
+        "title": "Làm quen ở trường (Bài 1–5)",
         "script": [
-            "남자: 안녕하세요? 저는 한국 학생 민수예요. 이름이 뭐예요?",
-            "여자: 안녕하세요? 저는 베트남 학생 린이에요. 만나서 반갑습니다.",
-            "남자: 린 씨는 어디에서 공부해요?",
-            "여자: 하노이 대학교에서 한국어를 공부해요. 매일 아침 7시에 집에서 나와요.",
-            "남자: 버스를 타고 학교에 와요?",
-            "여자: 아니요, 지하철을 타고 와요. 8시에 수업이 시작해요.",
-            "남자: 오늘은 무슨 요일이에요?",
-            "여자: 오늘은 5월 6일 월요일이에요. 오후에 도서관에서 같이 공부해요.",
-            "남자: 좋아요. 저는 3시에 수업이 끝나요. 도서관에서 만나요.",
+            "남자: 안녕하세요? 저는 응우옌 민이에요.",
+            "여자: 안녕하세요? 저는 김소연이에요. 만나서 반가워요.",
+            "남자: 소연 씨는 학생이에요?",
+            "여자: 아니요, 저는 회사원이에요. 민 씨는 어디에 살아요?",
+            "남자: 저는 학교 기숙사에 살아요. 저는 한국어를 공부해요.",
+            "여자: 아, 그래요? 수업이 몇 시에 있어요?",
+            "남자: 오전 아홉 시에 있어요. 수업 후에 도서관에 가요.",
+            "여자: 그럼 내일 학교 앞에서 같이 점심을 먹어요.",
         ],
         "translation": [
-            "Nam: Xin chào? Tôi là sinh viên Hàn Quốc Min-su. Bạn tên là gì?",
-            "Nữ: Xin chào? Tôi là sinh viên Việt Nam Lin. Rất vui được gặp bạn.",
-            "Nam: Lin học ở đâu?",
-            "Nữ: Tôi học tiếng Hàn ở Trường Đại học Hà Nội. Hằng ngày 7 giờ sáng tôi rời nhà.",
-            "Nam: Bạn đi xe buýt đến trường à?",
-            "Nữ: Không, tôi đi tàu điện ngầm. 8 giờ tiết học bắt đầu.",
-            "Nam: Hôm nay là thứ mấy?",
-            "Nữ: Hôm nay là thứ Hai ngày 6 tháng 5. Chiều nay chúng ta cùng học ở thư viện nhé.",
-            "Nam: Được. Tôi học xong lúc 3 giờ chiều. Gặp nhau ở thư viện nhé.",
+            "Nam: Xin chào? Tôi là Nguyễn Minh.",
+            "Nữ: Xin chào? Tôi là Kim So-yeon. Rất vui được gặp bạn.",
+            "Nam: So-yeon là học sinh à?",
+            "Nữ: Không, tôi là nhân viên công ty. Minh sống ở đâu?",
+            "Nam: Tôi sống ở ký túc xá của trường. Tôi đang học tiếng Hàn.",
+            "Nữ: À, vậy à? Lớp học lúc mấy giờ?",
+            "Nam: Chín giờ sáng. Sau giờ học tôi đi thư viện.",
+            "Nữ: Vậy ngày mai chúng ta cùng ăn trưa trước trường nhé.",
         ],
         "questions": [
-            (
-                "Lin học ở đâu?",
-                [
-                    "Trường Đại học Hà Nội",
-                    "Trường Đại học Seoul",
-                    "Trường trung học Hàn Quốc",
-                    "Trường Đại học Busan",
-                ],
-                0,
-                "Lin nói: '하노이 대학교에서 한국어를 공부해요' (Tôi học tiếng Hàn ở Trường Đại học Hà Nội).",
-            ),
-            (
-                "Mỗi ngày Lin rời nhà lúc mấy giờ?",
-                ["6 giờ sáng", "7 giờ sáng", "8 giờ sáng", "3 giờ chiều"],
-                1,
-                "Lin nói: '매일 아침 7시에 집에서 나와요' (Hằng ngày 7 giờ sáng tôi rời nhà).",
-            ),
-            (
-                "Lin đi đến trường bằng phương tiện gì?",
-                ["Xe buýt", "Xe đạp", "Tàu điện ngầm", "Taxi"],
-                2,
-                "Khi Min-su hỏi có đi xe buýt không, Lin trả lời: '아니요, 지하철을 타고 와요' (Không, tôi đi tàu điện ngầm).",
-            ),
-            (
-                "Hôm nay là thứ mấy, ngày mấy?",
-                [
-                    "Thứ Sáu ngày 6 tháng 5",
-                    "Chủ nhật ngày 5 tháng 6",
-                    "Thứ Hai ngày 5 tháng 6",
-                    "Thứ Hai ngày 6 tháng 5",
-                ],
-                3,
-                "Lin nói: '오늘은 5월 6일 월요일이에요' (Hôm nay là thứ Hai ngày 6 tháng 5).",
-            ),
-            (
-                "Chiều nay hai người dự định làm gì?",
-                [
-                    "Đi mua sách",
-                    "Cùng học ở thư viện",
-                    "Đi ăn trưa",
-                    "Đi xem phim",
-                ],
-                1,
-                "Lin nói: '오후에 도서관에서 같이 공부해요' và Min-su trả lời: '도서관에서 만나요' (Chiều nay họ cùng học và gặp nhau ở thư viện).",
-            ),
+            ("Người nam giới thiệu tên là gì?",
+             ["Kim Min-su", "Nguyễn Minh", "Kim So-yeon", "Nguyễn Mai"], 1,
+             "Nam nói: '저는 응우옌 민이에요' — Nguyễn Minh."),
+            ("Cô Kim So-yeon làm nghề gì?",
+             ["Học sinh", "Giáo viên", "Nhân viên công ty", "Bác sĩ"], 2,
+             "Cô nói: '아니요, 저는 회사원이에요' — cô là nhân viên công ty, không phải học sinh."),
+            ("Người nam sống ở đâu?",
+             ["Ký túc xá của trường", "Căn hộ gần ga", "Nhà bố mẹ", "Khách sạn"], 0,
+             "Anh nói: '저는 학교 기숙사에 살아요' — anh sống ở ký túc xá của trường."),
+            ("Lớp học của người nam bắt đầu lúc mấy giờ?",
+             ["Bảy giờ sáng", "Tám giờ sáng", "Chín giờ sáng", "Mười giờ sáng"], 2,
+             "Anh nói: '오전 아홉 시에 있어요' — lớp học lúc chín giờ sáng."),
+            ("Hai người hẹn nhau làm gì vào ngày mai?",
+             ["Đi thư viện cùng nhau", "Ăn tối ở nhà So-yeon", "Ăn trưa trước trường", "Đi mua sách"], 2,
+             "Cô nói: '내일 학교 앞에서 같이 점심을 먹어요' — ngày mai cùng ăn trưa trước trường."),
         ],
     },
     {
-        "title": "Bữa tối gia đình của Hoa",
+        "title": "Mua trái cây ở chợ (Bài 6–10)",
         "script": [
-            "수진: 호아 씨, 이번 주말에 뭐 할 거예요?",
-            "호아: 토요일 아침에 어머니랑 같이 마트에 갈 거예요.",
-            "수진: 마트에서 뭐 살 거예요?",
-            "호아: 가족 저녁을 만들고 싶어서 채소랑 고기를 살 거예요.",
-            "수진: 무슨 음식을 만들 거예요?",
-            "호아: 불고기를 만들 거예요. 동생이 고기를 좋아하지만 채소는 안 먹어요. 채소는 조금만 살 거예요.",
-            "수진: 좋네요! 호아 씨 집은 어디에 있어요?",
-            "호아: 학교 옆에 있는 아파트예요. 현관 옆에 큰 거실이 있고 부엌도 넓어요.",
-            "수진: 멋있네요! 토요일 저녁에 제가 과일을 살까요?",
-            "호아: 좋아요. 수진 씨, 우리 집에 오기 전에 전화해 주세요. 제가 현관에서 기다릴 거예요.",
+            "여자: 어서 오세요. 무엇을 찾으세요?",
+            "남자: 사과와 바나나 있어요?",
+            "여자: 네, 사과는 한 개에 천 원이고 바나나는 한 다발에 삼천 원이에요.",
+            "남자: 그럼 사과 세 개와 바나나 한 다발을 주세요.",
+            "여자: 모두 육천 원이에요. 봉투가 필요하세요?",
+            "남자: 아니요, 괜찮아요. 집에서 가족과 같이 먹을 거예요.",
+            "여자: 감사합니다. 안녕히 가세요.",
+            "남자: 안녕히 계세요.",
         ],
         "translation": [
-            "Sujin: Hoa ơi, cuối tuần này bạn sẽ làm gì?",
-            "Hoa: Sáng thứ Bảy tôi sẽ cùng mẹ đi siêu thị.",
-            "Sujin: Bạn sẽ mua gì ở siêu thị?",
-            "Hoa: Tôi muốn nấu bữa tối cho gia đình nên sẽ mua rau và thịt.",
-            "Sujin: Bạn sẽ nấu món gì?",
-            "Hoa: Tôi sẽ làm món bulgogi. Em trai tôi thích thịt nhưng không ăn rau. Tôi sẽ chỉ mua một ít rau thôi.",
-            "Sujin: Hay quá! Nhà Hoa ở đâu?",
-            "Hoa: Là căn hộ ở cạnh trường học. Cạnh lối vào có phòng khách lớn và bếp cũng rộng.",
-            "Sujin: Tuyệt quá! Tối thứ Bảy tôi mua trái cây nhé?",
-            "Hoa: Được. Sujin à, trước khi đến nhà tôi hãy gọi điện cho tôi nhé. Tôi sẽ đợi ở lối vào.",
+            "Nữ: Chào mừng quý khách. Quý khách tìm gì ạ?",
+            "Nam: Có táo và chuối không?",
+            "Nữ: Vâng, táo một nghìn won một quả, chuối ba nghìn won một nải.",
+            "Nam: Vậy cho tôi ba quả táo và một nải chuối.",
+            "Nữ: Tất cả sáu nghìn won ạ. Quý khách có cần túi không?",
+            "Nam: Không, không cần đâu. Tôi sẽ mang về ăn cùng gia đình ở nhà.",
+            "Nữ: Cảm ơn. Chúc quý khách đi đường vui vẻ.",
+            "Nam: Chúc cô ở lại vui vẻ.",
         ],
         "questions": [
-            (
-                "Sáng thứ Bảy Hoa dự định làm gì?",
-                [
-                    "Ở nhà nấu ăn",
-                    "Cùng mẹ đi siêu thị",
-                    "Cùng Sujin đi học",
-                    "Đi chợ với em trai",
-                ],
-                1,
-                "Hoa nói: '토요일 아침에 어머니랑 같이 마트에 갈 거예요' (Sáng thứ Bảy tôi sẽ cùng mẹ đi siêu thị).",
-            ),
-            (
-                "Vì sao Hoa sẽ mua rau và thịt?",
-                [
-                    "Vì em trai nhờ mua",
-                    "Vì nhà đã hết thức ăn",
-                    "Vì Hoa muốn nấu bữa tối cho gia đình",
-                    "Vì siêu thị đang giảm giá",
-                ],
-                2,
-                "Hoa nói: '가족 저녁을 만들고 싶어서 채소랑 고기를 살 거예요' (Vì muốn nấu bữa tối cho gia đình nên tôi sẽ mua rau và thịt).",
-            ),
-            (
-                "Hoa sẽ chỉ mua một ít loại thực phẩm nào?",
-                ["Rau", "Thịt", "Trái cây", "Gạo"],
-                0,
-                "Hoa nói: '동생이 고기를 좋아하지만 채소는 안 먹어요. 채소는 조금만 살 거예요' (Em trai thích thịt nhưng không ăn rau nên Hoa chỉ mua một ít rau).",
-            ),
-            (
-                "Nhà của Hoa ở đâu?",
-                [
-                    "Ở đối diện trường học",
-                    "Ở gần siêu thị",
-                    "Ở cạnh công viên",
-                    "Ở cạnh trường học",
-                ],
-                3,
-                "Hoa nói: '학교 옆에 있는 아파트예요' (Là căn hộ ở cạnh trường học).",
-            ),
-            (
-                "Sujin cần làm gì trước khi đến nhà Hoa?",
-                [
-                    "Mua trái cây trước",
-                    "Gọi điện cho em trai Hoa",
-                    "Gọi điện cho Hoa",
-                    "Đợi Hoa ở trường",
-                ],
-                2,
-                "Hoa dặn: '우리 집에 오기 전에 전화해 주세요' (Trước khi đến nhà tôi hãy gọi điện cho tôi nhé).",
-            ),
+            ("Cuộc hội thoại có thể đang diễn ra ở đâu?",
+             ["Quầy trái cây ở chợ", "Hiệu sách", "Phòng khám", "Ngân hàng"], 0,
+             "Họ hỏi mua táo và chuối, hỏi giá từng loại và tổng tiền — là quầy bán trái cây ở chợ."),
+            ("Một quả táo giá bao nhiêu?",
+             ["Một nghìn won", "Ba nghìn won", "Sáu nghìn won", "Mười nghìn won"], 0,
+             "Người nữ nói: '사과는 한 개에 천 원이고' — một quả táo giá một nghìn won."),
+            ("Người nam mua những gì?",
+             ["Ba quả táo và một nải chuối", "Một quả táo và ba nải chuối", "Ba quả táo và ba nải chuối", "Hai quả táo và một nải chuối"], 0,
+             "Anh nói: '사과 세 개와 바나나 한 다발을 주세요' — ba quả táo và một nải chuối."),
+            ("Người nam phải trả bao nhiêu tiền?",
+             ["Ba nghìn won", "Bốn nghìn won", "Sáu nghìn won", "Chín nghìn won"], 2,
+             "Người nữ nói: '모두 육천 원이에요' — tổng cộng sáu nghìn won."),
+            ("Người nam định làm gì với trái cây?",
+             ["Tặng bạn", "Mang về ăn cùng gia đình ở nhà", "Bán lại cho người khác", "Để dành đến ngày mai"], 1,
+             "Anh nói: '집에서 가족과 같이 먹을 거예요' — anh sẽ ăn cùng gia đình ở nhà."),
         ],
     },
     {
-        "title": "Cuộc gọi về tiệc sinh nhật",
+        "title": "Điện thoại mời dự sinh nhật (Bài 11–15)",
         "script": [
-            "남자: 여보세요, 지수 씨? 저 민호예요.",
-            "여자: 아, 민호 씨! 무슨 일이에요?",
-            "남자: 이번 토요일은 제 생일이에요. 우리 집에서 생일 파티를 하려고 해요. 지수 씨도 올 수 있어요?",
-            "여자: 물론이죠! 생일을 축하해요. 그런데 토요일 날씨가 어때요?",
-            "남자: 토요일에는 비가 많이 오고 바람이 불 거예요.",
-            "여자: 그럼 우산을 가져가야 해요. 민호 씨 집에 지하철로 가요?",
-            "남자: 네. 지하철역에서 우리 집까지 걸어서 5분쯤 걸려요. 2번 출구로 나와서 오른쪽으로 가세요.",
-            "여자: 알겠어요. 생일 선물로 뭐 받고 싶어요?",
-            "남자: 제 취미는 음악 듣기예요. 그래서 이어폰을 받고 싶어요.",
-            "여자: 좋아요. 제가 이어폰을 준비해요. 토요일에 만나요!",
+            "남자: 여보세요? 지수 씨, 저 민수예요.",
+            "여자: 아, 민수 씨! 무슨 일이에요?",
+            "남자: 내일 저녁에 시간이 있어요? 내일이 제 생일이에요.",
+            "여자: 정말요? 축하해요! 내일 저녁에 시간이 있어요. 파티는 몇 시에 시작해요?",
+            "남자: 일곱 시에 우리 집에서 해요. 우리 집에 오려면 지하철 삼 호선을 타고 학교 역에서 내리세요.",
+            "여자: 알겠어요. 제가 케이크를 살 거예요. 내일 비가 와요. 그래서 우산도 가지고 갈 거예요.",
+            "남자: 좋아요. 그럼 내일 봐요!",
+            "여자: 네, 내일 봐요!",
         ],
         "translation": [
-            "Nam: A lô, Jisu à? Tôi là Minho đây.",
-            "Nữ: À, Minho! Có chuyện gì vậy?",
-            "Nam: Thứ Bảy tuần này là sinh nhật tôi. Tôi định tổ chức tiệc sinh nhật ở nhà. Jisu có thể đến không?",
-            "Nữ: Tất nhiên rồi! Chúc mừng sinh nhật Minho. Nhưng thời tiết thứ Bảy thế nào?",
-            "Nam: Thứ Bảy trời sẽ mưa nhiều và có gió.",
-            "Nữ: Vậy tôi phải mang ô đi. Tôi đi tàu điện ngầm đến nhà Minho nhé?",
-            "Nam: Vâng. Từ ga tàu điện ngầm đến nhà tôi đi bộ mất khoảng 5 phút. Hãy ra bằng lối ra số 2 rồi đi sang bên phải.",
-            "Nữ: Tôi hiểu rồi. Bạn muốn nhận gì làm quà sinh nhật?",
-            "Nam: Sở thích của tôi là nghe nhạc. Vì vậy tôi muốn nhận tai nghe.",
-            "Nữ: Được. Tôi sẽ chuẩn bị tai nghe. Hẹn gặp thứ Bảy nhé!",
+            "Nam: Alo? Ji-su, mình là Min-su đây.",
+            "Nữ: À, Min-su! Có chuyện gì vậy?",
+            "Nam: Tối mai bạn có thời gian không? Mai là sinh nhật mình.",
+            "Nữ: Thật à? Chúc mừng nhé! Tối mai mình rảnh. Bữa tiệc bắt đầu lúc mấy giờ?",
+            "Nam: Bảy giờ, tại nhà mình. Muốn đến nhà mình thì đi tàu điện ngầm tuyến 3 rồi xuống ga trường học nhé.",
+            "Nữ: Mình biết rồi. Mình sẽ mua bánh kem. Ngày mai trời mưa. Vì thế mình cũng sẽ mang theo ô.",
+            "Nam: Hay quá. Vậy mai gặp nhé!",
+            "Nữ: Vâng, mai gặp nhé!",
         ],
         "questions": [
-            (
-                "Thứ Bảy tuần này có sự kiện gì?",
-                [
-                    "Sinh nhật của Jisu",
-                    "Sinh nhật của Minho",
-                    "Buổi học nhóm",
-                    "Chuyến đi chơi của lớp",
-                ],
-                1,
-                "Minho nói: '이번 토요일은 제 생일이에요' (Thứ Bảy tuần này là sinh nhật tôi).",
-            ),
-            (
-                "Thời tiết thứ Bảy như thế nào?",
-                [
-                    "Nắng và ấm áp",
-                    "Có tuyết rơi",
-                    "Mưa nhiều và có gió",
-                    "Nhiều mây nhưng không mưa",
-                ],
-                2,
-                "Minho nói: '토요일에는 비가 많이 오고 바람이 불 거예요' (Thứ Bảy trời sẽ mưa nhiều và có gió).",
-            ),
-            (
-                "Vì thời tiết, Jisu phải mang theo gì?",
-                ["Ô", "Áo mưa", "Mũ", "Khăn"],
-                0,
-                "Jisu nói: '그럼 우산을 가져가야 해요' (Vậy tôi phải mang ô đi).",
-            ),
-            (
-                "Theo lời Minho, Jisu nên đi như thế nào từ lối ra?",
-                [
-                    "Ra lối ra số 1 rồi đi thẳng",
-                    "Ra lối ra số 2 rồi đi sang bên trái",
-                    "Ra lối ra số 3 rồi đi sang bên phải",
-                    "Ra lối ra số 2 rồi đi sang bên phải",
-                ],
-                3,
-                "Minho nói: '2번 출구로 나와서 오른쪽으로 가세요' (Hãy ra bằng lối ra số 2 rồi đi sang bên phải).",
-            ),
-            (
-                "Vì sao Minho muốn nhận tai nghe?",
-                [
-                    "Vì sở thích của anh ấy là nghe nhạc",
-                    "Vì tai nghe đang được giảm giá",
-                    "Vì anh ấy làm việc ở cửa hàng tai nghe",
-                    "Vì Jisu thích tai nghe",
-                ],
-                0,
-                "Minho nói: '제 취미는 음악 듣기예요. 그래서 이어폰을 받고 싶어요' (Sở thích của tôi là nghe nhạc nên tôi muốn nhận tai nghe).",
-            ),
+            ("Người nam gọi điện cho Ji-su để làm gì?",
+             ["Rủ đi xem phim", "Mời đến tiệc sinh nhật của mình", "Hỏi bài tập", "Hỏi thời tiết ngày mai"], 1,
+             "Anh nói: '내일이 제 생일이에요' và mời cô đến tiệc sinh nhật của mình vào tối mai."),
+            ("Bữa tiệc sinh nhật diễn ra khi nào?",
+             ["Tối nay lúc bảy giờ", "Tối mai lúc bảy giờ", "Sáng mai lúc bảy giờ", "Tối mai lúc mười giờ"], 1,
+             "Anh nói: '내일 저녁에 시간이 있어요?' và '일곱 시에 우리 집에서 해요' — tối mai lúc bảy giờ."),
+            ("Bữa tiệc được tổ chức ở đâu?",
+             ["Nhà Ji-su", "Nhà Min-su", "Trường học", "Nhà hàng gần ga"], 1,
+             "Anh nói: '우리 집에서 해요' — tổ chức tại nhà Min-su (người nam)."),
+            ("Muốn đến nhà Min-su thì đi tàu điện ngầm tuyến mấy và xuống ga nào?",
+             ["Tuyến 2, xuống ga trường học", "Tuyến 3, xuống ga trường học", "Tuyến 3, xuống ga nhà thờ", "Tuyến 5, xuống ga trung tâm"], 1,
+             "Anh nói: '지하철 삼 호선을 타고 학교 역에서 내리세요' — tuyến 3, xuống ga trường học."),
+            ("Ji-su nói cô sẽ mang những gì đến?",
+             ["Bánh kem và ô", "Nước hoa quả và bánh kem", "Áo khoác và ô", "Hoa và nến"], 0,
+             "Cô nói: '제가 케이크를 살 거예요' và '우산도 가지고 갈 거예요' — bánh kem và ô."),
         ],
     },
 ]
+
+WRITING_TASKS = [
+    {
+        "prompt": (
+            "Viết một đoạn văn tiếng Hàn khoảng 60–80 từ (6–9 câu) giới thiệu bản thân và sinh hoạt hằng ngày "
+            "(ôn tập Bài 1–7). Yêu cầu: (1) tên, quốc tịch, nghề nghiệp hoặc trường đang học; "
+            "(2) nơi ở và một địa điểm quen thuộc; (3) lịch trình buổi sáng và một hoạt động buổi chiều/tối; "
+            "(4) một kế hoạch cuối tuần (mua sắm, ăn uống, gặp bạn…)."
+        ),
+        "suggested_vocab": ["이름", "베트남", "학생", "회사원", "학교", "아침", "일어나다", "도서관", "시장", "주말", "사다", "먹다"],
+        "suggested_grammar": ["N이에요/예요", "N은/는", "N을/를", "N에 가다", "V-아요/어요", "V-고", "V-(으)ㄹ 거예요"],
+        "sample_ko": (
+            "안녕하세요? 제 이름은 Hoa예요. 저는 베트남에서 왔어요. 저는 학생이에요. "
+            "지금 하노이에 살아요. 우리 학교는 시장 옆에 있어요. "
+            "아침 일곱 시에 일어나서 밥을 먹고 학교에 가요. 오후에는 도서관에서 친구와 공부해요. "
+            "주말에는 언니랑 같이 시장에 가서 과일을 사요. 그리고 카페에서 커피를 마셔요. "
+            "다음 주 토요일에는 친구를 만날 거예요."
+        ),
+        "sample_vi": (
+            "Xin chào? Tên tôi là Hoa. Tôi đến từ Việt Nam. Tôi là học sinh. "
+            "Hiện tôi sống ở Hà Nội. Trường tôi ở cạnh chợ. "
+            "Bảy giờ sáng tôi thức dậy, ăn cơm rồi đi học. Buổi chiều tôi học cùng bạn ở thư viện. "
+            "Cuối tuần tôi cùng chị gái đi chợ mua trái cây. Sau đó chúng tôi uống cà phê ở quán cà phê. "
+            "Thứ Bảy tuần sau tôi sẽ gặp bạn."
+        ),
+        "rubric": [
+            "Giới thiệu tên, quốc tịch, nghề nghiệp/trường học rõ ràng (2đ)",
+            "Nêu nơi ở và ít nhất một địa điểm quen thuộc (1đ)",
+            "Trình bày lịch trình buổi sáng và một hoạt động khác (2đ)",
+            "Nêu kế hoạch cuối tuần bằng -(으)ㄹ 거예요 hoặc hiện tại phù hợp (2đ)",
+            "Dùng đúng tiểu từ, chia động từ; chính tả và trình bày (3đ)",
+        ],
+        "points": 10,
+    },
+    {
+        "prompt": (
+            "Viết một đoạn văn tiếng Hàn khoảng 60–80 từ (6–9 câu) kể kế hoạch cuối tuần của em "
+            "(ôn tập Bài 8–15). Yêu cầu: (1) thời tiết cuối tuần và đồ mang theo; "
+            "(2) một việc liên quan đến gia đình hoặc sinh nhật (món ăn, quà, lời chúc); "
+            "(3) cách di chuyển đến nơi đó; (4) một hoạt động sở thích và kế hoạch gọi điện/nhắn tin cho bạn."
+        ),
+        "suggested_vocab": ["주말", "날씨", "비", "우산", "가족", "생일", "선물", "지하철", "버스", "취미", "전화하다", "친구"],
+        "suggested_grammar": ["V-고 싶다", "V-(으)ㄹ 거예요", "V-(으)ㄹ 때", "V-(으)려고", "N에서 N까지", "V-(으)ㄹ 수 있다"],
+        "sample_ko": (
+            "이번 주말에는 비가 와요. 그래서 우산을 가지고 갈 거예요. "
+            "토요일은 어머니 생신이에요. 저는 가족과 함께 집에서 저녁을 먹을 거예요. "
+            "어머니께 드릴 꽃을 사려고 시장에 갈 거예요. 그리고 케이크를 만들 거예요. "
+            "저녁에 우리 집에서 학교까지 지하철로 이십 분쯤 걸려요. "
+            "저는 음악 듣는 것을 좋아해서 기차 안에서 음악을 들을 거예요. "
+            "일요일에는 친구에게 전화해서 같이 영화를 볼 거예요."
+        ),
+        "sample_vi": (
+            "Cuối tuần này trời mưa. Vì thế tôi sẽ mang theo ô. "
+            "Thứ Bảy là sinh nhật mẹ. Tôi sẽ ăn tối cùng gia đình ở nhà. "
+            "Tôi sẽ đi chợ để mua hoa tặng mẹ. Và tôi sẽ làm bánh kem. "
+            "Buổi tối đi từ nhà tôi đến trường bằng tàu điện ngầm mất khoảng hai mươi phút. "
+            "Tôi thích nghe nhạc nên sẽ nghe nhạc trên tàu. "
+            "Chủ nhật tôi sẽ gọi điện cho bạn rồi cùng đi xem phim."
+        ),
+        "rubric": [
+            "Nêu thời tiết và đồ mang theo phù hợp (1.5đ)",
+            "Kể được một việc gia đình/sinh nhật rõ ràng (2đ)",
+            "Nêu đúng phương tiện và thời gian di chuyển (2đ)",
+            "Nêu một hoạt động sở thích và kế hoạch liên lạc với bạn (2đ)",
+            "Đa dạng mẫu câu đã học, đúng ngữ pháp, chính tả và trình bày (2.5đ)",
+        ],
+        "points": 10,
+    },
+]
+
+
+def _validate():
+    assert len(READING) == 3
+    assert len(LISTENING) == 3
+    assert len(WRITING_TASKS) == 2
+    for r in READING:
+        assert len(r["questions"]) == 5
+        for q, opts, ans, exp in r["questions"]:
+            assert len(opts) == 4 and len(set(opts)) == 4, q
+            assert isinstance(ans, int) and 0 <= ans < 4, q
+            assert exp.strip()
+    for lv in LISTENING:
+        assert len(lv["script"]) == len(lv["translation"])
+        assert len(lv["questions"]) == 5
+        for q, opts, ans, exp in lv["questions"]:
+            assert len(opts) == 4 and len(set(opts)) == 4, q
+            assert isinstance(ans, int) and 0 <= ans < 4, q
+            assert exp.strip()
+    for w in WRITING_TASKS:
+        assert w["points"] == 10
+        assert len(w["rubric"]) == 5
+        total = 0.0
+        for item in w["rubric"]:
+            total += float(item.rsplit("(", 1)[1].replace("đ)", "").replace(")", ""))
+        assert abs(total - 10.0) < 1e-6, (w["prompt"][:30], total)
+
+
+_validate()

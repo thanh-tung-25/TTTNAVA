@@ -76,7 +76,7 @@ def make_fill(prompt, answer, explanation):
     return make_q(prompt, [], answer, explanation, kind='fill')
 
 
-def authored_to_q(item):
+def authored_to_q(item, shuffle_rng=None):
     if isinstance(item, dict):
         prompt = item.get('q')
         options = item.get('options')
@@ -84,6 +84,11 @@ def authored_to_q(item):
         explanation = item.get('explanation')
     else:
         prompt, options, answer, explanation = item[:4]
+    options = list(options)
+    if shuffle_rng is not None:
+        correct = options[int(answer)]
+        shuffle_rng.shuffle(options)
+        answer = options.index(correct)
     return make_q(prompt, options, answer, explanation, kind='mc')
 
 
@@ -617,7 +622,7 @@ def build_bank(lesson, all_lessons, culture_questions=None, seed=None):
     # 18. Văn hóa Hàn Quốc (6)
     qs = []
     cq = (culture_questions or {}).get(num, [])
-    qs = [authored_to_q(q) for q in cq[:6]]
+    qs = [authored_to_q(q, rng) for q in cq[:6]]
     _ensure_count('Dạng 18', len(qs), 6)
     sections.append({'title': 'Dạng 18. Văn hóa Hàn Quốc: đọc hiểu và suy ngẫm', 'questions': qs})
 

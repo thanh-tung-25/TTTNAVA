@@ -540,7 +540,6 @@ def add_toc_field(doc, levels='1-3'):
     run = p.add_run()
     fld_begin = OxmlElement('w:fldChar')
     fld_begin.set(qn('w:fldCharType'), 'begin')
-    fld_begin.set(qn('w:dirty'), 'true')
     instr = OxmlElement('w:instrText')
     instr.set(qn('xml:space'), 'preserve')
     instr.text = f' TOC \\o "{levels}" \\h \\z \\u '

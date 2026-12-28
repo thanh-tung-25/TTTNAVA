@@ -2,6 +2,7 @@
  * Each record is [Hangul, simple romanization, Vietnamese meaning]. */
 import { koreanTextbookQuestions } from './korean-textbook-questions.js';
 import { koreanTextbookVocabulary } from './korean-textbook-vocab.js';
+import { buildBook2LessonContent } from './korean-book2/index.js';
 
 const words = [
 // Book 1 — Sơ cấp 1
@@ -192,6 +193,11 @@ export function buildKoreanCourseContent(lessons) {
     const lexicon = lexicons[index];
     const point = grammar[level][lesson.position - 1];
     const id = `ko-b${lesson.book}-l${String(lesson.position).padStart(2, '0')}`;
+    if (lesson.book === 2) {
+      const authored = buildBook2LessonContent(lesson.position);
+      if (!authored) throw new Error(`Missing authored Book 2 content for ${id}.`);
+      return { ...authored, lessonId: id };
+    }
     const context = lesson.title;
     const example = point[2];
     const translation = point[3];

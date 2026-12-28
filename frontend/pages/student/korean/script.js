@@ -115,6 +115,84 @@ function renderHangeulListening(data){
  render();
  return card('Nghe và viết Hangeul',[el('p',{text:'Mỗi lượt một ký tự. Kiểm tra xong mới chuyển lượt.'}),counter,el('div',{class:'learn-actions'},[questionAudio(()=>deck[index].symbol,{language:'ko-KR',label:'🔊 Nghe ký tự'})]),input,el('div',{class:'learn-actions'},[check,next]),feedback]);
 }
+const richList=(items,ordered=false)=>el(ordered?'ol':'ul',{class:'rich-list'},(items||[]).filter(x=>x!==null&&x!==undefined&&String(x).trim()).map(x=>el('li',{text:String(x)})));
+const richField=(label,value)=>value?el('p',{class:'rich-field'},[el('strong',{text:label+': '}),el('span',{text:Array.isArray(value)?value.join(', '):String(value)})]):null;
+const richExample=ex=>el('div',{class:'rich-example'},[el('p',{class:'read-text',text:ex.korean}),ex.vietnamese?el('p',{class:'muted',text:ex.vietnamese}):null]);
+const richTurns=turns=>el('div',{class:'rich-dialogue'},(turns||[]).map(t=>el('div',{class:'rich-turn'},[el('p',{class:'read-text'},[el('strong',{text:t.speaker+': '}),el('span',{text:t.korean})]),t.vietnamese?el('p',{class:'muted',text:t.speaker+': '+t.vietnamese}):null])));
+const richQA=(items,{question='prompt',answer='answer'}={})=>items?.length?[el('h3',{class:'rich-heading',text:'Câu hỏi'}),el('ol',{class:'rich-list'},items.map(q=>el('li',{text:q[question]}))),extra('Đáp án và giải thích',items.map((q,idx)=>el('div',{class:'rich-answer'},[el('p',{text:`${idx+1}. Đáp án: ${q[answer]}`}),q.explanation?el('p',{class:'study-explanation',text:q.explanation}):null])))]:[];
+function renderRichRead(d){
+ const out=[];
+ if(d.section==='intro'){
+  if(d.topic)out.push(el('p',{class:'muted',text:'Chủ đề: '+d.topic}));
+  if(d.korean_title)out.push(el('p',{text:'Tiêu đề tiếng Hàn: '+d.korean_title}));
+  out.push(el('h3',{class:'rich-heading',text:'Mục tiêu bài học'}),richList(d.objectives,true));
+  out.push(el('h3',{class:'rich-heading',text:'Mục tiêu giao tiếp'}),richList(d.communication_goals));
+  out.push(richField('Từ vựng trọng tâm',d.focus_vocabulary),richField('Ngữ pháp trọng tâm',d.focus_grammar));
+  out.push(el('h3',{class:'rich-heading',text:'Kỹ năng'}),richList(d.skills));
+  out.push(el('h3',{class:'rich-heading',text:'Điểm cần nhớ'}),richList(d.key_points));
+ }else if(d.section==='reading'){
+  out.push(el('p',{class:'read-text',text:d.text}));
+  if(d.translation)out.push(el('p',{class:'muted',text:d.translation}));
+  if(d.vocabulary?.length){out.push(el('h3',{class:'rich-heading',text:'Từ mới trong bài'}),el('ul',{class:'rich-list'},d.vocabulary.map(w=>el('li',{},[el('strong',{text:w.korean}),el('span',{text:' — '+w.meaning+(w.note?' ('+w.note+')':'')})]))));}
+  out.push(...richQA(d.questions));
+ }else if(d.section==='listening'){
+  if(d.context)out.push(el('p',{class:'muted',text:d.context}));
+  if(d.difficulty)out.push(el('p',{class:'muted',text:'Độ khó: '+d.difficulty}));
+  if(d.audio_status)out.push(el('p',{class:'muted',text:'🎧 '+d.audio_status}));
+  const script=d.script?.map(s=>({speaker:s.speaker,korean:s.korean})).map(s=>`${s.speaker}: ${s.korean}`).join('\n')||'';
+  if(script)out.push(questionAudio(script,{language:'ko-KR',label:'🔊 Nghe bằng giọng đọc của thiết bị'}));
+  out.push(el('h3',{class:'rich-heading',text:'Kịch bản'}),richTurns(d.script));
+  if(d.translation)out.push(el('h3',{class:'rich-heading',text:'Bản dịch'}),el('p',{class:'muted',text:d.translation}));
+  out.push(...richQA(d.questions));
+ }else if(d.section==='speaking'){
+  out.push(el('h3',{class:'rich-heading',text:'Tình huống'}),el('p',{text:d.situation}));
+  if(d.sample_sentences?.length){out.push(el('h3',{class:'rich-heading',text:'Câu mẫu'}));for(const s of d.sample_sentences)out.push(el('div',{class:'rich-example'},[el('p',{class:'read-text',text:s.korean}),el('p',{class:'muted',text:s.vietnamese})]));}
+  if(d.qa_practice?.length){out.push(el('h3',{class:'rich-heading',text:'Hỏi – đáp luyện tập'}),el('div',{},d.qa_practice.map(x=>el('div',{class:'rich-example'},[el('p',{text:'Hỏi: '+x.question}),el('p',{class:'muted',text:'Gợi ý: '+x.answer})]))));}
+  if(d.role_play){out.push(el('h3',{class:'rich-heading',text:'Đóng vai'}));if(d.role_play.roles?.length)out.push(richList(d.role_play.roles));if(d.role_play.prompt)out.push(el('p',{text:d.role_play.prompt}));if(d.role_play.turns?.length)out.push(richTurns(d.role_play.turns));}
+  if(d.reflex_questions?.length){out.push(el('h3',{class:'rich-heading',text:'Phản xạ nhanh'}),el('ol',{class:'rich-list'},d.reflex_questions.map(x=>el('li',{text:x.question}))),extra('Gợi ý trả lời',d.reflex_questions.map(x=>el('p',{},[el('strong',{text:'Đáp án gợi ý: '}),el('span',{text:x.suggested_answer})]))));}
+  if(d.self_assessment?.length){out.push(el('h3',{class:'rich-heading',text:'Tự đánh giá'}),richList(d.self_assessment));}
+ }else if(d.section==='pronunciation'){
+  out.push(el('h3',{class:'rich-heading',text:'Quy tắc'}),el('p',{class:'read-text',text:d.rule}));
+  if(d.examples?.length){out.push(el('h3',{class:'rich-heading',text:'Ví dụ'}),el('ul',{class:'rich-list'},d.examples.map(x=>el('li',{},[el('strong',{text:x.written}),el('span',{text:` → ${x.pronounced}${x.note?' · '+x.note:''}`})]))));}
+  if(d.common_mistakes?.length){out.push(el('h3',{class:'rich-heading',text:'Lỗi thường gặp'}),richList(d.common_mistakes));}
+  if(d.practice){out.push(el('h3',{class:'rich-heading',text:'Luyện tập'}));if(d.practice.words?.length)out.push(richField('Từ luyện đọc',d.practice.words));if(d.practice.sentences?.length)out.push(richList(d.practice.sentences));}
+  if(d.quiz?.length)out.push(...richQA(d.quiz));
+ }else if(d.section==='culture'){
+  if(d.korean_title)out.push(el('p',{text:'Tiêu đề tiếng Hàn: '+d.korean_title}));
+  out.push(el('p',{class:'read-text',text:d.introduction}));
+  if(d.examples?.length){out.push(el('h3',{class:'rich-heading',text:'Ví dụ'}),richList(d.examples));}
+  if(d.communication_tips?.length){out.push(el('h3',{class:'rich-heading',text:'Mẹo giao tiếp'}),richList(d.communication_tips));}
+  if(d.quiz?.length)out.push(...richQA(d.quiz));
+ }else if(d.turns?.length){
+  if(d.setting)out.push(el('p',{class:'muted',text:d.setting}));
+  if(d.characters?.length)out.push(richField('Nhân vật',d.characters));
+  out.push(richTurns(d.turns));
+  if(d.key_vocabulary?.length)out.push(el('h3',{class:'rich-heading',text:'Từ vựng quan trọng'}),richList(d.key_vocabulary.map(x=>`${x.korean}: ${x.meaning}`)));
+  if(d.key_grammar?.length)out.push(el('h3',{class:'rich-heading',text:'Ngữ pháp trong hội thoại'}),el('ul',{class:'rich-list'},d.key_grammar.map(x=>el('li',{},[el('strong',{text:x.pattern}),el('span',{text:` — ${x.meaning}. ${x.explanation}`})]))));
+  out.push(...richQA(d.comprehension_questions));
+ }else if(d.formula||d.meaning){
+  if(d.formula)out.push(richField('Công thức',d.formula));
+  if(d.meaning)out.push(richField('Ý nghĩa',d.meaning));
+  if(d.conjugation)out.push(richField('Chia động từ/tính từ',d.conjugation));
+  if(d.usage)out.push(richField('Cách dùng',d.usage));
+  if(d.conditions)out.push(richField('Điều kiện',d.conditions));
+  if(d.exceptions)out.push(richField('Lưu ý / ngoại lệ',d.exceptions));
+  if(d.examples?.length){out.push(el('h3',{class:'rich-heading',text:'Ví dụ'}));for(const ex of d.examples)out.push(richExample(ex));}
+  if(d.common_mistakes?.length){out.push(el('h3',{class:'rich-heading',text:'Lỗi thường gặp'}),el('ul',{class:'rich-list'},d.common_mistakes.map(m=>el('li',{text:`❌ ${m.wrong} → ✅ ${m.correct} — ${m.explanation}`}))));}
+  if(d.drills?.length){out.push(extra('Bài tập nhanh',d.drills.map((row,idx)=>el('div',{class:'rich-answer'},[el('p',{text:`${idx+1}. ${row[0]}`}),el('p',{class:'study-explanation',text:`Đáp án: ${row[1]} — ${row[5]||''}`})]))));}
+ }
+ return out.length?out:[el('p',{class:'read-text',text:d.text}),...(d.translation?[el('p',{class:'muted',text:d.translation})]:[])];
+}
+function renderRichWriting(d){
+ const out=[];
+ if(d.prompt)out.push(el('p',{text:d.prompt}));
+ if(d.guide?.length)out.push(el('h3',{class:'rich-heading',text:'Hướng dẫn'}),richList(d.guide,true));
+ if(d.suggested_vocabulary?.length)out.push(richField('Từ vựng gợi ý',d.suggested_vocabulary));
+ if(d.suggested_grammar?.length)out.push(richField('Ngữ pháp gợi ý',d.suggested_grammar));
+ if(d.rubric?.length)out.push(el('h3',{class:'rich-heading',text:'Tiêu chí đánh giá'}),el('ul',{class:'rich-list'},d.rubric.map(r=>el('li',{text:`${r.criterion}: ${r.points} điểm`}))));
+ if(d.sample_answer)out.push(extra('Bài mẫu tham khảo',[el('p',{class:'read-text',text:d.sample_answer}),...(d.sample_translation?[el('p',{class:'muted',text:d.sample_translation})]:[])]));
+ return out.length?out:[el('p',{class:'read-text',text:d.text||''})];
+}
 async function learn(id){
  const {set,items,progress,activities}=await request('/sets/'+id);let read=json(progress?.read_items||[]),last=progress?.last_item||null,displayed=null;
  const save=async item=>{await request('/sets/'+id+'/progress','PUT',{last_item:item,read_items:read});last=item;};
@@ -140,11 +218,13 @@ async function learn(id){
   return;
  }
  if(mode==='read'){
+  const writings=items.filter(i=>i.kind==='writing'&&i.data.rich);
   const reward=studyReward({activity:'reading',sourceId:id,required:reads.length});
   if(reads.length)reward.begin();
-  for(const i of reads)root().append(card(i.data.title||'Bài đọc',[el('p',{class:'read-text',text:i.data.text}),...(i.data.translation?[el('p',{class:'muted',text:i.data.translation})]:[]),action(read.includes(i.id)?'Đã đọc':'Đánh dấu đã đọc',async()=>{if(!read.includes(i.id))read.push(i.id);await save(i.id);reward.item(i.id);notice('Đã lưu tiến độ đọc.');})]));
+  for(const i of reads)root().append(card(i.data.title||'Bài đọc',[...(i.data.rich?renderRichRead(i.data):[el('p',{class:'read-text',text:i.data.text}),...(i.data.translation?[el('p',{class:'muted',text:i.data.translation})]:[])]),action(read.includes(i.id)?'Đã đọc':'Đánh dấu đã đọc',async()=>{if(!read.includes(i.id))read.push(i.id);await save(i.id);reward.item(i.id);notice('Đã lưu tiến độ đọc.');})]));
   if(reads.length)root().append(reward.node);
-  if(!reads.length)root().append(el('p',{text:'Tài liệu này chưa có bài đọc.'}));
+  if(writings.length){root().append(el('h2',{text:'Luyện viết'}));for(const i of writings)root().append(card('✍️ '+(i.data.title||'Bài viết'),renderRichWriting(i.data)));}
+  if(!reads.length&&!writings.length)root().append(el('p',{text:'Tài liệu này chưa có bài đọc.'}));
  }else if(words.length||questions.length){
   const korean=isKorean();const cardReward=studyReward({activity:'cards',sourceId:id,required:Math.min(5,words.length)});
   if(words.length)cardReward.begin();

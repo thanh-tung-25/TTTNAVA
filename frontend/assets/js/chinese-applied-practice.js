@@ -18,7 +18,7 @@ export function mountPractice(host,lesson,setId){
  const mix=arr=>{const copy=[...arr];for(let i=copy.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[copy[i],copy[j]]=[copy[j],copy[i]];}return copy;};
  let tokens=[],choices=[],currentType,reward;
  const start=type=>{currentType=type;queue=mixStudy(tasks.filter(t=>!type||t.type===type),{key:activityConcept,gap:9}).slice(0,10);reward=studyReward({activity:'application',sourceId:setId,unit:type||'all',required:queue.length});reward.begin();index=0;correct=0;nextTask();};
- const nextTask=()=>{checked=false;selection='';chosen=[];tokens=mix(queue[index].tokens||[]);choices=mix(queue[index].options||[]);render();const heading=box.querySelector('h2');heading.tabIndex=-1;heading.focus({preventScroll:true});};
+ const nextTask=()=>{checked=false;selection='';chosen=[];tokens=mix(queue[index].tokens||[]);choices=mix(queue[index].options||[]);render();const input=box.querySelector('input.quiz-text:not(:disabled)'),heading=box.querySelector('h2');if(input)input.focus({preventScroll:true});else{heading.tabIndex=-1;heading.focus({preventScroll:true});}};
  function menu(){
   box.replaceChildren(el('h2',{text:'Luyện vận dụng'}),el('p',{text:lesson.topic+' · Mỗi lượt tối đa 10 câu, chọn ngẫu nhiên từ '+tasks.length+' hoạt động.'}),
    primary('Bắt đầu lượt ngắn',()=>start()),el('div',{class:'applied-shortcuts'},Object.entries(labels).filter(([type])=>tasks.some(t=>t.type===type)).map(([type,label])=>button(label,()=>start(type)))),

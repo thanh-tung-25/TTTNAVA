@@ -234,11 +234,12 @@ test('typing an answer on desktop submits the quiz when pressing Enter',async({p
 test('pressing Enter advances from a checked answer to the next question',async({page})=>{
  const state=await mock(page);state.attemptItems=[{id:'q1',data:{type:'text',prompt:'Câu một'}},{id:'q2',data:{type:'text',prompt:'Câu hai'}}];
  await page.goto(origin+'/pages/student/chinese/?attempt=enter-next');
- const input=page.locator('.quiz-text');await expect(input).toBeVisible();
+ const input=page.locator('.quiz-text');await expect(input).toBeVisible();await expect(input).toBeFocused();
  await input.fill('Câu trả lời');await input.press('Enter');
  await expect(page.getByRole('button',{name:'Câu tiếp theo →',exact:true})).toBeVisible();
  await page.keyboard.press('Enter');
  await expect(page.locator('.quiz-prompt')).toContainText('Câu hai');
+ await expect(page.locator('.quiz-text')).toBeFocused();
  expect(state.errors).toEqual([]);
 });
 test('boss arena keeps Vietnamese input and rewards a win',async({page})=>{

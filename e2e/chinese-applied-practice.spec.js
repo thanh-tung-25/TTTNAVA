@@ -35,8 +35,10 @@ test('pressing Enter after a checked applied answer continues the round',async({
  await page.route('**/api/v1/experience/study-sessions**',route=>route.fulfill({json:{data:{id:'session',required:2,reward:{earned:0,reason:'already_rewarded'}}}}));
  await page.goto(origin+'/pages/student/chinese/?set=sample&mode=apply');await page.getByRole('button',{name:'Điền từ',exact:true}).click();
  const input=page.getByRole('textbox',{name:'Từ cần điền'});
- await input.fill('是');await input.press('Enter');await expect(page.locator('.applied-feedback')).toContainText('Đúng rồi!');
+ const answer=(await page.locator('.applied-hanzi').textContent()).includes('我')?'是':'好';
+ await input.fill(answer);await input.press('Enter');await expect(page.locator('.applied-feedback')).toContainText('Đúng rồi!');
  await page.keyboard.press('Enter');await expect(page.locator('.quiz-position')).toHaveText('Điền từ · 2/2');
+ await expect(page.getByRole('textbox',{name:'Từ cần điền'})).toBeFocused();
 });
 
 let server,origin;

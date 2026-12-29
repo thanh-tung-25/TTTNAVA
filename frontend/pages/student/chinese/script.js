@@ -210,6 +210,7 @@ async function showAttempt(a,index){
   box.append(controls,check);
  }
  root().append(box);
+ const answerInput=box.querySelector('input.quiz-text:not(:disabled)');if(answerInput)answerInput.focus({preventScroll:true});
  const backActions=el('div',{class:'hub-actions'});if(index>0)backActions.append(action('← Câu trước',()=>navigate(index-1)));if(index<firstOpen)backActions.append(action('Về câu đang làm →',()=>navigate(firstOpen),true));root().append(backActions);
  const tools=[];
  tools.push(action('Nộp bài sớm',async()=>{if(confirm('Nộp bài ngay? Câu chưa kiểm tra sẽ được tính sai.'))await showAttempt(await request('/attempts/'+a.id+'/finish','POST'));}));root().append(extra('Tùy chọn quiz',tools));

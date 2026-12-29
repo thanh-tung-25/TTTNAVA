@@ -3,6 +3,7 @@ import {streetPlaces} from './chinese-street-places.js';
 import {createStreetVoice} from './chinese-street-audio.js';
 import {renderStreetEditor} from './chinese-street-editor.js';
 import {rewardNotice} from './study-reward.js';
+import {enterAction} from './enter-action.js';
 const text=(value,className='')=>el('p',{class:className,text:value});
 const button=(label,action,primary=false)=>el('button',{type:'button',class:'btn '+(primary?'btn-primary':'btn-secondary'),text:label,onclick:action});
 const image=(place)=>el('img',{src:'/assets/images/chinese-street/'+place.id+'.svg',alt:'',width:180,height:160,loading:'lazy'});
@@ -64,13 +65,13 @@ export async function renderChineseStreet(host,{role='student',level=1}={}){
     choices.append(el('label',{class:'street-choice'},[input,el('span',{class:'street-choice-letter',text:String.fromCharCode(65+i)}),el('span',{text:o.label,lang:'zh-CN'})]));
    });card.append(choices);
   }else card.append(button('Chọn trên bản đồ ↓',()=>map.scrollIntoView({block:'start'})),el('p',{class:'street-map-instruction','data-chosen-place':'',text:'Chưa chọn địa điểm.'}));
-  const check=button('Kiểm tra lựa chọn',checkAnswer,true);check.dataset.check='';card.append(check);
+  const check=enterAction(button('Kiểm tra lựa chọn',checkAnswer,true));check.dataset.check='';card.append(check);
   if(result){
    if(result.reward)card.append(rewardNotice(result.reward));
    const feedback=el('div',{class:'street-feedback '+(result.correct?'is-correct':'is-wrong'),role:'status',tabindex:-1},[el('strong',{text:result.correct?'Đúng rồi! '+(admin?'':'★'.repeat(result.stars)):'Thử lại một chút nhé'}),text(result.feedback)]);card.append(feedback);
    if(result.correct){
     const last=index===data.missions.length-1;
-    card.append(button(last?'Hoàn thành chuyến ghé thăm':'Nhiệm vụ tiếp theo →',()=>{reset();if(last)renderComplete();else{index++;renderTask();station.scrollIntoView({block:'start'});}},true));
+    card.append(enterAction(button(last?'Hoàn thành chuyến ghé thăm':'Nhiệm vụ tiếp theo →',()=>{reset();if(last)renderComplete();else{index++;renderTask();station.scrollIntoView({block:'start'});}},true)));
    }
   }
   station.append(card);
@@ -101,7 +102,7 @@ export async function renderChineseStreet(host,{role='student',level=1}={}){
  }
  function renderComplete(){
   voice.stop();complete=true;const done=data.missions.filter(m=>m.progress.completed).length,stars=data.missions.reduce((n,m)=>n+(m.progress?.stars||0),0);
-  station.replaceChildren(el('div',{class:'street-complete'},[el('img',{src:'/assets/images/mascot-lion.svg',width:100,height:112,alt:''}),el('span',{class:'street-eyebrow',text:'MỘT GÓC PHỐ ĐÃ ĐƯỢC KHÁM PHÁ'}),el('h3',{text:admin?'Xem thử đã hoàn thành':done===data.missions.length?'Bạn đã làm được rồi!':'Còn vài điều để khám phá'}),text(admin?'Buổi thử không ghi kết quả học sinh.':`${done}/${data.missions.length} nhiệm vụ · ★ ${stars}/${data.missions.length*3} sao`),button('Quay về bản đồ',()=>{reset();data=null;layout.classList.remove('has-mission');renderWelcome();renderMap();map.scrollIntoView({block:'start'});},true),button('Luyện lại bài này',()=>{index=0;reset();renderTask();}),text('Các ngôi sao đã nhận được giữ lại khi con luyện thêm.','street-note')]));
+  station.replaceChildren(el('div',{class:'street-complete'},[el('img',{src:'/assets/images/mascot-lion.svg',width:100,height:112,alt:''}),el('span',{class:'street-eyebrow',text:'MỘT GÓC PHỐ ĐÃ ĐƯỢC KHÁM PHÁ'}),el('h3',{text:admin?'Xem thử đã hoàn thành':done===data.missions.length?'Bạn đã làm được rồi!':'Còn vài điều để khám phá'}),text(admin?'Buổi thử không ghi kết quả học sinh.':`${done}/${data.missions.length} nhiệm vụ · ★ ${stars}/${data.missions.length*3} sao`),enterAction(button('Quay về bản đồ',()=>{reset();data=null;layout.classList.remove('has-mission');renderWelcome();renderMap();map.scrollIntoView({block:'start'});},true)),button('Luyện lại bài này',()=>{index=0;reset();renderTask();}),text('Các ngôi sao đã nhận được giữ lại khi con luyện thêm.','street-note')]));
   map.classList.remove('street-answer-map');renderMap();station.scrollIntoView({block:'start'});
  }
  async function saveEditor(){

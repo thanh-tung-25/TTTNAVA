@@ -6,6 +6,7 @@ import {mixStudy,activityConcept} from './chinese-study-variety.js';
 import {studyReward} from './study-reward.js';
 import {chineseActivityMatches} from './chinese-activity-answer.js';
 import {prepareAnswerSound,playAnswerSound} from './answer-sound.js';
+import {enterAction} from './enter-action.js';
 
 // Only published activities supplied by the lesson API are rendered here.
 export function mountPractice(host,lesson,setId){
@@ -38,7 +39,7 @@ export function mountPractice(host,lesson,setId){
    if(!selection.trim()){feedback.textContent='Hãy chọn câu trả lời trước nhé.';return;}
    prepareAnswerSound();checked=true;const ok=chineseActivityMatches(task,selection);playAnswerSound(ok);if(ok)correct++;reward.item(tasks.indexOf(task),selection);
    render();const result=box.querySelector('.applied-feedback');result.tabIndex=-1;result.focus({preventScroll:true});
-  });
+  });if(!checked)enterAction(check);
   if(task.type==='order'){
    const output=el('div',{class:'applied-sentence',role:'group','aria-label':'Câu đã xếp'});
    const bank=el('div',{class:'applied-tokens',role:'group','aria-label':'Từ để xếp câu'});
@@ -65,7 +66,7 @@ export function mountPractice(host,lesson,setId){
   if(checked){
    const ok=chineseActivityMatches(task,selection);feedback.classList.add(ok?'answer-correct':'answer-wrong');
    feedback.replaceChildren(el('strong',{text:ok?'Đúng rồi!':'Chưa đúng, xem cách dùng nhé.'}),el('p',{class:'applied-hanzi',text:task.answer}),...(['order','dialogue'].includes(task.type)&&task.pinyin?[el('p',{class:'pinyin',text:task.pinyin})]:[]),el('p',{text:task.explanation}));
-   box.append(primary(index+1===queue.length?'Xem kết quả':'Tiếp tục →',()=>{index++;if(index===queue.length)finish();else nextTask();}));
+   box.append(enterAction(primary(index+1===queue.length?'Xem kết quả':'Tiếp tục →',()=>{index++;if(index===queue.length)finish();else nextTask();})));
   }
  }
  function finish(){

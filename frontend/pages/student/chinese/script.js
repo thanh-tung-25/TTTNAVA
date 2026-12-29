@@ -16,6 +16,7 @@ import {renderChineseBossGame} from '/assets/js/chinese-boss-game.js';
 import {configureChinesePage} from '/assets/js/chinese-student-navigation.js';
 import {studyReward} from '/assets/js/study-reward.js';
 import {prepareAnswerSound,playAnswerSound} from '/assets/js/answer-sound.js';
+import {enterAction} from '/assets/js/enter-action.js';
 const params=new URLSearchParams(location.search);let catalog,timer,learner,activeStudyTimer,activeStudyAttempt,activeStudyNode,activeStudyWeekDays,lastStudyEngagement=Date.now(),activeStudyRequest=false;
 const json=v=>typeof v==='string'?JSON.parse(v):v;
 const extra=(title,children)=>el('details',{class:'learn-extra'},[el('summary',{text:title}),...children]);
@@ -121,7 +122,7 @@ async function learn(id){
     else face.append(el('div',{class:'hanzi',text:d.hanzi}),el('div',{class:'pinyin',text:d.pinyin||''}),el('p',{class:'card-meaning',text:d.meaning}),...['example','example_pinyin','example_meaning','mnemonic','radicals'].filter(k=>d[k]).map(k=>el('p',{text:d[k]})),...(d.image_url?[el('img',{src:d.image_url,alt:d.meaning})]:[]));
    }else if(!flipped)face.append(el('p',{class:'study-prompt',text:chineseQuestionPrompt(d.prompt)}));
    else face.append(el('p',{class:'card-meaning',text:answer?.accepted?.join(' / ')||''}),el('p',{class:'study-explanation',text:answer?.explanation||''}));
-   area.append(el('p',{class:'card-count',text:`Thẻ ${current+1} / ${deck.length}`}),face,el('div',{class:'card-controls'},[action('← Trước',()=>move(-1)),action('Lật thẻ',flip,true),action('Tiếp →',()=>move(1))]));
+   area.append(el('p',{class:'card-count',text:`Thẻ ${current+1} / ${deck.length}`}),face,el('div',{class:'card-controls'},[action('← Trước',()=>move(-1)),action('Lật thẻ',flip,true),enterAction(action('Tiếp →',()=>move(1)))]));
    area.append(questionAudio(vocab?(flipped?[d.hanzi,d.meaning].filter(Boolean).join('. '):d[frontMode]||''):chineseQuestionPrompt(d.prompt)));
    if(vocab){
     const review=catalog.reviews.find(r=>r.item_id===item.id),tools=el('div',{class:'learn-actions'}),audio=audioButton(d);if(audio)tools.append(audio);else area.append(el('p',{class:'muted',text:'Thẻ này chưa có âm thanh hoặc thiết bị chưa có giọng đọc tiếng Trung.'}));
@@ -169,7 +170,7 @@ async function tests(){
 async function showAttempt(a,index){
  clearInterval(timer);notice('');root().replaceChildren(link('← Bài học',{}),el('h2',{text:a.title}));
  if(a.finished_at)stopActiveStudyClock();
- if(a.source_updated){root().append(card('Bộ câu hỏi đã được cập nhật',[el('p',{text:'Lượt cũ dùng bộ câu hỏi trước khi rút gọn. Mở bản đồ để học đúng chặng và tránh các câu lặp đã bỏ.'}),el('p',{text:'Lượt chưa hoàn thành này không bị tính điểm hay trừ Kim Cương.'}),action('Mở chặng hiện tại →',()=>quiz(a.set_id),true)]));return;}
+ if(a.source_updated){root().append(card('Bộ câu hỏi đã được cập nhật',[el('p',{text:'Lượt cũ dùng bộ câu hỏi trước khi rút gọn. Mở bản đồ để học đúng chặng và tránh các câu lặp đã bỏ.'}),el('p',{text:'Lượt chưa hoàn thành này không bị tính điểm hay trừ Kim Cương.'}),enterAction(action('Mở chặng hiện tại →',()=>quiz(a.set_id),true))]));return;}
  if(a.finished_at){
   syncDiamondTotal();
   const correct=a.items.filter(i=>i.result?.correct).length;
@@ -195,10 +196,10 @@ async function showAttempt(a,index){
  if(q.image_url)box.append(el('img',{src:q.image_url,alt:'Hình câu hỏi',width:220}));if(q.audio_url)box.append(el('audio',{src:q.audio_url,controls:true}));
  if(i.result){
   box.append(el('p',{class:i.result.correct?'answer-correct':'answer-wrong',text:i.result.correct?'Đúng rồi!':'Chưa đúng, con xem lại nhé.'}),el('p',{text:'Con đã trả lời: '+(i.result.value||'Chưa trả lời')}),el('p',{class:'answer-correct',text:'Đáp án: '+i.result.accepted.join(' / ')}),el('p',{text:i.result.explanation||''}));
-  box.append(index<a.items.length-1?action('Câu tiếp theo →',()=>showAttempt(a,index+1),true):action('Xem kết quả',async()=>showAttempt(await request('/attempts/'+a.id+'/finish','POST')),true));
+  box.append(enterAction(index<a.items.length-1?action('Câu tiếp theo →',()=>showAttempt(a,index+1),true):action('Xem kết quả',async()=>showAttempt(await request('/attempts/'+a.id+'/finish','POST')),true)));
  }else{
   const controls=el('div',{class:'quiz-choices'});
-  const check=action('Kiểm tra',async()=>{if(!selection.trim()){notice('Con chọn hoặc nhập một câu trả lời trước nhé.');return;}prepareAnswerSound();const checked=await request('/attempts/'+a.id+'/answers','POST',{item_id:i.id,value:selection,lock:true});const answerResult=checked.items.find(item=>item.id===i.id)?.result;if(answerResult&&typeof answerResult.correct==='boolean')playAnswerSound(answerResult.correct);await showAttempt(checked,index);},true);
+  const check=enterAction(action('Kiểm tra',async()=>{if(!selection.trim()){notice('Con chọn hoặc nhập một câu trả lời trước nhé.');return;}prepareAnswerSound();const checked=await request('/attempts/'+a.id+'/answers','POST',{item_id:i.id,value:selection,lock:true});const answerResult=checked.items.find(item=>item.id===i.id)?.result;if(answerResult&&typeof answerResult.correct==='boolean')playAnswerSound(answerResult.correct);await showAttempt(checked,index);},true));
   if(['choice','listening'].includes(q.type))for(const [n,option]of q.options.entries()){
    const radio=el('input',{type:'radio',name:'answer',value:option});radio.checked=selection===option;
    const label=el('label',{class:'quiz-option'+(radio.checked?' selected':'')},[radio,el('span',{class:'option-letter',text:String.fromCharCode(65+n)}),el('span',{text:option})]);

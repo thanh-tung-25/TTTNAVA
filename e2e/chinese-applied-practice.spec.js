@@ -30,6 +30,14 @@ test('teacher fill waits for Chinese IME composition and grades the committed wo
  await input.evaluate(node=>{node.value='老师';node.dispatchEvent(new CompositionEvent('compositionend',{bubbles:true,data:'老师'}));});
  await page.getByRole('button',{name:'Kiểm tra',exact:true}).click();await expect(page.locator('.applied-feedback')).toContainText('Đúng rồi!');
 });
+test('pressing Enter after a checked applied answer continues the round',async({page})=>{
+ await mock(page,0,1,titles[0],{topic:'Chào hỏi',tasks:[{type:'fill',prompt:'我___。',answer:'是',explanation:'用“是”。'},{type:'fill',prompt:'你___吗？',answer:'好',explanation:'用“好”。'}]});
+ await page.route('**/api/v1/experience/study-sessions**',route=>route.fulfill({json:{data:{id:'session',required:2,reward:{earned:0,reason:'already_rewarded'}}}}));
+ await page.goto(origin+'/pages/student/chinese/?set=sample&mode=apply');await page.getByRole('button',{name:'Điền từ',exact:true}).click();
+ const input=page.getByRole('textbox',{name:'Từ cần điền'});
+ await input.fill('是');await input.press('Enter');await expect(page.locator('.applied-feedback')).toContainText('Đúng rồi!');
+ await page.keyboard.press('Enter');await expect(page.locator('.quiz-position')).toHaveText('Điền từ · 2/2');
+});
 
 let server,origin;
 const titles=['你好','你叫什么名字','很高兴认识你','你去哪儿','你要吃什么','你在哪儿工作','中国银行在哪儿','你的生日是几月几号','你喜欢中国电影还是美国电影','你家有几口人'];

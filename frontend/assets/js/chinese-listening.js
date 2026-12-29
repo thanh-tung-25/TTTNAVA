@@ -2,6 +2,7 @@ import {el,isKorean} from './chinese-common.js';
 import {questionAudio,withChoiceAudio,stopQuestionAudio} from './question-audio.js';
 import {uniqueStudyWords,shuffleStudy} from './chinese-study-variety.js';
 import {studyReward} from './study-reward.js';
+import {enterAction} from './enter-action.js';
 
 export function listeningStages(words,size=10){
  const unique=uniqueStudyWords(words).filter(i=>(i.data.korean||i.data.hanzi)&&i.data.meaning);
@@ -24,7 +25,7 @@ export function listeningPractice(host,words,setId){
    ]);map.append(tile);
   }
   const state=sessions.get(selected),done=state?.index===stages[selected].length;
-  app.append(el('div',{class:'listening-start'},[el('p',{text:'Chặng '+(selected+1)+' · '+stages[selected].length+' từ'}),button((done?'Luyện lại':state?'Tiếp tục':'Bắt đầu')+' chặng '+(selected+1),()=>start(),true)]),map,el('p',{class:'listening-note',text:'Hoàn thành mỗi chặng nhận +1 kim cương, một lần mỗi ngày. Chỉ phát âm thanh khi bạn bấm nghe.'}));
+  app.append(el('div',{class:'listening-start'},[el('p',{text:'Chặng '+(selected+1)+' · '+stages[selected].length+' từ'}),enterAction(button((done?'Luyện lại':state?'Tiếp tục':'Bắt đầu')+' chặng '+(selected+1),()=>start(),true))]),map,el('p',{class:'listening-note',text:'Hoàn thành mỗi chặng nhận +1 kim cương, một lần mỗi ngày. Chỉ phát âm thanh khi bạn bấm nghe.'}));
  }
  function start(restart=false){
   let state=sessions.get(selected);
@@ -36,7 +37,7 @@ export function listeningPractice(host,words,setId){
   if(state.index===state.deck.length){showResult();return;}
   const item=state.deck[state.index],status=el('p',{role:'status','aria-live':'polite'}),choices=el('div',{class:'hub-listen-options'}),seen=new Set([item.data.meaning]);
   const distractors=shuffleStudy(all.filter(i=>i.id!==item.id&&i.data.meaning!==item.data.meaning)).filter(i=>{if(seen.has(i.data.meaning))return false;seen.add(i.data.meaning);return true;}).slice(0,3),options=shuffleStudy([item,...distractors]);
-  const next=button('Câu tiếp theo',()=>{state.index++;state.answer=null;showQuestion();},true);next.hidden=state.answer===null;
+  const next=enterAction(button('Câu tiếp theo',()=>{state.index++;state.answer=null;showQuestion();},true));next.hidden=state.answer===null;
   const feedback=()=>{status.textContent=(state.answer===item.id?'Đúng rồi! ':'Chưa đúng. ')+(item.data.korean||item.data.hanzi)+' · '+(item.data.romanization||item.data.pinyin||'')+' · '+item.data.meaning;};
   for(const [n,option]of options.entries()){
    const answer=button(option.data.meaning,()=>{
@@ -53,7 +54,8 @@ export function listeningPractice(host,words,setId){
  }
  function showResult(){
   const state=sessions.get(selected);
-  app.replaceChildren(el('section',{class:'hub-card listening-result'},[el('img',{src:korean?'/assets/images/mascot-bunny.svg':'/assets/images/mascot-panda.svg',width:100,height:110,alt:''}),el('h3',{text:'Hoàn thành chặng '+(selected+1)+'!'}),el('p',{text:state.score+'/'+state.deck.length+' câu đúng'}),el('div',{class:'listening-result-actions'},[button('Về các chặng',showStages),button('Luyện lại chặng này',()=>start(true),true),...(selected<stages.length-1?[button('Chặng tiếp theo',()=>{selected++;showStages();})]:[])])]));
+  const back=button('Về các chặng',showStages),nextStage=selected<stages.length-1?enterAction(button('Chặng tiếp theo',()=>{selected++;showStages();})):enterAction(back);
+  app.replaceChildren(el('section',{class:'hub-card listening-result'},[el('img',{src:korean?'/assets/images/mascot-bunny.svg':'/assets/images/mascot-panda.svg',width:100,height:110,alt:''}),el('h3',{text:'Hoàn thành chặng '+(selected+1)+'!'}),el('p',{text:state.score+'/'+state.deck.length+' câu đúng'}),el('div',{class:'listening-result-actions'},[back,button('Luyện lại chặng này',()=>start(true),true),...(selected<stages.length-1?[nextStage]:[])])]));
   app.querySelector('.listening-result').append(state.reward.node);state.reward.finish();
  }
  showStages();

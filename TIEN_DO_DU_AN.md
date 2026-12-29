@@ -139,9 +139,9 @@ Chính sách cuối đã thống nhất là **theo từng khóa học**:
 - Đã đồng bộ cách trình bày nhóm đăng ký cũ sang quyền miễn phí theo chính sách đã chốt; không tạo giao dịch tiền giả và không sửa lịch sử thanh toán MoMo thật thành miễn phí.
 - Đã sửa lối đăng ký để học sinh có thể nhận khóa khi đang có đợt miễn phí.
 - Đã gỡ luồng QR ngân hàng/chuyển khoản và duyệt thanh toán thủ công cũ khỏi luồng sử dụng hiện tại; bản ghi cũ vẫn được giữ để xem lịch sử.
-- Từ 29/12/2026 bổ sung **QR MoMo cá nhân thủ công (`momo_qr_manual`)** song song MoMo Business API: migration `060_momo_qr_manual.sql` (MySQL local/test đã chạy; PostgreSQL production chưa áp dụng), service/route/UI riêng cho học sinh và admin, cấu hình QR trong tab **QR MoMo** (chỉ admin tổng, mặc định tắt), admin đối soát và xác nhận/từ chối thủ công, chống trùng giao dịch/cấp quyền hai lần, lưu lịch sử thao tác. Chưa cấu hình ảnh QR/bật trên production. 11 test `course-momo-qr.test.js` đã pass.
+- Từ 29/12/2026 bổ sung **QR MoMo cá nhân thủ công (`momo_qr_manual`)** song song MoMo Business API: migration `060_momo_qr_manual.sql` (MySQL local/test và PostgreSQL production `ttnava_stage` đã chạy ngày 29/12/2026; `deploymentCheck` `ready=true`; lần deploy `d886a1a` fail ở build do lúc đó DB chưa migrate nên cần redeploy), service/route/UI riêng cho học sinh và admin, cấu hình QR trong tab **QR MoMo** (chỉ admin tổng, mặc định tắt), admin đối soát và xác nhận/từ chối thủ công, chống trùng giao dịch/cấp quyền hai lần, lưu lịch sử thao tác. Chưa cấu hình ảnh QR MoMo mới/bật trên production (DB đang giữ ảnh QR ngân hàng cũ). 11 test `course-momo-qr.test.js` đã pass.
 
-MoMo Business đã có màn hình nhập thông tin kết nối, checkout và IPN xác thực chữ ký; việc xác nhận thanh toán và cấp quyền được xử lý trên máy chủ. **Tại lần kiểm tra chỉ đọc khi lập tài liệu này, chưa có tài khoản MoMo Business được cấu hình.** Chủ web còn phải nhập tài khoản MoMo for Business (hoặc chạy migration 060 PostgreSQL, cấu hình QR MoMo cá nhân trong Admin) và xác nhận luồng thanh toán thật trước khi coi phần vận hành thanh toán là hoàn tất.
+MoMo Business đã có màn hình nhập thông tin kết nối, checkout và IPN xác thực chữ ký; việc xác nhận thanh toán và cấp quyền được xử lý trên máy chủ. **Tại lần kiểm tra chỉ đọc khi lập tài liệu này, chưa có tài khoản MoMo Business được cấu hình.** Chủ web còn phải nhập tài khoản MoMo for Business (hoặc redeploy Vercel sau migration 060 và cấu hình QR MoMo cá nhân trong Admin) và xác nhận luồng thanh toán thật trước khi coi phần vận hành thanh toán là hoàn tất.
 
 Tài liệu: [Khóa học, miễn phí và MoMo](docs/courses.md), [QR MoMo cá nhân thủ công](docs/momo-qr-manual.md), [Báo cáo kiểm toán thanh toán](docs/payment-system-audit.md). Đọc phần chính sách mới ở đầu tài liệu khóa học; các phần QR ngân hàng/duyệt tay ở phía sau là lịch sử.
 
@@ -186,7 +186,7 @@ Tài liệu: [Kiến trúc](docs/architecture.md), [API](docs/api.md), [Chuyển
 
 | Việc | Trạng thái và bước tiếp theo |
 | --- | --- |
-| Kết nối MoMo thật | MoMo Business: chờ chủ web cấu hình tài khoản; chưa ghi nhận giao dịch thật thành công trong đợt tổng hợp này. QR MoMo cá nhân: còn chạy migration 060 PostgreSQL, tải ảnh QR/người nhận và bật trong tab QR MoMo, thử giao dịch thật nhỏ. |
+| Kết nối MoMo thật | MoMo Business: chờ chủ web cấu hình tài khoản; chưa ghi nhận giao dịch thật thành công trong đợt tổng hợp này. QR MoMo cá nhân: đã chạy migration 060 PostgreSQL; còn redeploy Vercel, tải ảnh QR MoMo mới/người nhận và bật trong tab QR MoMo, thử giao dịch thật nhỏ. |
 | Xóa tài khoản cũ không có Gmail | Chưa có bằng chứng hoàn tất trong hồ sơ đã đọc; cần đối chiếu lại phạm vi trước bất kỳ thao tác xóa nào. |
 | Gửi OTP/quên mật khẩu ngoài thực tế | Code đã có; tiếp tục theo dõi việc nhận mail thật, lỗi gửi và hạn mức bằng tài khoản được phép thử. |
 | Chất lượng nhận dạng viết tay | Đã lên web; cần thêm phản hồi trên nét viết và điện thoại thực tế, không chỉ dữ liệu nét tham chiếu. |

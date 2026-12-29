@@ -232,7 +232,7 @@ Nhóm người dùng cũ được hiển thị theo chính sách miễn phí đ�
 
 Luồng QR ngân hàng/chuyển khoản và duyệt thanh toán thủ công cũ đã ngừng sử dụng; lịch sử cũ được giữ để đối chiếu. Từ 29/12/2026, bên cạnh MoMo Business API có thêm luồng **QR MoMo cá nhân thủ công (`momo_qr_manual`)**: đơn có mã `MQR` + 10 hex và hạn 24 giờ; học sinh gửi xác nhận chuyển tiền, admin có quyền xác nhận/từ chối trong transaction, chống dùng trùng mã giao dịch, chống cấp quyền hai lần, có audit đầy đủ; đơn `pending` quá hạn tự hết hạn, đơn đã `submitted` có thể xác nhận muộn và gắn cờ. Việc hết quyền học không xóa bài làm đã có.
 
-**Trạng thái vận hành:** code MoMo Business và màn hình cấu hình đã có; snapshot kiểm tra chỉ đọc ngày 23/11 chưa có tài khoản MoMo Business đang dùng. Với QR MoMo cá nhân, migration `060_momo_qr_manual.sql` đã chạy trên MySQL local/test và 11 test `course-momo-qr.test.js` đã pass; **chưa áp dụng migration 060 trên PostgreSQL production** và **chưa tải ảnh QR/nhập người nhận/bật trên production** (mặc định `enabled=0`). Chủ web còn phải thực hiện các bước thủ công (migration production, cấu hình QR trong tab **QR MoMo**, thử giao dịch thật nhỏ và đối soát) trước khi dùng thật. Báo cáo này không khẳng định đã nghiệm thu thanh toán tiền thật.
+**Trạng thái vận hành:** code MoMo Business và màn hình cấu hình đã có; snapshot kiểm tra chỉ đọc ngày 23/11 chưa có tài khoản MoMo Business đang dùng. Với QR MoMo cá nhân, migration `060_momo_qr_manual.sql` đã chạy trên MySQL local/test, **đã áp dụng trên PostgreSQL production ngày 29/12/2026** (`deploymentCheck` `ready=true`; lần deploy `d886a1a` trước đó fail ở bước build do chưa migrate nên cần redeploy) và 11 test `course-momo-qr.test.js` đã pass. Trên production **chưa cấu hình ảnh QR MoMo/người nhận/bật** (`enabled=0`; DB đang giữ ảnh QR ngân hàng cũ nên cần tải ảnh QR MoMo mới thay thế). Chủ web còn phải thực hiện các bước thủ công (redeploy, cấu hình QR trong tab **QR MoMo**, thử giao dịch thật nhỏ và đối soát) trước khi dùng thật. Báo cáo này không khẳng định đã nghiệm thu thanh toán tiền thật.
 
 Xem [Khóa học và MoMo](docs/courses.md) và hướng dẫn chi tiết [QR MoMo cá nhân thủ công](docs/momo-qr-manual.md); các mô tả QR ngân hàng/duyệt tay phía sau tài liệu khóa học là lịch sử.
 
@@ -323,7 +323,7 @@ Nếu máy chưa có Chromium, cài bằng `npx playwright install chromium` tr�
 
 | Việc | Trạng thái cần theo dõi |
 | --- | --- |
-| MoMo thật | MoMo Business: nhập tài khoản/khóa kết nối và xác nhận thanh toán thực tế. QR MoMo cá nhân: chạy migration 060 trên PostgreSQL production, tải ảnh QR + tên người nhận + bật trong tab **QR MoMo**, thử giao dịch thật nhỏ và đối soát trước khi dùng thật. |
+| MoMo thật | MoMo Business: nhập tài khoản/khóa kết nối và xác nhận thanh toán thực tế. QR MoMo cá nhân: đã chạy migration 060 trên PostgreSQL production; còn redeploy Vercel (deploy trước fail do thiếu migration), tải ảnh QR MoMo mới thay ảnh cũ + tên người nhận + bật trong tab **QR MoMo**, thử giao dịch thật nhỏ và đối soát trước khi dùng thật. |
 | Mail đăng ký/quên mật khẩu | Theo dõi gửi/nhận thật, lỗi nhà cung cấp và hạn mức theo cấu hình đang dùng. |
 | Tài khoản cũ không Gmail | Chưa đủ hồ sơ hoàn tất; cần xác định đúng phạm vi trước thao tác xóa. |
 | Chất lượng nội dung | Giáo viên rà soát kiến thức, ví dụ và câu tự biên soạn theo từng bài. |

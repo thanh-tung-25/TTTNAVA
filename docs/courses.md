@@ -12,7 +12,7 @@
 - **Hết hạn/xác nhận muộn**: đơn `pending` quá 24 giờ tự chuyển `expired` và order `cancelled`; đơn đã `submitted` quá hạn vẫn được xác nhận muộn và gắn `late_confirmed`.
 - **Phân quyền**: cấu hình QR chỉ `super` admin; danh sách/duyệt/từ chối dùng `requireAdminScope('chinese')` + `requireAdmin` + `courseReviewCondition(admin)` (admin tổng và admin Tiếng Trung trong phạm vi khóa được phân).
 - **Không cần biến môi trường mới cho QR cá nhân**. Các biến `PAYMENT_CONFIG_ENCRYPTION_KEY`, `APP_ORIGIN` vẫn chỉ phục vụ MoMo Business API và đã được chú thích trong `backend/.env.example`.
-- **Trạng thái triển khai**: migration 060 đã chạy trên MySQL local/test; **chưa chạy trên PostgreSQL production** và **chưa cấu hình ảnh QR/bật trên production** (mặc định `enabled=0`, chờ admin tổng cấu hình thủ công). Test `backend/tests/course-momo-qr.test.js` gồm 11 test đã pass trên MySQL test.
+- **Trạng thái triển khai**: migration 060 đã chạy trên MySQL local/test và **đã áp dụng trên PostgreSQL production (`ttnava_stage`) ngày 29/12/2026** (`deploymentCheck` đã `ready=true`); cần redeploy lại Vercel vì lần deploy trước thất bại khi DB chưa migrate. **Chưa cấu hình ảnh QR MoMo/bật trên production** (`enabled=0`, `receiver_name` trống; DB đang giữ ảnh QR ngân hàng cũ nên admin tổng cần tải ảnh QR MoMo mới thay thế rồi mới bật). Test `backend/tests/course-momo-qr.test.js` gồm 11 test đã pass trên MySQL test.
 
 ## MoMo và đợt học miễn phí (18/11/2026)
 

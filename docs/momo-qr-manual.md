@@ -13,7 +13,7 @@ Tài liệu này mô tả phương thức thanh toán **QR MoMo cá nhân thủ 
 | `backend/src/services/course-momo-qr.js` | Toàn bộ nghiệp vụ QR cá nhân: cấu hình QR, tạo/gửi/hủy đơn, hết hạn, đối soát, xác nhận/từ chối, cấp quyền và audit. |
 | `backend/src/routes/courses.js` | Route học sinh/admin cho QR, upload ảnh QR, mở rộng `/payment-status`, `/admin/pending-count`, lịch sử đơn. |
 | `backend/sql/migrations/060_momo_qr_manual.sql` | Migration MySQL: mở rộng `course_payment_qr`, tạo `course_momo_qr_payments` và `course_momo_qr_events`. |
-| `backend/sql/postgres/060_momo_qr_manual.sql` | Migration PostgreSQL tương ứng (chưa chạy trên production tại thời điểm bàn giao). |
+| `backend/sql/postgres/060_momo_qr_manual.sql` | Migration PostgreSQL tương ứng (đã áp dụng trên production `ttnava_stage` ngày 29/12/2026). |
 | `backend/src/services/course-order-history.js` | Join thêm dữ liệu QR (`qr_*`) vào lịch sử đơn học sinh/admin; không đổi cách hiển thị đơn MoMo API hoặc đơn miễn phí cũ. |
 | `backend/src/services/deployment-check.js` | Yêu cầu 3 bảng/cột mới khi kiểm tra triển khai. |
 | `frontend/assets/js/course-checkout.js` | Checkout chọn MoMo QR cá nhân, hiển thị QR/mã đơn/số tiền/hướng dẫn, gửi tên người chuyển, chờ xác nhận và polling trạng thái. |
@@ -47,9 +47,11 @@ Migration `060_momo_qr_manual.sql` đã được áp dụng thành công trên `
 
 ### 2.2. PostgreSQL / Supabase production
 
-**Trạng thái tại bàn giao:** file `backend/sql/postgres/060_momo_qr_manual.sql` đã được tạo nhưng **chưa chạy trên production**. Không chạy file MySQL cho PostgreSQL.
+**Trạng thái:** migration `060_momo_qr_manual.sql` **đã được áp dụng thành công trên PostgreSQL production (`ttnava_stage`) ngày 29/12/2026**: đã ghi `schema_migrations`, có đủ 2 bảng `course_momo_qr_payments`/`course_momo_qr_events` và 4 cột mới của `course_payment_qr`; `deploymentCheck()` trả `ready: true`, `missing: []`. Không chạy file MySQL cho PostgreSQL.
 
-Quy trình triển khai an toàn:
+> **Lý do lần deploy ngày 29/12/2026 bị lỗi:** bước build Vercel của `backend/scripts/build-vercel.mjs` gọi `deploymentCheck()` và dừng ngay nếu database thiếu bảng/cột. Khi đó production chưa có migration 060 nên deploy thất bại (production vẫn chạy bản cũ `2f19545`, chưa nhận bản `d886a1a`). Sau khi áp dụng migration 060, cần **redeploy** lại trên Vercel (Retry/Redeploy hoặc push commit mới) để bản mới lên production.
+
+Quy trình triển khai an toàn (giữ làm hướng dẫn cho môi trường mới/khôi phục):
 
 1. Sao lưu database theo quy trình hiện hành.
 2. Chạy nội dung `backend/sql/postgres/060_momo_qr_manual.sql` vào đúng schema ứng dụng (`ttnava_stage`), tốt nhất trong một transaction với `search_path` đúng schema. Ví dụ với `psql`:
@@ -225,15 +227,15 @@ npm --prefix backend test -- --run tests/course-momo-qr.test.js tests/admin-scop
 
 Kết quả: **4 file, 26 test pass**. Một số bộ cũ `tests/course-payment.test.js` và `tests/chinese-enrollment-review.test.js` vẫn lỗi/stale từ trước thay đổi này (gọi route `payment-qr` cũ đã gỡ hoặc gửi payload cũ không còn khớp schema strict của MoMo Business); không phải hồi quy do QR cá nhân.
 
-**Chưa chạy:** kiểm thử trình duyệt/E2E UI thật cho luồng QR học sinh + admin, kiểm thử với PostgreSQL thực tế, và giao dịch tiền thật. Cần thực hiện các bước thủ công dưới đây sau khi cấu hình.
+Đã kiểm tra thêm trên PostgreSQL production: `deploymentCheck()` trả `ready: true` (`missing: []`) và mô phỏng `build-vercel.mjs` với `VERCEL=1` chạy thành công sau migration 060. **Chưa chạy:** kiểm thử trình duyệt/E2E UI thật cho luồng QR học sinh + admin và giao dịch tiền thật. Cần thực hiện các bước thủ công dưới đây sau khi cấu hình.
 
 ## 9. Checklist triển khai và vận hành
 
 ### 9.1. Việc bắt buộc trước khi dùng thật
 
-- [ ] Chạy migration `060_momo_qr_manual.sql` trên PostgreSQL/Supabase production (mục 2.2) hoặc MySQL production nếu dùng MySQL.
-- [ ] Deploy backend + frontend mới; kiểm tra `deployment-check` xanh.
-- [ ] Đăng nhập admin tổng vào tab **QR MoMo**, tải ảnh QR MoMo cá nhân thật, nhập tên người nhận, SĐT, hướng dẫn và tích **Bật**, lưu.
+- [x] Chạy migration `060_momo_qr_manual.sql` trên PostgreSQL/Supabase production (`ttnava_stage`, ngày 29/12/2026; `deploymentCheck` đã xanh).
+- [ ] Redeploy backend + frontend mới lên Vercel (lần deploy `d886a1a` đã fail vì chưa migration); kiểm tra `/api/v1/health` và `/assets/build-info.json` cùng release mới.
+- [ ] Đăng nhập admin tổng vào tab **QR MoMo**, **tải ảnh QR MoMo cá nhân mới thay ảnh QR ngân hàng cũ đang có sẵn trong DB** (production hiện có 1 dòng `course_key='default'` với ảnh cũ ~165 KB), nhập tên người nhận, SĐT, hướng dẫn và tích **Bật**, lưu.
 - [ ] Kiểm tra học sinh thấy đúng ảnh QR, số tiền, mã đơn, thông tin người nhận trên máy tính và điện thoại.
 - [ ] Thực hiện một giao dịch thật nhỏ (hoặc môi trường staging) để kiểm tra quy trình gửi tên người chuyển → admin thấy đơn → nhập đúng mã giao dịch/số tiền → xác nhận → quyền học mở đúng một lần → lịch sử/audit đúng. Không dùng giao dịch giả để mở quyền trên production.
 - [ ] Kiểm tra từ chối kèm lý do và hủy đơn ở giao diện thực tế.

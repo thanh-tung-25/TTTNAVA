@@ -7,7 +7,7 @@
 - **Giới hạn kiểm tra:**
   - Không gọi API thật của MoMo (không có credentials và không phát sinh giao dịch tiền thật).
   - Tại thời điểm kiểm toán ban đầu, MySQL local chưa chạy; trong đợt triển khai QR MoMo cá nhân, MySQL local/test (`127.0.0.1:3306`) đã chạy migration 060 và test tự động.
-  - Có truy vấn **chỉ đọc** tới PostgreSQL production (`ttnava_stage` trên Supabase) để kiểm tra sự tồn tại của bảng và đếm bản ghi; không đọc/không in thông tin bí mật. **Chưa chạy migration 060 và chưa cấu hình QR trên production.**
+  - Có truy vấn **chỉ đọc** tới PostgreSQL production (`ttnava_stage` trên Supabase) để kiểm tra sự tồn tại của bảng và đếm bản ghi; không đọc/không in thông tin bí mật. **Migration 060 đã áp dụng trên PostgreSQL production ngày 29/12/2026** (`deploymentCheck` `ready=true`); **chưa cấu hình ảnh QR MoMo/người nhận/bật** và chưa chạy E2E UI/giao dịch thật.
 
 ---
 
@@ -17,8 +17,8 @@
 | --- | --- |
 | Luồng thanh toán hiện tại | **MoMo for Business API** (`captureWallet`) + **IPN** + **đối chiếu query** được giữ nguyên; **bổ sung QR MoMo cá nhân thủ công (`momo_qr_manual`)** tách riêng service/bảng/UI, không tự động xác nhận. Luồng QR ngân hàng/chuyển khoản cũ đã bị gỡ khỏi code/UI hiện tại (dữ liệu cũ giữ lại). |
 | Mức độ hoàn thiện code | MoMo Business: backend/schema/frontend/cấu hình mã hóa/cấp quyền/chống trùng đã có. QR MoMo cá nhân: backend, schema, frontend học sinh/admin, chống gian lận/trùng, audit và test tự động đã có trên MySQL; chưa kiểm thử E2E UI/PostgreSQL thực tế. |
-| Cấu hình thực tế | Trên production (trước khi chạy migration 060): `course_momo_settings` **0 bản ghi**, `course_momo_payments` **0 bản ghi**, `course_orders` chỉ có **27 đơn `approved` cũ**. Migration `060_momo_qr_manual.sql` đã chạy trên MySQL local/test nhưng **chưa chạy trên PostgreSQL production**; QR cá nhân mặc định `enabled=0` và **chưa được cấu hình ảnh/người nhận/bật**. |
-| Hệ quả vận hành | MoMo Business vẫn chưa sẵn sàng (`503 MOMO_NOT_READY`) cho tới khi có credentials. QR MoMo cá nhân sẽ sẵn sàng sau khi admin tổng tải ảnh QR, nhập tên người nhận và bật trong tab **QR MoMo**; trước đó `momo_qr_manual.ready=false`. |
+| Cấu hình thực tế | Trên production (trước khi chạy migration 060): `course_momo_settings` **0 bản ghi**, `course_momo_payments` **0 bản ghi**, `course_orders` chỉ có **27 đơn `approved` cũ**. Migration `060_momo_qr_manual.sql` đã chạy trên MySQL local/test và **đã áp dụng trên PostgreSQL production (`ttnava_stage`) ngày 29/12/2026** (bảng `course_momo_qr_payments`/`course_momo_qr_events` và 4 cột mới tồn tại, `deploymentCheck` `ready=true`). QR cá nhân vẫn `enabled=0`, `receiver_name` trống (chưa cấu hình); DB đang có sẵn 1 dòng `course_payment_qr` khóa `default` chứa ảnh QR ngân hàng cũ (~165 KB) cần được thay bằng ảnh QR MoMo mới trước khi bật. |
+| Hệ quả vận hành | MoMo Business vẫn chưa sẵn sàng (`503 MOMO_NOT_READY`) cho tới khi có credentials. QR MoMo cá nhân sẽ sẵn sàng sau khi admin tổng tải ảnh QR MoMo, nhập tên người nhận và bật trong tab **QR MoMo**; trước đó `momo_qr_manual.ready=false`. Deploy `d886a1a` ngày 29/12/2026 đã thất bại ở bước build Vercel vì `deploymentCheck()` chạy trước khi migration 060 được áp dụng; cần redeploy lại. |
 | Kiểm thử | Đã thêm `backend/tests/course-momo-qr.test.js` gồm **11 test pass** trên MySQL test (`kids_learning_test`) sau migration 060. Chạy cùng `admin-scopes`, `learning-support`, `page-local-assets`: **26 test pass**. Hai bộ cũ `course-payment.test.js`, `chinese-enrollment-review.test.js` vẫn stale/fail từ HEAD do gọi route/payload cũ, không do thay đổi QR mới. |
 | Chuyển sang QR MoMo cá nhân | **Đã triển khai Phương án C (song song):** giữ nguyên MoMo Business API, thêm provider/luồng `momo_qr_manual` với mã đơn duy nhất, hạn 24 giờ, học sinh gửi xác nhận + admin đối soát thủ công, chống gian lận/trùng, audit đầy đủ. Việc còn lại là chạy migration PostgreSQL production, cấu hình QR trong Admin, kiểm thử thực tế và cân nhắc điều khoản/hạn mức ví MoMo cá nhân. |
 
@@ -324,7 +324,7 @@ Cơ chế phân quyền đọc:
 
 - **Test MoMo Business vẫn còn thiếu** (unit/integration mock `fetch`/HMAC/IPN/query/settle, E2E UI). Đã có test QR MoMo cá nhân (11 test, gồm một test hồi quy MoMo Business cơ bản). Hai bộ cũ `course-payment.test.js`, `chinese-enrollment-review.test.js` vẫn tham chiếu route/payload cũ và fail từ HEAD → cần cập nhật hoặc loại bỏ khỏi bộ test hiện hành.
 - **Chưa kiểm chứng thực tế với MoMo** (create, response signature, IPN payload, query, redirect, refund) vì chưa có credentials.
-- **QR MoMo cá nhân chưa kiểm thử E2E UI thật/PostgreSQL thực tế/giao dịch tiền thật**, và **chưa chạy migration 060 trên PostgreSQL production**.
+- **QR MoMo cá nhân chưa kiểm thử E2E UI thật/giao dịch tiền thật** và **chưa được cấu hình ảnh QR/người nhận/bật trên production**; migration 060 đã áp dụng trên PostgreSQL production ngày 29/12/2026 và `deploymentCheck` đã `ready=true`, nhưng cần **redeploy Vercel** (lần deploy `d886a1a` fail do DB chưa migrate lúc build).
 - **Chữ ký phản hồi query chưa được verify**; create response signature không bắt buộc phải có.
 - **Không có chế độ test end-to-end**: sandbox bị chặn ở mọi bước tạo đơn/IPN/settle.
 - **Chưa có job nền đối soát/đóng đơn pending**; phụ thuộc IPN hoặc người dùng/admin bấm kiểm tra.
@@ -340,7 +340,7 @@ Cơ chế phân quyền đọc:
 - **Chưa có giao dịch MoMo nào**: `course_momo_payments` rỗng; 27 đơn `course_orders` đều là đơn `approved` cũ từ luồng thủ công.
 - **Chưa có `PAYMENT_CONFIG_ENCRYPTION_KEY` riêng** trong các file env hiện có → dùng fallback `JWT_SECRET`. Khuyến nghị đặt biến riêng và giữ cố định. Biến này đã được chú thích trong `backend/.env.example`; không bắt buộc cho QR MoMo cá nhân.
 - **Chưa có `APP_ORIGIN` tường minh trong `.env.vercel`** (cần xác nhận biến môi trường trên Vercel dashboard đang là domain HTTPS chính xác; nếu không, fallback `VERCEL_PROJECT_PRODUCTION_URL`/`VERCEL_URL` được dùng). Không bắt buộc cho QR MoMo cá nhân.
-- **QR MoMo cá nhân trên production chưa được cấu hình:** chưa chạy migration `060_momo_qr_manual.sql` bản PostgreSQL, chưa upload ảnh QR, chưa nhập tên người nhận/SĐT/hướng dẫn, `enabled` mặc định `0`. Cần admin tổng thực hiện trong tab **QR MoMo** sau khi migrate.
+- **QR MoMo cá nhân trên production chưa được cấu hình:** migration `060_momo_qr_manual.sql` đã chạy trên PostgreSQL production ngày 29/12/2026, nhưng chưa upload ảnh QR MoMo mới (đang là ảnh QR ngân hàng cũ), chưa nhập tên người nhận/SĐT/hướng dẫn, `enabled=0`. Cần redeploy Vercel rồi admin tổng cấu hình trong tab **QR MoMo**.
 - **Chưa cấu hình IPN URL trong MoMo Business** (chỉ có URL hiển thị ở admin: `https://<domain>/api/v1/payments/momo/ipn`; cần khai báo/đối chiếu trên cổng MoMo khi có tài khoản).
 - **Chưa cấu hình giá/thời hạn cho mọi khóa?** Code kiểm tra runtime: khóa có `price_vnd` null hoặc ngoài 1.000–50.000.000đ sẽ không checkout được; cần rà soát dữ liệu `courses` trên production trước khi bật MoMo (không nằm trong phạm vi truy vấn đếm đã thực hiện, nên kiểm tra lại khi cấu hình).
 
@@ -537,7 +537,7 @@ Khó khăn/rủi ro chính:
 - `course_momo_qr_payments`: `order_id` PK/FK `course_orders`, `order_code` UNIQUE, `state` (`pending`/`submitted`/`approved`/`rejected`/`cancelled`/`expired`), `payer_name`, `expires_at`, `submitted_at`, `transaction_id` UNIQUE, `received_amount_vnd`, `confirmed_by`/`confirmed_at`, `rejected_by`/`rejected_at`/`rejection_reason`, `late_confirmed`, `created_at`/`updated_at`.
 - `course_momo_qr_events`: lịch sử thao tác theo đơn (`order_id`, `actor_id`, `action`, `note`, `created_at`).
 - **MySQL:** migration 060 đã chạy thành công trên `kids_learning_test` và DB local `kids_learning`; `schema_migrations` có 60 file.
-- **PostgreSQL production:** file SQL đã sẵn sàng nhưng **chưa chạy**. Quy trình và câu lệnh kiểm tra nằm ở mục 2 của [momo-qr-manual.md](momo-qr-manual.md). `deployment-check.js` đã yêu cầu 2 bảng mới và cột `course_payment_qr.enabled`.
+- **PostgreSQL production:** đã áp dụng `backend/sql/postgres/060_momo_qr_manual.sql` vào schema `ttnava_stage` ngày 29/12/2026 (trong transaction, có ghi `schema_migrations`). Đã xác nhận đủ 2 bảng mới, 4 cột mới của `course_payment_qr`, `deploymentCheck()` `ready=true`/`missing=[]`, và mô phỏng `build-vercel.mjs` với `VERCEL=1` trên DB production thành công. Lần deploy `d886a1a` trước đó thất bại ở bước build Vercel do `deploymentCheck()` chạy khi DB chưa migrate; cần redeploy. Quy trình và câu lệnh kiểm tra nằm ở mục 2 của [momo-qr-manual.md](momo-qr-manual.md).
 
 ### 9.3. Route/API bổ sung
 

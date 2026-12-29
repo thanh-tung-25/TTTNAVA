@@ -3,6 +3,7 @@
 import { koreanTextbookQuestions } from './korean-textbook-questions.js';
 import { koreanTextbookVocabulary } from './korean-textbook-vocab.js';
 import { buildBook2LessonContent } from './korean-book2/index.js';
+import { buildBook3LessonContent } from './korean-book3/index.js';
 
 const words = [
 // Book 1 — Sơ cấp 1
@@ -196,6 +197,11 @@ export function buildKoreanCourseContent(lessons) {
     if (lesson.book === 2) {
       const authored = buildBook2LessonContent(lesson.position);
       if (!authored) throw new Error(`Missing authored Book 2 content for ${id}.`);
+      return { ...authored, lessonId: id };
+    }
+    if (lesson.book === 3) {
+      const authored = buildBook3LessonContent(lesson.position);
+      if (!authored) throw new Error(`Missing authored Book 3 content for ${id}.`);
       return { ...authored, lessonId: id };
     }
     const context = lesson.title;

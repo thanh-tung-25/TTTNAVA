@@ -262,7 +262,7 @@
     book: 3,
     level: 2,
     position: 8,
-    title: "Sai sót, lỗi lầm",
+    title: "Sai sót và lỗi lầm",
     korean: "실수",
   },
   {
@@ -283,7 +283,7 @@
     book: 3,
     level: 2,
     position: 11,
-    title: "Nỗi lo âu, trăn trở",
+    title: "Nỗi lo và trăn trở",
     korean: "고민",
   },
   {
@@ -297,14 +297,14 @@
     book: 3,
     level: 2,
     position: 13,
-    title: "Hy vọng, ước mơ",
+    title: "Hy vọng và ước mơ",
     korean: "희망",
   },
   {
     book: 3,
     level: 2,
     position: 14,
-    title: "Phim điện ảnh và phim truyền hình",
+    title: "Phim ảnh và truyền hình",
     korean: "영화와 드라마",
   },
   {

@@ -152,6 +152,101 @@ test('Book 2 question banks are valid, varied, unique and cover all lesson areas
  }
 });
 
+const book3=koreanCourse.filter(lesson=>lesson.lessonId.startsWith('ko-b3-l'));
+
+test('Book 3 has 15 authored lessons in the required order and titles',()=>{
+ const rows=koreanLessons.filter(lesson=>lesson.book===3);
+ assert.equal(rows.length,15);
+ assert.deepEqual(rows.map(lesson=>lesson.title),[
+  'Sinh hoạt trường học','Quan hệ xã hội','Sức khỏe','Mua sắm','Nấu ăn','Ngân hàng',
+  'Tính cách','Sai sót và lỗi lầm','Chuyển nhà','Du lịch','Nỗi lo và trăn trở','Internet',
+  'Hy vọng và ước mơ','Phim ảnh và truyền hình','Lễ nghi và quy tắc',
+ ]);
+ assert.deepEqual(rows.map(lesson=>lesson.korean),[
+  '학교생활','대인 관계','건강','쇼핑','요리','은행','성격','실수','이사','여행','고민','인터넷',
+  '희망','영화와 드라마','예절과 규칙',
+ ]);
+ assert.equal(book3.length,15);
+ for(const lesson of book3)assert.equal(lesson.metadata.book,3);
+});
+
+test('Book 3 lessons contain all intermediate authored sections and honest listening metadata',()=>{
+ for(const lesson of book3){
+  const {entries,metadata}=lesson;
+  assert.ok(metadata.vocabulary>=35&&metadata.vocabulary<=50,`${lesson.lessonId}: core vocabulary must be 35-50`);
+  assert.ok(metadata.extensionVocabulary>=4,`${lesson.lessonId}: extension vocabulary missing`);
+  assert.ok(metadata.grammar>=4&&metadata.grammar<=6,`${lesson.lessonId}: grammar must be 4-6`);
+  assert.ok(metadata.dialogues>=2&&metadata.listening>=2&&metadata.readings>=2&&metadata.writing>=2,`${lesson.lessonId}: missing sections`);
+  assert.ok(metadata.questions>=100,`${lesson.lessonId}: fewer than 100 questions`);
+  const rich=entries.filter(entry=>entry.data.rich&&entry.kind==='reading');
+  const sections=new Set(rich.map(entry=>entry.data.section));
+  for(const section of ['intro','listening','speaking','pronunciation','culture'])assert.ok(sections.has(section),`${lesson.lessonId}: missing ${section}`);
+  for(const entry of entries.filter(entry=>entry.kind==='reading'&&entry.data.section==='listening')){
+   assert.equal(entry.data.audio_url,'',`${lesson.lessonId}: listening must not claim a recorded audio file`);
+   assert.match(entry.data.audio_status,/Chưa có tệp thu âm riêng/);
+  }
+  const grammar=entries.filter(entry=>entry.kind==='grammar');
+  assert.equal(grammar.length,metadata.grammar);
+  for(const {data} of grammar){
+   for(const key of ['title','formula','meaning','conjugation','usage','conditions','exceptions','comparison'])assert.ok(typeof data[key]==='string'&&data[key].trim().length>1,`${lesson.lessonId}: grammar ${key} incomplete`);
+   assert.ok(data.examples.length>=2&&data.common_mistakes.length>=2&&data.drills.length>=2,`${lesson.lessonId}: grammar practice incomplete for ${data.title}`);
+  }
+  const dialogues=entries.filter(entry=>entry.kind==='dialogue');
+  for(const {data} of dialogues){
+   assert.ok(data.setting&&data.characters.length>=2&&data.turns.length>=7&&data.key_vocabulary.length>=2&&data.key_grammar.length>=2&&data.comprehension_questions.length>=2,`${lesson.lessonId}: dialogue incomplete`);
+  }
+  const readings=entries.filter(entry=>entry.kind==='reading'&&entry.data.section==='reading');
+  assert.ok(readings.length>=2);
+  for(const {data} of readings)assert.ok(data.text&&data.translation&&data.vocabulary.length>=3&&data.questions.length>=2,`${lesson.lessonId}: reading ${data.title} incomplete`);
+  const writings=entries.filter(entry=>entry.kind==='writing');
+  assert.ok(writings.length>=2);
+  for(const {data} of writings){
+   assert.ok(data.prompt&&data.guide.length>=3&&data.suggested_vocabulary.length>=3&&data.suggested_grammar.length>=2&&data.sample_answer&&data.sample_translation&&data.rubric.length>=3,`${lesson.lessonId}: writing incomplete`);
+  }
+  const vocab=entries.filter(entry=>entry.kind==='vocabulary');
+  for(const {data} of vocab){
+   assert.ok(data.korean&&data.romanization&&data.part_of_speech&&data.meaning&&data.example&&data.example_translation&&data.usage,`${lesson.lessonId}: incomplete vocabulary entry ${data.korean}`);
+  }
+  const vocabKeys=vocab.map(entry=>normalize(entry.data.korean));
+  assert.equal(new Set(vocabKeys).size,vocabKeys.length,`${lesson.lessonId}: duplicate vocabulary`);
+ }
+});
+
+test('Book 3 question banks are valid, unique per lesson and cover all 12 categories',()=>{
+ for(const lesson of book3){
+  const questions=lesson.entries.filter(entry=>entry.kind==='question').map(entry=>entry.data);
+  assert.ok(questions.length>=100,`${lesson.lessonId}: only ${questions.length} questions`);
+  const prompts=new Set();
+  const categories=new Set();
+  const difficulties=new Set();
+  for(const q of questions){
+   assert.equal(q.approved,true,`${lesson.lessonId}: unapproved question`);
+   assert.equal(q.type,'choice');
+   assert.ok(q.prompt?.trim()&&q.explanation?.trim(),`${lesson.lessonId}: blank prompt/explanation`);
+   assert.ok(q.skill&&q.difficulty&&Number(q.points)>0,`${lesson.lessonId}: missing question metadata`);
+   assert.equal(q.options.length,4,`${lesson.lessonId}: expected 4 options for ${q.prompt}`);
+   const keys=q.options.map(normalize);
+   assert.equal(new Set(keys).size,4,`${lesson.lessonId}: duplicate options for ${q.prompt}`);
+   assert.ok(keys.includes(normalize(q.accepted[0])),`${lesson.lessonId}: correct answer missing from options`);
+   assert.equal(q.accepted.length,1);
+   const promptKey=normalize(q.prompt);
+   assert.ok(!prompts.has(promptKey),`${lesson.lessonId}: duplicate prompt ${q.prompt}`);
+   prompts.add(promptKey);
+   categories.add(q.category);
+   difficulties.add(q.difficulty);
+  }
+  for(const category of ['vocabulary','grammar','conversation','reading','listening','speaking','writing','pronunciation','culture','translation','situation','integrated'])assert.ok(categories.has(category),`${lesson.lessonId}: missing question category ${category}`);
+  assert.ok(categories.size>=12,`${lesson.lessonId}: only ${categories.size} scoring categories`);
+  for(const difficulty of ['easy','medium','hard'])assert.ok(difficulties.has(difficulty),`${lesson.lessonId}: missing ${difficulty} questions`);
+ }
+});
+
+test('Book 1 and Book 2 data remain isolated from Book 3 authored enrichment',()=>{
+ for(const lesson of koreanCourse.filter(lesson=>!lesson.lessonId.startsWith('ko-b3-l'))){
+  assert.ok(lesson.entries.every(entry=>entry.data.book!==3),`${lesson.lessonId}: Book 3 data leaked into another book`);
+ }
+});
+
 test('Book 1 data remains isolated from Book 2 authored enrichment',()=>{
  const book1=koreanCourse.filter(lesson=>lesson.lessonId.startsWith('ko-b1-l'));
  for(const lesson of book1){

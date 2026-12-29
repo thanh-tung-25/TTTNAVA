@@ -19,7 +19,7 @@ test.beforeAll(async()=>{
 });
 test.afterAll(async()=>{server.closeAllConnections();await new Promise(resolve=>server.close(resolve));});
 async function mock(page){
- const state={active:null,created:[],fail:false,finished:false,courses:[course],selectedCourse:course,rankingRequests:[],rankingFail:false,rankings:{week:[],month:[],all:[]},bossWords:[],bossSessionBody:null,bossFinishBody:null,errors:[]};page.on('pageerror',e=>state.errors.push(e.message));
+ const state={active:null,created:[],answers:[],attemptItem:null,fail:false,finished:false,courses:[course],selectedCourse:course,rankingRequests:[],rankingFail:false,rankings:{week:[],month:[],all:[]},bossWords:[],bossSessionBody:null,bossFinishBody:null,errors:[]};page.on('pageerror',e=>state.errors.push(e.message));
  await page.addInitScript(()=>localStorage.setItem('ttnava-course','hsk-1'));
  await page.route('**/api/v1/**',async route=>{
   const req=route.request(),p=new URL(req.url()).pathname;let data={};
@@ -38,7 +38,8 @@ async function mock(page){
    if(state.fail){state.fail=false;return route.fulfill({status:503,json:{error:{message:'Chưa tải được bài. Bạn thử lại nhé.'}}});}
    data={active:state.active,total:60,review_count:20,blocks:[{block:0,completed:true,unlocked:true},{block:1,completed:false,unlocked:true},{block:2,completed:false,unlocked:false}].map(b=>({...b,from:b.block*20+1,to:b.block*20+20,questions:Array.from({length:20},(_,n)=>({id:'q-'+n,data:{prompt:'Câu hỏi '+(n+1)}}))}))};
   }else if(p.endsWith('/chinese/attempts')&&req.method()==='POST'){const body=req.postDataJSON();state.created.push(body);data={id:state.active&&body.block===state.active.block?state.active.id:'new-attempt'};}
-  else if(p.includes('/chinese/attempts/'))data={id:p.split('/').at(-1),set_id:'sample',title:lesson.title,...(state.finished?{started_at:'2026-11-13T01:00:00Z',finished_at:'2026-11-13T01:01:00Z',score:100}:{}),items:[{id:'q',data:{type:'choice',prompt:'你好 nghĩa là gì?',options:['Xin chào','Tạm biệt']},...(state.finished?{result:{correct:true,value:'Xin chào',accepted:['Xin chào'],explanation:''}}:{})}]};
+  else if(p.endsWith('/answers')&&req.method()==='POST'){const body=req.postDataJSON();state.answers.push(body);const item=state.attemptItem||{id:'q',data:{type:'choice',prompt:'你好 nghĩa là gì?',options:['Xin chào','Tạm biệt']}};data={id:p.split('/').at(-2),set_id:'sample',title:lesson.title,items:[{...item,result:{correct:true,value:body.value,accepted:['Mọi người'],explanation:''}}]};}
+  else if(p.includes('/chinese/attempts/'))data={id:p.split('/').at(-1),set_id:'sample',title:lesson.title,...(state.finished?{started_at:'2026-11-13T01:00:00Z',finished_at:'2026-11-13T01:01:00Z',score:100}:{}),items:[{...(state.attemptItem||{id:'q',data:{type:'choice',prompt:'你好 nghĩa là gì?',options:['Xin chào','Tạm biệt']}}),...(state.finished?{result:{correct:true,value:'Xin chào',accepted:['Xin chào'],explanation:''}}:{})}]};
   else if(p.endsWith('/sets/sample'))data={set,items,progress:null,activities:null};
   else if(p.endsWith('/speaking/availability'))data={configured:false,reason:'Chưa bật chấm AI.'};
   else if(p.endsWith('/courses'))data=state.courses;
@@ -220,6 +221,15 @@ test('Chinese diamond ranking opens from navigation and handles time ranges retr
  expect(state.rankingRequests.every(r=>r.program==='chinese')).toBe(true);expect(state.created).toHaveLength(0);expect(state.errors).toEqual([]);
 });
 
+test('typing an answer on desktop submits the quiz when pressing Enter',async({page})=>{
+ const state=await mock(page);state.attemptItem={id:'q',data:{type:'text',prompt:'Chữ Hán “大家” có nghĩa tiếng Việt là gì?'}};
+ await page.goto(origin+'/pages/student/chinese/?attempt=enter-test');
+ const input=page.locator('.quiz-text');await expect(input).toBeVisible();
+ await input.fill('Mọi người');await input.press('Enter');
+ await expect.poll(()=>state.answers).toEqual([{item_id:'q',value:'Mọi người',lock:true}]);
+ await expect(page.locator('.answer-correct').last()).toContainText('Đáp án: Mọi người');
+ expect(state.errors).toEqual([]);
+});
 test('boss arena keeps Vietnamese input and rewards a win',async({page})=>{
  const state=await mock(page);
  state.bossWords=['你好','谢谢','老师','朋友','学生','苹果'].map((hanzi,n)=>({id:'boss-'+n,hanzi,pinyin:'pinyin-'+n,meaning:'Nghĩa '+n}));

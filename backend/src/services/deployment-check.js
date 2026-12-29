@@ -9,6 +9,7 @@ requiredTables.push('study_activity_sessions');
 requiredTables.push('chinese_daily_study');
 requiredTables.push('korean_books','korean_lessons','korean_items','korean_progress','korean_hangeul_progress','korean_reviews','korean_attempts','korean_review_events','korean_tests','korean_daily_study','korean_documents','korean_writing_submissions','korean_generation_batches','korean_generation_events','korean_hangeul_attempts');
 requiredTables.push('course_paid_access','course_payment_migrations','course_free_periods','course_momo_settings','course_momo_payments');
+requiredTables.push('course_payment_qr','course_momo_qr_payments','course_momo_qr_events');
 requiredTables.push('course_free_grants');
 requiredTables.push('course_registration_free');
 requiredTables.push('course_free_registrations');
@@ -25,5 +26,7 @@ export async function deploymentCheck(run=query){
  const replyAdminColumn=feedbackColumns.length>0;if(!replyAdminColumn)missing.push('learning_feedback.reply_admin_id');
  const dailyColumns=await run(dialectSql("SELECT column_name FROM information_schema.columns WHERE table_schema=DATABASE() AND table_name='chinese_daily_study' AND column_name='activity_ping_at'","SELECT column_name FROM information_schema.columns WHERE table_schema=current_schema() AND table_name='chinese_daily_study' AND column_name='activity_ping_at'"));
  const activityPingColumn=dailyColumns.length>0;if(!activityPingColumn)missing.push('chinese_daily_study.activity_ping_at');
- return {ready:!missing.length,database:isPostgres?'PostgreSQL':'MySQL',release:process.env.VERCEL_GIT_COMMIT_SHA||'local',missing,tables:[...expected.map(name=>({name,ready:available.has(name)})),{name:'learning_feedback.reply_admin_id',ready:replyAdminColumn}],features:['Đọc đề và lựa chọn','Học hôm nay','Báo cáo phụ huynh','Bạn bè và lời mời'],note:missing.length?'Cập nhật các migration còn thiếu trước khi triển khai. Kiểm tra này không tự sửa database.':'Các bảng và cột bắt buộc đã có. Cần thử đăng nhập, đọc âm thanh và gửi tin trên môi trường đích để xác nhận toàn bộ chức năng.'};
+ const qrColumns=await run(dialectSql("SELECT column_name FROM information_schema.columns WHERE table_schema=DATABASE() AND table_name='course_payment_qr' AND column_name='enabled'","SELECT column_name FROM information_schema.columns WHERE table_schema=current_schema() AND table_name='course_payment_qr' AND column_name='enabled'"));
+ const qrConfigColumn=qrColumns.length>0;if(!qrConfigColumn)missing.push('course_payment_qr.enabled');
+ return {ready:!missing.length,database:isPostgres?'PostgreSQL':'MySQL',release:process.env.VERCEL_GIT_COMMIT_SHA||'local',missing,tables:[...expected.map(name=>({name,ready:available.has(name)})),{name:'learning_feedback.reply_admin_id',ready:replyAdminColumn},{name:'course_payment_qr.enabled',ready:qrConfigColumn}],features:['Đọc đề và lựa chọn','Học hôm nay','Báo cáo phụ huynh','Bạn bè và lời mời'],note:missing.length?'Cập nhật các migration còn thiếu trước khi triển khai. Kiểm tra này không tự sửa database.':'Các bảng và cột bắt buộc đã có. Cần thử đăng nhập, đọc âm thanh và gửi tin trên môi trường đích để xác nhận toàn bộ chức năng.'};
 }

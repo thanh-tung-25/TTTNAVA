@@ -1,8 +1,22 @@
 # Khóa học và xác nhận thanh toán
 
+## QR MoMo cá nhân thủ công (29/12/2026)
+
+Đã bổ sung phương thức **QR MoMo cá nhân thủ công (`momo_qr_manual`)** bên cạnh MoMo Business API. Hướng dẫn triển khai, cấu hình, đối soát và danh sách API đầy đủ nằm tại [momo-qr-manual.md](momo-qr-manual.md).
+
+- **Giữ nguyên MoMo Business API**: `momo-provider.js`, `course-momo.js`, `momo-settings.js`, route IPN/checkout và bảng `course_momo_settings`/`course_momo_payments` không bị thay đổi nghiệp vụ.
+- **Schema bổ sung**: migration `060_momo_qr_manual.sql` (MySQL) và `backend/sql/postgres/060_momo_qr_manual.sql` (PostgreSQL) mở rộng bảng `course_payment_qr` thêm `receiver_name`, `phone`, `enabled` (mặc định tắt), `instructions`, đồng thời tạo `course_momo_qr_payments` và `course_momo_qr_events`. Migration không xóa/tạo lại bảng cũ.
+- **Cấu hình trong Admin**: chỉ admin tổng vào `/pages/admin/courses/` → tab **QR MoMo** để tải ảnh QR (PNG/JPEG/WebP, tối đa 2 MB, từ chối SVG), nhập tên người nhận, SĐT MoMo, hướng dẫn và bật/tắt. Không hardcode thông tin cá nhân ở frontend; ảnh QR phục vụ sau khi kiểm tra đăng nhập với `private, no-store`.
+- **Học sinh**: chọn khóa → máy chủ lấy giá từ DB, tạo đơn có mã duy nhất `MQR` + 10 hex, hạn thanh toán 24 giờ → hiển thị ảnh QR, đúng số tiền, mã đơn, người nhận, hướng dẫn → nhập tên người chuyển để gửi xác nhận → chờ quản trị viên duyệt (polling trạng thái). Gửi xác nhận **không** tự mở khóa.
+- **Admin đối soát**: tab **QR MoMo** hiển thị đơn chờ kèm mã đơn, học sinh, khóa học, số tiền phải nhận, tên người chuyển, mã giao dịch thực tế, số tiền thực nhận, thời gian tạo/gửi, lịch sử thao tác; nhập mã giao dịch thực tế + số tiền thực nhận để xác nhận hoặc nhập lý do để từ chối. Xác nhận kiểm tra đúng số tiền, đúng mã đơn, mã giao dịch không trùng đơn khác, chống xác nhận hai lần và cấp quyền đúng một lần trong transaction (enrollment `source='order'`, `course_paid_access.origin='momo'`, audit `momo_qr_paid`, thời hạn nối tiếp bằng `continuedPaidPeriod`).
+- **Hết hạn/xác nhận muộn**: đơn `pending` quá 24 giờ tự chuyển `expired` và order `cancelled`; đơn đã `submitted` quá hạn vẫn được xác nhận muộn và gắn `late_confirmed`.
+- **Phân quyền**: cấu hình QR chỉ `super` admin; danh sách/duyệt/từ chối dùng `requireAdminScope('chinese')` + `requireAdmin` + `courseReviewCondition(admin)` (admin tổng và admin Tiếng Trung trong phạm vi khóa được phân).
+- **Không cần biến môi trường mới cho QR cá nhân**. Các biến `PAYMENT_CONFIG_ENCRYPTION_KEY`, `APP_ORIGIN` vẫn chỉ phục vụ MoMo Business API và đã được chú thích trong `backend/.env.example`.
+- **Trạng thái triển khai**: migration 060 đã chạy trên MySQL local/test; **chưa chạy trên PostgreSQL production** và **chưa cấu hình ảnh QR/bật trên production** (mặc định `enabled=0`, chờ admin tổng cấu hình thủ công). Test `backend/tests/course-momo-qr.test.js` gồm 11 test đã pass trên MySQL test.
+
 ## MoMo và đợt học miễn phí (18/11/2026)
 
-Trang quản trị có bốn mục: **Quyền học**, **Khóa học**, **Giao dịch**, **Kết nối MoMo**. Trong Quyền học có hai danh sách **Đã thanh toán** và **Được cấp miễn phí**. Admin tổng đặt giá/thời hạn trả phí và lịch nhận đăng ký miễn phí cho từng khóa; admin Tiếng Trung chỉ xem dữ liệu HSK trong phạm vi cũ. Đợt miễn phí là khoảng thời gian học sinh bấm đăng ký **khóa học**, áp dụng cho cả tài khoản cũ và mới. Nút **Đăng ký miễn phí** gọi `POST /api/v1/courses/:id/register-free`, cấp một năm lịch từ thời điểm máy chủ nhận đăng ký khóa (29/2 sang 28/2 năm sau). Không tính theo ngày tạo tài khoản, không đợi MoMo và không tự đăng ký hàng loạt khóa khi tạo tài khoản hoặc mở danh sách. Học sinh nhận xong có thể Vào học; admin nhìn thấy trong Được cấp miễn phí. Kết thúc đợt dừng nhận đăng ký mới; quyền đã cấp vẫn tồn tại đến hạn riêng. Lịch mới thay lịch hiện hành và giữ bản cũ trong `course_free_periods`. Tắt đợt không thu hồi các quyền đã cấp.
+Trang quản trị có năm mục: **Quyền học**, **Khóa học**, **Giao dịch**, **QR MoMo**, **Kết nối MoMo**. Trong Quyền học có hai danh sách **Đã thanh toán** và **Được cấp miễn phí**. Admin tổng đặt giá/thời hạn trả phí và lịch nhận đăng ký miễn phí cho từng khóa; admin Tiếng Trung chỉ xem dữ liệu HSK trong phạm vi cũ. Đợt miễn phí là khoảng thời gian học sinh bấm đăng ký **khóa học**, áp dụng cho cả tài khoản cũ và mới. Nút **Đăng ký miễn phí** gọi `POST /api/v1/courses/:id/register-free`, cấp một năm lịch từ thời điểm máy chủ nhận đăng ký khóa (29/2 sang 28/2 năm sau). Không tính theo ngày tạo tài khoản, không đợi MoMo và không tự đăng ký hàng loạt khóa khi tạo tài khoản hoặc mở danh sách. Học sinh nhận xong có thể Vào học; admin nhìn thấy trong Được cấp miễn phí. Kết thúc đợt dừng nhận đăng ký mới; quyền đã cấp vẫn tồn tại đến hạn riêng. Lịch mới thay lịch hiện hành và giữ bản cũ trong `course_free_periods`. Tắt đợt không thu hồi các quyền đã cấp.
 
 Migration `044_course_free_registrations.sql` thêm biên nhận duy nhất theo học sinh/đợt. Máy chủ khóa tài khoản và khóa học để xử lý đăng ký, kiểm tra đợt còn mở, không bị khóa/thu hồi, rồi ghi biên nhận, quyền miễn phí và nhật ký cùng giao dịch. Bấm lại không cộng thêm thời hạn, kể cả gửi từ nhiều thiết bị; hết một năm trong cùng đợt không được tự nhận lại. Quyền trả phí và quà tặng riêng còn hiệu lực được giữ nguyên. Phần thời gian của đợt vẫn chỉ dùng để nhận đăng ký.
 
@@ -18,7 +32,7 @@ Admin có thể thêm MoMo sau tại **Kết nối MoMo**: Partner Code, Access 
 
 Checkout tạo đơn trước khi chuyển đến trang MoMo, giữ nguyên học phí/thời hạn trong đơn. Khóa 1.000–50.000.000đ dùng API `captureWallet`; mỗi lần thử lại dùng cùng requestId. Tài khoản MoMo for Business cần được MoMo duyệt nhận tiền thật. IPN công khai là `/api/v1/payments/momo/ipn`; máy chủ xác thực HMAC-SHA256 với khóa của chính đơn, đối chiếu partner/request/order/số tiền và chỉ ghi nhận resultCode=0. Callback lặp được xử lý một lần theo đơn và mã giao dịch duy nhất. Ghi nhận thanh toán, cấp quyền, nhãn đã thanh toán và nhật ký nằm cùng giao dịch DB. Trang quay về không được dùng để tự mở khóa bằng tham số URL. Kiểm tra lại giao dịch gọi API query trực tiếp tới máy chủ MoMo qua HTTPS, tối đa một lần/30 giây/đơn. Đơn hủy nhưng có xác nhận tiền vào hợp lệ vẫn được ghi nhận để không mất tiền/quyền của người học; không hoàn tiền tự động.
 
-Khi thanh toán thật thành công, gói mới nối tiếp thời gian miễn phí hoặc trả phí còn lại; nếu không còn quyền học thì bắt đầu lúc xác nhận. Quyền trả phí vĩnh viễn được giữ nguyên. Đợt miễn phí không ghi đè quyền trả phí. Yêu cầu chuyển khoản thủ công từ trước chỉ được giữ để xem lịch sử. Giao diện, mã xử lý, API tải QR/cấu hình chuyển khoản và API duyệt thanh toán thủ công cũ đã được gỡ. Không xóa dữ liệu QR, hướng dẫn hoặc đơn hàng đã lưu trong DB. Luồng đăng ký mới chỉ dùng MoMo, không nhận lời khai đã chuyển khoản để cấp quyền.
+Khi thanh toán thật thành công, gói mới nối tiếp thời gian miễn phí hoặc trả phí còn lại; nếu không còn quyền học thì bắt đầu lúc xác nhận. Quyền trả phí vĩnh viễn được giữ nguyên. Đợt miễn phí không ghi đè quyền trả phí. Yêu cầu chuyển khoản ngân hàng thủ công cũ chỉ được giữ để xem lịch sử; giao diện/API QR ngân hàng và duyệt tay cũ đã gỡ. Không xóa dữ liệu QR, hướng dẫn hoặc đơn hàng đã lưu trong DB. Từ 29/12/2026, ngoài MoMo Business API còn có luồng **QR MoMo cá nhân thủ công** (`momo_qr_manual`, mục đầu tài liệu): học sinh chỉ gửi xác nhận, quyền học chỉ mở khi admin có quyền đối soát và xác nhận trên máy chủ; không tự động cấp quyền từ lời khai chuyển khoản.
 
 Danh sách đăng ký của admin và học sinh dùng chung `course-order-history.js`: bản ghi chuyển khoản cũ thuộc nhóm `course_registration_free` được trình bày là `display_status='admin_free'`, học phí hiển thị 0đ, kèm thời hạn và trạng thái thu hồi của quyền miễn phí hiện tại. Bộ lọc Đã thanh toán không chứa nhóm này; có bộ lọc Được cấp miễn phí riêng. Các trường gốc `status`, `amount_vnd`, mã giao dịch và ghi chú được giữ nguyên, chỉ nằm trong thông tin đăng ký cũ. Đơn có bản ghi MoMo luôn giữ đúng trạng thái thanh toán của chính đơn, kể cả tài khoản từng được cấp miễn phí; không dùng quyền miễn phí để đổi nhãn đơn MoMo mới. Đây là phép đọc, không migration hoặc cập nhật dữ liệu người dùng.
 
@@ -65,11 +79,14 @@ Migration 014 chỉ chạy một lần: giữ khóa đúng lớp hiện tại ch
 ## Kiểm thử
 
 - `npm test`: backend, gồm phân quyền, đóng băng giá đơn, duyệt trùng, thu hồi/hết hạn, truy cập trực tiếp và bảo vệ nội dung.
+- `npm --prefix backend test -- --run tests/course-momo-qr.test.js`: 11 kiểm thử luồng QR MoMo cá nhân (cấu hình/phân quyền, tạo đơn, sai mã/số tiền, trùng giao dịch, xác nhận một lần, cấp quyền, hủy/từ chối, hết hạn/xác nhận muộn, hồi quy MoMo Business).
 - `npm run test:student-ui`: giao diện học sinh với API giả lập.
 - `npm run test:courses`: đăng nhập → chọn khóa → gửi yêu cầu → admin duyệt → vào học lớp khác lớp hồ sơ → thu hồi. Chạy trên `kids_learning_test`, cổng 3110, không giao dịch tiền thật. Cần chạy `npm test` trước để chuẩn bị schema test.
 
 `.env` không được đưa lên Git. Môi trường triển khai cần chạy migration trên database riêng và cấu hình hướng dẫn thanh toán trước khi nhận đăng ký.
-# Hiển thị QR và cửa sổ thanh toán
+# Hiển thị QR ngân hàng cũ và cửa sổ thanh toán (lịch sử)
+
+> Phần này mô tả cơ chế QR ngân hàng cũ từ migration `019_payment_qr_crop.sql`, không phải luồng QR MoMo cá nhân mới (`060_momo_qr_manual.sql`). Cột `crop_json` vẫn được giữ trong schema mới nhưng giao diện QR MoMo cá nhân không dùng tọa độ cắt.
 
 Migration `019_payment_qr_crop.sql` thêm `course_payment_qr.crop_json` để chỉ
 hiển thị vùng mã QR của ảnh chụp màn hình. Ảnh gốc trong cơ sở dữ liệu giữ nguyên;

@@ -1,6 +1,6 @@
 # TTNAVA — Báo cáo phát triển và hướng dẫn sử dụng
 
-**Cập nhật: 25/12/2026, giờ Việt Nam.**
+**Cập nhật: 29/12/2026, giờ Việt Nam.**
 
 TTNAVA là website học tập tiếng Việt dành cho học sinh Tiểu học, THCS, THPT và người học Tiếng Trung, Tiếng Hàn. Hệ thống kết hợp kiến thức theo bài, ví dụ, luyện tập, quiz, bài kiểm tra, đề thi, giao bài và theo dõi kết quả. Giáo viên quản lý nội dung; phụ huynh xem báo cáo khi đã được học sinh đồng ý liên kết.
 
@@ -21,7 +21,7 @@ Báo cáo này mô tả kết quả đã triển khai, cách dùng, số liệu 
 | --- | --- |
 | Học sinh | Đăng ký/xác minh Gmail, đăng nhập, chọn khóa, học và luyện theo bài, làm kiểm tra/đề thi, nộp bài được giao, xem lịch sử và góp ý. |
 | Giáo viên/admin | Quản lý học sinh trong phạm vi được giao, soạn và nhập nội dung, xuất bản/ẩn bài, giao bài, xem bài nộp, thống kê và xử lý phản ánh. |
-| Admin tổng | Quản lý cả ba cấp và Tiếng Trung, chính sách khóa học, cấp quyền miễn phí và cấu hình MoMo. |
+| Admin tổng | Quản lý cả ba cấp và Tiếng Trung, chính sách khóa học, cấp quyền miễn phí, cấu hình MoMo Business và cấu hình/đối soát QR MoMo cá nhân. |
 | Phụ huynh | Liên kết với con theo cơ chế đồng ý, chọn khóa và khoảng thời gian để xem tình hình học. |
 
 Admin Tiểu học, THCS, THPT và Tiếng Trung có phạm vi riêng. Hạn chế được kiểm tra ở máy chủ, không chỉ dựa vào việc ẩn nút trên giao diện.
@@ -223,17 +223,18 @@ Quyền học được quản lý theo từng khóa, độc lập với lớp gh
 
 | Cách nhận khóa | Cách hoạt động |
 | --- | --- |
-| Thanh toán | Khóa có học phí/thời hạn; checkout MoMo và IPN có xác minh chữ ký để cấp quyền trên máy chủ. |
+| Thanh toán MoMo Business | Khóa có học phí/thời hạn; checkout MoMo và IPN có xác minh chữ ký để cấp quyền trên máy chủ. |
+| Thanh toán QR MoMo cá nhân (thủ công) | Admin tổng cấu hình ảnh QR MoMo cá nhân, tên người nhận, SĐT, hướng dẫn và bật; học sinh quét QR, nhập tên người chuyển, gửi xác nhận; admin đối soát sao kê thực tế rồi xác nhận/từ chối. Hệ thống không tự xác nhận hoặc cấp quyền nếu chưa có xác nhận của admin. |
 | Đợt miễn phí | Admin mở lịch nhận đăng ký; học sinh bấm đăng ký khóa trong đợt để nhận một năm từ ngày đăng ký khóa. |
 | Cấp miễn phí riêng | Admin tổng chọn học sinh, khóa, thời hạn và ghi chú; có gia hạn/thu hồi theo quyền được cấp. |
 
 Nhóm người dùng cũ được hiển thị theo chính sách miễn phí đã thống nhất, tính từ đăng ký từng khóa; không dùng ngày tạo tài khoản thay thế. Không tạo giao dịch MoMo giả để thể hiện quyền chuyển tiếp.
 
-Luồng QR/chuyển khoản và duyệt thanh toán thủ công cũ đã ngừng sử dụng; lịch sử cũ được giữ để đối chiếu. Việc hết quyền học không xóa bài làm đã có.
+Luồng QR ngân hàng/chuyển khoản và duyệt thanh toán thủ công cũ đã ngừng sử dụng; lịch sử cũ được giữ để đối chiếu. Từ 29/12/2026, bên cạnh MoMo Business API có thêm luồng **QR MoMo cá nhân thủ công (`momo_qr_manual`)**: đơn có mã `MQR` + 10 hex và hạn 24 giờ; học sinh gửi xác nhận chuyển tiền, admin có quyền xác nhận/từ chối trong transaction, chống dùng trùng mã giao dịch, chống cấp quyền hai lần, có audit đầy đủ; đơn `pending` quá hạn tự hết hạn, đơn đã `submitted` có thể xác nhận muộn và gắn cờ. Việc hết quyền học không xóa bài làm đã có.
 
-**Trạng thái vận hành:** code MoMo và màn hình cấu hình đã có. Snapshot kiểm tra chỉ đọc được ghi trong hồ sơ ngày 23/11 chưa có tài khoản MoMo đang dùng; chủ web còn phải cấu hình thông tin thật và xác nhận giao dịch thực tế. Báo cáo này không khẳng định đã nghiệm thu thanh toán tiền thật.
+**Trạng thái vận hành:** code MoMo Business và màn hình cấu hình đã có; snapshot kiểm tra chỉ đọc ngày 23/11 chưa có tài khoản MoMo Business đang dùng. Với QR MoMo cá nhân, migration `060_momo_qr_manual.sql` đã chạy trên MySQL local/test và 11 test `course-momo-qr.test.js` đã pass; **chưa áp dụng migration 060 trên PostgreSQL production** và **chưa tải ảnh QR/nhập người nhận/bật trên production** (mặc định `enabled=0`). Chủ web còn phải thực hiện các bước thủ công (migration production, cấu hình QR trong tab **QR MoMo**, thử giao dịch thật nhỏ và đối soát) trước khi dùng thật. Báo cáo này không khẳng định đã nghiệm thu thanh toán tiền thật.
 
-Xem phần chính sách mới ở đầu [Khóa học và MoMo](docs/courses.md); các mô tả QR/duyệt tay phía sau tài liệu đó là lịch sử.
+Xem [Khóa học và MoMo](docs/courses.md) và hướng dẫn chi tiết [QR MoMo cá nhân thủ công](docs/momo-qr-manual.md); các mô tả QR ngân hàng/duyệt tay phía sau tài liệu khóa học là lịch sử.
 
 ## 11. Phụ huynh, giao bài và phản ánh
 
@@ -290,6 +291,7 @@ Mã HTML học sinh/admin được phục vụ qua Express có kiểm tra đăng
 - Không dùng tài khoản thật của học sinh để tạo điểm/lịch sử thử.
 - Các đợt nhập hoặc chuyển đổi dữ liệu phải xác định phạm vi, sao lưu/đối chiếu; không seed đè toàn bộ production.
 - Bản tải Word không cần migration. Chức năng sửa/xóa bài bổ sung migration `050_school_curriculum_state.sql`, chỉ tạo bảng trạng thái trống; công cụ phát hành đối chiếu toàn bộ bản ghi cũ trước/sau. Không sửa hồ sơ, quyền học, điểm hay kim cương khi triển khai.
+- QR MoMo cá nhân dùng migration `060_momo_qr_manual.sql` (MySQL) và `backend/sql/postgres/060_momo_qr_manual.sql` (PostgreSQL), chỉ mở rộng bảng QR hiện có và thêm bảng đơn/sự kiện QR; mặc định tắt, không tự cấp quyền/xóa dữ liệu cũ. Xem [momo-qr-manual.md](docs/momo-qr-manual.md).
 
 Các biện pháp trên mô tả cơ chế đã có trong ứng dụng, không thay cho kết quả kiểm toán bảo mật độc lập.
 
@@ -321,7 +323,7 @@ Nếu máy chưa có Chromium, cài bằng `npx playwright install chromium` tr�
 
 | Việc | Trạng thái cần theo dõi |
 | --- | --- |
-| MoMo thật | Nhập tài khoản/khóa kết nối và xác nhận thanh toán thực tế. |
+| MoMo thật | MoMo Business: nhập tài khoản/khóa kết nối và xác nhận thanh toán thực tế. QR MoMo cá nhân: chạy migration 060 trên PostgreSQL production, tải ảnh QR + tên người nhận + bật trong tab **QR MoMo**, thử giao dịch thật nhỏ và đối soát trước khi dùng thật. |
 | Mail đăng ký/quên mật khẩu | Theo dõi gửi/nhận thật, lỗi nhà cung cấp và hạn mức theo cấu hình đang dùng. |
 | Tài khoản cũ không Gmail | Chưa đủ hồ sơ hoàn tất; cần xác định đúng phạm vi trước thao tác xóa. |
 | Chất lượng nội dung | Giáo viên rà soát kiến thức, ví dụ và câu tự biên soạn theo từng bài. |
@@ -359,7 +361,8 @@ Mặc định mở `http://localhost:3000`. Script `npm run seed:admin` hỗ tr�
 | Kho tệp | Cấu hình Supabase Storage trong môi trường máy chủ; không đặt secret key trong JS frontend. |
 | Gmail/OTP | `REGISTRATION_ENABLED`, `REGISTRATION_MAIL_PROVIDER`, `GMAIL_USER`, `GMAIL_APP_PASSWORD`; quên mật khẩu dùng dịch vụ gửi tài khoản hiện có. |
 | AI luyện nói | Cờ bật, khóa Groq và xác nhận ZDR theo tài liệu luyện nói; không tự bật bằng việc đẩy code. |
-| MoMo | Nhập thông tin kết nối qua khu vực quản trị được phân quyền. |
+| MoMo Business | `APP_ORIGIN` (HTTPS khi production), `PAYMENT_CONFIG_ENCRYPTION_KEY` (nên đặt cố định; nếu trống dẫn xuất từ `JWT_SECRET`); nhập Partner/Access/Secret Key qua tab **Kết nối MoMo**. |
+| QR MoMo cá nhân | Không cần biến môi trường mới; cấu hình ảnh QR, người nhận, SĐT, hướng dẫn và bật/tắt trong tab **QR MoMo** (chỉ admin tổng). |
 | Cuộc gọi/Push | Các biến TURN và Web Push theo tài liệu tương ứng. |
 
 Bí mật nằm trong môi trường triển khai hoặc các file được Git bỏ qua. Local và Vercel có cấu hình độc lập.
@@ -395,7 +398,7 @@ Các tài liệu bắt đầu nhanh:
 | THCS / THPT | [secondary-school.md](docs/secondary-school.md), [high-school.md](docs/high-school.md) |
 | Tiếng Trung / viết tay | [chinese.md](docs/chinese.md), [handwriting-local.md](docs/handwriting-local.md) |
 | Tài khoản / Gmail | [admin-roles.md](docs/admin-roles.md), [gmail-registration.md](docs/gmail-registration.md) |
-| Miễn phí / MoMo | [courses.md](docs/courses.md) |
+| Miễn phí / MoMo | [courses.md](docs/courses.md), [momo-qr-manual.md](docs/momo-qr-manual.md), [payment-system-audit.md](docs/payment-system-audit.md) |
 | Phụ huynh / phản ánh | [learning-support.md](docs/learning-support.md), [study-hub.md](docs/study-hub.md) |
 | Kiến trúc / triển khai | [architecture.md](docs/architecture.md), [vercel-supabase-migration.md](docs/vercel-supabase-migration.md) |
 

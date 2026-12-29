@@ -1,4 +1,5 @@
 import { Router } from "express";
+import multer from "multer";
 import { z } from "zod";
 import {
   authenticateToken,
@@ -28,6 +29,22 @@ import {
   checkMomoOrder,
 } from "../services/course-momo.js";
 import {
+  manualQrStatus,
+  adminQrConfig,
+  saveQrConfig,
+  sendQrImage,
+  createQrOrder,
+  findOwnedQrOrder,
+  submitQrOrder,
+  cancelQrOrder,
+  expirePendingQrOrders,
+  publicQrOrder,
+  adminQrOrders,
+  adminQrPendingCount,
+  confirmQrOrder,
+  rejectQrOrder,
+} from "../services/course-momo-qr.js";
+import {
   freeGrantOptions,
   grantFreeCourses,
   revokeFreeGrant,
@@ -44,6 +61,52 @@ router.use((_req, res, next) => {
   next();
 });
 router.use("/admin", requireAdminScope("chinese"));
+const uploadQrImage = multer({
+  storage: multer.memoryStorage(),
+  limits: { fileSize: 2 * 1024 * 1024, files: 1, fields: 10, fieldSize: 4096 },
+}).single("qr");
+function qrImageUpload(req, res, next) {
+  uploadQrImage(req, res, (error) => {
+    if (error)
+      return next(
+        new AppError(
+          error.code === "LIMIT_FILE_SIZE" ? 413 : 400,
+          "QR_UPLOAD_INVALID",
+          "Chọn một ảnh PNG, JPEG hoặc WebP, tối đa 2 MB.",
+        ),
+      );
+    if (!req.file) return next();
+    const b = req.file.buffer;
+    const mime =
+      b.length >= 24 &&
+      b
+        .subarray(0, 8)
+        .equals(Buffer.from([137, 80, 78, 71, 13, 10, 26, 10]))
+        ? "image/png"
+        : b.length >= 4 &&
+            b[0] === 255 &&
+            b[1] === 216 &&
+            b[2] === 255 &&
+            b[b.length - 2] === 255 &&
+            b[b.length - 1] === 217
+          ? "image/jpeg"
+          : b.length >= 16 &&
+              b.toString("ascii", 0, 4) === "RIFF" &&
+              b.toString("ascii", 8, 12) === "WEBP"
+            ? "image/webp"
+            : null;
+    if (!mime)
+      return next(
+        new AppError(
+          415,
+          "QR_TYPE_INVALID",
+          "Ảnh QR phải là PNG, JPEG hoặc WebP. Không hỗ trợ SVG.",
+        ),
+      );
+    req.qrMime = mime;
+    next();
+  });
+}
 const handle = (fn) =>
   asyncHandler(async (req, res) => res.json({ data: await fn(req) }));
 router.get(
@@ -54,7 +117,16 @@ router.get(
 router.get(
   "/payment-status",
   requireStudent,
-  handle(async () => ({ ready: (await momoStatus()).ready })),
+  handle(async () => ({
+    ready: (await momoStatus()).ready,
+    momo_qr_manual: await manualQrStatus(),
+  })),
+);
+router.get(
+  "/payment-qr/image",
+  asyncHandler(async (_req, res) => {
+    await sendQrImage(res);
+  }),
 );
 router.post(
   "/:id/register-free",
@@ -67,7 +139,10 @@ router.post(
 router.get(
   "/orders",
   requireStudent,
-  handle((r) => studentCourseOrders(r.user.id)),
+  handle(async (r) => {
+    await expirePendingQrOrders();
+    return studentCourseOrders(r.user.id);
+  }),
 );
 router.post(
   "/orders",
@@ -75,14 +150,35 @@ router.post(
   rateLimit({ windowMs: 60000, max: 10, keyPrefix: "course-order" }),
   handle((r) => createOrder(r.user.id, r.body)),
 );
+router.post(
+  "/orders/qr",
+  requireStudent,
+  rateLimit({ windowMs: 60000, max: 10, keyPrefix: "course-order-qr" }),
+  handle((r) => createQrOrder(r.user.id, r.body)),
+);
+router.post(
+  "/orders/qr/:id/submit",
+  requireStudent,
+  rateLimit({ windowMs: 60000, max: 20, keyPrefix: "course-order-qr-submit" }),
+  handle((r) =>
+    submitQrOrder(r.user.id, z.uuid().parse(r.params.id), r.body),
+  ),
+);
+router.post(
+  "/orders/qr/:id/cancel",
+  requireStudent,
+  handle((r) => cancelQrOrder(r.user.id, z.uuid().parse(r.params.id))),
+);
 router.get(
   "/orders/:id",
   requireStudent,
-  handle(async (r) =>
-    publicMomoOrder(
-      await ownedMomoOrder(r.user.id, z.uuid().parse(r.params.id)),
-    ),
-  ),
+  handle(async (r) => {
+    const id = z.uuid().parse(r.params.id);
+    await expirePendingQrOrders();
+    const qr = await findOwnedQrOrder(r.user.id, id);
+    if (qr) return publicQrOrder(qr);
+    return publicMomoOrder(await ownedMomoOrder(r.user.id, id));
+  }),
 );
 router.post(
   "/orders/:id/check",
@@ -142,6 +238,44 @@ router.put(
   handle((r) => saveMomoSettings(r.user.id, r.body)),
 );
 router.get(
+  "/admin/payment-qr",
+  requireSuperAdmin,
+  handle(() => adminQrConfig()),
+);
+router.put(
+  "/admin/payment-qr",
+  requireSuperAdmin,
+  qrImageUpload,
+  handle((r) =>
+    saveQrConfig(
+      r.user.id,
+      r.file ? { buffer: r.file.buffer, mime: r.qrMime } : null,
+      r.body,
+    ),
+  ),
+);
+router.get(
+  "/admin/qr-orders",
+  requireAdmin,
+  handle((r) => adminQrOrders(r.user)),
+);
+router.post(
+  "/admin/qr-orders/:id/confirm",
+  requireAdmin,
+  rateLimit({ windowMs: 60000, max: 30, keyPrefix: "admin-qr-confirm" }),
+  handle((r) =>
+    confirmQrOrder(r.user, z.uuid().parse(r.params.id), r.body),
+  ),
+);
+router.post(
+  "/admin/qr-orders/:id/reject",
+  requireAdmin,
+  rateLimit({ windowMs: 60000, max: 30, keyPrefix: "admin-qr-reject" }),
+  handle((r) =>
+    rejectQrOrder(r.user, z.uuid().parse(r.params.id), r.body),
+  ),
+);
+router.get(
   "/admin/free-grant-options",
   requireSuperAdmin,
   handle(() => freeGrantOptions()),
@@ -163,7 +297,10 @@ router.get(
     const [row] = await query(
       `SELECT COUNT(*) total FROM course_orders o JOIN courses c ON c.id=o.course_id JOIN course_momo_payments m ON m.order_id=o.id WHERE o.status='pending' AND ${courseReviewCondition(r.user)}`,
     );
-    return { total: Number(row.total) };
+    return {
+      total: Number(row.total),
+      qr_manual_pending: await adminQrPendingCount(r.user),
+    };
   }),
 );
 router.post(
